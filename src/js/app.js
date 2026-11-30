@@ -3,6 +3,8 @@
    THE ULTIMATE QUIZ EXPERIENCE
    KNOWLEDGE • CHALLENGE • VICTORY
    Developed by Alpha Omega Store
+
+   APPLICATION ENGINE
    ========================================================= */
 
 "use strict";
@@ -16,29 +18,47 @@ const CONFIG = {
   questionsPerGame: 10,
   pointsPerCorrectAnswer: 10,
   leaderboardLimit: 10,
-  answerDelay: 1600,
+  answerDelay: 50000,
 
   timers: {
-    easy: 40,
-    medium: 60,
-    hard: 65
+    easy: 50,
+    medium: 65,
+    hard: 90
+  },
+
+  flexibleTimer: {
+    min: 10,
+    max: 180,
+    step: 5,
+    default: 60
   },
 
   categories: [
     "general",
     "science",
+    "technology",
     "history",
+    "geography",
     "math",
     "nature",
-    "trivia"
+    "culture",
+    "sports",
+    "trivia",
+    "economics"
   ],
 
   storage: {
     language: "trivion_language",
     sound: "trivion_sound",
     statistics: "trivion_statistics",
-    leaderboard: "trivion_leaderboard"
-  }
+    leaderboard: "trivion_leaderboard",
+    questionHistory: "trivion_question_history",
+    gameMode: "trivion_game_mode",
+    flexibleTimer: "trivion_flexible_timer",
+    accessibility: "trivion_accessibility"
+  },
+
+  modes: ["standard", "no-limit", "flexible"]
 };
 
 /* =========================================================
@@ -57,6 +77,7 @@ const TEXT = {
     incorrect: "Kurang tepat!",
     timeout: "Waktu habis!",
     explanation: "Penjelasan",
+    correctAnswer: "Jawaban yang benar",
     resultTitle: "Hasil Permainan",
     correctAnswers: "Jawaban Benar",
     wrongAnswers: "Jawaban Salah",
@@ -64,7 +85,7 @@ const TEXT = {
     playAgain: "Main Lagi",
     home: "Beranda",
     leaderboard: "Papan Peringkat",
-    noQuestions: "Soal belum tersedia untuk kategori ini.",
+    noQuestions: "Belum ada soal yang tersedia untuk kategori ini.",
     loading: "Memuat pertanyaan...",
     loadError: "Gagal memuat bank soal. Periksa file questions.json.",
     exitConfirm: "Yakin ingin keluar dari permainan?",
@@ -90,7 +111,7 @@ const TEXT = {
     multipleCategories: "Beragam Kategori",
     multipleCategoriesDescription: "Jelajahi berbagai bidang pengetahuan.",
     timeChallenge: "Tantangan Waktu",
-    timeChallengeDescription: "Jawab setiap pertanyaan sebelum waktu habis.",
+    timeChallengeDescription: "Pilih tantangan sesuai gaya bermainmu.",
     competition: "Kompetisi",
     competitionDescription: "Tingkatkan skor dan catatan pribadimu.",
     offline: "Permainan Offline",
@@ -99,13 +120,36 @@ const TEXT = {
     performanceSummary: "Ringkasan performamu",
     yourAchievements: "PENCAPAIANMU",
     personalTopScores: "Catatan skor terbaikmu.",
+    gameMode: "MODE PERMAINAN",
+    standardMode: "Mode Standar",
+    noLimitMode: "Tanpa Batas Waktu",
+    flexibleMode: "Timer Fleksibel",
+    flexibleDuration: "Durasi Timer",
+    seconds: "detik",
+    noLimitDescription: "Jawab tanpa batas waktu.",
+    flexibleDescription: "Atur sendiri waktu menjawab.",
+    accessibility: "AKSESIBILITAS",
+    textSize: "Ukuran Teks",
+    normal: "Normal",
+    large: "Besar",
+    extraLarge: "Sangat Besar",
+    highContrast: "Kontras Tinggi",
+    reducedMotion: "Kurangi Animasi",
+    enabled: "Aktif",
+    disabled: "Nonaktif",
+    questionPoolExhausted: "Semua soal dalam kategori ini sudah dimainkan. Siklus soal baru dimulai.",
     categories: {
       general: "Pengetahuan Umum",
-      science: "Sains dan Teknologi",
-      history: "Sejarah dan Budaya",
+      science: "Sains",
+      technology: "Teknologi",
+      history: "Sejarah",
+      geography: "Geografi",
       math: "Matematika dan Logika",
       nature: "Alam dan Lingkungan",
-      trivia: "Teka-teki dan Trivia"
+      culture: "Budaya dan Seni",
+      sports: "Olahraga",
+      trivia: "Teka-teki dan Trivia",
+      economics: "Ekonomi dan Keuangan"
     }
   },
 
@@ -120,6 +164,7 @@ const TEXT = {
     incorrect: "Not quite!",
     timeout: "Time is up!",
     explanation: "Explanation",
+    correctAnswer: "Correct answer",
     resultTitle: "Game Results",
     correctAnswers: "Correct Answers",
     wrongAnswers: "Wrong Answers",
@@ -127,7 +172,7 @@ const TEXT = {
     playAgain: "Play Again",
     home: "Home",
     leaderboard: "Leaderboard",
-    noQuestions: "No questions are available for this category.",
+    noQuestions: "No questions are available for this category yet.",
     loading: "Loading questions...",
     loadError: "Could not load the question bank. Check questions.json.",
     exitConfirm: "Are you sure you want to leave the game?",
@@ -153,7 +198,7 @@ const TEXT = {
     multipleCategories: "Multiple Categories",
     multipleCategoriesDescription: "Explore different fields of knowledge.",
     timeChallenge: "Time Challenge",
-    timeChallengeDescription: "Answer every question before time runs out.",
+    timeChallengeDescription: "Choose a challenge that suits your play style.",
     competition: "Competition",
     competitionDescription: "Improve your score and personal records.",
     offline: "Offline Gameplay",
@@ -162,13 +207,36 @@ const TEXT = {
     performanceSummary: "Your performance summary",
     yourAchievements: "YOUR ACHIEVEMENTS",
     personalTopScores: "Your personal top scores.",
+    gameMode: "GAME MODE",
+    standardMode: "Standard Mode",
+    noLimitMode: "No Time Limit",
+    flexibleMode: "Flexible Timer",
+    flexibleDuration: "Timer Duration",
+    seconds: "seconds",
+    noLimitDescription: "Answer without a time limit.",
+    flexibleDescription: "Choose your own answering time.",
+    accessibility: "ACCESSIBILITY",
+    textSize: "Text Size",
+    normal: "Normal",
+    large: "Large",
+    extraLarge: "Extra Large",
+    highContrast: "High Contrast",
+    reducedMotion: "Reduce Motion",
+    enabled: "Enabled",
+    disabled: "Disabled",
+    questionPoolExhausted: "All questions in this category have been played. A new question cycle has started.",
     categories: {
       general: "General Knowledge",
-      science: "Science and Technology",
-      history: "History and Culture",
+      science: "Science",
+      technology: "Technology",
+      history: "History",
+      geography: "Geography",
       math: "Mathematics and Logic",
       nature: "Nature and Environment",
-      trivia: "Riddles and Trivia"
+      culture: "Culture and Arts",
+      sports: "Sports",
+      trivia: "Riddles and Trivia",
+      economics: "Economics and Finance"
     }
   }
 };
@@ -185,10 +253,8 @@ const $$ = (selector, parent = document) =>
 
 const elements = {
   app: $("#app"),
-
   languageButton: $("#language-button"),
   languageLabel: $("#language-label"),
-
   soundButton: $("#sound-button"),
   soundLabel: $("#sound-label"),
 
@@ -197,7 +263,6 @@ const elements = {
   homeDescription: $("#home-description"),
   startButton: $("#start-button"),
   startButtonLabel: $("#start-button-label"),
-
   totalScore: $("#total-score"),
   totalGames: $("#total-games"),
   bestScore: $("#best-score"),
@@ -230,7 +295,6 @@ const elements = {
   leaderboardList: $("#leaderboard-list"),
 
   footer: $("#app-footer") || $(".app-footer"),
-
   mainContent: $("#main-content")
 };
 
@@ -242,9 +306,7 @@ function loadSetting(key, fallback) {
   try {
     const saved = localStorage.getItem(key);
 
-    if (saved === null) {
-      return fallback;
-    }
+    if (saved === null) return fallback;
 
     if (typeof fallback === "boolean") {
       return saved === "true";
@@ -270,12 +332,7 @@ function saveSetting(key, value) {
 function loadJSON(key, fallback) {
   try {
     const saved = localStorage.getItem(key);
-
-    if (saved === null) {
-      return fallback;
-    }
-
-    return JSON.parse(saved);
+    return saved === null ? fallback : JSON.parse(saved);
   } catch (error) {
     console.warn("Could not read saved data:", error);
     return fallback;
@@ -292,22 +349,20 @@ function saveJSON(key, value) {
   }
 }
 
+function safeNumber(value) {
+  const number = Number(value);
+
+  if (!Number.isFinite(number) || number < 0) return 0;
+
+  return Math.floor(number);
+}
+
 function getDefaultStatistics() {
   return {
     totalGames: 0,
     totalScore: 0,
     bestScore: 0
   };
-}
-
-function safeNumber(value) {
-  const number = Number(value);
-
-  if (!Number.isFinite(number) || number < 0) {
-    return 0;
-  }
-
-  return Math.floor(number);
 }
 
 function getStatistics() {
@@ -328,11 +383,10 @@ function getStatistics() {
 }
 
 function isValidLeaderboardEntry(entry) {
-  if (!entry || typeof entry !== "object" || Array.isArray(entry)) {
-    return false;
-  }
-
-  return (
+  return Boolean(
+    entry &&
+    typeof entry === "object" &&
+    !Array.isArray(entry) &&
     Number.isFinite(Number(entry.score)) &&
     Number(entry.score) >= 0 &&
     Number.isFinite(Number(entry.correct)) &&
@@ -346,9 +400,7 @@ function isValidLeaderboardEntry(entry) {
 function getLeaderboard() {
   const saved = loadJSON(CONFIG.storage.leaderboard, []);
 
-  if (!Array.isArray(saved)) {
-    return [];
-  }
+  if (!Array.isArray(saved)) return [];
 
   return saved
     .filter(isValidLeaderboardEntry)
@@ -359,13 +411,7 @@ function getLeaderboard() {
       category: entry.category,
       date: typeof entry.date === "string" ? entry.date : ""
     }))
-    .sort((first, second) => {
-      if (second.score !== first.score) {
-        return second.score - first.score;
-      }
-
-      return second.correct - first.correct;
-    })
+    .sort((a, b) => b.score - a.score || b.correct - a.correct)
     .slice(0, CONFIG.leaderboardLimit);
 }
 
@@ -374,18 +420,29 @@ function getLeaderboard() {
 ========================================================= */
 
 const savedLanguage = loadSetting(CONFIG.storage.language, "id");
+const savedMode = loadSetting(CONFIG.storage.gameMode, "standard");
 
 const state = {
-  language: ["id", "en"].includes(savedLanguage)
-    ? savedLanguage
-    : "id",
-
+  language: ["id", "en"].includes(savedLanguage) ? savedLanguage : "id",
   soundEnabled: loadSetting(CONFIG.storage.sound, false),
+
+  gameMode: CONFIG.modes.includes(savedMode) ? savedMode : "standard",
+  flexibleDuration: clampFlexibleTimer(
+    loadSetting(
+      CONFIG.storage.flexibleTimer,
+      CONFIG.flexibleTimer.default
+    )
+  ),
+
+  accessibility: loadJSON(CONFIG.storage.accessibility, {
+    textSize: "normal",
+    highContrast: false,
+    reducedMotion: false
+  }),
 
   questions: [],
   selectedQuestions: [],
   currentQuestionIndex: 0,
-
   currentCategory: null,
   currentQuestion: null,
 
@@ -409,6 +466,23 @@ const state = {
   bankLoadPromise: null
 };
 
+function clampFlexibleTimer(value) {
+  const number = Number(value);
+
+  if (!Number.isFinite(number)) {
+    return CONFIG.flexibleTimer.default;
+  }
+
+  const bounded = Math.min(
+    CONFIG.flexibleTimer.max,
+    Math.max(CONFIG.flexibleTimer.min, number)
+  );
+
+  return Math.round(
+    bounded / CONFIG.flexibleTimer.step
+  ) * CONFIG.flexibleTimer.step;
+}
+
 /* =========================================================
    6. LANGUAGE SYSTEM
 ========================================================= */
@@ -422,21 +496,12 @@ function t(key) {
   ) ?? key;
 }
 
-function localized(value) {
-  if (typeof value === "string") {
-    return value;
-  }
+function localized(value, language = state.language) {
+  if (typeof value === "string") return value;
 
-  if (!value || typeof value !== "object") {
-    return "";
-  }
+  if (!value || typeof value !== "object") return "";
 
-  return (
-    value[state.language] ||
-    value.id ||
-    value.en ||
-    ""
-  );
+  return value[language] || value.id || value.en || "";
 }
 
 function updateDocumentLanguage() {
@@ -444,9 +509,7 @@ function updateDocumentLanguage() {
 }
 
 function updateHomeTitle() {
-  if (!elements.homeTitle) {
-    return;
-  }
+  if (!elements.homeTitle) return;
 
   const brand = $("span", elements.homeTitle);
 
@@ -471,7 +534,6 @@ function toggleLanguage() {
   state.language = state.language === "id" ? "en" : "id";
 
   saveSetting(CONFIG.storage.language, state.language);
-
   updateStaticLanguage();
 }
 
@@ -501,8 +563,7 @@ function updateStaticLanguage() {
   }
 
   if (elements.playAgainButton) {
-    elements.playAgainButton.textContent =
-      `${t("playAgain")} →`;
+    elements.playAgainButton.textContent = `${t("playAgain")} →`;
   }
 
   if (elements.homeButton) {
@@ -518,6 +579,8 @@ function updateStaticLanguage() {
   updateGameStaticText();
   updateResultStaticText();
   updateNavigationText();
+  updateModePanelLanguage();
+  updateAccessibilityPanelLanguage();
 
   updateSoundLabel();
   updateStatistics();
@@ -536,29 +599,19 @@ function updateStaticLanguage() {
 function updateHomeStaticText() {
   const playerHeading = $(".player-section .section-heading h2");
 
-  if (playerHeading) {
-    playerHeading.textContent = t("playerOverview");
-  }
+  if (playerHeading) playerHeading.textContent = t("playerOverview");
 
   const playerEyebrow = $(".player-section .section-eyebrow");
 
-  if (playerEyebrow) {
-    playerEyebrow.textContent = t("yourProgress");
-  }
+  if (playerEyebrow) playerEyebrow.textContent = t("yourProgress");
 
   const featureHeading = $(".features-section .section-heading h2");
 
-  if (featureHeading) {
-    featureHeading.textContent = t("gameExperience");
-  }
+  if (featureHeading) featureHeading.textContent = t("gameExperience");
 
   const featureEyebrow = $(".features-section .section-eyebrow");
 
-  if (featureEyebrow) {
-    featureEyebrow.textContent = t("discover");
-  }
-
-  const statLabels = $$(".stat-card .stat-label");
+  if (featureEyebrow) featureEyebrow.textContent = t("discover");
 
   const labels = [
     t("totalScore"),
@@ -566,13 +619,9 @@ function updateHomeStaticText() {
     t("bestScore")
   ];
 
-  statLabels.forEach((label, index) => {
-    if (labels[index]) {
-      label.textContent = labels[index];
-    }
+  $$(".stat-card .stat-label").forEach((element, index) => {
+    if (labels[index]) element.textContent = labels[index];
   });
-
-  const featureCards = $$(".feature-card");
 
   const features = [
     [t("multipleCategories"), t("multipleCategoriesDescription")],
@@ -581,7 +630,7 @@ function updateHomeStaticText() {
     [t("offline"), t("offlineDescription")]
   ];
 
-  featureCards.forEach((card, index) => {
+  $$(".feature-card").forEach((card, index) => {
     const heading = $("h3", card);
     const description = $("p", card);
 
@@ -598,9 +647,7 @@ function updateHomeStaticText() {
 function updateCategoryStaticText() {
   const eyebrow = $(".category-screen .section-eyebrow");
 
-  if (eyebrow) {
-    eyebrow.textContent = t("chooseChallenge");
-  }
+  if (eyebrow) eyebrow.textContent = t("chooseChallenge");
 
   const description = $(".category-screen .screen-heading > p:last-child");
 
@@ -616,37 +663,17 @@ function updateCategoryStaticText() {
     backButton.textContent = `← ${t("backHome")}`;
   }
 
-  const englishNames = {
-    general: "General Knowledge",
-    science: "Science & Technology",
-    history: "History & Culture",
-    math: "Mathematics & Logic",
-    nature: "Nature & Environment",
-    trivia: "Riddles & Trivia"
-  };
-
-  const indonesianNames = {
-    general: "Pengetahuan Umum",
-    science: "Sains dan Teknologi",
-    history: "Sejarah dan Budaya",
-    math: "Matematika dan Logika",
-    nature: "Alam dan Lingkungan",
-    trivia: "Teka-teki dan Trivia"
-  };
-
   $$("[data-category]").forEach((button) => {
     const category = button.dataset.category;
     const title = $("strong", button);
     const subtitle = $("small", button);
 
-    if (title && CONFIG.categories.includes(category)) {
-      title.textContent = t(`categories.${category}`);
-    }
+    if (!CONFIG.categories.includes(category)) return;
 
-    if (subtitle && CONFIG.categories.includes(category)) {
-      subtitle.textContent = state.language === "id"
-        ? englishNames[category]
-        : indonesianNames[category];
+    if (title) title.textContent = t(`categories.${category}`);
+
+    if (subtitle) {
+      subtitle.textContent = category.toUpperCase();
     }
   });
 }
@@ -654,43 +681,29 @@ function updateCategoryStaticText() {
 function updateGameStaticText() {
   const timerLabel = $(".timer-card span");
 
-  if (timerLabel) {
-    timerLabel.textContent = t("timeLeft");
-  }
+  if (timerLabel) timerLabel.textContent = t("timeLeft");
 
   const scoreLabel = $(".score-card span");
 
-  if (scoreLabel) {
-    scoreLabel.textContent = t("currentScore");
-  }
+  if (scoreLabel) scoreLabel.textContent = t("currentScore");
 }
 
 function updateResultStaticText() {
   const eyebrow = $(".result-content .section-eyebrow");
 
-  if (eyebrow) {
-    eyebrow.textContent = t("challengeCompleted");
-  }
+  if (eyebrow) eyebrow.textContent = t("challengeCompleted");
 
   const description = $(".result-content > p:not(.section-eyebrow)");
 
-  if (description) {
-    description.textContent = t("performanceSummary");
-  }
+  if (description) description.textContent = t("performanceSummary");
 
   const finalScoreLabel = $(".final-score-card > span");
 
-  if (finalScoreLabel) {
-    finalScoreLabel.textContent = t("finalScore");
-  }
+  if (finalScoreLabel) finalScoreLabel.textContent = t("finalScore");
 
   const finalScoreUnit = $(".final-score-card > small");
 
-  if (finalScoreUnit) {
-    finalScoreUnit.textContent = t("points");
-  }
-
-  const resultLabels = $$(".result-stats > div span");
+  if (finalScoreUnit) finalScoreUnit.textContent = t("points");
 
   const labels = [
     t("correctShort"),
@@ -698,52 +711,40 @@ function updateResultStaticText() {
     t("accuracyShort")
   ];
 
-  resultLabels.forEach((label, index) => {
-    if (labels[index]) {
-      label.textContent = labels[index];
-    }
+  $$(".result-stats > div span").forEach((element, index) => {
+    if (labels[index]) element.textContent = labels[index];
   });
 }
 
 function updateNavigationText() {
-  const navigation = $$(".bottom-navigation .nav-item");
-
   const labels = [
     t("home"),
     state.language === "id" ? "Kategori" : "Categories",
     state.language === "id" ? "Skor" : "Scores"
   ];
 
-  navigation.forEach((item, index) => {
+  $$(".bottom-navigation .nav-item").forEach((item, index) => {
     const small = $("small", item);
 
-    if (small && labels[index]) {
-      small.textContent = labels[index];
-    }
+    if (small && labels[index]) small.textContent = labels[index];
   });
 
-  const leaderboardEyebrow = $(
-    ".leaderboard-screen .section-eyebrow"
-  );
+  const eyebrow = $(".leaderboard-screen .section-eyebrow");
 
-  if (leaderboardEyebrow) {
-    leaderboardEyebrow.textContent = t("yourAchievements");
-  }
+  if (eyebrow) eyebrow.textContent = t("yourAchievements");
 
-  const leaderboardDescription = $(
+  const description = $(
     ".leaderboard-screen .screen-heading > p:last-child"
   );
 
-  if (leaderboardDescription) {
-    leaderboardDescription.textContent = t("personalTopScores");
-  }
+  if (description) description.textContent = t("personalTopScores");
 
-  const leaderboardBackButton = $(
+  const backButton = $(
     '.leaderboard-screen [data-screen="home-screen"]'
   );
 
-  if (leaderboardBackButton) {
-    leaderboardBackButton.textContent = `← ${t("backHome")}`;
+  if (backButton) {
+    backButton.textContent = `← ${t("backHome")}`;
   }
 }
 
@@ -754,22 +755,15 @@ function updateNavigationText() {
 let audioContext = null;
 
 function playSound(type) {
-  if (!state.soundEnabled) {
-    return;
-  }
+  if (!state.soundEnabled) return;
 
   try {
     const AudioContextClass =
-      window.AudioContext ||
-      window.webkitAudioContext;
+      window.AudioContext || window.webkitAudioContext;
 
-    if (!AudioContextClass) {
-      return;
-    }
+    if (!AudioContextClass) return;
 
-    if (!audioContext) {
-      audioContext = new AudioContextClass();
-    }
+    if (!audioContext) audioContext = new AudioContextClass();
 
     if (audioContext.state === "suspended") {
       audioContext.resume().catch((error) => {
@@ -791,7 +785,6 @@ function playSound(type) {
     oscillator.frequency.value = frequencies[type] || 440;
 
     gain.gain.setValueAtTime(0.12, audioContext.currentTime);
-
     gain.gain.exponentialRampToValueAtTime(
       0.001,
       audioContext.currentTime + 0.18
@@ -830,7 +823,6 @@ function toggleSound() {
   state.soundEnabled = !state.soundEnabled;
 
   saveSetting(CONFIG.storage.sound, state.soundEnabled);
-
   updateSoundLabel();
   playSound("click");
 }
@@ -848,9 +840,7 @@ const SCREEN_IDS = {
 };
 
 function normalizeScreenName(value) {
-  if (!value) {
-    return null;
-  }
+  if (!value) return null;
 
   const normalized = String(value)
     .replace("-screen", "")
@@ -872,14 +862,12 @@ function showScreen(screenName) {
   Object.entries(SCREEN_IDS).forEach(([name, id]) => {
     const screen = $(`#${id}`);
 
-    if (!screen) {
-      return;
-    }
+    if (!screen) return;
 
-    const isActive = name === normalized;
+    const active = name === normalized;
 
-    screen.hidden = !isActive;
-    screen.classList.toggle("active", isActive);
+    screen.hidden = !active;
+    screen.classList.toggle("active", active);
   });
 
   $$("[data-screen]").forEach((button) => {
@@ -899,13 +887,13 @@ function showScreen(screenName) {
     );
   }
 
-  if (normalized === "leaderboard") {
-    renderLeaderboard();
-  }
+  if (normalized === "leaderboard") renderLeaderboard();
+
+  const reduceMotion = state.accessibility.reducedMotion;
 
   window.scrollTo({
     top: 0,
-    behavior: "smooth"
+    behavior: reduceMotion ? "auto" : "smooth"
   });
 }
 
@@ -923,13 +911,18 @@ function localizedForValidation(value) {
   }
 
   return (
-    (typeof value.id === "string" && value.id.trim().length > 0) ||
-    (typeof value.en === "string" && value.en.trim().length > 0)
+    typeof value.id === "string" && value.id.trim().length > 0
+  ) || (
+    typeof value.en === "string" && value.en.trim().length > 0
   );
 }
 
 function validateQuestion(question) {
-  if (!question || typeof question !== "object" || Array.isArray(question)) {
+  if (
+    !question ||
+    typeof question !== "object" ||
+    Array.isArray(question)
+  ) {
     return false;
   }
 
@@ -957,17 +950,15 @@ function validateQuestion(question) {
     return false;
   }
 
-  const answerLetters = ["A", "B", "C", "D"];
+  const letters = ["A", "B", "C", "D"];
 
-  for (const letter of answerLetters) {
+  for (const letter of letters) {
     if (!localizedForValidation(question.options[letter])) {
       return false;
     }
   }
 
-  if (!answerLetters.includes(question.answer)) {
-    return false;
-  }
+  if (!letters.includes(question.answer)) return false;
 
   if (
     question.explanation !== undefined &&
@@ -981,13 +972,9 @@ function validateQuestion(question) {
 }
 
 async function loadQuestionBank() {
-  if (state.questions.length > 0) {
-    return true;
-  }
+  if (state.questions.length > 0) return true;
 
-  if (state.bankLoadPromise) {
-    return state.bankLoadPromise;
-  }
+  if (state.bankLoadPromise) return state.bankLoadPromise;
 
   state.bankLoading = true;
 
@@ -998,9 +985,7 @@ async function loadQuestionBank() {
       });
 
       if (!response.ok) {
-        throw new Error(
-          `Question bank request failed: ${response.status}`
-        );
+        throw new Error(`Question bank request failed: ${response.status}`);
       }
 
       const data = await response.json();
@@ -1011,14 +996,21 @@ async function loadQuestionBank() {
 
       const validQuestions = data.filter(validateQuestion);
 
-      if (validQuestions.length === 0) {
+      const seenIds = new Set();
+
+      state.questions = validQuestions.filter((question) => {
+        if (seenIds.has(question.id)) return false;
+
+        seenIds.add(question.id);
+        return true;
+      });
+
+      if (state.questions.length === 0) {
         throw new Error("No valid questions found.");
       }
 
-      state.questions = validQuestions;
-
       console.info(
-        `TRIVION: ${validQuestions.length} questions loaded.`
+        `TRIVION: ${state.questions.length} valid questions loaded.`
       );
 
       return true;
@@ -1036,7 +1028,7 @@ async function loadQuestionBank() {
 }
 
 /* =========================================================
-   10. CATEGORY SELECTION
+   10. CATEGORY SYSTEM
 ========================================================= */
 
 function openCategorySelection() {
@@ -1049,13 +1041,68 @@ function getCategoryQuestions(category) {
   );
 }
 
+function ensureCategoryButtons() {
+  const container = elements.categoryList ||
+    $(".category-grid") ||
+    $(".category-list");
+
+  if (!container) {
+    console.warn("Category container not found.");
+    return;
+  }
+
+  CONFIG.categories.forEach((category) => {
+    let button = $(
+      `[data-category="${category}"]`,
+      container
+    );
+
+    if (button) return;
+
+    button = document.createElement("button");
+    button.type = "button";
+    button.className = "category-card";
+    button.dataset.category = category;
+
+    const icon = document.createElement("span");
+    icon.className = "category-icon";
+    icon.setAttribute("aria-hidden", "true");
+    icon.textContent = getCategoryIcon(category);
+
+    const title = document.createElement("strong");
+    title.textContent = t(`categories.${category}`);
+
+    const subtitle = document.createElement("small");
+    subtitle.textContent = category.toUpperCase();
+
+    button.append(icon, title, subtitle);
+    container.appendChild(button);
+  });
+}
+
+function getCategoryIcon(category) {
+  const icons = {
+    general: "🌐",
+    science: "🔬",
+    technology: "💻",
+    history: "🏛️",
+    geography: "🌍",
+    math: "➗",
+    nature: "🌿",
+    culture: "🎨",
+    sports: "🏆",
+    trivia: "🧩",
+    economics: "📊"
+  };
+
+  return icons[category] || "❓";
+}
+
 function shuffleArray(array) {
   const shuffled = [...array];
 
   for (let index = shuffled.length - 1; index > 0; index--) {
-    const randomIndex = Math.floor(
-      Math.random() * (index + 1)
-    );
+    const randomIndex = Math.floor(Math.random() * (index + 1));
 
     [shuffled[index], shuffled[randomIndex]] = [
       shuffled[randomIndex],
@@ -1067,7 +1114,366 @@ function shuffleArray(array) {
 }
 
 /* =========================================================
-   11. GAME INITIALIZATION
+   11. QUESTION ANTI-REPETITION SYSTEM
+========================================================= */
+
+function getQuestionHistory() {
+  const saved = loadJSON(CONFIG.storage.questionHistory, {});
+
+  if (!saved || typeof saved !== "object" || Array.isArray(saved)) {
+    return {};
+  }
+
+  return saved;
+}
+
+function saveQuestionHistory(history) {
+  saveJSON(CONFIG.storage.questionHistory, history);
+}
+
+function selectQuestionsWithoutRepeating(category) {
+  const pool = getCategoryQuestions(category);
+
+  if (pool.length === 0) return [];
+
+  const history = getQuestionHistory();
+
+  if (!Array.isArray(history[category])) {
+    history[category] = [];
+  }
+
+  const played = new Set(history[category]);
+
+  let unseen = pool.filter(
+    (question) => !played.has(question.id)
+  );
+
+  if (unseen.length === 0) {
+    history[category] = [];
+    saveQuestionHistory(history);
+    unseen = [...pool];
+
+    announceMessage(t("questionPoolExhausted"));
+  }
+
+  const selected = shuffleArray(unseen).slice(
+    0,
+    Math.min(CONFIG.questionsPerGame, unseen.length)
+  );
+
+  const selectedIds = selected.map((question) => question.id);
+
+  history[category] = [
+    ...new Set([...history[category], ...selectedIds])
+  ];
+
+  saveQuestionHistory(history);
+
+  return selected;
+}
+
+/* =========================================================
+   12. GAME MODE AND ACCESSIBILITY PANELS
+========================================================= */
+
+function createPanel(title, id) {
+  const panel = document.createElement("section");
+
+  panel.id = id;
+  panel.className = "trivion-settings-panel";
+  panel.setAttribute("aria-label", title);
+
+  panel.style.cssText = [
+    "margin:20px 0",
+    "padding:18px",
+    "border:1px solid rgba(255,255,255,.15)",
+    "border-radius:16px",
+    "background:rgba(255,255,255,.04)"
+  ].join(";");
+
+  const heading = document.createElement("h3");
+  heading.textContent = title;
+  heading.style.marginTop = "0";
+
+  panel.appendChild(heading);
+
+  return panel;
+}
+
+function createOptionButton(label, value, selected, onClick) {
+  const button = document.createElement("button");
+
+  button.type = "button";
+  button.textContent = label;
+  button.dataset.value = value;
+  button.setAttribute("aria-pressed", String(selected));
+
+  button.style.cssText = [
+    "padding:12px 14px",
+    "margin:4px",
+    "min-height:44px",
+    "border-radius:10px",
+    "border:1px solid currentColor",
+    "cursor:pointer"
+  ].join(";");
+
+  button.addEventListener("click", onClick);
+
+  return button;
+}
+
+function createSettingsPanels() {
+  const screen = elements.categoryScreen;
+
+  if (!screen) return;
+
+  let modePanel = $("#trivion-mode-panel");
+
+  if (!modePanel) {
+    modePanel = createPanel(t("gameMode"), "trivion-mode-panel");
+    screen.appendChild(modePanel);
+  }
+
+  let accessibilityPanel = $("#trivion-accessibility-panel");
+
+  if (!accessibilityPanel) {
+    accessibilityPanel = createPanel(
+      t("accessibility"),
+      "trivion-accessibility-panel"
+    );
+
+    screen.appendChild(accessibilityPanel);
+  }
+
+  renderModePanel();
+  renderAccessibilityPanel();
+}
+
+function renderModePanel() {
+  const panel = $("#trivion-mode-panel");
+
+  if (!panel) return;
+
+  panel.replaceChildren();
+
+  const heading = document.createElement("h3");
+  heading.textContent = t("gameMode");
+  panel.appendChild(heading);
+
+  const options = document.createElement("div");
+  options.className = "trivion-mode-options";
+
+  const modes = [
+    ["standard", t("standardMode")],
+    ["no-limit", t("noLimitMode")],
+    ["flexible", t("flexibleMode")]
+  ];
+
+  modes.forEach(([value, label]) => {
+    options.appendChild(
+      createOptionButton(
+        label,
+        value,
+        state.gameMode === value,
+        () => setGameMode(value)
+      )
+    );
+  });
+
+  panel.appendChild(options);
+
+  if (state.gameMode === "no-limit") {
+    const description = document.createElement("p");
+    description.textContent = t("noLimitDescription");
+    panel.appendChild(description);
+  }
+
+  if (state.gameMode === "flexible") {
+    const label = document.createElement("label");
+    label.htmlFor = "trivion-flexible-timer";
+    label.textContent =
+      `${t("flexibleDuration")}: ${state.flexibleDuration} ${t("seconds")}`;
+
+    const slider = document.createElement("input");
+    slider.type = "range";
+    slider.id = "trivion-flexible-timer";
+    slider.min = CONFIG.flexibleTimer.min;
+    slider.max = CONFIG.flexibleTimer.max;
+    slider.step = CONFIG.flexibleTimer.step;
+    slider.value = state.flexibleDuration;
+    slider.style.width = "100%";
+
+    slider.addEventListener("input", () => {
+      state.flexibleDuration = clampFlexibleTimer(slider.value);
+
+      saveSetting(
+        CONFIG.storage.flexibleTimer,
+        state.flexibleDuration
+      );
+
+      label.textContent =
+        `${t("flexibleDuration")}: ${state.flexibleDuration} ${t("seconds")}`;
+    });
+
+    panel.append(label, slider);
+  }
+}
+
+function setGameMode(mode) {
+  if (!CONFIG.modes.includes(mode)) return;
+
+  state.gameMode = mode;
+  saveSetting(CONFIG.storage.gameMode, mode);
+
+  renderModePanel();
+}
+
+function updateModePanelLanguage() {
+  if ($("#trivion-mode-panel")) renderModePanel();
+}
+
+function renderAccessibilityPanel() {
+  const panel = $("#trivion-accessibility-panel");
+
+  if (!panel) return;
+
+  panel.replaceChildren();
+
+  const heading = document.createElement("h3");
+  heading.textContent = t("accessibility");
+  panel.appendChild(heading);
+
+  const sizeLabel = document.createElement("label");
+  sizeLabel.textContent = t("textSize");
+  sizeLabel.htmlFor = "trivion-text-size";
+
+  const sizeSelect = document.createElement("select");
+  sizeSelect.id = "trivion-text-size";
+
+  [
+    ["normal", t("normal")],
+    ["large", t("large")],
+    ["extra-large", t("extraLarge")]
+  ].forEach(([value, label]) => {
+    const option = document.createElement("option");
+    option.value = value;
+    option.textContent = label;
+    sizeSelect.appendChild(option);
+  });
+
+  sizeSelect.value = state.accessibility.textSize || "normal";
+
+  sizeSelect.addEventListener("change", () => {
+    state.accessibility.textSize = sizeSelect.value;
+    saveAccessibility();
+    applyAccessibility();
+  });
+
+  panel.append(sizeLabel, sizeSelect);
+
+  panel.appendChild(
+    createAccessibilityToggle(
+      "highContrast",
+      t("highContrast")
+    )
+  );
+
+  panel.appendChild(
+    createAccessibilityToggle(
+      "reducedMotion",
+      t("reducedMotion")
+    )
+  );
+}
+
+function createAccessibilityToggle(key, label) {
+  const wrapper = document.createElement("label");
+
+  wrapper.style.cssText =
+    "display:flex;align-items:center;gap:10px;margin:12px 0;";
+
+  const checkbox = document.createElement("input");
+  checkbox.type = "checkbox";
+  checkbox.checked = Boolean(state.accessibility[key]);
+
+  checkbox.addEventListener("change", () => {
+    state.accessibility[key] = checkbox.checked;
+    saveAccessibility();
+    applyAccessibility();
+  });
+
+  const text = document.createElement("span");
+  text.textContent = label;
+
+  wrapper.append(checkbox, text);
+
+  return wrapper;
+}
+
+function saveAccessibility() {
+  saveJSON(
+    CONFIG.storage.accessibility,
+    state.accessibility
+  );
+}
+
+function applyAccessibility() {
+  const root = document.documentElement;
+
+  root.dataset.textSize = state.accessibility.textSize || "normal";
+  root.classList.toggle(
+    "trivion-high-contrast",
+    Boolean(state.accessibility.highContrast)
+  );
+
+  root.classList.toggle(
+    "trivion-reduced-motion",
+    Boolean(state.accessibility.reducedMotion)
+  );
+
+  if (state.accessibility.reducedMotion) {
+    root.style.setProperty("--trivion-motion-duration", "0.01ms");
+  } else {
+    root.style.removeProperty("--trivion-motion-duration");
+  }
+}
+
+function updateAccessibilityPanelLanguage() {
+  if ($("#trivion-accessibility-panel")) {
+    renderAccessibilityPanel();
+  }
+}
+
+function announceMessage(message) {
+  let live = $("#trivion-live-announcer");
+
+  if (!live) {
+    live = document.createElement("div");
+    live.id = "trivion-live-announcer";
+    live.setAttribute("role", "status");
+    live.setAttribute("aria-live", "polite");
+    live.setAttribute("aria-atomic", "true");
+
+    live.style.cssText = [
+      "position:absolute",
+      "width:1px",
+      "height:1px",
+      "padding:0",
+      "margin:-1px",
+      "overflow:hidden",
+      "clip:rect(0,0,0,0)",
+      "white-space:nowrap",
+      "border:0"
+    ].join(";");
+
+    document.body.appendChild(live);
+  }
+
+  live.textContent = message;
+}
+
+/* =========================================================
+   13. GAME INITIALIZATION
 ========================================================= */
 
 async function startGame(category) {
@@ -1090,7 +1496,6 @@ async function startGame(category) {
   state.wasTimeout = false;
 
   resetAnswerButtons();
-
   showScreen("game");
 
   if (elements.questionText) {
@@ -1104,9 +1509,7 @@ async function startGame(category) {
 
   const loaded = await loadQuestionBank();
 
-  if (session !== state.gameSession) {
-    return;
-  }
+  if (session !== state.gameSession) return;
 
   if (!loaded) {
     showScreen("category");
@@ -1116,21 +1519,25 @@ async function startGame(category) {
 
   const availableQuestions = getCategoryQuestions(category);
 
-  if (availableQuestions.length < CONFIG.questionsPerGame) {
+  if (availableQuestions.length === 0) {
     showScreen("category");
     window.alert(t("noQuestions"));
     return;
   }
 
-  state.selectedQuestions = shuffleArray(availableQuestions)
-    .slice(0, CONFIG.questionsPerGame);
+  state.selectedQuestions =
+    selectQuestionsWithoutRepeating(category);
+
+  if (state.selectedQuestions.length === 0) {
+    showScreen("category");
+    window.alert(t("noQuestions"));
+    return;
+  }
 
   state.currentQuestionIndex = 0;
-
   state.score = 0;
   state.correctCount = 0;
   state.wrongCount = 0;
-
   state.timeLeft = 0;
   state.gameActive = true;
   state.answered = false;
@@ -1143,13 +1550,11 @@ async function startGame(category) {
 }
 
 /* =========================================================
-   12. QUESTION RENDERING
+   14. QUESTION RENDERING
 ========================================================= */
 
 function renderQuestion() {
-  if (!state.gameActive) {
-    return;
-  }
+  if (!state.gameActive) return;
 
   const question =
     state.selectedQuestions[state.currentQuestionIndex];
@@ -1208,12 +1613,11 @@ function renderQuestion() {
 function updateQuestionLanguage() {
   const question = state.currentQuestion;
 
-  if (!question) {
-    return;
-  }
+  if (!question) return;
 
   if (elements.questionText) {
-    elements.questionText.textContent = localized(question.question);
+    elements.questionText.textContent =
+      localized(question.question);
   }
 
   ["A", "B", "C", "D"].forEach((answer) => {
@@ -1221,14 +1625,13 @@ function updateQuestionLanguage() {
       `.answer-option[data-answer="${answer}"]`
     );
 
-    if (!button) {
-      return;
-    }
+    if (!button) return;
 
     const textElement = $(".answer-text", button);
 
     if (textElement) {
-      textElement.textContent = localized(question.options[answer]);
+      textElement.textContent =
+        localized(question.options[answer]);
     }
   });
 
@@ -1238,15 +1641,42 @@ function updateQuestionLanguage() {
 }
 
 /* =========================================================
-   13. TIMER SYSTEM
+   15. TIMER SYSTEM
 ========================================================= */
+
+function getQuestionTime(difficulty) {
+  if (state.gameMode === "no-limit") return null;
+
+  if (state.gameMode === "flexible") {
+    return state.flexibleDuration;
+  }
+
+  return CONFIG.timers[difficulty] || CONFIG.timers.medium;
+}
 
 function startTimer(difficulty) {
   stopTimer();
 
-  state.timeLeft =
-    CONFIG.timers[difficulty] || CONFIG.timers.medium;
+  const duration = getQuestionTime(difficulty);
 
+  if (duration === null) {
+    state.timeLeft = null;
+
+    if (elements.timerDisplay) {
+      elements.timerDisplay.textContent = "∞";
+      elements.timerDisplay.classList.remove("timer-warning");
+      elements.timerDisplay.setAttribute(
+        "aria-label",
+        state.language === "id"
+          ? "Tanpa batas waktu"
+          : "No time limit"
+      );
+    }
+
+    return;
+  }
+
+  state.timeLeft = duration;
   updateTimerDisplay();
 
   state.timerInterval = window.setInterval(() => {
@@ -1273,7 +1703,10 @@ function stopTimer() {
 }
 
 function updateTimerDisplay() {
-  if (!elements.timerDisplay) {
+  if (!elements.timerDisplay) return;
+
+  if (state.timeLeft === null) {
+    elements.timerDisplay.textContent = "∞";
     return;
   }
 
@@ -1286,12 +1719,12 @@ function updateTimerDisplay() {
 
   elements.timerDisplay.setAttribute(
     "aria-label",
-    `${state.timeLeft} seconds`
+    `${state.timeLeft} ${t("seconds")}`
   );
 }
 
 /* =========================================================
-   14. ANSWER BUTTON RESET
+   16. ANSWER BUTTON RESET
 ========================================================= */
 
 function resetAnswerButtons() {
@@ -1309,7 +1742,7 @@ function resetAnswerButtons() {
 }
 
 /* =========================================================
-   15. ANSWER SYSTEM
+   17. ANSWER SYSTEM
 ========================================================= */
 
 function handleAnswer(selectedAnswer) {
@@ -1321,9 +1754,7 @@ function handleAnswer(selectedAnswer) {
     return;
   }
 
-  if (!["A", "B", "C", "D"].includes(selectedAnswer)) {
-    return;
-  }
+  if (!["A", "B", "C", "D"].includes(selectedAnswer)) return;
 
   state.answered = true;
   state.lastAnswer = selectedAnswer;
@@ -1357,9 +1788,7 @@ function handleAnswer(selectedAnswer) {
 }
 
 function handleTimeout() {
-  if (!state.gameActive || state.answered) {
-    return;
-  }
+  if (!state.gameActive || state.answered) return;
 
   state.answered = true;
   state.lastAnswer = null;
@@ -1378,9 +1807,7 @@ function handleTimeout() {
 }
 
 function updateAnswerButtons(selectedAnswer) {
-  if (!state.currentQuestion) {
-    return;
-  }
+  if (!state.currentQuestion) return;
 
   const correctAnswer = state.currentQuestion.answer;
 
@@ -1413,13 +1840,19 @@ function updateAnswerButtons(selectedAnswer) {
 }
 
 /* =========================================================
-   16. ANSWER FEEDBACK AND EXPLANATION
+   18. ANSWER FEEDBACK AND BILINGUAL EXPLANATION
 ========================================================= */
 
+function getFeedbackMessage() {
+  if (state.wasTimeout) return t("timeout");
+
+  return state.lastFeedbackCorrect
+    ? t("correct")
+    : t("incorrect");
+}
+
 function showAnswerFeedback(isCorrect, timeout = false) {
-  if (!elements.answerFeedback) {
-    return;
-  }
+  if (!elements.answerFeedback) return;
 
   elements.answerFeedback.hidden = false;
 
@@ -1439,46 +1872,79 @@ function showAnswerFeedback(isCorrect, timeout = false) {
       : t("incorrect");
 
   elements.answerFeedback.textContent = message;
+
+  elements.answerFeedback.setAttribute("role", "status");
+  elements.answerFeedback.setAttribute("aria-live", "polite");
 }
 
 function updateAnswerExplanation() {
-  if (!elements.answerFeedback || !state.currentQuestion) {
-    return;
-  }
+  if (!elements.answerFeedback || !state.currentQuestion) return;
 
-  const explanation = localized(
-    state.currentQuestion.explanation
+  const question = state.currentQuestion;
+  const correctLetter = question.answer;
+
+  const correctOption = localized(
+    question.options[correctLetter],
+    state.language
   );
 
-  if (!explanation) {
-    return;
+  const explanationId = localized(question.explanation, "id");
+  const explanationEn = localized(question.explanation, "en");
+
+  const correctLabel = state.language === "id"
+    ? "Jawaban benar"
+    : "Correct answer";
+
+  const explanationLabel = state.language === "id"
+    ? "Penjelasan"
+    : "Explanation";
+
+  const idLabel = "Bahasa Indonesia";
+  const enLabel = "English";
+
+  const sections = [];
+
+  sections.push(
+    `${getFeedbackMessage()}\n${correctLabel}: ${correctLetter}. ${correctOption}`
+  );
+
+  if (explanationId) {
+    sections.push(
+      `${explanationLabel} (${idLabel}):\n${explanationId}`
+    );
   }
 
-  const message = state.wasTimeout
-    ? t("timeout")
-    : state.lastFeedbackCorrect
-      ? t("correct")
-      : t("incorrect");
+  if (explanationEn) {
+    sections.push(
+      `${explanationLabel} (${enLabel}):\n${explanationEn}`
+    );
+  }
 
-  elements.answerFeedback.textContent =
-    `${message} ${t("explanation")}: ${explanation}`;
+  elements.answerFeedback.textContent = sections.join("\n\n");
+
+  elements.answerFeedback.classList.toggle(
+    "correct",
+    state.lastFeedbackCorrect
+  );
+
+  elements.answerFeedback.classList.toggle(
+    "incorrect",
+    !state.lastFeedbackCorrect
+  );
+
+  announceMessage(
+    `${getFeedbackMessage()}. ${correctLabel}: ${correctLetter}. ${correctOption}`
+  );
 }
 
 function updateAnswerFeedbackLanguage() {
-  if (!state.answered || !elements.answerFeedback) {
-    return;
-  }
-
-  showAnswerFeedback(
-    state.lastFeedbackCorrect,
-    state.wasTimeout
-  );
+  if (!state.answered || !elements.answerFeedback) return;
 
   updateAnswerExplanation();
 }
 
 /* =========================================================
-   17. QUESTION PROGRESSION
+   19. QUESTION PROGRESSION
 ========================================================= */
 
 function clearAnswerTimeout() {
@@ -1508,9 +1974,7 @@ function scheduleNextQuestion() {
 }
 
 function goToNextQuestion() {
-  if (!state.gameActive) {
-    return;
-  }
+  if (!state.gameActive) return;
 
   state.currentQuestionIndex++;
 
@@ -1525,13 +1989,11 @@ function goToNextQuestion() {
 }
 
 /* =========================================================
-   18. GAME RESULTS
+   20. GAME RESULTS
 ========================================================= */
 
 function finishGame() {
-  if (!state.gameActive) {
-    return;
-  }
+  if (!state.gameActive) return;
 
   stopTimer();
   clearAnswerTimeout();
@@ -1542,9 +2004,7 @@ function finishGame() {
   const totalQuestions = state.selectedQuestions.length;
 
   const accuracy = totalQuestions > 0
-    ? Math.round(
-        (state.correctCount / totalQuestions) * 100
-      )
+    ? Math.round((state.correctCount / totalQuestions) * 100)
     : 0;
 
   if (elements.finalScore) {
@@ -1568,12 +2028,11 @@ function finishGame() {
   renderLeaderboard();
 
   playSound("finish");
-
   showScreen("result");
 }
 
 /* =========================================================
-   19. SAVE GAME RESULT
+   21. SAVE GAME RESULT
 ========================================================= */
 
 function saveGameResult() {
@@ -1599,13 +2058,9 @@ function saveGameResult() {
     date: new Date().toISOString()
   });
 
-  leaderboard.sort((first, second) => {
-    if (second.score !== first.score) {
-      return second.score - first.score;
-    }
-
-    return second.correct - first.correct;
-  });
+  leaderboard.sort(
+    (a, b) => b.score - a.score || b.correct - a.correct
+  );
 
   saveJSON(
     CONFIG.storage.leaderboard,
@@ -1614,7 +2069,7 @@ function saveGameResult() {
 }
 
 /* =========================================================
-   20. PLAYER STATISTICS
+   22. PLAYER STATISTICS
 ========================================================= */
 
 function updateStatistics() {
@@ -1634,13 +2089,11 @@ function updateStatistics() {
 }
 
 /* =========================================================
-   21. LEADERBOARD
+   23. LEADERBOARD
 ========================================================= */
 
 function renderLeaderboard() {
-  if (!elements.leaderboardList) {
-    return;
-  }
+  if (!elements.leaderboardList) return;
 
   const leaderboard = getLeaderboard();
 
@@ -1653,7 +2106,6 @@ function renderLeaderboard() {
     emptyMessage.textContent = t("emptyLeaderboard");
 
     elements.leaderboardList.appendChild(emptyMessage);
-
     return;
   }
 
@@ -1674,13 +2126,12 @@ function renderLeaderboard() {
     score.textContent = `${entry.score} ${t("points")}`;
 
     item.append(rank, category, score);
-
     elements.leaderboardList.appendChild(item);
   });
 }
 
 /* =========================================================
-   22. EXIT AND RESET GAME
+   24. EXIT AND RESET GAME
 ========================================================= */
 
 function stopCurrentGame() {
@@ -1691,7 +2142,6 @@ function stopCurrentGame() {
 
   stopTimer();
   clearAnswerTimeout();
-
   resetAnswerButtons();
 }
 
@@ -1702,9 +2152,7 @@ function exitGame() {
     return;
   }
 
-  if (!window.confirm(t("exitConfirm"))) {
-    return;
-  }
+  if (!window.confirm(t("exitConfirm"))) return;
 
   stopCurrentGame();
   showScreen("home");
@@ -1716,7 +2164,7 @@ function returnHome() {
 }
 
 /* =========================================================
-   23. EVENT LISTENERS
+   25. EVENT LISTENERS
 ========================================================= */
 
 function setupEventListeners() {
@@ -1743,15 +2191,11 @@ function setupEventListeners() {
   elements.answerOptions?.addEventListener("click", (event) => {
     const target = event.target;
 
-    if (!(target instanceof Element)) {
-      return;
-    }
+    if (!(target instanceof Element)) return;
 
     const button = target.closest(".answer-option");
 
-    if (!button || button.disabled) {
-      return;
-    }
+    if (!button || button.disabled) return;
 
     handleAnswer(button.dataset.answer);
   });
@@ -1771,17 +2215,26 @@ function setupEventListeners() {
     returnHome
   );
 
-  $$("[data-category]").forEach((button) => {
-    button.addEventListener("click", () => {
-      const category = button.dataset.category;
+  const categoryContainer = elements.categoryList ||
+    $(".category-grid") ||
+    $(".category-list") ||
+    elements.categoryScreen;
 
-      if (!CONFIG.categories.includes(category)) {
-        return;
-      }
+  categoryContainer?.addEventListener("click", (event) => {
+    const target = event.target;
 
-      playSound("click");
-      startGame(category);
-    });
+    if (!(target instanceof Element)) return;
+
+    const button = target.closest("[data-category]");
+
+    if (!button) return;
+
+    const category = button.dataset.category;
+
+    if (!CONFIG.categories.includes(category)) return;
+
+    playSound("click");
+    startGame(category);
   });
 
   $$("[data-screen]").forEach((button) => {
@@ -1790,13 +2243,7 @@ function setupEventListeners() {
         button.dataset.screen
       );
 
-      if (!screenName) {
-        return;
-      }
-
-      if (state.gameActive) {
-        return;
-      }
+      if (!screenName || state.gameActive) return;
 
       playSound("click");
 
@@ -1819,7 +2266,7 @@ function setupEventListeners() {
 }
 
 /* =========================================================
-   24. APPLICATION INITIALIZATION
+   26. APPLICATION INITIALIZATION
 ========================================================= */
 
 function initializeApp() {
@@ -1835,20 +2282,23 @@ function initializeApp() {
 
   setupEventListeners();
 
+  ensureCategoryButtons();
+  createSettingsPanels();
+  applyAccessibility();
+
   updateStaticLanguage();
   updateSoundLabel();
   updateStatistics();
   renderLeaderboard();
 
   resetAnswerButtons();
-
   showScreen("home");
 
   console.info("TRIVION initialized successfully.");
 }
 
 /* =========================================================
-   25. START APPLICATION
+   27. START APPLICATION
 ========================================================= */
 
 if (document.readyState === "loading") {
