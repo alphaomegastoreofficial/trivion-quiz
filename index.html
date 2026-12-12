@@ -123,6 +123,19 @@
                 </div>
 
 
+                <section class="live-info-panel" aria-label="Live device information">
+                    <div class="live-info-card">
+                        <span class="live-info-label" id="live-time-label">WAKTU LANGSUNG</span>
+                        <strong id="live-clock" aria-live="off">--:--:--</strong>
+                        <small id="live-date">Memuat tanggal...</small>
+                    </div>
+                    <div class="live-info-card live-location-card">
+                        <span class="live-info-label" id="live-location-label">LOKASI LANGSUNG</span>
+                        <p id="location-status" aria-live="polite">Lokasi belum diaktifkan.</p>
+                        <button type="button" class="secondary-button location-toggle" id="location-toggle">Aktifkan Lokasi</button>
+                    </div>
+                </section>
+
                 <!-- PLAYER INFORMATION -->
                 <section class="player-section">
 
@@ -353,6 +366,15 @@
                         id="answer-feedback"
                         aria-live="polite"
                     ></div>
+
+                    <button
+                        type="button"
+                        class="primary-button next-question-button"
+                        id="next-question-button"
+                        hidden
+                    >
+                        → Lanjut ke Soal Berikutnya
+                    </button>
 
                 </div>
 
