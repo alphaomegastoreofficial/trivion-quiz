@@ -1093,3 +1093,56 @@ a {
 /* =====================================================
    END OF TRIVION MAIN STYLESHEET
 ===================================================== */
+
+
+/* Live device information and immediate question progression */
+.live-info-panel {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+    margin: 22px 0;
+}
+.live-info-card {
+    min-width: 0;
+    padding: 16px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+}
+.live-info-label {
+    display: block;
+    color: var(--muted);
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    margin-bottom: 8px;
+}
+#live-clock {
+    display: block;
+    color: var(--gold-300);
+    font-family: var(--font-heading);
+    font-size: clamp(21px, 5vw, 28px);
+    font-variant-numeric: tabular-nums;
+}
+#live-date, #location-status {
+    display: block;
+    margin-top: 6px;
+    color: var(--muted);
+    font-size: 11px;
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+}
+.location-toggle {
+    margin-top: 12px;
+    min-height: 42px;
+    width: 100%;
+    font-size: 11px;
+}
+.next-question-button {
+    width: 100%;
+    margin-top: 14px;
+}
+.next-question-button[hidden] { display: none; }
+@media (max-width: 360px) {
+    .live-info-panel { grid-template-columns: 1fr; }
+}
