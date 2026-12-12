@@ -18,7 +18,7 @@ const CONFIG = {
   questionsPerGame: 10,
   pointsPerCorrectAnswer: 10,
   leaderboardLimit: 10,
-  answerDelay: 50000,
+  answerDelay: 20000,
 
   timers: {
     easy: 50,
@@ -138,6 +138,14 @@ const TEXT = {
     enabled: "Aktif",
     disabled: "Nonaktif",
     questionPoolExhausted: "Semua soal dalam kategori ini sudah dimainkan. Siklus soal baru dimulai.",
+    nextQuestion: "Lanjut ke Soal Berikutnya",
+    liveTime: "WAKTU LANGSUNG",
+    liveLocation: "LOKASI LANGSUNG",
+    enableLocation: "Aktifkan Lokasi",
+    disableLocation: "Hentikan Lokasi",
+    locationOff: "Lokasi belum diaktifkan. Tekan tombol untuk memberi izin.",
+    locationUnsupported: "Perangkat atau browser tidak mendukung lokasi.",
+    locationDenied: "Izin lokasi ditolak atau lokasi tidak tersedia.",
     categories: {
       general: "Pengetahuan Umum",
       science: "Sains",
@@ -225,6 +233,14 @@ const TEXT = {
     enabled: "Enabled",
     disabled: "Disabled",
     questionPoolExhausted: "All questions in this category have been played. A new question cycle has started.",
+    nextQuestion: "Continue to Next Question",
+    liveTime: "LIVE TIME",
+    liveLocation: "LIVE LOCATION",
+    enableLocation: "Enable Location",
+    disableLocation: "Stop Location",
+    locationOff: "Location is off. Press the button to grant permission.",
+    locationUnsupported: "This device or browser does not support location.",
+    locationDenied: "Location permission was denied or location is unavailable.",
     categories: {
       general: "General Knowledge",
       science: "Science",
@@ -281,6 +297,11 @@ const elements = {
   questionText: $("#question-text"),
   answerOptions: $("#answer-options"),
   answerFeedback: $("#answer-feedback"),
+  nextQuestionButton: $("#next-question-button"),
+  liveClock: $("#live-clock"),
+  liveDate: $("#live-date"),
+  locationStatus: $("#location-status"),
+  locationToggle: $("#location-toggle"),
 
   resultScreen: $("#result-screen"),
   resultTitle: $("#result-title"),
@@ -463,7 +484,9 @@ const state = {
   lastFeedbackCorrect: false,
 
   bankLoading: false,
-  bankLoadPromise: null
+  bankLoadPromise: null,
+  nextQuestionReady: false,
+  locationWatchId: null
 };
 
 function clampFlexibleTimer(value) {
@@ -572,6 +595,20 @@ function updateStaticLanguage() {
 
   if (elements.exitGameButton) {
     elements.exitGameButton.textContent = `← ${t("exit")}`;
+  }
+
+  if (elements.nextQuestionButton) {
+    elements.nextQuestionButton.textContent = `→ ${t("nextQuestion")}`;
+  }
+
+  if (elements.locationToggle) {
+    elements.locationToggle.textContent = state.locationWatchId === null
+      ? t("enableLocation")
+      : t("disableLocation");
+  }
+
+  if (elements.locationStatus && state.locationWatchId === null) {
+    elements.locationStatus.textContent = t("locationOff");
   }
 
   updateHomeStaticText();
@@ -1566,6 +1603,7 @@ function renderQuestion() {
 
   state.currentQuestion = question;
   state.answered = false;
+  state.nextQuestionReady = false;
   state.lastAnswer = null;
   state.wasTimeout = false;
   state.lastFeedbackCorrect = false;
@@ -1757,6 +1795,7 @@ function handleAnswer(selectedAnswer) {
   if (!["A", "B", "C", "D"].includes(selectedAnswer)) return;
 
   state.answered = true;
+  state.nextQuestionReady = true;
   state.lastAnswer = selectedAnswer;
   state.wasTimeout = false;
 
@@ -1791,6 +1830,7 @@ function handleTimeout() {
   if (!state.gameActive || state.answered) return;
 
   state.answered = true;
+  state.nextQuestionReady = true;
   state.lastAnswer = null;
   state.wasTimeout = true;
   state.lastFeedbackCorrect = false;
@@ -1952,10 +1992,21 @@ function clearAnswerTimeout() {
     window.clearTimeout(state.answerTimeout);
     state.answerTimeout = null;
   }
+
+  if (elements.nextQuestionButton) {
+    elements.nextQuestionButton.hidden = true;
+  }
 }
 
 function scheduleNextQuestion() {
   clearAnswerTimeout();
+
+  if (!state.answered || !state.nextQuestionReady) return;
+
+  if (elements.nextQuestionButton) {
+    elements.nextQuestionButton.hidden = false;
+    elements.nextQuestionButton.disabled = false;
+  }
 
   const currentSession = state.gameSession;
 
@@ -1974,7 +2025,11 @@ function scheduleNextQuestion() {
 }
 
 function goToNextQuestion() {
-  if (!state.gameActive) return;
+  if (!state.gameActive || !state.answered || !state.nextQuestionReady) return;
+
+  // Lock progression before changing the index to prevent double advancement.
+  state.nextQuestionReady = false;
+  clearAnswerTimeout();
 
   state.currentQuestionIndex++;
 
@@ -2163,6 +2218,95 @@ function returnHome() {
   showScreen("home");
 }
 
+
+/* =========================================================
+   LIVE CLOCK AND USER-CONTROLLED LOCATION
+========================================================= */
+function setupLiveClock() {
+  const render = () => {
+    const now = new Date();
+    const locale = state.language === "id" ? "id-ID" : "en-US";
+    if (elements.liveClock) {
+      elements.liveClock.textContent = new Intl.DateTimeFormat(locale, {
+        hour: "2-digit", minute: "2-digit", second: "2-digit", hour12: false
+      }).format(now);
+    }
+    if (elements.liveDate) {
+      elements.liveDate.textContent = new Intl.DateTimeFormat(locale, {
+        weekday: "long", day: "2-digit", month: "long", year: "numeric"
+      }).format(now);
+    }
+    const timeLabel = $("#live-time-label");
+    const locationLabel = $("#live-location-label");
+    if (timeLabel) timeLabel.textContent = t("liveTime");
+    if (locationLabel) locationLabel.textContent = t("liveLocation");
+  };
+  render();
+  window.setInterval(render, 1000);
+}
+
+function setupLiveLocation() {
+  if (elements.locationStatus) elements.locationStatus.textContent = t("locationOff");
+}
+
+function toggleLiveLocation() {
+  if (state.locationWatchId !== null) {
+    navigator.geolocation.clearWatch(state.locationWatchId);
+    state.locationWatchId = null;
+    if (elements.locationToggle) elements.locationToggle.textContent = t("enableLocation");
+    if (elements.locationStatus) elements.locationStatus.textContent = t("locationOff");
+    return;
+  }
+
+  if (!("geolocation" in navigator)) {
+    if (elements.locationStatus) elements.locationStatus.textContent = t("locationUnsupported");
+    return;
+  }
+
+  if (!window.isSecureContext) {
+    if (elements.locationStatus) elements.locationStatus.textContent = state.language === "id"
+      ? "Lokasi memerlukan koneksi HTTPS yang aman."
+      : "Location requires a secure HTTPS connection.";
+    return;
+  }
+
+  if (elements.locationStatus) {
+    elements.locationStatus.textContent = state.language === "id"
+      ? "Menunggu izin dan pembacaan lokasi perangkat..."
+      : "Waiting for permission and device location...";
+  }
+
+  state.locationWatchId = navigator.geolocation.watchPosition(
+    (position) => {
+      const { latitude, longitude, accuracy } = position.coords;
+      const locale = state.language === "id" ? "id-ID" : "en-US";
+      const updated = new Intl.DateTimeFormat(locale, {
+        hour: "2-digit", minute: "2-digit", second: "2-digit", hour12: false
+      }).format(new Date(position.timestamp));
+      if (elements.locationStatus) {
+        elements.locationStatus.textContent = state.language === "id"
+          ? `Lintang: ${latitude.toFixed(5)} | Bujur: ${longitude.toFixed(5)} | Akurasi ±${Math.round(accuracy)} m | Diperbarui ${updated}`
+          : `Lat: ${latitude.toFixed(5)} | Lon: ${longitude.toFixed(5)} | Accuracy ±${Math.round(accuracy)} m | Updated ${updated}`;
+      }
+      if (elements.locationToggle) elements.locationToggle.textContent = t("disableLocation");
+    },
+    () => {
+      state.locationWatchId = null;
+      if (elements.locationToggle) elements.locationToggle.textContent = t("enableLocation");
+      if (elements.locationStatus) elements.locationStatus.textContent = t("locationDenied");
+    },
+    { enableHighAccuracy: true, maximumAge: 3000, timeout: 15000 }
+  );
+  if (elements.locationToggle) elements.locationToggle.textContent = t("disableLocation");
+}
+
+window.addEventListener("pagehide", () => {
+  if (state.locationWatchId !== null && "geolocation" in navigator) {
+    navigator.geolocation.clearWatch(state.locationWatchId);
+    state.locationWatchId = null;
+  }
+});
+
 /* =========================================================
    25. EVENT LISTENERS
 ========================================================= */
@@ -2187,6 +2331,12 @@ function setupEventListeners() {
     "click",
     exitGame
   );
+
+  elements.nextQuestionButton?.addEventListener("click", () => {
+    goToNextQuestion();
+  });
+
+  elements.locationToggle?.addEventListener("click", toggleLiveLocation);
 
   elements.answerOptions?.addEventListener("click", (event) => {
     const target = event.target;
@@ -2280,6 +2430,8 @@ function initializeApp() {
 
   updateDocumentLanguage();
 
+  setupLiveClock();
+  setupLiveLocation();
   setupEventListeners();
 
   ensureCategoryButtons();
