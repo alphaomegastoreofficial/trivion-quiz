@@ -7,7 +7,7 @@
 ========================================= */
 
 // CACHE VERSION
-const CACHE_NAME = "trivion-cache-v3";
+const CACHE_NAME = "trivion-cache-v4";
 
 // APPLICATION FILES
 const APP_FILES = [
