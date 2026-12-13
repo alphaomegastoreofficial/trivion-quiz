@@ -1,0 +1,27 @@
+name: Validate TRIVION Question Bank
+
+on:
+  push:
+    branches:
+      - main
+      - "feature/**"
+  pull_request:
+    branches:
+      - main
+
+permissions:
+  contents: read
+
+jobs:
+  validate-question-bank:
+    name: Validate question bank
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Validate bilingual questions and category totals
+        run: node scripts/validate-question-bank.mjs
