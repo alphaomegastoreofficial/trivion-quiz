@@ -1,51 +1,109 @@
-# TRIVION
-### THE ULTIMATE QUIZ EXPERIENCE
+# TRIVION — THE ULTIMATE QUIZ EXPERIENCE
 
-**TRIVION** adalah game kuis mobile yang dikembangkan oleh Alpha Omega Store.
+**Developed by Alpha Omega Store**
 
-## Project Information
+TRIVION adalah game kuis mobile bilingual (Bahasa Indonesia dan English) yang dirancang untuk menghadirkan pengalaman belajar dan bermain yang informatif, interaktif, stabil, aman, serta dapat digunakan secara online maupun offline.
+
+## 1. Project Information
 
 - Project Name: TRIVION
 - Developer: Alpha Omega Store
-- Genre: Quiz Game
-- Platform: Mobile
-- Language: Indonesian & English
-- Game Mode: Offline
-- Initial Question Bank: 100 Questions
-- Repository: trivion-quiz
+- Genre: Educational Quiz Game
+- Platform: Android (planned), PWA
+- Languages: Indonesian & English
+- Architecture: Hybrid Online + Offline
+- Question Bank Target: 8,800 Questions
+- Categories: 11
 
-## Core Features
+## 2. Official Categories
 
-- Multiple-choice quiz (A–D)
-- 25-second question timer
-- Multiple knowledge categories
-- Difficulty levels
-- Bilingual questions and answers
-- Score tracking
-- Local leaderboard
-- Offline gameplay
+1. General
+2. Science
+3. Technology
+4. History
+5. Geography
+6. Mathematics
+7. Nature
+8. Culture
+9. Sports
+10. Trivia
+11. Economics
 
-## Initial Categories
+Each category targets 800 verified questions.
 
-1. General Knowledge
-2. Science & Technology
-3. History & Culture
-4. Mathematics & Logic
-5. Nature & Environment
-6. Riddles & Trivia
+## 3. Core Gameplay
 
-## Development Principles
+- Multiple-choice questions (A–D).
+- Three difficulty levels: Easy, Medium, Hard.
+- Configurable question timers.
+- Optional unlimited-time mode.
+- Bilingual questions, answers, and explanations.
+- Score and progress tracking.
+- Leaderboard.
+- Offline casual gameplay.
+- Online ranked gameplay.
+- Accessibility settings.
+
+## 4. Question Bank Standards
+
+All questions must:
+- Have unique identifiers.
+- Provide Indonesian and English content.
+- Use four answer options (A–D).
+- Have one verified correct answer.
+- Include meaningful explanations.
+- Avoid duplicates and fabricated facts.
+
+Calculation-based questions must include verified formulas, variable definitions, units, substitutions, and step-by-step solutions.
+
+## 5. Hybrid Online and Offline Architecture
+
+Offline gameplay supports cached application content and provisional local scores.
+
+Online services are responsible for authoritative score validation, user accounts, synchronized progress, and official leaderboard records.
+
+Local device storage must not be trusted as the authority for competitive scores or sensitive account data.
+
+## 6. Security Principles
+
+TRIVION follows a layered security approach:
+
+1. Hosting and network protection.
+2. Application security and input validation.
+3. Service worker and cache integrity.
+4. Game integrity and score validation.
+5. Backend authentication and authorization.
+6. Repository and software supply-chain security.
+7. Automated testing and security auditing.
+
+No system is considered completely secure without continuous testing and maintenance.
+
+## 7. Development Principles
 
 - Quality over speed.
+- Accurate and verified educational content.
 - Stable and reliable gameplay.
-- Clear and accessible interface.
-- Fair and enjoyable competition.
+- Accessible and responsive interface.
+- Fair competition.
+- Secure data handling.
+- Maintainable and updateable architecture.
 - Thorough testing before release.
 
-## Development Status
+## 8. Development Status
 
-Project initialization.
+TRIVION is under active development.
 
-## Copyright
+Planned production milestones:
+- Repository and documentation cleanup.
+- Completion of the 8,800-question bank.
+- Application feature integration.
+- Backend implementation.
+- Security testing.
+- Android packaging.
+- Google Play release preparation.
 
-TRIVION is developed by Alpha Omega Store.
+## 9. Copyright
+
+TRIVION is developed and maintained by **Alpha Omega Store**.
+
+All project identity and developer attribution must remain under Alpha Omega Store.
