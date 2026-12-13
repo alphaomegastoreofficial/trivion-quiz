@@ -6,11 +6,10 @@ Branch: feature/trivion-security-hardening
 Target: 8,700 questions across 11 categories.
 Language: Indonesian (id) and English (en)
 
-IMPORTANT STATUS
-This cumulative master document contains 250 questions exported from data/questions.json.
-This is an in-progress bank, not a completed 8,700-question release. New records must be reviewed for factual accuracy, bilingual quality, calculation correctness where relevant, duplicate content, and schema validity.
+STATUS
+Cumulative master document synchronized with 250 records in data/questions.json. This is an in-progress bank, not a completed release.
 
-CURRENT CATEGORY COUNTS
+CATEGORY COUNTS
 GENERAL: 57
 SCIENCE: 27
 TECHNOLOGY: 8
@@ -23,12 +22,11 @@ SPORTS: 8
 TRIVIA: 26
 ECONOMICS: 8
 
-PRODUCTION RULES
-- Preserve all existing question IDs and content unless a documented correction is required.
-- Every question must have a unique ID, category, difficulty, bilingual question, four bilingual options, one answer key, and meaningful bilingual explanation.
-- Calculation questions require formula, variable definitions, units, substitution, steps, and a final result in both languages.
-- Structural validation does not equal independent factual verification.
-- Do not describe the bank as complete until all 8,700 questions are committed and validated.
+QUALITY RULES
+- Unique IDs; bilingual question, four bilingual options, one answer key and meaningful bilingual explanation.
+- Calculation questions require formula, variable definitions, units, substitution, steps and final result in both languages.
+- Structural checks do not constitute independent factual verification.
+- Do not mark the bank complete until all 8,700 records pass review and validation.
 
 {
   "id": "GEN-001",
@@ -8372,24 +8370,21 @@ PRODUCTION RULES
   },
   "options": {
     "A": {
-      "id": [
-        "Mengelola perangkat keras dan sumber daya perangkat lunak",
-        "Manage hardware and software resources",
-        "Mendesain situs web secara otomatis",
-        "Automatically design websites",
-        "Menggantikan seluruh komponen perangkat keras",
-        "Replace all hardware components",
-        "Menyediakan koneksi internet tanpa jaringan",
-        "Provide internet without a network"
-      ],
-      "en": "A"
+      "id": "Mengelola perangkat keras dan sumber daya perangkat lunak",
+      "en": "Manage hardware and software resources"
     },
     "B": {
-      "id": "Sistem operasi mengelola sumber daya perangkat, menjalankan aplikasi, dan menyediakan antarmuka bagi pengguna.",
-      "en": "An operating system manages device resources, runs applications, and provides an interface for users."
+      "id": "Mendesain situs web secara otomatis",
+      "en": "Automatically design websites"
     },
-    "C": {},
-    "D": {}
+    "C": {
+      "id": "Menggantikan seluruh komponen perangkat keras",
+      "en": "Replace all hardware components"
+    },
+    "D": {
+      "id": "Menyediakan koneksi internet tanpa jaringan",
+      "en": "Provide internet without a network"
+    }
   },
   "explanation": {}
 }
@@ -8406,24 +8401,21 @@ PRODUCTION RULES
   },
   "options": {
     "A": {
-      "id": [
-        "Uniform Resource Locator",
-        "Uniform Resource Locator",
-        "Universal Reading Link",
-        "Universal Reading Link",
-        "Unified Routing Language",
-        "Unified Routing Language",
-        "User Reference Location",
-        "User Reference Location"
-      ],
-      "en": "A"
+      "id": "Uniform Resource Locator",
+      "en": "Uniform Resource Locator"
     },
     "B": {
-      "id": "URL adalah alamat yang digunakan untuk menemukan sumber daya di internet.",
-      "en": "A URL is an address used to locate a resource on the internet."
+      "id": "Universal Reading Link",
+      "en": "Universal Reading Link"
     },
-    "C": {},
-    "D": {}
+    "C": {
+      "id": "Unified Routing Language",
+      "en": "Unified Routing Language"
+    },
+    "D": {
+      "id": "User Reference Location",
+      "en": "User Reference Location"
+    }
   },
   "explanation": {}
 }
@@ -8440,24 +8432,21 @@ PRODUCTION RULES
   },
   "options": {
     "A": {
-      "id": [
-        "Jaringan nirkabel lokal",
-        "Wireless local networking",
-        "Penyimpanan optik",
-        "Optical storage",
-        "Pencetakan tiga dimensi",
-        "Three-dimensional printing",
-        "Komunikasi satelit navigasi",
-        "Navigation satellite communication"
-      ],
-      "en": "A"
+      "id": "Jaringan nirkabel lokal",
+      "en": "Wireless local networking"
     },
     "B": {
-      "id": "Keluarga standar IEEE 802.11 mendefinisikan teknologi jaringan area lokal nirkabel yang umum dikenal sebagai Wi-Fi.",
-      "en": "The IEEE 802.11 family defines wireless local area networking technologies commonly known as Wi-Fi."
+      "id": "Penyimpanan optik",
+      "en": "Optical storage"
     },
-    "C": {},
-    "D": {}
+    "C": {
+      "id": "Pencetakan tiga dimensi",
+      "en": "Three-dimensional printing"
+    },
+    "D": {
+      "id": "Komunikasi satelit navigasi",
+      "en": "Navigation satellite communication"
+    }
   },
   "explanation": {}
 }
@@ -8474,24 +8463,21 @@ PRODUCTION RULES
   },
   "options": {
     "A": {
-      "id": [
-        "Mengakses dan menampilkan halaman web",
-        "Access and display web pages",
-        "Mengatur tegangan listrik",
-        "Regulate electrical voltage",
-        "Mengompresi semua berkas secara permanen",
-        "Permanently compress all files",
-        "Menggantikan sistem operasi",
-        "Replace the operating system"
-      ],
-      "en": "A"
+      "id": "Mengakses dan menampilkan halaman web",
+      "en": "Access and display web pages"
     },
     "B": {
-      "id": "Peramban meminta sumber daya web dan menampilkan konten seperti HTML, CSS, dan media kepada pengguna.",
-      "en": "A browser requests web resources and displays content such as HTML, CSS, and media to users."
+      "id": "Mengatur tegangan listrik",
+      "en": "Regulate electrical voltage"
     },
-    "C": {},
-    "D": {}
+    "C": {
+      "id": "Mengompresi semua berkas secara permanen",
+      "en": "Permanently compress all files"
+    },
+    "D": {
+      "id": "Menggantikan sistem operasi",
+      "en": "Replace the operating system"
+    }
   },
   "explanation": {}
 }
@@ -8508,24 +8494,21 @@ PRODUCTION RULES
   },
   "options": {
     "A": {
-      "id": [
-        "Faktor verifikasi kedua yang berbeda",
-        "A second, distinct verification factor",
-        "Dua nama pengguna yang sama",
-        "Two identical usernames",
-        "Penghapusan kata sandi secara otomatis",
-        "Automatic password deletion",
-        "Akses administrator untuk semua pengguna",
-        "Administrator access for all users"
-      ],
-      "en": "A"
+      "id": "Faktor verifikasi kedua yang berbeda",
+      "en": "A second, distinct verification factor"
     },
     "B": {
-      "id": "Autentikasi dua faktor meminta dua bukti dari kategori faktor berbeda, misalnya kata sandi dan kode dari perangkat.",
-      "en": "Two-factor authentication requires two proofs from different factor categories, such as a password and a device-generated code."
+      "id": "Dua nama pengguna yang sama",
+      "en": "Two identical usernames"
     },
-    "C": {},
-    "D": {}
+    "C": {
+      "id": "Penghapusan kata sandi secara otomatis",
+      "en": "Automatic password deletion"
+    },
+    "D": {
+      "id": "Akses administrator untuk semua pengguna",
+      "en": "Administrator access for all users"
+    }
   },
   "explanation": {}
 }
@@ -8542,24 +8525,21 @@ PRODUCTION RULES
   },
   "options": {
     "A": {
-      "id": [
-        "Central Processing Unit",
-        "Central Processing Unit",
-        "Computer Primary Utility",
-        "Computer Primary Utility",
-        "Central Program Upload",
-        "Central Program Upload",
-        "Core Peripheral Unit",
-        "Core Peripheral Unit"
-      ],
-      "en": "A"
+      "id": "Central Processing Unit",
+      "en": "Central Processing Unit"
     },
     "B": {
-      "id": "CPU adalah unit pemrosesan pusat yang menjalankan instruksi dan mengoordinasikan banyak operasi komputasi.",
-      "en": "The CPU is the central processing unit that executes instructions and coordinates many computing operations."
+      "id": "Computer Primary Utility",
+      "en": "Computer Primary Utility"
     },
-    "C": {},
-    "D": {}
+    "C": {
+      "id": "Central Program Upload",
+      "en": "Central Program Upload"
+    },
+    "D": {
+      "id": "Core Peripheral Unit",
+      "en": "Core Peripheral Unit"
+    }
   },
   "explanation": {}
 }
@@ -8576,24 +8556,21 @@ PRODUCTION RULES
   },
   "options": {
     "A": {
-      "id": [
-        "Mengubah data agar hanya pihak berwenang dengan kunci yang sesuai dapat membacanya",
-        "Transform data so only authorized parties with the proper key can read it",
-        "Mempercepat semua koneksi internet",
-        "Speed up every internet connection",
-        "Menghapus kebutuhan pencadangan",
-        "Remove the need for backups",
-        "Membuat data selalu tersedia tanpa gangguan",
-        "Make data perpetually available"
-      ],
-      "en": "A"
+      "id": "Mengubah data agar hanya pihak berwenang dengan kunci yang sesuai dapat membacanya",
+      "en": "Transform data so only authorized parties with the proper key can read it"
     },
     "B": {
-      "id": "Enkripsi melindungi kerahasiaan dengan mengubah data menjadi bentuk yang tidak mudah dibaca tanpa kunci dekripsi.",
-      "en": "Encryption protects confidentiality by transforming data into a form that is not readily readable without a decryption key."
+      "id": "Mempercepat semua koneksi internet",
+      "en": "Speed up every internet connection"
     },
-    "C": {},
-    "D": {}
+    "C": {
+      "id": "Menghapus kebutuhan pencadangan",
+      "en": "Remove the need for backups"
+    },
+    "D": {
+      "id": "Membuat data selalu tersedia tanpa gangguan",
+      "en": "Make data perpetually available"
+    }
   },
   "explanation": {}
 }
@@ -8610,24 +8587,21 @@ PRODUCTION RULES
   },
   "options": {
     "A": {
-      "id": [
-        "Portable Document Format",
-        "Portable Document Format",
-        "Personal Data Folder",
-        "Personal Data Folder",
-        "Program Design File",
-        "Program Design File",
-        "Public Display Font",
-        "Public Display Font"
-      ],
-      "en": "A"
+      "id": "Portable Document Format",
+      "en": "Portable Document Format"
     },
     "B": {
-      "id": "PDF dirancang untuk menyajikan dokumen secara konsisten di berbagai perangkat dan sistem.",
-      "en": "PDF is designed to present documents consistently across devices and systems."
+      "id": "Personal Data Folder",
+      "en": "Personal Data Folder"
     },
-    "C": {},
-    "D": {}
+    "C": {
+      "id": "Program Design File",
+      "en": "Program Design File"
+    },
+    "D": {
+      "id": "Public Display Font",
+      "en": "Public Display Font"
+    }
   },
   "explanation": {}
 }
@@ -8644,24 +8618,21 @@ PRODUCTION RULES
   },
   "options": {
     "A": {
-      "id": [
-        "Utara dan Selatan",
-        "Northern and Southern",
-        "Timur dan Barat",
-        "Eastern and Western",
-        "Atas dan bawah",
-        "Upper and lower",
-        "Daratan dan lautan",
-        "Land and ocean"
-      ],
-      "en": "A"
+      "id": "Utara dan Selatan",
+      "en": "Northern and Southern"
     },
     "B": {
-      "id": "Khatulistiwa adalah garis lintang 0 derajat yang memisahkan belahan Bumi utara dan selatan.",
-      "en": "The equator is the zero-degree latitude line separating Earth's Northern and Southern Hemispheres."
+      "id": "Timur dan Barat",
+      "en": "Eastern and Western"
     },
-    "C": {},
-    "D": {}
+    "C": {
+      "id": "Atas dan bawah",
+      "en": "Upper and lower"
+    },
+    "D": {
+      "id": "Daratan dan lautan",
+      "en": "Land and ocean"
+    }
   },
   "explanation": {}
 }
@@ -8678,24 +8649,21 @@ PRODUCTION RULES
   },
   "options": {
     "A": {
-      "id": [
-        "Antarktika",
-        "Antarctica",
-        "Eropa",
-        "Europe",
-        "Amerika Utara",
-        "North America",
-        "Asia",
-        "Asia"
-      ],
-      "en": "A"
+      "id": "Antarktika",
+      "en": "Antarctica"
     },
     "B": {
-      "id": "Antarktika terletak mengelilingi Kutub Selatan dan seluruh wilayah benuanya berada di selatan khatulistiwa.",
-      "en": "Antarctica surrounds the South Pole, and the entire continent lies south of the equator."
+      "id": "Eropa",
+      "en": "Europe"
     },
-    "C": {},
-    "D": {}
+    "C": {
+      "id": "Amerika Utara",
+      "en": "North America"
+    },
+    "D": {
+      "id": "Asia",
+      "en": "Asia"
+    }
   },
   "explanation": {}
 }
@@ -8712,24 +8680,21 @@ PRODUCTION RULES
   },
   "options": {
     "A": {
-      "id": [
-        "Sumatra",
-        "Sumatra",
-        "Jawa",
-        "Java",
-        "Sulawesi",
-        "Sulawesi",
-        "Borneo bagian utara saja",
-        "Only northern Borneo"
-      ],
-      "en": "A"
+      "id": "Sumatra",
+      "en": "Sumatra"
     },
     "B": {
-      "id": "Selat Malaka memisahkan Semenanjung Malaya dari Pulau Sumatra dan menjadi jalur pelayaran penting.",
-      "en": "The Strait of Malacca separates the Malay Peninsula from Sumatra and is an important shipping route."
+      "id": "Jawa",
+      "en": "Java"
     },
-    "C": {},
-    "D": {}
+    "C": {
+      "id": "Sulawesi",
+      "en": "Sulawesi"
+    },
+    "D": {
+      "id": "Borneo bagian utara saja",
+      "en": "Only northern Borneo"
+    }
   },
   "explanation": {}
 }
@@ -8746,24 +8711,21 @@ PRODUCTION RULES
   },
   "options": {
     "A": {
-      "id": [
-        "Khatulistiwa",
-        "Equator",
-        "Meridian utama",
-        "Prime meridian",
-        "Garis balik utara",
-        "Tropic of Cancer",
-        "Lingkar Arktik",
-        "Arctic Circle"
-      ],
-      "en": "A"
+      "id": "Khatulistiwa",
+      "en": "Equator"
     },
     "B": {
-      "id": "Khatulistiwa merupakan acuan lintang nol derajat.",
-      "en": "The equator is the reference line at zero degrees latitude."
+      "id": "Meridian utama",
+      "en": "Prime meridian"
     },
-    "C": {},
-    "D": {}
+    "C": {
+      "id": "Garis balik utara",
+      "en": "Tropic of Cancer"
+    },
+    "D": {
+      "id": "Lingkar Arktik",
+      "en": "Arctic Circle"
+    }
   },
   "explanation": {}
 }
@@ -8780,24 +8742,21 @@ PRODUCTION RULES
   },
   "options": {
     "A": {
-      "id": [
-        "Barat",
-        "West",
-        "Timur",
-        "East",
-        "Utara saja",
-        "North only",
-        "Tenggara saja",
-        "Southeast only"
-      ],
-      "en": "A"
+      "id": "Barat",
+      "en": "West"
     },
     "B": {
-      "id": "Pegunungan Andes membentang panjang di sepanjang tepi barat Amerika Selatan.",
-      "en": "The Andes extend for a great distance along the western edge of South America."
+      "id": "Timur",
+      "en": "East"
     },
-    "C": {},
-    "D": {}
+    "C": {
+      "id": "Utara saja",
+      "en": "North only"
+    },
+    "D": {
+      "id": "Tenggara saja",
+      "en": "Southeast only"
+    }
   },
   "explanation": {}
 }
@@ -8814,24 +8773,21 @@ PRODUCTION RULES
   },
   "options": {
     "A": {
-      "id": [
-        "Asia Timur",
-        "East Asia",
-        "Asia Barat",
-        "West Asia",
-        "Eropa Utara",
-        "Northern Europe",
-        "Afrika Selatan",
-        "Southern Africa"
-      ],
-      "en": "A"
+      "id": "Asia Timur",
+      "en": "East Asia"
     },
     "B": {
-      "id": "Jepang adalah negara kepulauan di Asia Timur, di Samudra Pasifik bagian barat laut.",
-      "en": "Japan is an island country in East Asia, in the northwestern Pacific Ocean."
+      "id": "Asia Barat",
+      "en": "West Asia"
     },
-    "C": {},
-    "D": {}
+    "C": {
+      "id": "Eropa Utara",
+      "en": "Northern Europe"
+    },
+    "D": {
+      "id": "Afrika Selatan",
+      "en": "Southern Africa"
+    }
   },
   "explanation": {}
 }
@@ -8848,24 +8804,21 @@ PRODUCTION RULES
   },
   "options": {
     "A": {
-      "id": [
-        "Perbandingan jarak pada peta dengan jarak sebenarnya",
-        "The relationship between map distance and actual distance",
-        "Ketinggian semua gunung",
-        "The elevation of every mountain",
-        "Jumlah penduduk suatu negara",
-        "The population of a country",
-        "Arah angin harian",
-        "Daily wind direction"
-      ],
-      "en": "A"
+      "id": "Perbandingan jarak pada peta dengan jarak sebenarnya",
+      "en": "The relationship between map distance and actual distance"
     },
     "B": {
-      "id": "Skala peta menyatakan rasio antara ukuran pada peta dan jarak yang diwakilinya di permukaan bumi.",
-      "en": "A map scale expresses the ratio between a measurement on the map and the distance it represents on Earth."
+      "id": "Ketinggian semua gunung",
+      "en": "The elevation of every mountain"
     },
-    "C": {},
-    "D": {}
+    "C": {
+      "id": "Jumlah penduduk suatu negara",
+      "en": "The population of a country"
+    },
+    "D": {
+      "id": "Arah angin harian",
+      "en": "Daily wind direction"
+    }
   },
   "explanation": {}
 }
@@ -8882,24 +8835,21 @@ PRODUCTION RULES
   },
   "options": {
     "A": {
-      "id": [
-        "Samudra Hindia",
-        "Indian Ocean",
-        "Samudra Atlantik",
-        "Atlantic Ocean",
-        "Samudra Arktik",
-        "Arctic Ocean",
-        "Samudra Selatan saja",
-        "Southern Ocean only"
-      ],
-      "en": "A"
+      "id": "Samudra Hindia",
+      "en": "Indian Ocean"
     },
     "B": {
-      "id": "Samudra Hindia berbatasan dengan Afrika di barat, Asia di utara, dan Australia di timur.",
-      "en": "The Indian Ocean is bordered by Africa to the west, Asia to the north, and Australia to the east."
+      "id": "Samudra Atlantik",
+      "en": "Atlantic Ocean"
     },
-    "C": {},
-    "D": {}
+    "C": {
+      "id": "Samudra Arktik",
+      "en": "Arctic Ocean"
+    },
+    "D": {
+      "id": "Samudra Selatan saja",
+      "en": "Southern Ocean only"
+    }
   },
   "explanation": {}
 }
@@ -8916,24 +8866,21 @@ PRODUCTION RULES
   },
   "options": {
     "A": {
-      "id": [
-        "Batik",
-        "Batik",
-        "Songket",
-        "Songket",
-        "Ulos",
-        "Ulos",
-        "Tenun ikat saja",
-        "Ikat weaving only"
-      ],
-      "en": "A"
+      "id": "Batik",
+      "en": "Batik"
     },
     "B": {
-      "id": "Batik dibuat dengan menerapkan malam sebagai perintang warna pada kain sebelum proses pewarnaan.",
-      "en": "Batik is made by applying wax as a dye resist on fabric before the coloring process."
+      "id": "Songket",
+      "en": "Songket"
     },
-    "C": {},
-    "D": {}
+    "C": {
+      "id": "Ulos",
+      "en": "Ulos"
+    },
+    "D": {
+      "id": "Tenun ikat saja",
+      "en": "Ikat weaving only"
+    }
   },
   "explanation": {}
 }
@@ -8950,24 +8897,21 @@ PRODUCTION RULES
   },
   "options": {
     "A": {
-      "id": [
-        "Boneka pipih dari kulit yang diproyeksikan sebagai bayangan",
-        "Flat leather puppets projected as shadows",
-        "Topeng logam yang diputar",
-        "Rotating metal masks",
-        "Boneka mekanis dari kaca",
-        "Mechanical glass puppets",
-        "Lukisan digital pada layar sentuh",
-        "Digital paintings on a touchscreen"
-      ],
-      "en": "A"
+      "id": "Boneka pipih dari kulit yang diproyeksikan sebagai bayangan",
+      "en": "Flat leather puppets projected as shadows"
     },
     "B": {
-      "id": "Wayang kulit menggunakan tokoh pipih, umumnya dari kulit, yang dimainkan di depan layar dengan pencahayaan.",
-      "en": "Wayang kulit uses flat figures, commonly made of leather, performed before a screen with lighting."
+      "id": "Topeng logam yang diputar",
+      "en": "Rotating metal masks"
     },
-    "C": {},
-    "D": {}
+    "C": {
+      "id": "Boneka mekanis dari kaca",
+      "en": "Mechanical glass puppets"
+    },
+    "D": {
+      "id": "Lukisan digital pada layar sentuh",
+      "en": "Digital paintings on a touchscreen"
+    }
   },
   "explanation": {}
 }
@@ -8984,24 +8928,21 @@ PRODUCTION RULES
   },
   "options": {
     "A": {
-      "id": [
-        "Bahasa Indonesia",
-        "Indonesian",
-        "Bahasa Jawa",
-        "Javanese",
-        "Bahasa Sunda",
-        "Sundanese",
-        "Bahasa Inggris",
-        "English"
-      ],
-      "en": "A"
+      "id": "Bahasa Indonesia",
+      "en": "Indonesian"
     },
     "B": {
-      "id": "Bahasa Indonesia ditetapkan sebagai bahasa negara dalam UUD 1945 Pasal 36.",
-      "en": "Indonesian is designated as the state language in Article 36 of the 1945 Constitution."
+      "id": "Bahasa Jawa",
+      "en": "Javanese"
     },
-    "C": {},
-    "D": {}
+    "C": {
+      "id": "Bahasa Sunda",
+      "en": "Sundanese"
+    },
+    "D": {
+      "id": "Bahasa Inggris",
+      "en": "English"
+    }
   },
   "explanation": {}
 }
@@ -9018,24 +8959,21 @@ PRODUCTION RULES
   },
   "options": {
     "A": {
-      "id": [
-        "Bambu",
-        "Bamboo",
-        "Besi",
-        "Iron",
-        "Kaca",
-        "Glass",
-        "Kulit hewan",
-        "Animal hide"
-      ],
-      "en": "A"
+      "id": "Bambu",
+      "en": "Bamboo"
     },
     "B": {
-      "id": "Angklung merupakan alat musik bambu yang menghasilkan bunyi ketika tabungnya digoyangkan.",
-      "en": "Angklung is a bamboo musical instrument that produces sound when its tubes are shaken."
+      "id": "Besi",
+      "en": "Iron"
     },
-    "C": {},
-    "D": {}
+    "C": {
+      "id": "Kaca",
+      "en": "Glass"
+    },
+    "D": {
+      "id": "Kulit hewan",
+      "en": "Animal hide"
+    }
   },
   "explanation": {}
 }
@@ -9052,24 +8990,21 @@ PRODUCTION RULES
   },
   "options": {
     "A": {
-      "id": [
-        "Hindu",
-        "Hinduism",
-        "Buddha",
-        "Buddhism",
-        "Islam",
-        "Islam",
-        "Konghucu",
-        "Confucianism"
-      ],
-      "en": "A"
+      "id": "Hindu",
+      "en": "Hinduism"
     },
     "B": {
-      "id": "Nyepi adalah Tahun Baru Saka yang dirayakan umat Hindu Bali dengan suasana hening dan refleksi diri.",
-      "en": "Nyepi is the Saka New Year observed by Balinese Hindus through silence and reflection."
+      "id": "Buddha",
+      "en": "Buddhism"
     },
-    "C": {},
-    "D": {}
+    "C": {
+      "id": "Islam",
+      "en": "Islam"
+    },
+    "D": {
+      "id": "Konghucu",
+      "en": "Confucianism"
+    }
   },
   "explanation": {}
 }
@@ -9086,24 +9021,21 @@ PRODUCTION RULES
   },
   "options": {
     "A": {
-      "id": [
-        "Mengumpulkan, merawat, meneliti, dan mengomunikasikan warisan",
-        "Collect, preserve, study, and communicate heritage",
-        "Mengganti seluruh tradisi lokal",
-        "Replace all local traditions",
-        "Membatasi akses pengetahuan sejarah",
-        "Restrict access to historical knowledge",
-        "Menghapus benda lama dari masyarakat",
-        "Remove old objects from society"
-      ],
-      "en": "A"
+      "id": "Mengumpulkan, merawat, meneliti, dan mengomunikasikan warisan",
+      "en": "Collect, preserve, study, and communicate heritage"
     },
     "B": {
-      "id": "Museum menjaga koleksi dan menyampaikan nilai sejarah, ilmu pengetahuan, serta budaya kepada masyarakat.",
-      "en": "Museums care for collections and communicate historical, scientific, and cultural knowledge to the public."
+      "id": "Mengganti seluruh tradisi lokal",
+      "en": "Replace all local traditions"
     },
-    "C": {},
-    "D": {}
+    "C": {
+      "id": "Membatasi akses pengetahuan sejarah",
+      "en": "Restrict access to historical knowledge"
+    },
+    "D": {
+      "id": "Menghapus benda lama dari masyarakat",
+      "en": "Remove old objects from society"
+    }
   },
   "explanation": {}
 }
@@ -9120,24 +9052,21 @@ PRODUCTION RULES
   },
   "options": {
     "A": {
-      "id": [
-        "Aceh",
-        "Aceh",
-        "Bali",
-        "Bali",
-        "Papua",
-        "Papua",
-        "Kalimantan Timur",
-        "East Kalimantan"
-      ],
-      "en": "A"
+      "id": "Aceh",
+      "en": "Aceh"
     },
     "B": {
-      "id": "Tari Saman berasal dari masyarakat Gayo di Aceh dan dikenal dengan gerakan kompak berkelompok.",
-      "en": "The Saman dance originates from the Gayo people of Aceh and is known for synchronized group movements."
+      "id": "Bali",
+      "en": "Bali"
     },
-    "C": {},
-    "D": {}
+    "C": {
+      "id": "Papua",
+      "en": "Papua"
+    },
+    "D": {
+      "id": "Kalimantan Timur",
+      "en": "East Kalimantan"
+    }
   },
   "explanation": {}
 }
@@ -9154,24 +9083,21 @@ PRODUCTION RULES
   },
   "options": {
     "A": {
-      "id": [
-        "Kecepatan atau laju ketukan",
-        "The speed or pace of the beat",
-        "Tinggi-rendah nada saja",
-        "Pitch alone",
-        "Warna bahan alat musik",
-        "The color of an instrument's material",
-        "Jumlah pemain di panggung",
-        "The number of performers on stage"
-      ],
-      "en": "A"
+      "id": "Kecepatan atau laju ketukan",
+      "en": "The speed or pace of the beat"
     },
     "B": {
-      "id": "Tempo menunjukkan seberapa cepat atau lambat ketukan musik berlangsung.",
-      "en": "Tempo indicates how fast or slow the beats of music proceed."
+      "id": "Tinggi-rendah nada saja",
+      "en": "Pitch alone"
     },
-    "C": {},
-    "D": {}
+    "C": {
+      "id": "Warna bahan alat musik",
+      "en": "The color of an instrument's material"
+    },
+    "D": {
+      "id": "Jumlah pemain di panggung",
+      "en": "The number of performers on stage"
+    }
   },
   "explanation": {}
 }
@@ -9188,24 +9114,21 @@ PRODUCTION RULES
   },
   "options": {
     "A": {
-      "id": [
-        "11",
-        "11",
-        "9",
-        "9",
-        "10",
-        "10",
-        "12",
-        "12"
-      ],
-      "en": "A"
+      "id": "11",
+      "en": "11"
     },
     "B": {
-      "id": "Menurut Laws of the Game, setiap tim memulai pertandingan dengan paling banyak sebelas pemain, salah satunya penjaga gawang.",
-      "en": "Under the Laws of the Game, each team starts with up to eleven players, one of whom is the goalkeeper."
+      "id": "9",
+      "en": "9"
     },
-    "C": {},
-    "D": {}
+    "C": {
+      "id": "10",
+      "en": "10"
+    },
+    "D": {
+      "id": "12",
+      "en": "12"
+    }
   },
   "explanation": {}
 }
@@ -9222,24 +9145,21 @@ PRODUCTION RULES
   },
   "options": {
     "A": {
-      "id": [
-        "Nol",
-        "Zero",
-        "Satu",
-        "One",
-        "Dua",
-        "Two",
-        "Tiga",
-        "Three"
-      ],
-      "en": "A"
+      "id": "Nol",
+      "en": "Zero"
     },
     "B": {
-      "id": "Dalam terminologi skor tenis, love berarti nol poin.",
-      "en": "In tennis scoring terminology, love means zero points."
+      "id": "Satu",
+      "en": "One"
     },
-    "C": {},
-    "D": {}
+    "C": {
+      "id": "Dua",
+      "en": "Two"
+    },
+    "D": {
+      "id": "Tiga",
+      "en": "Three"
+    }
   },
   "explanation": {}
 }
@@ -9256,24 +9176,21 @@ PRODUCTION RULES
   },
   "options": {
     "A": {
-      "id": [
-        "400 meter",
-        "400 metres",
-        "200 meter",
-        "200 metres",
-        "800 meter",
-        "800 metres",
-        "100 meter",
-        "100 metres"
-      ],
-      "en": "A"
+      "id": "400 meter",
+      "en": "400 metres"
     },
     "B": {
-      "id": "Lintasan atletik standar luar ruang memiliki panjang 400 meter pada jalur ukur standar.",
-      "en": "A standard outdoor athletics track measures 400 metres along the standard measurement line."
+      "id": "200 meter",
+      "en": "200 metres"
     },
-    "C": {},
-    "D": {}
+    "C": {
+      "id": "800 meter",
+      "en": "800 metres"
+    },
+    "D": {
+      "id": "100 meter",
+      "en": "100 metres"
+    }
   },
   "explanation": {}
 }
@@ -9290,24 +9207,21 @@ PRODUCTION RULES
   },
   "options": {
     "A": {
-      "id": [
-        "Raket",
-        "Racket",
-        "Tongkat",
-        "Bat",
-        "Klub",
-        "Club",
-        "Dayung",
-        "Paddle"
-      ],
-      "en": "A"
+      "id": "Raket",
+      "en": "Racket"
     },
     "B": {
-      "id": "Pemain bulu tangkis menggunakan raket untuk memukul kok melewati net.",
-      "en": "Badminton players use rackets to hit the shuttlecock over the net."
+      "id": "Tongkat",
+      "en": "Bat"
     },
-    "C": {},
-    "D": {}
+    "C": {
+      "id": "Klub",
+      "en": "Club"
+    },
+    "D": {
+      "id": "Dayung",
+      "en": "Paddle"
+    }
   },
   "explanation": {}
 }
@@ -9324,24 +9238,21 @@ PRODUCTION RULES
   },
   "options": {
     "A": {
-      "id": [
-        "1 poin",
-        "1 point",
-        "2 poin",
-        "2 points",
-        "3 poin",
-        "3 points",
-        "4 poin",
-        "4 points"
-      ],
-      "en": "A"
+      "id": "1 poin",
+      "en": "1 point"
     },
     "B": {
-      "id": "Tembakan bebas yang sah bernilai satu poin menurut aturan bola basket.",
-      "en": "A successful free throw is worth one point under basketball rules."
+      "id": "2 poin",
+      "en": "2 points"
     },
-    "C": {},
-    "D": {}
+    "C": {
+      "id": "3 poin",
+      "en": "3 points"
+    },
+    "D": {
+      "id": "4 poin",
+      "en": "4 points"
+    }
   },
   "explanation": {}
 }
@@ -9358,24 +9269,21 @@ PRODUCTION RULES
   },
   "options": {
     "A": {
-      "id": [
-        "4",
-        "4",
-        "3",
-        "3",
-        "5",
-        "5",
-        "6",
-        "6"
-      ],
-      "en": "A"
+      "id": "4",
+      "en": "4"
     },
     "B": {
-      "id": "Empat turnamen Grand Slam adalah Australian Open, French Open, Wimbledon, dan US Open.",
-      "en": "The four Grand Slam tournaments are the Australian Open, French Open, Wimbledon, and US Open."
+      "id": "3",
+      "en": "3"
     },
-    "C": {},
-    "D": {}
+    "C": {
+      "id": "5",
+      "en": "5"
+    },
+    "D": {
+      "id": "6",
+      "en": "6"
+    }
   },
   "explanation": {}
 }
@@ -9392,24 +9300,21 @@ PRODUCTION RULES
   },
   "options": {
     "A": {
-      "id": [
-        "Gaya krol",
-        "Front crawl",
-        "Gaya dada",
-        "Breaststroke",
-        "Gaya punggung",
-        "Backstroke",
-        "Gaya kupu-kupu",
-        "Butterfly"
-      ],
-      "en": "A"
+      "id": "Gaya krol",
+      "en": "Front crawl"
     },
     "B": {
-      "id": "Aturan gaya bebas mengizinkan gaya apa pun; front crawl paling cepat dan paling umum dipakai dalam perlombaan.",
-      "en": "Freestyle rules allow any stroke; the front crawl is the fastest and most commonly used in competition."
+      "id": "Gaya dada",
+      "en": "Breaststroke"
     },
-    "C": {},
-    "D": {}
+    "C": {
+      "id": "Gaya punggung",
+      "en": "Backstroke"
+    },
+    "D": {
+      "id": "Gaya kupu-kupu",
+      "en": "Butterfly"
+    }
   },
   "explanation": {}
 }
@@ -9426,24 +9331,21 @@ PRODUCTION RULES
   },
   "options": {
     "A": {
-      "id": [
-        "5",
-        "5",
-        "4",
-        "4",
-        "6",
-        "6",
-        "7",
-        "7"
-      ],
-      "en": "A"
+      "id": "5",
+      "en": "5"
     },
     "B": {
-      "id": "Simbol Olimpiade terdiri dari lima cincin yang saling terkait.",
-      "en": "The Olympic symbol consists of five interlaced rings."
+      "id": "4",
+      "en": "4"
     },
-    "C": {},
-    "D": {}
+    "C": {
+      "id": "6",
+      "en": "6"
+    },
+    "D": {
+      "id": "7",
+      "en": "7"
+    }
   },
   "explanation": {}
 }
@@ -9460,24 +9362,21 @@ PRODUCTION RULES
   },
   "options": {
     "A": {
-      "id": [
-        "Kenaikan tingkat harga umum secara berkelanjutan",
-        "A sustained rise in the general price level",
-        "Penurunan seluruh harga menjadi nol",
-        "All prices falling to zero",
-        "Kenaikan produksi satu perusahaan saja",
-        "An increase in one company's output only",
-        "Penghapusan seluruh pajak",
-        "The abolition of all taxes"
-      ],
-      "en": "A"
+      "id": "Kenaikan tingkat harga umum secara berkelanjutan",
+      "en": "A sustained rise in the general price level"
     },
     "B": {
-      "id": "Inflasi adalah kenaikan tingkat harga barang dan jasa secara umum dan berkelanjutan, yang mengurangi daya beli uang.",
-      "en": "Inflation is a sustained increase in the general price level of goods and services, reducing money's purchasing power."
+      "id": "Penurunan seluruh harga menjadi nol",
+      "en": "All prices falling to zero"
     },
-    "C": {},
-    "D": {}
+    "C": {
+      "id": "Kenaikan produksi satu perusahaan saja",
+      "en": "An increase in one company's output only"
+    },
+    "D": {
+      "id": "Penghapusan seluruh pajak",
+      "en": "The abolition of all taxes"
+    }
   },
   "explanation": {}
 }
@@ -9494,24 +9393,21 @@ PRODUCTION RULES
   },
   "options": {
     "A": {
-      "id": [
-        "Nilai alternatif terbaik yang dikorbankan ketika memilih",
-        "The value of the best alternative forgone when making a choice",
-        "Jumlah seluruh uang yang dimiliki",
-        "The total amount of money owned",
-        "Biaya yang selalu dibayar kepada pemerintah",
-        "A cost always paid to the government",
-        "Harga jual setelah diskon",
-        "The selling price after a discount"
-      ],
-      "en": "A"
+      "id": "Nilai alternatif terbaik yang dikorbankan ketika memilih",
+      "en": "The value of the best alternative forgone when making a choice"
     },
     "B": {
-      "id": "Biaya peluang mengukur manfaat alternatif terbaik yang tidak dipilih karena sumber daya terbatas.",
-      "en": "Opportunity cost measures the benefit of the best alternative not chosen because resources are scarce."
+      "id": "Jumlah seluruh uang yang dimiliki",
+      "en": "The total amount of money owned"
     },
-    "C": {},
-    "D": {}
+    "C": {
+      "id": "Biaya yang selalu dibayar kepada pemerintah",
+      "en": "A cost always paid to the government"
+    },
+    "D": {
+      "id": "Harga jual setelah diskon",
+      "en": "The selling price after a discount"
+    }
   },
   "explanation": {}
 }
@@ -9528,24 +9424,21 @@ PRODUCTION RULES
   },
   "options": {
     "A": {
-      "id": [
-        "Nilai barang dan jasa akhir yang diproduksi di dalam suatu negara selama periode tertentu",
-        "The value of final goods and services produced within a country during a period",
-        "Jumlah uang tunai pemerintah saja",
-        "Only the government's cash holdings",
-        "Total kekayaan seluruh warga negara di luar negeri",
-        "All citizens' wealth abroad",
-        "Jumlah ekspor tanpa impor",
-        "Exports without imports"
-      ],
-      "en": "A"
+      "id": "Nilai barang dan jasa akhir yang diproduksi di dalam suatu negara selama periode tertentu",
+      "en": "The value of final goods and services produced within a country during a period"
     },
     "B": {
-      "id": "PDB menghitung nilai pasar barang dan jasa akhir yang diproduksi di wilayah ekonomi dalam periode tertentu.",
-      "en": "GDP measures the market value of final goods and services produced within an economy during a specified period."
+      "id": "Jumlah uang tunai pemerintah saja",
+      "en": "Only the government's cash holdings"
     },
-    "C": {},
-    "D": {}
+    "C": {
+      "id": "Total kekayaan seluruh warga negara di luar negeri",
+      "en": "All citizens' wealth abroad"
+    },
+    "D": {
+      "id": "Jumlah ekspor tanpa impor",
+      "en": "Exports without imports"
+    }
   },
   "explanation": {}
 }
@@ -9562,24 +9455,21 @@ PRODUCTION RULES
   },
   "options": {
     "A": {
-      "id": [
-        "Mendorong biaya pinjaman naik dan permintaan agregat melambat",
-        "Raise borrowing costs and moderate aggregate demand",
-        "Membuat semua pinjaman menjadi gratis",
-        "Make all borrowing free",
-        "Menghapus kebutuhan uang dalam ekonomi",
-        "Eliminate the need for money in the economy",
-        "Menjamin harga saham selalu naik",
-        "Guarantee stock prices always rise"
-      ],
-      "en": "A"
+      "id": "Mendorong biaya pinjaman naik dan permintaan agregat melambat",
+      "en": "Raise borrowing costs and moderate aggregate demand"
     },
     "B": {
-      "id": "Suku bunga lebih tinggi biasanya membuat kredit lebih mahal dan dapat mengurangi konsumsi serta investasi, meski dampaknya bergantung kondisi ekonomi.",
-      "en": "Higher interest rates usually make credit more expensive and can reduce consumption and investment, though effects depend on economic conditions."
+      "id": "Membuat semua pinjaman menjadi gratis",
+      "en": "Make all borrowing free"
     },
-    "C": {},
-    "D": {}
+    "C": {
+      "id": "Menghapus kebutuhan uang dalam ekonomi",
+      "en": "Eliminate the need for money in the economy"
+    },
+    "D": {
+      "id": "Menjamin harga saham selalu naik",
+      "en": "Guarantee stock prices always rise"
+    }
   },
   "explanation": {}
 }
@@ -9596,24 +9486,21 @@ PRODUCTION RULES
   },
   "options": {
     "A": {
-      "id": [
-        "Menyebarkan eksposur agar risiko tidak bergantung pada satu aset",
-        "Spread exposure so risk does not depend on a single asset",
-        "Menjamin keuntungan tanpa risiko",
-        "Guarantee profit without risk",
-        "Menghilangkan seluruh kemungkinan kerugian",
-        "Eliminate every possibility of loss",
-        "Memastikan semua aset bergerak searah",
-        "Ensure all assets move in the same direction"
-      ],
-      "en": "A"
+      "id": "Menyebarkan eksposur agar risiko tidak bergantung pada satu aset",
+      "en": "Spread exposure so risk does not depend on a single asset"
     },
     "B": {
-      "id": "Diversifikasi dapat mengurangi risiko spesifik dengan menyebarkan investasi, tetapi tidak menghapus risiko pasar atau menjamin keuntungan.",
-      "en": "Diversification can reduce specific risk by spreading investments, but it does not eliminate market risk or guarantee returns."
+      "id": "Menjamin keuntungan tanpa risiko",
+      "en": "Guarantee profit without risk"
     },
-    "C": {},
-    "D": {}
+    "C": {
+      "id": "Menghilangkan seluruh kemungkinan kerugian",
+      "en": "Eliminate every possibility of loss"
+    },
+    "D": {
+      "id": "Memastikan semua aset bergerak searah",
+      "en": "Ensure all assets move in the same direction"
+    }
   },
   "explanation": {}
 }
@@ -9630,24 +9517,21 @@ PRODUCTION RULES
   },
   "options": {
     "A": {
-      "id": [
-        "Kemudahan aset dikonversi menjadi uang tunai tanpa kehilangan nilai yang besar",
-        "How easily an asset can be converted into cash without a substantial loss in value",
-        "Besarnya pajak atas aset",
-        "The amount of tax on an asset",
-        "Jangka waktu aset pasti naik harga",
-        "The period in which an asset must rise in price",
-        "Jumlah pemilik aset sepanjang sejarah",
-        "The number of owners an asset has had"
-      ],
-      "en": "A"
+      "id": "Kemudahan aset dikonversi menjadi uang tunai tanpa kehilangan nilai yang besar",
+      "en": "How easily an asset can be converted into cash without a substantial loss in value"
     },
     "B": {
-      "id": "Likuiditas menggambarkan kemudahan dan kecepatan menjual aset pada harga yang wajar.",
-      "en": "Liquidity describes how easily and quickly an asset can be sold at a fair price."
+      "id": "Besarnya pajak atas aset",
+      "en": "The amount of tax on an asset"
     },
-    "C": {},
-    "D": {}
+    "C": {
+      "id": "Jangka waktu aset pasti naik harga",
+      "en": "The period in which an asset must rise in price"
+    },
+    "D": {
+      "id": "Jumlah pemilik aset sepanjang sejarah",
+      "en": "The number of owners an asset has had"
+    }
   },
   "explanation": {}
 }
@@ -9664,24 +9548,21 @@ PRODUCTION RULES
   },
   "options": {
     "A": {
-      "id": [
-        "Distribusi sebagian laba atau cadangan perusahaan kepada pemegang saham sesuai keputusan perusahaan",
-        "A distribution of part of a company's profits or reserves to shareholders under company decisions",
-        "Biaya wajib untuk membeli saham",
-        "A mandatory fee to buy shares",
-        "Jaminan harga saham tidak turun",
-        "A guarantee that a share price will not fall",
-        "Pinjaman otomatis dari bursa",
-        "An automatic loan from the exchange"
-      ],
-      "en": "A"
+      "id": "Distribusi sebagian laba atau cadangan perusahaan kepada pemegang saham sesuai keputusan perusahaan",
+      "en": "A distribution of part of a company's profits or reserves to shareholders under company decisions"
     },
     "B": {
-      "id": "Dividen adalah pembagian kepada pemegang saham; pembayaran dan besarannya tidak dijamin dan bergantung pada kebijakan serta kondisi perusahaan.",
-      "en": "A dividend is a distribution to shareholders; payment and amount are not guaranteed and depend on company policy and conditions."
+      "id": "Biaya wajib untuk membeli saham",
+      "en": "A mandatory fee to buy shares"
     },
-    "C": {},
-    "D": {}
+    "C": {
+      "id": "Jaminan harga saham tidak turun",
+      "en": "A guarantee that a share price will not fall"
+    },
+    "D": {
+      "id": "Pinjaman otomatis dari bursa",
+      "en": "An automatic loan from the exchange"
+    }
   },
   "explanation": {}
 }
@@ -9698,24 +9579,21 @@ PRODUCTION RULES
   },
   "options": {
     "A": {
-      "id": [
-        "Aset adalah sumber daya yang dikendalikan; liabilitas adalah kewajiban kini",
-        "Assets are controlled resources; liabilities are present obligations",
-        "Aset selalu berupa uang tunai; liabilitas selalu berupa saham",
-        "Assets are always cash; liabilities are always shares",
-        "Aset adalah biaya; liabilitas adalah pendapatan",
-        "Assets are expenses; liabilities are revenue",
-        "Keduanya memiliki arti yang sama",
-        "They mean the same thing"
-      ],
-      "en": "A"
+      "id": "Aset adalah sumber daya yang dikendalikan; liabilitas adalah kewajiban kini",
+      "en": "Assets are controlled resources; liabilities are present obligations"
     },
     "B": {
-      "id": "Aset merupakan sumber daya ekonomi yang dikendalikan entitas, sedangkan liabilitas merupakan kewajiban kini untuk mentransfer sumber daya ekonomi.",
-      "en": "An asset is an economic resource controlled by an entity, while a liability is a present obligation to transfer economic resources."
+      "id": "Aset selalu berupa uang tunai; liabilitas selalu berupa saham",
+      "en": "Assets are always cash; liabilities are always shares"
     },
-    "C": {},
-    "D": {}
+    "C": {
+      "id": "Aset adalah biaya; liabilitas adalah pendapatan",
+      "en": "Assets are expenses; liabilities are revenue"
+    },
+    "D": {
+      "id": "Keduanya memiliki arti yang sama",
+      "en": "They mean the same thing"
+    }
   },
   "explanation": {}
 }
