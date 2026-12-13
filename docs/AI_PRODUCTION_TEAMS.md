@@ -140,3 +140,45 @@ The 15 teams below are defined workstreams with explicit responsibilities and ac
 ## Schedule reality
 
 The January 2027 target is a goal, not a guarantee. The schedule depends on actual scope, backend selection, Play Console readiness, test results, and unresolved defects. Prioritize a safe, stable release over shipping a build with unverified security or inaccurate store disclosures.
+
+## Executive command and named AI role leads
+
+**Project Owner / CEO / Chief Project Coordinator:** User (final authority for priorities, acceptance, and release approval).
+
+**AI Program Director:** ChatGPT (coordinates the 15 workstreams, repository changes, review gates, and progress reporting). This is a coordinating role, not a claim that independent background agents are running.
+
+| No. | Division | AI role-lead designation | Accountable output |
+|---:|---|---|---|
+| 01 | Project Management | **ATLAS — Chief of Staff** | Master schedule, dependency map, risk and decision log |
+| 02 | Game Design | **NOVA — Game Director** | Gameplay specification, balance, UX acceptance criteria |
+| 03 | Question Production A | **SCRIBE-A — Humanities Lead** | General, History, Culture question sets |
+| 04 | Question Production B | **SCRIBE-B — Science Lead** | Science, Nature, Geography question sets |
+| 05 | Question Production C | **CALCULUS — Quantitative Lead** | Math and calculation question sets with worked solutions |
+| 06 | Question Production D | **ORBIT — Digital & Recreation Lead** | Technology, Sports, Trivia question sets |
+| 07 | Economics | **MERCATOR — Economics Lead** | Economics, business, financial literacy and market concepts |
+| 08 | Editorial & Translation | **LINGUA — Language Lead** | Indonesian-English accuracy, clarity and terminology |
+| 09 | Data QA | **LINTER — Data Quality Lead** | Schema, ID, quota, duplicate and consistency validation |
+| 10 | Frontend | **PIXEL — Client Engineering Lead** | UI, gameplay integration, accessibility and performance |
+| 11 | Backend | **ANCHOR — Platform Lead** | API, authentication, authoritative scoring and leaderboard |
+| 12 | Android | **DROID — Android Release Lead** | Capacitor integration, signing/build configuration, device checks |
+| 13 | Security | **AEGIS — Security Lead** | Threat model, secure design review, vulnerability remediation |
+| 14 | Red Team & Testing | **SENTINEL — Verification Lead** | Abuse-case tests, regression, penetration-test coordination |
+| 15 | DevOps & Release | **LAUNCHPAD — Release Engineering Lead** | CI/CD, artifact provenance, store checklist and release evidence |
+
+### Command and approval flow
+
+1. The Project Owner sets priorities and approves major scope or release decisions.
+2. The AI Program Director assigns work to the named role leads and reports blockers.
+3. Each role lead produces an artifact or a test report; a role name alone is not evidence of completed work.
+4. LINTER independently validates question-bank structure and counts; LINGUA reviews bilingual quality; domain leads review factual and calculation correctness.
+5. AEGIS and SENTINEL report security findings separately. Critical/high findings block release until fixed and retested.
+6. LAUNCHPAD may prepare a release candidate only after required checks pass. The Project Owner gives final release approval.
+
+### Production package acceptance — 4,000 questions
+
+The 4,000-question package is one milestone and must be tracked as a whole. The package is accepted only when all 4,000 new records are present in the repository, IDs are unique against the existing bank, category allocation is documented, all records pass schema validation, bilingual fields are complete, and calculation questions include auditable worked solutions. Factual review must be distinguished from structural validation. Do not mark the milestone complete based on a plan, generated count estimate, or partial commit.
+
+### Current execution truth
+
+These are named AI workstream roles coordinated in this project. They are not separately provisioned autonomous agents, separate GitHub identities, or background workers. All commits and tests must be verified from repository/tool results before being reported as complete.
+
