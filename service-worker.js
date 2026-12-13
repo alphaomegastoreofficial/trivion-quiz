@@ -32,7 +32,7 @@ const QUESTION_BANK_URL = new URL("./data/questions.json", SCOPE_URL).href;
 const INDEX_URL = new URL("./index.html", SCOPE_URL).href;
 
 const MIME_RULES = [
-  { test: (path) => path.endsWith(".html"), types: ["text/html"] },
+  { test: (path) => path.endsWith(".html") || path.endsWith("/"), types: ["text/html"] },
   { test: (path) => path.endsWith(".css"), types: ["text/css"] },
   {
     test: (path) => path.endsWith(".js"),
