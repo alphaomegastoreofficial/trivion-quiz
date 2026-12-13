@@ -3881,24 +3881,35 @@
     "requiresCalculation": true,
     "workedSolution": {
       "formula": {
-        "id": "3/4 × n = (n ÷ 4) × 3",
-        "en": "n = 20"
+        "id": "Hasil = (bilangan ÷ penyebut) × pembilang",
+        "en": "Result = (number ÷ denominator) × numerator"
       },
       "variables": {
         "id": {
-          "nilai": "20 ÷ 4 = 5; 5 × 3 = 15"
+          "bilangan": "20",
+          "penyebut": "4",
+          "pembilang": "3"
         },
         "en": {
-          "values": "20 ÷ 4 = 5; 5 × 3 = 15"
+          "number": "20",
+          "denominator": "4",
+          "numerator": "3"
         }
       },
       "steps": [
         {
-          "id": "15",
-          "en": "15"
+          "id": "Bagi 20 dengan penyebut 4: 20 ÷ 4 = 5.",
+          "en": "Divide 20 by the denominator 4: 20 ÷ 4 = 5."
+        },
+        {
+          "id": "Kalikan hasilnya dengan pembilang 3: 5 × 3 = 15.",
+          "en": "Multiply the result by the numerator 3: 5 × 3 = 15."
         }
       ],
-      "result": {}
+      "result": {
+        "id": "15",
+        "en": "15"
+      }
     }
   },
   {
@@ -3935,24 +3946,33 @@
     "requiresCalculation": true,
     "workedSolution": {
       "formula": {
-        "id": "Bagian = persentase ÷ 100 × nilai keseluruhan",
-        "en": "persentase = 15%; nilai = 200"
+        "id": "Bagian = (persentase ÷ 100) × nilai keseluruhan",
+        "en": "Part = (percentage ÷ 100) × whole amount"
       },
       "variables": {
         "id": {
-          "nilai": "15 ÷ 100 = 0,15; 0,15 × 200 = 30"
+          "persentase": "15%",
+          "nilai_keseluruhan": "200"
         },
         "en": {
-          "values": "15 ÷ 100 = 0,15; 0,15 × 200 = 30"
+          "percentage": "15%",
+          "whole_amount": "200"
         }
       },
       "steps": [
         {
-          "id": "30",
-          "en": "30"
+          "id": "Ubah 15% menjadi desimal: 15 ÷ 100 = 0,15.",
+          "en": "Convert 15% to a decimal: 15 ÷ 100 = 0.15."
+        },
+        {
+          "id": "Kalikan 0,15 × 200 = 30.",
+          "en": "Multiply 0.15 × 200 = 30."
         }
       ],
-      "result": {}
+      "result": {
+        "id": "30",
+        "en": "30"
+      }
     }
   },
   {
@@ -3989,24 +4009,31 @@
     "requiresCalculation": true,
     "workedSolution": {
       "formula": {
-        "id": "Keliling = 4 × sisi",
-        "en": "sisi = 9 cm"
+        "id": "Keliling persegi = 4 × panjang sisi",
+        "en": "Square perimeter = 4 × side length"
       },
       "variables": {
         "id": {
-          "nilai": "K = 4 × 9 cm = 36 cm"
+          "sisi": "9 cm"
         },
         "en": {
-          "values": "K = 4 × 9 cm = 36 cm"
+          "side": "9 cm"
         }
       },
       "steps": [
         {
-          "id": "36 cm",
-          "en": "36 cm"
+          "id": "Masukkan panjang sisi: K = 4 × 9 cm.",
+          "en": "Substitute the side length: P = 4 × 9 cm."
+        },
+        {
+          "id": "Hitung 4 × 9 = 36. Satuan keliling adalah cm.",
+          "en": "Calculate 4 × 9 = 36. The perimeter unit is cm."
         }
       ],
-      "result": {}
+      "result": {
+        "id": "36 cm",
+        "en": "36 cm"
+      }
     }
   },
   {
@@ -4043,24 +4070,33 @@
     "requiresCalculation": true,
     "workedSolution": {
       "formula": {
-        "id": "Jika ax = b, maka x = b ÷ a",
-        "en": "a = 5; b = 45"
+        "id": "Jika a × x = b, maka x = b ÷ a",
+        "en": "If a × x = b, then x = b ÷ a"
       },
       "variables": {
         "id": {
-          "nilai": "x = 45 ÷ 5 = 9"
+          "a": "5",
+          "b": "45"
         },
         "en": {
-          "values": "x = 45 ÷ 5 = 9"
+          "a": "5",
+          "b": "45"
         }
       },
       "steps": [
         {
-          "id": "x = 9",
-          "en": "x = 9"
+          "id": "Persamaan awal: 5x = 45.",
+          "en": "Starting equation: 5x = 45."
+        },
+        {
+          "id": "Bagi kedua ruas dengan 5: x = 45 ÷ 5 = 9.",
+          "en": "Divide both sides by 5: x = 45 ÷ 5 = 9."
         }
       ],
-      "result": {}
+      "result": {
+        "id": "x = 9",
+        "en": "x = 9"
+      }
     }
   },
   {
@@ -4097,24 +4133,33 @@
     "requiresCalculation": true,
     "workedSolution": {
       "formula": {
-        "id": "Persentase keuntungan = (harga jual − harga beli) ÷ harga beli × 100%",
-        "en": "harga beli = Rp80.000; harga jual = Rp100.000"
+        "id": "Persentase keuntungan = (keuntungan ÷ harga beli) × 100%; keuntungan = harga jual − harga beli",
+        "en": "Profit percentage = (profit ÷ purchase price) × 100%; profit = selling price − purchase price"
       },
       "variables": {
         "id": {
-          "nilai": "Keuntungan = Rp20.000; 20.000 ÷ 80.000 × 100% = 25%"
+          "harga_beli": "Rp80.000",
+          "harga_jual": "Rp100.000"
         },
         "en": {
-          "values": "Keuntungan = Rp20.000; 20.000 ÷ 80.000 × 100% = 25%"
+          "purchase_price": "IDR 80,000",
+          "selling_price": "IDR 100,000"
         }
       },
       "steps": [
         {
-          "id": "25%",
-          "en": "25%"
+          "id": "Hitung keuntungan: Rp100.000 − Rp80.000 = Rp20.000.",
+          "en": "Calculate profit: IDR 100,000 − IDR 80,000 = IDR 20,000."
+        },
+        {
+          "id": "Hitung persentase: Rp20.000 ÷ Rp80.000 × 100% = 25%.",
+          "en": "Calculate the percentage: IDR 20,000 ÷ IDR 80,000 × 100% = 25%."
         }
       ],
-      "result": {}
+      "result": {
+        "id": "25%",
+        "en": "25%"
+      }
     }
   },
   {
@@ -4151,24 +4196,33 @@
     "requiresCalculation": true,
     "workedSolution": {
       "formula": {
-        "id": "Kenaikan = nilai akhir − nilai awal",
-        "en": "awal = 18°C; akhir = 27°C"
+        "id": "Kenaikan suhu = suhu akhir − suhu awal",
+        "en": "Temperature increase = final temperature − initial temperature"
       },
       "variables": {
         "id": {
-          "nilai": "27°C − 18°C = 9°C"
+          "suhu_awal": "18°C",
+          "suhu_akhir": "27°C"
         },
         "en": {
-          "values": "27°C − 18°C = 9°C"
+          "initial_temperature": "18°C",
+          "final_temperature": "27°C"
         }
       },
       "steps": [
         {
-          "id": "9°C",
-          "en": "9°C"
+          "id": "Identifikasi suhu awal 18°C dan suhu akhir 27°C.",
+          "en": "Identify the initial temperature as 18°C and the final temperature as 27°C."
+        },
+        {
+          "id": "Kurangi suhu akhir dengan suhu awal: 27°C − 18°C = 9°C.",
+          "en": "Subtract the initial temperature from the final temperature: 27°C − 18°C = 9°C."
         }
       ],
-      "result": {}
+      "result": {
+        "id": "9°C",
+        "en": "9°C"
+      }
     }
   },
   {
@@ -4205,24 +4259,33 @@
     "requiresCalculation": true,
     "workedSolution": {
       "formula": {
-        "id": "Luas = 1/2 × alas × tinggi",
-        "en": "alas = 12 cm; tinggi = 8 cm"
+        "id": "Luas segitiga = 1/2 × alas × tinggi",
+        "en": "Triangle area = 1/2 × base × height"
       },
       "variables": {
         "id": {
-          "nilai": "L = 1/2 × 12 × 8 = 48 cm²"
+          "alas": "12 cm",
+          "tinggi": "8 cm"
         },
         "en": {
-          "values": "L = 1/2 × 12 × 8 = 48 cm²"
+          "base": "12 cm",
+          "height": "8 cm"
         }
       },
       "steps": [
         {
-          "id": "48 cm²",
-          "en": "48 cm²"
+          "id": "Masukkan nilai: L = 1/2 × 12 cm × 8 cm.",
+          "en": "Substitute the values: A = 1/2 × 12 cm × 8 cm."
+        },
+        {
+          "id": "Hitung 12 × 8 = 96, lalu 96 ÷ 2 = 48. Satuan luas adalah cm².",
+          "en": "Calculate 12 × 8 = 96, then 96 ÷ 2 = 48. The area unit is cm²."
         }
       ],
-      "result": {}
+      "result": {
+        "id": "48 cm²",
+        "en": "48 cm²"
+      }
     }
   },
   {
@@ -4260,23 +4323,32 @@
     "workedSolution": {
       "formula": {
         "id": "Waktu = jarak ÷ kecepatan",
-        "en": "jarak = 180 km; kecepatan = 60 km/jam"
+        "en": "Time = distance ÷ speed"
       },
       "variables": {
         "id": {
-          "nilai": "t = 180 ÷ 60 = 3 jam"
+          "jarak": "180 km",
+          "kecepatan": "60 km/jam"
         },
         "en": {
-          "values": "t = 180 ÷ 60 = 3 jam"
+          "distance": "180 km",
+          "speed": "60 km/h"
         }
       },
       "steps": [
         {
-          "id": "3 jam",
-          "en": "3 jam"
+          "id": "Gunakan rumus t = s ÷ v.",
+          "en": "Use the formula t = d ÷ v."
+        },
+        {
+          "id": "Masukkan nilai: t = 180 km ÷ 60 km/jam = 3 jam.",
+          "en": "Substitute the values: t = 180 km ÷ 60 km/h = 3 hours."
         }
       ],
-      "result": {}
+      "result": {
+        "id": "3 jam",
+        "en": "3 hours"
+      }
     }
   },
   {
@@ -4313,24 +4385,33 @@
     "requiresCalculation": true,
     "workedSolution": {
       "formula": {
-        "id": "Perkalian desimal: kalikan tanpa koma, lalu letakkan koma sesuai jumlah tempat desimal kedua faktor",
-        "en": "2,5 memiliki 1 tempat desimal; 1,2 memiliki 1 tempat desimal"
+        "id": "Kalikan angka tanpa koma, lalu letakkan koma sebanyak jumlah tempat desimal kedua faktor",
+        "en": "Multiply as whole numbers, then place the decimal point according to the total decimal places in both factors"
       },
       "variables": {
         "id": {
-          "nilai": "25 × 12 = 300; dua tempat desimal menghasilkan 3,00"
+          "faktor_pertama": "2,5 (1 tempat desimal)",
+          "faktor_kedua": "1,2 (1 tempat desimal)"
         },
         "en": {
-          "values": "25 × 12 = 300; dua tempat desimal menghasilkan 3,00"
+          "first_factor": "2.5 (1 decimal place)",
+          "second_factor": "1.2 (1 decimal place)"
         }
       },
       "steps": [
         {
-          "id": "3,0",
-          "en": "3,0"
+          "id": "Abaikan koma sementara: 25 × 12 = 300.",
+          "en": "Temporarily ignore the decimal points: 25 × 12 = 300."
+        },
+        {
+          "id": "Jumlah tempat desimal adalah 1 + 1 = 2. Letakkan koma dua digit dari kanan: 3,00 = 3.",
+          "en": "There are 1 + 1 = 2 decimal places. Place the decimal two digits from the right: 3.00 = 3."
         }
       ],
-      "result": {}
+      "result": {
+        "id": "3",
+        "en": "3"
+      }
     }
   },
   {
@@ -4367,24 +4448,31 @@
     "requiresCalculation": true,
     "workedSolution": {
       "formula": {
-        "id": "Median untuk n ganjil = nilai pada posisi (n + 1) ÷ 2 setelah data diurutkan",
-        "en": "n = 5; posisi tengah = (5 + 1) ÷ 2 = 3"
+        "id": "Posisi median untuk jumlah data ganjil = (n + 1) ÷ 2 setelah data diurutkan",
+        "en": "Median position for an odd number of values = (n + 1) ÷ 2 after sorting"
       },
       "variables": {
         "id": {
-          "nilai": "Nilai ke-3 dari 4, 6, 8, 10, 12 adalah 8"
+          "n": "5 data"
         },
         "en": {
-          "values": "Nilai ke-3 dari 4, 6, 8, 10, 12 adalah 8"
+          "n": "5 values"
         }
       },
       "steps": [
         {
-          "id": "8",
-          "en": "8"
+          "id": "Data sudah berurutan: 4, 6, 8, 10, 12.",
+          "en": "The data are already ordered: 4, 6, 8, 10, 12."
+        },
+        {
+          "id": "Posisi tengah = (5 + 1) ÷ 2 = 3. Nilai ketiga adalah 8.",
+          "en": "Middle position = (5 + 1) ÷ 2 = 3. The third value is 8."
         }
       ],
-      "result": {}
+      "result": {
+        "id": "8",
+        "en": "8"
+      }
     }
   }
 ]
