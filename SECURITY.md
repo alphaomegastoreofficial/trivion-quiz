@@ -1,78 +1,124 @@
 # TRIVION Security Baseline
 
 **Developer:** Alpha Omega Store  
-**Scope:** TRIVION's current static, offline-capable Progressive Web App (PWA).
+**Architecture target:** Hybrid Online + Offline with a centralized backend  
+**Android packaging direction:** Capacitor  
+**Status:** Security foundation and architecture documented; backend and production hosting are not yet deployed.
 
-> This document is a security baseline and implementation plan. It is not a certification, penetration-test report, or claim that TRIVION is immune to attacks.
+> This document describes controls, current observations, and release requirements. It is not a security certification, penetration-test report, or promise that TRIVION is immune to attacks.
 
-## Current architecture and verified observations
+## Current implementation observations
 
-The inspected application currently:
-- Loads the question bank from a static JSON file.
-- Stores preferences, statistics, question history, and leaderboard data in browser `localStorage`.
+The inspected client currently:
+- Loads its question bank from a static JSON file.
+- Uses browser storage for preferences, statistics, question history, and leaderboard data.
 - Uses a service worker and Cache Storage for offline operation.
 - Requests device location only through an explicit user-controlled feature.
-- Does not expose an application login, payment, or server-side account system in the inspected client code.
+- Does not yet expose a production backend, server-side account system, or authoritative global leaderboard in the inspected client.
 
-The current client-side code is not a complete anti-cheat or anti-hacker system. Browser storage can be edited by the device owner, and client-side scores cannot be trusted as authoritative. A static PWA also cannot securely keep private API keys or server secrets.
+The existing local statistics and leaderboard are legacy client-side behavior. They can be modified on the device and must not be treated as authoritative. The target architecture moves official scores, accounts, achievements, synchronized progress, and global rankings to a trusted backend.
 
-## Security layers required before public release
+## Implemented in the security foundation branch
 
-### Layer 1 — Secure transport and hosting
-- Serve the app only over HTTPS.
-- Configure response headers at the actual hosting/CDN layer: Content-Security-Policy, Strict-Transport-Security, X-Content-Type-Options, Referrer-Policy, and a restrictive Permissions-Policy.
-- Configure frame protection using CSP `frame-ancestors` (or a compatible host-level control).
-- Do not assume an HTML meta tag is equivalent to all HTTP response headers.
-- Confirm the production host supports the required header configuration.
+- A versioned service worker with an explicit same-origin application-shell allowlist.
+- Cache validation for successful status, redirect state, response type, final origin/scope, and expected content type.
+- Cache deletion limited to TRIVION-owned cache names.
+- A documented Hybrid Online + Offline trust model in docs/SECURITY_ARCHITECTURE.md.
+- A static security baseline script and GitHub Actions workflow.
+- GitHub Actions dependencies in the new security workflow are pinned to immutable commit SHAs.
 
-### Layer 2 — Browser-side application hardening
-- Treat all stored values, question-bank content, URL parameters, and external data as untrusted.
-- Render untrusted strings as text; do not inject them as HTML.
-- Avoid `eval`, `new Function`, inline event handlers, and unsafe dynamic script execution.
-- Validate and bound all parsed JSON and user-controlled values.
-- Handle unavailable storage and corrupted data without crashing.
-- Do not place secrets, privileged credentials, or signing keys in client files.
+These controls are a foundation, not proof that every attack path has been eliminated. CI results must be reviewed after the workflow runs.
 
-### Layer 3 — Service worker and offline-cache integrity
-- Cache only an explicit allowlist of same-origin application resources.
-- Reject unexpected request methods, origins, paths, redirects, and unsuitable response content types.
-- Version caches and remove only TRIVION-owned old caches.
-- Keep service-worker updates predictable and recoverable.
-- Never treat cached client data as trusted or authoritative.
+## Seven required security layers
 
-### Layer 4 — Abuse resistance and fair play
-- Assume local storage, client JavaScript, timers, and scores can be modified by a determined user.
-- For a local/offline game, describe leaderboard results as device-local and not tamper-proof.
-- If global leaderboards, accounts, rewards, or purchases are introduced, move score validation and authorization to a trusted backend.
-- Apply server-side rate limits, input validation, authorization checks, replay protection, and abuse monitoring where a backend exists.
+### Layer 1 — Hosting and network
+- HTTPS only.
+- Configure CSP, HSTS, X-Content-Type-Options, Referrer-Policy, Permissions-Policy, and frame protection at the actual hosting/CDN layer.
+- Add WAF, rate limiting, and suitable DDoS protections.
+- Restrict backend CORS to approved origins; CORS is not authentication.
+- Verify headers on the production domain. Do not assume a meta tag replaces HTTP response headers.
 
-### Layer 5 — Supply-chain and dependency security
-- Minimize third-party scripts and remote dependencies.
-- Pin and review dependencies; enable automated dependency and secret scanning where supported.
-- Do not commit API keys, tokens, passwords, signing keys, or private certificates.
-- Review every external resource and update before release.
+### Layer 2 — Application hardening
+- Treat question content, browser storage, URLs, and API responses as untrusted.
+- Render untrusted strings as text and validate bounded input.
+- Avoid eval, new Function, unsafe HTML injection, and inline event handlers.
+- Handle corrupt data and storage failures safely.
+- Keep location access opt-in and purpose-limited.
+- Never put private keys, privileged credentials, or signing secrets in client files.
 
-### Layer 6 — Build, repository, and release protection
-- Protect the production branch with pull-request review and required status checks where the GitHub plan supports them.
-- Use least-privilege GitHub permissions and Actions workflow permissions.
-- Pin third-party Actions to reviewed immutable commit SHAs for production workflows.
-- Keep release artifacts and signing credentials outside the public repository.
-- Maintain backups and a documented rollback procedure.
+### Layer 3 — Service worker and offline cache
+- Cache only the explicit same-origin application-shell allowlist.
+- Reject invalid status codes, unexpected origins, redirects, opaque responses, and unsuitable content types before caching.
+- Version caches and delete only TRIVION-owned old caches.
+- Do not cache private authenticated API responses in the public app-shell cache.
+- Treat cached questions as offline content, never as authority for official scores.
+
+### Layer 4 — Game integrity
+- Validate question IDs, category, difficulty, answer keys, and bank versions.
+- Calculate or verify official ranked results on the server.
+- Use server-issued session identifiers and replay protection.
+- Mark offline results provisional until accepted by the backend.
+- Do not grant official rewards from client-only claims.
+
+### Layer 5 — Backend
+- Use established authentication and short-lived sessions.
+- Enforce authorization and ownership checks on every protected endpoint.
+- Validate schemas and request sizes.
+- Add rate limiting, abuse monitoring, audit logging, and replay protection.
+- Store secrets in the provider's secret manager.
+- Define backups, retention, account recovery, and deletion policies.
+
+### Layer 6 — GitHub and supply chain
+- Protect production branches and use pull requests.
+- Require automated checks before merge.
+- Use least-privilege workflow permissions.
+- Pin third-party Actions to reviewed immutable commit SHAs.
+- Enable secret scanning, dependency scanning/review, and vulnerability alerts where available.
+- Keep Android signing keys and release credentials outside the repository.
 
 ### Layer 7 — Verification and response
-- Run JSON/schema validation, static analysis, dependency scanning, secret scanning, and accessibility/performance checks.
-- Test offline mode, update recovery, corrupted cache, malformed local storage, and supported mobile browsers.
-- Conduct an independent security review and penetration test before claiming a security assurance level.
+- Run syntax, schema, static security, dependency, and secret checks.
+- Test online/offline transitions, stale and corrupt cache, malformed data, and failed synchronization.
+- Test authentication, authorization, rate limits, replay attempts, and score manipulation.
 - Record findings, severity, remediation, and retest results.
+- Arrange independent security review before making public security claims.
 
-## Known limitations that must remain explicit
+## Local storage and offline policy
 
-- No software can honestly be promised to be 100% immune to every attack.
-- A static PWA cannot prevent a user with control of their own device/browser from changing local data or game results.
-- Client-side obfuscation or anti-debugging is not a substitute for server-side authorization.
-- A client-only app cannot safely enforce a globally trusted leaderboard, competitive rewards, or purchases.
-- Security headers must be configured for the real production host. GitHub Pages and Cloudflare Pages have different configuration capabilities.
+Local storage is not automatically unsafe for every purpose. It is unsuitable as the trusted source for important or competitive data because the device owner can modify it.
+
+Allowed device-side uses:
+- Non-sensitive preferences such as language, sound, and accessibility.
+- Cached application assets and approved offline question data.
+- Temporary, clearly provisional offline session data awaiting server review.
+
+Not authoritative on the device:
+- Account identity and authorization.
+- Official scores and global leaderboard positions.
+- Rewards, purchases, and achievement grants.
+- Synchronized player progress.
+
+The current local statistics and leaderboard implementation must be migrated before official accounts and global rankings are launched. Legacy local results must not be silently promoted to verified server rankings.
+
+Offline casual play remains supported. Ranked play that requires strong integrity should use server-authorized online sessions. Offline results remain provisional and can be rejected if they cannot be validated.
+
+## Production decisions still required
+
+Before backend deployment, select and document:
+- Production hosting/CDN and domain.
+- Backend runtime/platform.
+- Database and backup strategy.
+- Authentication provider and account recovery policy.
+- API contract and data retention policy.
+- Offline-session acceptance and anti-replay policy.
+- Capacitor Android build, signing, and release pipeline.
+
+Do not create production credentials or hard-code placeholder secrets before the provider is selected.
 
 ## Release gate
 
-Do not describe TRIVION as "anti-hacker", "unhackable", or penetration-tested until the relevant controls are implemented, tested, and independently reviewed. Use the accurate statement: "TRIVION applies layered security controls and is continuously tested and improved."
+Do not release official accounts, rewards, or global rankings until server-side authentication, authorization, score verification, and synchronization tests pass. Verify the required response headers on the real production host. Test backup, rollback, privacy, and incident-response procedures.
+
+Do not describe TRIVION as "anti-hacker", "unhackable", or penetration-tested until the relevant controls have been implemented, tested, and independently reviewed.
+
+**Accurate security statement:** "TRIVION applies layered security controls and is continuously tested and improved."
