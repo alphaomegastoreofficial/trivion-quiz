@@ -3198,5 +3198,653 @@
       "id": "Enam anak laki-laki memiliki satu saudara perempuan yang sama, sehingga totalnya tujuh anak.",
       "en": "The six boys share the same one sister, making seven children in total."
     }
+  },
+  {
+    "id": "MAT-018",
+    "category": "math",
+    "difficulty": "easy",
+    "question": {
+      "id": "Berapakah hasil dari 1/2 × 28?",
+      "en": "What is the result of 1/2 × 28?"
+    },
+    "options": {
+      "A": {
+        "id": "12",
+        "en": "12"
+      },
+      "B": {
+        "id": "14",
+        "en": "14"
+      },
+      "C": {
+        "id": "16",
+        "en": "16"
+      },
+      "D": {
+        "id": "18",
+        "en": "18"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Setengah dari 28 berarti 28 dibagi 2. Hasilnya 14.",
+      "en": "One-half of 28 means 28 divided by 2. The result is 14."
+    },
+    "requiresCalculation": true,
+    "workedSolution": {
+      "formula": {
+        "id": "1/2 × n = n ÷ 2",
+        "en": "1/2 × n = n ÷ 2"
+      },
+      "variables": {
+        "id": {
+          "n": "28"
+        },
+        "en": {
+          "n": "28"
+        }
+      },
+      "steps": [
+        {
+          "id": "Masukkan nilai n: 1/2 × 28.",
+          "en": "Substitute n: 1/2 × 28."
+        },
+        {
+          "id": "Kalikan 28 dengan 1, lalu bagi hasilnya dengan 2: 28 ÷ 2 = 14.",
+          "en": "Multiply 28 by 1, then divide the result by 2: 28 ÷ 2 = 14."
+        }
+      ],
+      "result": {
+        "id": "14",
+        "en": "14"
+      }
+    }
+  },
+  {
+    "id": "MAT-019",
+    "category": "math",
+    "difficulty": "easy",
+    "question": {
+      "id": "Berapakah 25% dari 240?",
+      "en": "What is 25% of 240?"
+    },
+    "options": {
+      "A": {
+        "id": "40",
+        "en": "40"
+      },
+      "B": {
+        "id": "50",
+        "en": "50"
+      },
+      "C": {
+        "id": "60",
+        "en": "60"
+      },
+      "D": {
+        "id": "80",
+        "en": "80"
+      }
+    },
+    "answer": "C",
+    "explanation": {
+      "id": "Persentase 25% sama dengan 25/100 atau 0,25. Jadi 0,25 × 240 = 60.",
+      "en": "A percentage of 25% is equal to 25/100 or 0.25. Therefore, 0.25 × 240 = 60."
+    },
+    "requiresCalculation": true,
+    "workedSolution": {
+      "formula": {
+        "id": "Bagian = persentase ÷ 100 × nilai keseluruhan",
+        "en": "Part = percentage ÷ 100 × whole amount"
+      },
+      "variables": {
+        "id": {
+          "persentase": "25%",
+          "nilai_keseluruhan": "240"
+        },
+        "en": {
+          "percentage": "25%",
+          "whole_amount": "240"
+        }
+      },
+      "steps": [
+        {
+          "id": "Ubah 25% menjadi pecahan desimal: 25 ÷ 100 = 0,25.",
+          "en": "Convert 25% to a decimal: 25 ÷ 100 = 0.25."
+        },
+        {
+          "id": "Kalikan 0,25 × 240 = 60.",
+          "en": "Multiply 0.25 × 240 = 60."
+        }
+      ],
+      "result": {
+        "id": "60",
+        "en": "60"
+      }
+    }
+  },
+  {
+    "id": "MAT-020",
+    "category": "math",
+    "difficulty": "easy",
+    "question": {
+      "id": "Sebuah persegi panjang memiliki panjang 12 cm dan lebar 5 cm. Berapakah luasnya?",
+      "en": "A rectangle has a length of 12 cm and a width of 5 cm. What is its area?"
+    },
+    "options": {
+      "A": {
+        "id": "17 cm²",
+        "en": "17 cm²"
+      },
+      "B": {
+        "id": "34 cm²",
+        "en": "34 cm²"
+      },
+      "C": {
+        "id": "60 cm²",
+        "en": "60 cm²"
+      },
+      "D": {
+        "id": "120 cm²",
+        "en": "120 cm²"
+      }
+    },
+    "answer": "C",
+    "explanation": {
+      "id": "Luas persegi panjang diperoleh dengan mengalikan panjang dan lebar: 12 × 5 = 60 cm².",
+      "en": "The area of a rectangle is found by multiplying its length by its width: 12 × 5 = 60 cm²."
+    },
+    "requiresCalculation": true,
+    "workedSolution": {
+      "formula": {
+        "id": "Luas = panjang × lebar",
+        "en": "Area = length × width"
+      },
+      "variables": {
+        "id": {
+          "panjang": "12 cm",
+          "lebar": "5 cm"
+        },
+        "en": {
+          "length": "12 cm",
+          "width": "5 cm"
+        }
+      },
+      "steps": [
+        {
+          "id": "Masukkan nilai: Luas = 12 cm × 5 cm.",
+          "en": "Substitute the values: Area = 12 cm × 5 cm."
+        },
+        {
+          "id": "Kalikan 12 × 5 = 60. Satuan cm × cm menjadi cm².",
+          "en": "Multiply 12 × 5 = 60. The unit cm × cm becomes cm²."
+        }
+      ],
+      "result": {
+        "id": "60 cm²",
+        "en": "60 cm²"
+      }
+    }
+  },
+  {
+    "id": "MAT-021",
+    "category": "math",
+    "difficulty": "medium",
+    "question": {
+      "id": "Sebuah kendaraan menempuh jarak 150 km dalam waktu 3 jam. Berapakah kecepatan rata-ratanya?",
+      "en": "A vehicle travels 150 km in 3 hours. What is its average speed?"
+    },
+    "options": {
+      "A": {
+        "id": "30 km/jam",
+        "en": "30 km/h"
+      },
+      "B": {
+        "id": "45 km/jam",
+        "en": "45 km/h"
+      },
+      "C": {
+        "id": "50 km/jam",
+        "en": "50 km/h"
+      },
+      "D": {
+        "id": "60 km/jam",
+        "en": "60 km/h"
+      }
+    },
+    "answer": "C",
+    "explanation": {
+      "id": "Kecepatan rata-rata adalah jarak dibagi waktu. 150 km ÷ 3 jam = 50 km/jam.",
+      "en": "Average speed is distance divided by time. 150 km ÷ 3 hours = 50 km/h."
+    },
+    "requiresCalculation": true,
+    "workedSolution": {
+      "formula": {
+        "id": "Kecepatan = jarak ÷ waktu",
+        "en": "Speed = distance ÷ time"
+      },
+      "variables": {
+        "id": {
+          "jarak": "150 km",
+          "waktu": "3 jam"
+        },
+        "en": {
+          "distance": "150 km",
+          "time": "3 hours"
+        }
+      },
+      "steps": [
+        {
+          "id": "Masukkan nilai: kecepatan = 150 km ÷ 3 jam.",
+          "en": "Substitute the values: speed = 150 km ÷ 3 hours."
+        },
+        {
+          "id": "Bagi 150 dengan 3 sehingga diperoleh 50. Satuannya km/jam.",
+          "en": "Divide 150 by 3 to obtain 50. The unit is km/h."
+        }
+      ],
+      "result": {
+        "id": "50 km/jam",
+        "en": "50 km/h"
+      }
+    }
+  },
+  {
+    "id": "MAT-022",
+    "category": "math",
+    "difficulty": "medium",
+    "question": {
+      "id": "Hitung rata-rata dari empat bilangan berikut: 6, 8, 10, dan 12.",
+      "en": "Calculate the mean of these four numbers: 6, 8, 10, and 12."
+    },
+    "options": {
+      "A": {
+        "id": "8",
+        "en": "8"
+      },
+      "B": {
+        "id": "9",
+        "en": "9"
+      },
+      "C": {
+        "id": "10",
+        "en": "10"
+      },
+      "D": {
+        "id": "11",
+        "en": "11"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Rata-rata diperoleh dengan menjumlahkan semua bilangan lalu membaginya dengan banyak bilangan: 36 ÷ 4 = 9.",
+      "en": "The mean is found by adding all the numbers and dividing by how many numbers there are: 36 ÷ 4 = 9."
+    },
+    "requiresCalculation": true,
+    "workedSolution": {
+      "formula": {
+        "id": "Rata-rata = jumlah seluruh nilai ÷ banyaknya nilai",
+        "en": "Mean = sum of all values ÷ number of values"
+      },
+      "variables": {
+        "id": {
+          "jumlah_nilai": "6 + 8 + 10 + 12",
+          "banyak_nilai": "4"
+        },
+        "en": {
+          "sum_of_values": "6 + 8 + 10 + 12",
+          "number_of_values": "4"
+        }
+      },
+      "steps": [
+        {
+          "id": "Jumlahkan: 6 + 8 + 10 + 12 = 36.",
+          "en": "Add the values: 6 + 8 + 10 + 12 = 36."
+        },
+        {
+          "id": "Bagi jumlahnya dengan 4: 36 ÷ 4 = 9.",
+          "en": "Divide the sum by 4: 36 ÷ 4 = 9."
+        }
+      ],
+      "result": {
+        "id": "9",
+        "en": "9"
+      }
+    }
+  },
+  {
+    "id": "MAT-023",
+    "category": "math",
+    "difficulty": "medium",
+    "question": {
+      "id": "Jika x + 7 = 19, berapakah nilai x?",
+      "en": "If x + 7 = 19, what is the value of x?"
+    },
+    "options": {
+      "A": {
+        "id": "10",
+        "en": "10"
+      },
+      "B": {
+        "id": "11",
+        "en": "11"
+      },
+      "C": {
+        "id": "12",
+        "en": "12"
+      },
+      "D": {
+        "id": "13",
+        "en": "13"
+      }
+    },
+    "answer": "C",
+    "explanation": {
+      "id": "Untuk mendapatkan x, kurangi kedua ruas dengan 7. Maka x = 19 − 7 = 12.",
+      "en": "To find x, subtract 7 from both sides. Therefore, x = 19 − 7 = 12."
+    },
+    "requiresCalculation": true,
+    "workedSolution": {
+      "formula": {
+        "id": "Jika x + a = b, maka x = b − a",
+        "en": "If x + a = b, then x = b − a"
+      },
+      "variables": {
+        "id": {
+          "a": "7",
+          "b": "19"
+        },
+        "en": {
+          "a": "7",
+          "b": "19"
+        }
+      },
+      "steps": [
+        {
+          "id": "Persamaan awal: x + 7 = 19.",
+          "en": "Starting equation: x + 7 = 19."
+        },
+        {
+          "id": "Kurangi kedua ruas dengan 7: x = 19 − 7.",
+          "en": "Subtract 7 from both sides: x = 19 − 7."
+        },
+        {
+          "id": "Hitung 19 − 7 = 12.",
+          "en": "Calculate 19 − 7 = 12."
+        }
+      ],
+      "result": {
+        "id": "x = 12",
+        "en": "x = 12"
+      }
+    }
+  },
+  {
+    "id": "MAT-024",
+    "category": "math",
+    "difficulty": "medium",
+    "question": {
+      "id": "Perbandingan jumlah kelereng Andi dan Budi adalah 2 : 3. Jika jumlah seluruh kelereng mereka 25, berapa kelereng Andi?",
+      "en": "The ratio of Andi's marbles to Budi's is 2:3. If they have 25 marbles altogether, how many marbles does Andi have?"
+    },
+    "options": {
+      "A": {
+        "id": "5",
+        "en": "5"
+      },
+      "B": {
+        "id": "10",
+        "en": "10"
+      },
+      "C": {
+        "id": "15",
+        "en": "15"
+      },
+      "D": {
+        "id": "20",
+        "en": "20"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Jumlah bagian perbandingan adalah 2 + 3 = 5. Setiap bagian bernilai 25 ÷ 5 = 5, sehingga bagian Andi adalah 2 × 5 = 10.",
+      "en": "The total ratio parts are 2 + 3 = 5. Each part is worth 25 ÷ 5 = 5, so Andi's share is 2 × 5 = 10."
+    },
+    "requiresCalculation": true,
+    "workedSolution": {
+      "formula": {
+        "id": "Nilai satu bagian = jumlah total ÷ jumlah bagian; nilai kelompok = bagian kelompok × nilai satu bagian",
+        "en": "Value of one part = total amount ÷ total parts; group amount = group parts × value of one part"
+      },
+      "variables": {
+        "id": {
+          "rasio_Andi": "2 bagian",
+          "rasio_Budi": "3 bagian",
+          "jumlah_total": "25"
+        },
+        "en": {
+          "Andi_ratio": "2 parts",
+          "Budi_ratio": "3 parts",
+          "total_amount": "25"
+        }
+      },
+      "steps": [
+        {
+          "id": "Jumlahkan bagian: 2 + 3 = 5 bagian.",
+          "en": "Add the ratio parts: 2 + 3 = 5 parts."
+        },
+        {
+          "id": "Cari nilai satu bagian: 25 ÷ 5 = 5.",
+          "en": "Find the value of one part: 25 ÷ 5 = 5."
+        },
+        {
+          "id": "Andi memiliki 2 bagian: 2 × 5 = 10 kelereng.",
+          "en": "Andi has 2 parts: 2 × 5 = 10 marbles."
+        }
+      ],
+      "result": {
+        "id": "10 kelereng",
+        "en": "10 marbles"
+      }
+    }
+  },
+  {
+    "id": "MAT-025",
+    "category": "math",
+    "difficulty": "hard",
+    "question": {
+      "id": "Sebuah lingkaran memiliki jari-jari 7 cm. Dengan π = 22/7, berapakah keliling lingkaran tersebut?",
+      "en": "A circle has a radius of 7 cm. Using π = 22/7, what is its circumference?"
+    },
+    "options": {
+      "A": {
+        "id": "22 cm",
+        "en": "22 cm"
+      },
+      "B": {
+        "id": "44 cm",
+        "en": "44 cm"
+      },
+      "C": {
+        "id": "77 cm",
+        "en": "77 cm"
+      },
+      "D": {
+        "id": "154 cm",
+        "en": "154 cm"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Keliling lingkaran adalah 2πr. Dengan r = 7 cm dan π = 22/7, hasilnya 2 × 22/7 × 7 = 44 cm.",
+      "en": "The circumference of a circle is 2πr. With r = 7 cm and π = 22/7, the result is 2 × 22/7 × 7 = 44 cm."
+    },
+    "requiresCalculation": true,
+    "workedSolution": {
+      "formula": {
+        "id": "Keliling lingkaran = 2 × π × jari-jari",
+        "en": "Circle circumference = 2 × π × radius"
+      },
+      "variables": {
+        "id": {
+          "π": "22/7",
+          "jari_jari": "7 cm"
+        },
+        "en": {
+          "π": "22/7",
+          "radius": "7 cm"
+        }
+      },
+      "steps": [
+        {
+          "id": "Masukkan nilai: K = 2 × 22/7 × 7 cm.",
+          "en": "Substitute the values: C = 2 × 22/7 × 7 cm."
+        },
+        {
+          "id": "Sederhanakan 7 ÷ 7 = 1, sehingga K = 2 × 22 × 1 cm.",
+          "en": "Simplify 7 ÷ 7 = 1, so C = 2 × 22 × 1 cm."
+        },
+        {
+          "id": "Kalikan 2 × 22 = 44 cm.",
+          "en": "Multiply 2 × 22 = 44 cm."
+        }
+      ],
+      "result": {
+        "id": "44 cm",
+        "en": "44 cm"
+      }
+    }
+  },
+  {
+    "id": "MAT-026",
+    "category": "math",
+    "difficulty": "hard",
+    "question": {
+      "id": "Modal sebesar Rp1.000.000,00 mendapat bunga tunggal 6% per tahun selama 2 tahun. Berapa besar bunganya?",
+      "en": "A principal of IDR 1,000,000 earns simple interest at 6% per year for 2 years. How much interest is earned?"
+    },
+    "options": {
+      "A": {
+        "id": "Rp60.000,00",
+        "en": "IDR 60,000"
+      },
+      "B": {
+        "id": "Rp100.000,00",
+        "en": "IDR 100,000"
+      },
+      "C": {
+        "id": "Rp120.000,00",
+        "en": "IDR 120,000"
+      },
+      "D": {
+        "id": "Rp160.000,00",
+        "en": "IDR 160,000"
+      }
+    },
+    "answer": "C",
+    "explanation": {
+      "id": "Bunga tunggal dihitung dari modal awal: 1.000.000 × 0,06 × 2 = 120.000 rupiah.",
+      "en": "Simple interest is calculated on the original principal: 1,000,000 × 0.06 × 2 = 120,000 rupiah."
+    },
+    "requiresCalculation": true,
+    "workedSolution": {
+      "formula": {
+        "id": "Bunga tunggal (I) = modal (P) × suku bunga per periode (r) × waktu (t)",
+        "en": "Simple interest (I) = principal (P) × interest rate per period (r) × time (t)"
+      },
+      "variables": {
+        "id": {
+          "P": "Rp1.000.000,00",
+          "r": "6% = 0,06 per tahun",
+          "t": "2 tahun"
+        },
+        "en": {
+          "P": "IDR 1,000,000",
+          "r": "6% = 0.06 per year",
+          "t": "2 years"
+        }
+      },
+      "steps": [
+        {
+          "id": "Gunakan rumus I = P × r × t.",
+          "en": "Use the formula I = P × r × t."
+        },
+        {
+          "id": "Masukkan nilai: I = 1.000.000 × 0,06 × 2.",
+          "en": "Substitute the values: I = 1,000,000 × 0.06 × 2."
+        },
+        {
+          "id": "Hitung: 1.000.000 × 0,06 = 60.000; lalu 60.000 × 2 = 120.000.",
+          "en": "Calculate: 1,000,000 × 0.06 = 60,000; then 60,000 × 2 = 120,000."
+        }
+      ],
+      "result": {
+        "id": "Rp120.000,00",
+        "en": "IDR 120,000"
+      }
+    }
+  },
+  {
+    "id": "MAT-027",
+    "category": "math",
+    "difficulty": "medium",
+    "question": {
+      "id": "Sebuah tas berharga Rp150.000,00 mendapat diskon 20%. Berapa harga tas setelah diskon?",
+      "en": "A bag costs IDR 150,000 and is discounted by 20%. What is the price after the discount?"
+    },
+    "options": {
+      "A": {
+        "id": "Rp100.000,00",
+        "en": "IDR 100,000"
+      },
+      "B": {
+        "id": "Rp110.000,00",
+        "en": "IDR 110,000"
+      },
+      "C": {
+        "id": "Rp120.000,00",
+        "en": "IDR 120,000"
+      },
+      "D": {
+        "id": "Rp130.000,00",
+        "en": "IDR 130,000"
+      }
+    },
+    "answer": "C",
+    "explanation": {
+      "id": "Diskon = 20% × Rp150.000 = Rp30.000. Harga setelah diskon = Rp150.000 − Rp30.000 = Rp120.000.",
+      "en": "Discount = 20% × IDR 150,000 = IDR 30,000. Discounted price = IDR 150,000 − IDR 30,000 = IDR 120,000."
+    },
+    "requiresCalculation": true,
+    "workedSolution": {
+      "formula": {
+        "id": "Diskon = persentase diskon × harga awal; harga akhir = harga awal − diskon",
+        "en": "Discount = discount rate × original price; final price = original price − discount"
+      },
+      "variables": {
+        "id": {
+          "harga_awal": "Rp150.000,00",
+          "persentase_diskon": "20% = 0,20"
+        },
+        "en": {
+          "original_price": "IDR 150,000",
+          "discount_rate": "20% = 0.20"
+        }
+      },
+      "steps": [
+        {
+          "id": "Hitung diskon: 0,20 × Rp150.000 = Rp30.000.",
+          "en": "Calculate the discount: 0.20 × IDR 150,000 = IDR 30,000."
+        },
+        {
+          "id": "Kurangi harga awal dengan diskon: Rp150.000 − Rp30.000 = Rp120.000.",
+          "en": "Subtract the discount from the original price: IDR 150,000 − IDR 30,000 = IDR 120,000."
+        }
+      ],
+      "result": {
+        "id": "Rp120.000,00",
+        "en": "IDR 120,000"
+      }
+    }
   }
 ]
