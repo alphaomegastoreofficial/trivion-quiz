@@ -5140,5 +5140,1285 @@
         "en": "5 days"
       }
     }
+  },
+  {
+    "id": "GEN-018",
+    "category": "general",
+    "difficulty": "easy",
+    "question": {
+      "id": "Apa nama satuan dasar SI untuk massa?",
+      "en": "What is the SI base unit of mass?"
+    },
+    "options": {
+      "A": {
+        "id": "kilogram",
+        "en": "kilogram"
+      },
+      "B": {
+        "id": "gram",
+        "en": "gram"
+      },
+      "C": {
+        "id": "newton",
+        "en": "newton"
+      },
+      "D": {
+        "id": "liter",
+        "en": "litre"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Kilogram (kg) adalah satuan dasar SI untuk massa. Gram merupakan subkelipatan kilogram; newton mengukur gaya dan liter mengukur volume.",
+      "en": "The kilogram (kg) is the SI base unit of mass. A gram is a submultiple of the kilogram; a newton measures force and a litre measures volume."
+    }
+  },
+  {
+    "id": "GEN-019",
+    "category": "general",
+    "difficulty": "easy",
+    "question": {
+      "id": "Berapakah jumlah sisi pada sebuah segi enam?",
+      "en": "How many sides does a hexagon have?"
+    },
+    "options": {
+      "A": {
+        "id": "5",
+        "en": "5"
+      },
+      "B": {
+        "id": "6",
+        "en": "6"
+      },
+      "C": {
+        "id": "7",
+        "en": "7"
+      },
+      "D": {
+        "id": "8",
+        "en": "8"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Awalan Yunani “hexa” berarti enam, sehingga segi enam memiliki enam sisi.",
+      "en": "The Greek prefix “hexa” means six, so a hexagon has six sides."
+    }
+  },
+  {
+    "id": "GEN-020",
+    "category": "general",
+    "difficulty": "easy",
+    "question": {
+      "id": "Bahan utama pembuatan kertas pada umumnya berasal dari apa?",
+      "en": "What is the primary raw material commonly used to make paper?"
+    },
+    "options": {
+      "A": {
+        "id": "bijih besi",
+        "en": "iron ore"
+      },
+      "B": {
+        "id": "serat selulosa",
+        "en": "cellulose fibres"
+      },
+      "C": {
+        "id": "minyak bumi murni",
+        "en": "pure petroleum"
+      },
+      "D": {
+        "id": "pasir kuarsa",
+        "en": "quartz sand"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Kertas umumnya dibuat dari pulp yang mengandung serat selulosa, sering berasal dari kayu atau bahan serat daur ulang.",
+      "en": "Paper is commonly made from pulp containing cellulose fibres, often sourced from wood or recycled fibre materials."
+    }
+  },
+  {
+    "id": "GEN-021",
+    "category": "general",
+    "difficulty": "easy",
+    "question": {
+      "id": "Apa nama alat untuk mengukur suhu?",
+      "en": "What instrument is used to measure temperature?"
+    },
+    "options": {
+      "A": {
+        "id": "barometer",
+        "en": "barometer"
+      },
+      "B": {
+        "id": "termometer",
+        "en": "thermometer"
+      },
+      "C": {
+        "id": "higrometer",
+        "en": "hygrometer"
+      },
+      "D": {
+        "id": "anemometer",
+        "en": "anemometer"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Termometer dirancang untuk mengukur suhu. Barometer mengukur tekanan, higrometer kelembapan, dan anemometer kecepatan angin.",
+      "en": "A thermometer measures temperature. A barometer measures pressure, a hygrometer measures humidity, and an anemometer measures wind speed."
+    }
+  },
+  {
+    "id": "GEN-022",
+    "category": "general",
+    "difficulty": "easy",
+    "question": {
+      "id": "Dalam sistem kalender Gregorian, bulan apa yang memiliki jumlah hari paling sedikit?",
+      "en": "In the Gregorian calendar, which month has the fewest days?"
+    },
+    "options": {
+      "A": {
+        "id": "Januari",
+        "en": "January"
+      },
+      "B": {
+        "id": "Februari",
+        "en": "February"
+      },
+      "C": {
+        "id": "April",
+        "en": "April"
+      },
+      "D": {
+        "id": "November",
+        "en": "November"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Februari memiliki 28 hari pada tahun biasa dan 29 hari pada tahun kabisat, lebih sedikit daripada bulan lainnya.",
+      "en": "February has 28 days in a common year and 29 in a leap year, fewer than any other month."
+    }
+  },
+  {
+    "id": "GEN-023",
+    "category": "general",
+    "difficulty": "easy",
+    "question": {
+      "id": "Apa nama proses perubahan air cair menjadi uap air?",
+      "en": "What is the process in which liquid water changes into water vapour?"
+    },
+    "options": {
+      "A": {
+        "id": "kondensasi",
+        "en": "condensation"
+      },
+      "B": {
+        "id": "pembekuan",
+        "en": "freezing"
+      },
+      "C": {
+        "id": "penguapan",
+        "en": "evaporation"
+      },
+      "D": {
+        "id": "deposisi",
+        "en": "deposition"
+      }
+    },
+    "answer": "C",
+    "explanation": {
+      "id": "Penguapan adalah perubahan fase dari cair menjadi gas. Proses ini dapat terjadi pada permukaan air ketika molekul memperoleh energi yang cukup.",
+      "en": "Evaporation is the phase change from liquid to gas. It can occur at a water surface when molecules gain sufficient energy."
+    }
+  },
+  {
+    "id": "GEN-024",
+    "category": "general",
+    "difficulty": "medium",
+    "question": {
+      "id": "Organisasi regional Asia Tenggara yang didirikan pada 1967 dikenal dengan singkatan apa?",
+      "en": "What is the acronym of the Southeast Asian regional organization founded in 1967?"
+    },
+    "options": {
+      "A": {
+        "id": "APEC",
+        "en": "APEC"
+      },
+      "B": {
+        "id": "ASEAN",
+        "en": "ASEAN"
+      },
+      "C": {
+        "id": "OPEC",
+        "en": "OPEC"
+      },
+      "D": {
+        "id": "SAARC",
+        "en": "SAARC"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "ASEAN adalah Association of Southeast Asian Nations. Deklarasi Bangkok pada 8 Agustus 1967 menjadi dasar pendiriannya.",
+      "en": "ASEAN stands for the Association of Southeast Asian Nations. The Bangkok Declaration on 8 August 1967 established it."
+    }
+  },
+  {
+    "id": "GEN-025",
+    "category": "general",
+    "difficulty": "easy",
+    "question": {
+      "id": "Apa nama dokumen yang memuat daftar dan uraian barang atau jasa beserta harga yang ditawarkan penjual?",
+      "en": "What document lists goods or services offered by a seller together with their prices?"
+    },
+    "options": {
+      "A": {
+        "id": "katalog harga",
+        "en": "price catalogue"
+      },
+      "B": {
+        "id": "akta kelahiran",
+        "en": "birth certificate"
+      },
+      "C": {
+        "id": "paspor",
+        "en": "passport"
+      },
+      "D": {
+        "id": "sertifikat tanah",
+        "en": "land certificate"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Katalog harga menyajikan informasi produk atau jasa dan harga agar calon pembeli dapat membandingkan penawaran.",
+      "en": "A price catalogue presents product or service information and prices so prospective buyers can compare offers."
+    }
+  },
+  {
+    "id": "GEN-026",
+    "category": "general",
+    "difficulty": "easy",
+    "question": {
+      "id": "Apa istilah untuk kemampuan membaca, menulis, dan memahami informasi tertulis?",
+      "en": "What term describes the ability to read, write, and understand written information?"
+    },
+    "options": {
+      "A": {
+        "id": "literasi",
+        "en": "literacy"
+      },
+      "B": {
+        "id": "inflasi",
+        "en": "inflation"
+      },
+      "C": {
+        "id": "migrasi",
+        "en": "migration"
+      },
+      "D": {
+        "id": "irigasi",
+        "en": "irrigation"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Literasi dasar mencakup kemampuan membaca dan menulis serta memahami informasi tertulis dalam konteks penggunaannya.",
+      "en": "Basic literacy includes the ability to read and write and to understand written information in context."
+    }
+  },
+  {
+    "id": "GEN-027",
+    "category": "general",
+    "difficulty": "easy",
+    "question": {
+      "id": "Manakah yang merupakan bahasa pemrograman yang namanya juga berarti ular dalam bahasa Inggris?",
+      "en": "Which programming language has a name that also means a snake in English?"
+    },
+    "options": {
+      "A": {
+        "id": "Ruby",
+        "en": "Ruby"
+      },
+      "B": {
+        "id": "Python",
+        "en": "Python"
+      },
+      "C": {
+        "id": "Java",
+        "en": "Java"
+      },
+      "D": {
+        "id": "Swift",
+        "en": "Swift"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Python adalah bahasa pemrograman tingkat tinggi yang banyak digunakan, antara lain untuk otomasi, analisis data, dan pengembangan web.",
+      "en": "Python is a high-level programming language widely used for automation, data analysis, and web development."
+    }
+  },
+  {
+    "id": "GEN-028",
+    "category": "general",
+    "difficulty": "medium",
+    "question": {
+      "id": "Apa nama garis khayal yang menghubungkan Kutub Utara dan Kutub Selatan pada permukaan bumi?",
+      "en": "What is the name for an imaginary line connecting the North Pole and South Pole on Earth's surface?"
+    },
+    "options": {
+      "A": {
+        "id": "paralel",
+        "en": "parallel"
+      },
+      "B": {
+        "id": "meridian",
+        "en": "meridian"
+      },
+      "C": {
+        "id": "ekuator",
+        "en": "equator"
+      },
+      "D": {
+        "id": "garis balik",
+        "en": "tropic"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Meridian adalah garis bujur yang membentang dari Kutub Utara ke Kutub Selatan. Garis bujur digunakan untuk menyatakan posisi timur-barat.",
+      "en": "A meridian is a line of longitude running from the North Pole to the South Pole. Longitude describes east-west position."
+    }
+  },
+  {
+    "id": "GEN-029",
+    "category": "general",
+    "difficulty": "medium",
+    "question": {
+      "id": "Apa nama mata uang resmi Swiss?",
+      "en": "What is the official currency of Switzerland?"
+    },
+    "options": {
+      "A": {
+        "id": "euro",
+        "en": "euro"
+      },
+      "B": {
+        "id": "franc Swiss",
+        "en": "Swiss franc"
+      },
+      "C": {
+        "id": "krone",
+        "en": "krone"
+      },
+      "D": {
+        "id": "zloty",
+        "en": "zloty"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Mata uang Swiss adalah franc Swiss dengan kode ISO CHF. Swiss bukan anggota zona euro.",
+      "en": "Switzerland's currency is the Swiss franc, with ISO code CHF. Switzerland is not a member of the euro area."
+    }
+  },
+  {
+    "id": "GEN-030",
+    "category": "general",
+    "difficulty": "medium",
+    "question": {
+      "id": "Siapa penulis novel 'Pride and Prejudice'?",
+      "en": "Who wrote the novel 'Pride and Prejudice'?"
+    },
+    "options": {
+      "A": {
+        "id": "Charlotte Brontë",
+        "en": "Charlotte Brontë"
+      },
+      "B": {
+        "id": "Jane Austen",
+        "en": "Jane Austen"
+      },
+      "C": {
+        "id": "Mary Shelley",
+        "en": "Mary Shelley"
+      },
+      "D": {
+        "id": "Virginia Woolf",
+        "en": "Virginia Woolf"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Pride and Prejudice diterbitkan pada 1813 dan ditulis oleh novelis Inggris Jane Austen.",
+      "en": "Pride and Prejudice was published in 1813 and written by English novelist Jane Austen."
+    }
+  },
+  {
+    "id": "GEN-031",
+    "category": "general",
+    "difficulty": "medium",
+    "question": {
+      "id": "Apa nama ilmu yang mempelajari peta dan teknik pembuatannya?",
+      "en": "What is the field that studies maps and their production?"
+    },
+    "options": {
+      "A": {
+        "id": "kartografi",
+        "en": "cartography"
+      },
+      "B": {
+        "id": "arkeologi",
+        "en": "archaeology"
+      },
+      "C": {
+        "id": "meteorologi",
+        "en": "meteorology"
+      },
+      "D": {
+        "id": "etimologi",
+        "en": "etymology"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Kartografi adalah disiplin yang berkaitan dengan pembuatan, penyajian, dan penggunaan peta.",
+      "en": "Cartography is the discipline concerned with the making, representation, and use of maps."
+    }
+  },
+  {
+    "id": "GEN-032",
+    "category": "general",
+    "difficulty": "medium",
+    "question": {
+      "id": "Apa nama lapisan atmosfer tempat sebagian besar fenomena cuaca berlangsung?",
+      "en": "Which atmospheric layer is where most weather phenomena occur?"
+    },
+    "options": {
+      "A": {
+        "id": "stratosfer",
+        "en": "stratosphere"
+      },
+      "B": {
+        "id": "troposfer",
+        "en": "troposphere"
+      },
+      "C": {
+        "id": "mesosfer",
+        "en": "mesosphere"
+      },
+      "D": {
+        "id": "termosfer",
+        "en": "thermosphere"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Sebagian besar awan, hujan, dan perubahan cuaca terjadi di troposfer, lapisan atmosfer paling bawah.",
+      "en": "Most clouds, rain, and weather changes occur in the troposphere, the lowest atmospheric layer."
+    }
+  },
+  {
+    "id": "GEN-033",
+    "category": "general",
+    "difficulty": "medium",
+    "question": {
+      "id": "Apa istilah untuk perpindahan penduduk dari satu wilayah ke wilayah lain untuk menetap?",
+      "en": "What term describes people moving from one region to another to settle?"
+    },
+    "options": {
+      "A": {
+        "id": "imigrasi atau migrasi",
+        "en": "immigration or migration"
+      },
+      "B": {
+        "id": "evaporasi",
+        "en": "evaporation"
+      },
+      "C": {
+        "id": "fotosintesis",
+        "en": "photosynthesis"
+      },
+      "D": {
+        "id": "rotasi",
+        "en": "rotation"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Migrasi adalah perpindahan penduduk antarwilayah. Imigrasi secara khusus berarti masuk ke suatu negara atau wilayah dari luar.",
+      "en": "Migration is the movement of people between areas. Immigration specifically means entering a country or region from elsewhere."
+    }
+  },
+  {
+    "id": "GEN-034",
+    "category": "general",
+    "difficulty": "easy",
+    "question": {
+      "id": "Apa nama lembaga Perserikatan Bangsa-Bangsa yang berfokus pada pendidikan, ilmu pengetahuan, dan kebudayaan?",
+      "en": "Which United Nations agency focuses on education, science, and culture?"
+    },
+    "options": {
+      "A": {
+        "id": "UNICEF",
+        "en": "UNICEF"
+      },
+      "B": {
+        "id": "UNESCO",
+        "en": "UNESCO"
+      },
+      "C": {
+        "id": "WHO",
+        "en": "WHO"
+      },
+      "D": {
+        "id": "ILO",
+        "en": "ILO"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "UNESCO adalah United Nations Educational, Scientific and Cultural Organization, badan khusus PBB di bidang pendidikan, ilmu pengetahuan, dan budaya.",
+      "en": "UNESCO is the United Nations Educational, Scientific and Cultural Organization, the UN specialized agency for education, science, and culture."
+    }
+  },
+  {
+    "id": "GEN-035",
+    "category": "general",
+    "difficulty": "easy",
+    "question": {
+      "id": "Apa istilah untuk kumpulan aturan sopan santun yang berlaku dalam situasi sosial tertentu?",
+      "en": "What term refers to accepted rules of polite behaviour in particular social situations?"
+    },
+    "options": {
+      "A": {
+        "id": "etiket",
+        "en": "etiquette"
+      },
+      "B": {
+        "id": "algoritma",
+        "en": "algorithm"
+      },
+      "C": {
+        "id": "hipotesis",
+        "en": "hypothesis"
+      },
+      "D": {
+        "id": "komoditas",
+        "en": "commodity"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Etiket adalah aturan kesopanan atau tata krama yang membantu interaksi sosial berlangsung dengan saling menghormati.",
+      "en": "Etiquette is a set of manners or conventions that helps social interactions proceed respectfully."
+    }
+  },
+  {
+    "id": "GEN-036",
+    "category": "general",
+    "difficulty": "medium",
+    "question": {
+      "id": "Apa nama sistem penulisan yang menggunakan titik dan garis untuk mewakili huruf?",
+      "en": "What is the writing system that uses dots and dashes to represent letters called?"
+    },
+    "options": {
+      "A": {
+        "id": "Braille",
+        "en": "Braille"
+      },
+      "B": {
+        "id": "Morse",
+        "en": "Morse code"
+      },
+      "C": {
+        "id": "Latin",
+        "en": "Latin"
+      },
+      "D": {
+        "id": "Cyrillic",
+        "en": "Cyrillic"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Kode Morse merepresentasikan huruf dan angka melalui kombinasi sinyal pendek dan panjang, yang sering ditulis sebagai titik dan garis.",
+      "en": "Morse code represents letters and numbers through combinations of short and long signals, commonly written as dots and dashes."
+    }
+  },
+  {
+    "id": "GEN-037",
+    "category": "general",
+    "difficulty": "hard",
+    "question": {
+      "id": "Apa nama perjanjian yang mengatur hubungan diplomatik antarnegara dan disepakati pada 1961?",
+      "en": "Which 1961 treaty governs diplomatic relations between states?"
+    },
+    "options": {
+      "A": {
+        "id": "Konvensi Wina tentang Hubungan Diplomatik",
+        "en": "Vienna Convention on Diplomatic Relations"
+      },
+      "B": {
+        "id": "Konvensi Jenewa tentang Pengungsi",
+        "en": "Geneva Convention relating to Refugees"
+      },
+      "C": {
+        "id": "Piagam Atlantik",
+        "en": "Atlantic Charter"
+      },
+      "D": {
+        "id": "Perjanjian Schengen",
+        "en": "Schengen Agreement"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Konvensi Wina tentang Hubungan Diplomatik 1961 mengatur antara lain pembentukan misi diplomatik, fungsi, hak istimewa, dan kekebalannya.",
+      "en": "The 1961 Vienna Convention on Diplomatic Relations governs the establishment and functions of diplomatic missions, as well as their privileges and immunities."
+    }
+  },
+  {
+    "id": "GEN-038",
+    "category": "general",
+    "difficulty": "medium",
+    "question": {
+      "id": "Apa istilah untuk jumlah penduduk per satuan luas wilayah?",
+      "en": "What term describes the number of people per unit of land area?"
+    },
+    "options": {
+      "A": {
+        "id": "angka kelahiran",
+        "en": "birth rate"
+      },
+      "B": {
+        "id": "kepadatan penduduk",
+        "en": "population density"
+      },
+      "C": {
+        "id": "angka harapan hidup",
+        "en": "life expectancy"
+      },
+      "D": {
+        "id": "rasio ketergantungan",
+        "en": "dependency ratio"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Kepadatan penduduk dihitung dengan membagi jumlah penduduk dengan luas wilayah, biasanya dinyatakan dalam jiwa per kilometer persegi.",
+      "en": "Population density is calculated by dividing the population by the area's size, usually expressed as people per square kilometre."
+    }
+  },
+  {
+    "id": "GEN-039",
+    "category": "general",
+    "difficulty": "easy",
+    "question": {
+      "id": "Dalam komunikasi, apa istilah untuk pihak yang menerima dan menafsirkan pesan?",
+      "en": "In communication, what is the term for the party who receives and interprets a message?"
+    },
+    "options": {
+      "A": {
+        "id": "komunikator",
+        "en": "sender"
+      },
+      "B": {
+        "id": "komunikan",
+        "en": "receiver"
+      },
+      "C": {
+        "id": "mediator",
+        "en": "mediator"
+      },
+      "D": {
+        "id": "moderator",
+        "en": "moderator"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Komunikan adalah penerima pesan dalam proses komunikasi; komunikator merupakan pihak yang menyampaikan pesan.",
+      "en": "The receiver is the party who receives a message in communication; the sender is the party who transmits it."
+    }
+  },
+  {
+    "id": "GEN-040",
+    "category": "general",
+    "difficulty": "easy",
+    "question": {
+      "id": "Apa nama alat optik yang digunakan untuk mengamati benda sangat kecil yang tidak terlihat jelas oleh mata?",
+      "en": "Which optical instrument is used to observe very small objects that cannot be seen clearly with the naked eye?"
+    },
+    "options": {
+      "A": {
+        "id": "teleskop",
+        "en": "telescope"
+      },
+      "B": {
+        "id": "mikroskop",
+        "en": "microscope"
+      },
+      "C": {
+        "id": "periskop",
+        "en": "periscope"
+      },
+      "D": {
+        "id": "stetoskop",
+        "en": "stethoscope"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Mikroskop memperbesar citra objek kecil sehingga detailnya dapat diamati. Teleskop terutama digunakan untuk objek jauh.",
+      "en": "A microscope magnifies images of small objects so their details can be observed. A telescope is primarily used for distant objects."
+    }
+  },
+  {
+    "id": "GEN-041",
+    "category": "general",
+    "difficulty": "medium",
+    "question": {
+      "id": "Apa nama proses pemeriksaan sistematis untuk menilai catatan dan laporan keuangan suatu organisasi?",
+      "en": "What is the systematic examination of an organization's financial records and statements called?"
+    },
+    "options": {
+      "A": {
+        "id": "audit",
+        "en": "audit"
+      },
+      "B": {
+        "id": "promosi",
+        "en": "promotion"
+      },
+      "C": {
+        "id": "distribusi",
+        "en": "distribution"
+      },
+      "D": {
+        "id": "negosiasi",
+        "en": "negotiation"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Audit adalah pemeriksaan bukti dan informasi keuangan atau operasional untuk menilai kesesuaiannya dengan kriteria tertentu.",
+      "en": "An audit examines evidence and financial or operational information to assess whether it meets specified criteria."
+    }
+  },
+  {
+    "id": "GEN-042",
+    "category": "general",
+    "difficulty": "easy",
+    "question": {
+      "id": "Apa istilah untuk pernyataan sementara yang dapat diuji melalui penelitian atau eksperimen?",
+      "en": "What is a tentative statement that can be tested through research or experiment called?"
+    },
+    "options": {
+      "A": {
+        "id": "teori konspirasi",
+        "en": "conspiracy theory"
+      },
+      "B": {
+        "id": "hipotesis",
+        "en": "hypothesis"
+      },
+      "C": {
+        "id": "kesimpulan final",
+        "en": "final conclusion"
+      },
+      "D": {
+        "id": "anekdot",
+        "en": "anecdote"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Hipotesis merupakan dugaan atau penjelasan sementara yang dapat diuji dengan pengumpulan dan analisis bukti.",
+      "en": "A hypothesis is a tentative proposition or explanation that can be tested by collecting and analysing evidence."
+    }
+  },
+  {
+    "id": "GEN-043",
+    "category": "general",
+    "difficulty": "medium",
+    "question": {
+      "id": "Apa nama garis bujur 0 derajat yang menjadi acuan pembagian bujur timur dan barat?",
+      "en": "What is the 0-degree longitude line used as the reference for east and west longitude?"
+    },
+    "options": {
+      "A": {
+        "id": "Garis Khatulistiwa",
+        "en": "Equator"
+      },
+      "B": {
+        "id": "Meridian Greenwich",
+        "en": "Greenwich Meridian"
+      },
+      "C": {
+        "id": "Garis Balik Utara",
+        "en": "Tropic of Cancer"
+      },
+      "D": {
+        "id": "Garis Tanggal Internasional",
+        "en": "International Date Line"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Meridian Greenwich ditetapkan sebagai meridian utama pada bujur 0 derajat dan menjadi acuan pengukuran bujur.",
+      "en": "The Greenwich Meridian is designated as the prime meridian at 0 degrees longitude and serves as the reference for measuring longitude."
+    }
+  },
+  {
+    "id": "GEN-044",
+    "category": "general",
+    "difficulty": "medium",
+    "question": {
+      "id": "Apa istilah untuk kemampuan suatu bahan menghantarkan arus listrik?",
+      "en": "What term describes a material's ability to conduct electric current?"
+    },
+    "options": {
+      "A": {
+        "id": "konduktivitas listrik",
+        "en": "electrical conductivity"
+      },
+      "B": {
+        "id": "viskositas",
+        "en": "viscosity"
+      },
+      "C": {
+        "id": "kelarutan",
+        "en": "solubility"
+      },
+      "D": {
+        "id": "elastisitas",
+        "en": "elasticity"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Konduktivitas listrik menyatakan kemampuan bahan menghantarkan arus. Logam seperti tembaga umumnya memiliki konduktivitas tinggi.",
+      "en": "Electrical conductivity describes a material's ability to carry current. Metals such as copper generally have high conductivity."
+    }
+  },
+  {
+    "id": "GEN-045",
+    "category": "general",
+    "difficulty": "easy",
+    "question": {
+      "id": "Apa nama dokumen yang menjadi bukti tertulis adanya kesepakatan antara dua pihak?",
+      "en": "What is a written document recording an agreement between two parties commonly called?"
+    },
+    "options": {
+      "A": {
+        "id": "kontrak",
+        "en": "contract"
+      },
+      "B": {
+        "id": "brosur",
+        "en": "brochure"
+      },
+      "C": {
+        "id": "inventaris",
+        "en": "inventory"
+      },
+      "D": {
+        "id": "memo pribadi",
+        "en": "personal memo"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Kontrak memuat kesepakatan para pihak dan dapat menetapkan hak, kewajiban, serta ketentuan pelaksanaannya.",
+      "en": "A contract records the parties' agreement and may set out their rights, obligations, and terms of performance."
+    }
+  },
+  {
+    "id": "GEN-046",
+    "category": "general",
+    "difficulty": "medium",
+    "question": {
+      "id": "Apa nama cabang linguistik yang mempelajari makna kata, frasa, dan kalimat?",
+      "en": "Which branch of linguistics studies the meaning of words, phrases, and sentences?"
+    },
+    "options": {
+      "A": {
+        "id": "fonetik",
+        "en": "phonetics"
+      },
+      "B": {
+        "id": "semantik",
+        "en": "semantics"
+      },
+      "C": {
+        "id": "sintaksis",
+        "en": "syntax"
+      },
+      "D": {
+        "id": "morfologi",
+        "en": "morphology"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Semantik mempelajari makna dalam bahasa. Sintaksis mengkaji susunan unsur kalimat, sedangkan fonetik mengkaji bunyi ujaran.",
+      "en": "Semantics studies meaning in language. Syntax examines sentence structure, while phonetics studies speech sounds."
+    }
+  },
+  {
+    "id": "GEN-047",
+    "category": "general",
+    "difficulty": "easy",
+    "question": {
+      "id": "Apa istilah untuk kegiatan mengumpulkan, mengolah, menganalisis, dan menyajikan data?",
+      "en": "What term describes collecting, processing, analysing, and presenting data?"
+    },
+    "options": {
+      "A": {
+        "id": "statistika",
+        "en": "statistics"
+      },
+      "B": {
+        "id": "astronomi",
+        "en": "astronomy"
+      },
+      "C": {
+        "id": "geologi",
+        "en": "geology"
+      },
+      "D": {
+        "id": "anatomi",
+        "en": "anatomy"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Statistika menyediakan metode untuk mengumpulkan, merangkum, menganalisis, dan menafsirkan data.",
+      "en": "Statistics provides methods for collecting, summarising, analysing, and interpreting data."
+    }
+  },
+  {
+    "id": "GEN-048",
+    "category": "general",
+    "difficulty": "hard",
+    "question": {
+      "id": "Apa nama organisasi internasional yang menetapkan standar penerbangan sipil internasional?",
+      "en": "Which international organization develops standards for international civil aviation?"
+    },
+    "options": {
+      "A": {
+        "id": "ICAO",
+        "en": "ICAO"
+      },
+      "B": {
+        "id": "FIFA",
+        "en": "FIFA"
+      },
+      "C": {
+        "id": "WTO",
+        "en": "WTO"
+      },
+      "D": {
+        "id": "ITU",
+        "en": "ITU"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "ICAO adalah International Civil Aviation Organization, badan khusus PBB yang mengembangkan standar dan praktik yang direkomendasikan untuk penerbangan sipil internasional.",
+      "en": "ICAO is the International Civil Aviation Organization, a UN specialized agency that develops standards and recommended practices for international civil aviation."
+    }
+  },
+  {
+    "id": "GEN-049",
+    "category": "general",
+    "difficulty": "medium",
+    "question": {
+      "id": "Apa nama sistem satuan yang menggunakan meter, kilogram, dan sekon sebagai satuan dasar mekanika?",
+      "en": "What system of units uses the metre, kilogram, and second as basic mechanical units?"
+    },
+    "options": {
+      "A": {
+        "id": "sistem MKS",
+        "en": "MKS system"
+      },
+      "B": {
+        "id": "sistem CGS",
+        "en": "CGS system"
+      },
+      "C": {
+        "id": "sistem imperial",
+        "en": "imperial system"
+      },
+      "D": {
+        "id": "sistem nautika",
+        "en": "nautical system"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Sistem MKS menggunakan meter untuk panjang, kilogram untuk massa, dan sekon untuk waktu. Sistem ini selaras dengan satuan dasar SI terkait.",
+      "en": "The MKS system uses the metre for length, kilogram for mass, and second for time. These correspond to relevant SI base units."
+    }
+  },
+  {
+    "id": "GEN-050",
+    "category": "general",
+    "difficulty": "easy",
+    "question": {
+      "id": "Apa istilah untuk daftar istilah khusus suatu bidang beserta penjelasannya?",
+      "en": "What is a list of specialised terms in a field together with their explanations called?"
+    },
+    "options": {
+      "A": {
+        "id": "glosarium",
+        "en": "glossary"
+      },
+      "B": {
+        "id": "bibliografi",
+        "en": "bibliography"
+      },
+      "C": {
+        "id": "indeks",
+        "en": "index"
+      },
+      "D": {
+        "id": "lampiran",
+        "en": "appendix"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Glosarium memuat istilah khusus beserta definisinya untuk membantu pembaca memahami kosakata suatu bidang.",
+      "en": "A glossary lists specialised terms and their definitions to help readers understand the vocabulary of a subject."
+    }
+  },
+  {
+    "id": "GEN-051",
+    "category": "general",
+    "difficulty": "medium",
+    "question": {
+      "id": "Apa nama cabang hukum yang mengatur hubungan hukum antara individu atau badan hukum dalam urusan keperdataan?",
+      "en": "Which branch of law governs private legal relationships between individuals or legal entities?"
+    },
+    "options": {
+      "A": {
+        "id": "hukum pidana",
+        "en": "criminal law"
+      },
+      "B": {
+        "id": "hukum perdata",
+        "en": "civil law"
+      },
+      "C": {
+        "id": "hukum tata negara",
+        "en": "constitutional law"
+      },
+      "D": {
+        "id": "hukum internasional publik",
+        "en": "public international law"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Hukum perdata mengatur hubungan privat, misalnya perikatan, keluarga, benda, dan waris, sesuai sistem hukum yang berlaku.",
+      "en": "Civil law governs private relationships, such as obligations, family matters, property, and inheritance, according to the applicable legal system."
+    }
+  },
+  {
+    "id": "GEN-052",
+    "category": "general",
+    "difficulty": "medium",
+    "question": {
+      "id": "Apa istilah untuk proses mengubah informasi menjadi kode agar tidak mudah dibaca pihak yang tidak berwenang?",
+      "en": "What is the process of converting information into code so unauthorised parties cannot readily read it called?"
+    },
+    "options": {
+      "A": {
+        "id": "enkripsi",
+        "en": "encryption"
+      },
+      "B": {
+        "id": "kompresi",
+        "en": "compression"
+      },
+      "C": {
+        "id": "indeksasi",
+        "en": "indexing"
+      },
+      "D": {
+        "id": "rendering",
+        "en": "rendering"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Enkripsi mengubah data menjadi bentuk tersandi menggunakan algoritma dan kunci. Pihak yang berwenang memerlukan proses dekripsi yang sesuai untuk membacanya.",
+      "en": "Encryption transforms data into ciphertext using an algorithm and key. An authorised party needs the appropriate decryption process to read it."
+    }
+  },
+  {
+    "id": "GEN-053",
+    "category": "general",
+    "difficulty": "medium",
+    "question": {
+      "id": "Apa istilah untuk hak eksklusif pencipta atas karya orisinal yang dilindungi hukum?",
+      "en": "What term describes a creator's legally protected exclusive rights over an original work?"
+    },
+    "options": {
+      "A": {
+        "id": "hak cipta",
+        "en": "copyright"
+      },
+      "B": {
+        "id": "hak suara",
+        "en": "voting right"
+      },
+      "C": {
+        "id": "hak sewa",
+        "en": "lease right"
+      },
+      "D": {
+        "id": "hak tanggungan",
+        "en": "security right"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Hak cipta melindungi ekspresi karya di bidang ilmu pengetahuan, seni, dan sastra sesuai ketentuan hukum; perlindungannya tidak sama dengan kepemilikan ide abstrak.",
+      "en": "Copyright protects expressions of works in science, art, and literature under applicable law; it does not mean ownership of an abstract idea itself."
+    }
+  },
+  {
+    "id": "GEN-054",
+    "category": "general",
+    "difficulty": "easy",
+    "question": {
+      "id": "Apa nama teknik penyajian informasi menggunakan gambar, grafik, dan teks ringkas agar mudah dipahami?",
+      "en": "What is the presentation of information using images, charts, and concise text to aid understanding called?"
+    },
+    "options": {
+      "A": {
+        "id": "infografik",
+        "en": "infographic"
+      },
+      "B": {
+        "id": "monografi",
+        "en": "monograph"
+      },
+      "C": {
+        "id": "transkripsi",
+        "en": "transcription"
+      },
+      "D": {
+        "id": "bibliometri",
+        "en": "bibliometrics"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Infografik menggabungkan elemen visual dan teks ringkas untuk menjelaskan data atau konsep secara lebih mudah dipindai.",
+      "en": "An infographic combines visual elements and concise text to make data or concepts easier to scan and understand."
+    }
+  },
+  {
+    "id": "GEN-055",
+    "category": "general",
+    "difficulty": "hard",
+    "question": {
+      "id": "Apa nama standar internasional untuk kode tiga huruf mata uang, seperti IDR dan USD?",
+      "en": "What international standard defines three-letter currency codes such as IDR and USD?"
+    },
+    "options": {
+      "A": {
+        "id": "ISO 4217",
+        "en": "ISO 4217"
+      },
+      "B": {
+        "id": "ISO 9001",
+        "en": "ISO 9001"
+      },
+      "C": {
+        "id": "ISO 14001",
+        "en": "ISO 14001"
+      },
+      "D": {
+        "id": "ISO 27001",
+        "en": "ISO 27001"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "ISO 4217 menetapkan kode mata uang, termasuk kode alfabet tiga huruf dan kode numerik.",
+      "en": "ISO 4217 specifies currency codes, including three-letter alphabetic codes and numeric codes."
+    }
+  },
+  {
+    "id": "GEN-056",
+    "category": "general",
+    "difficulty": "easy",
+    "question": {
+      "id": "Apa istilah untuk kondisi ketika dua atau lebih pihak bekerja bersama untuk mencapai tujuan yang sama?",
+      "en": "What term describes two or more parties working together to achieve a shared goal?"
+    },
+    "options": {
+      "A": {
+        "id": "kolaborasi",
+        "en": "collaboration"
+      },
+      "B": {
+        "id": "isolasi",
+        "en": "isolation"
+      },
+      "C": {
+        "id": "devaluasi",
+        "en": "devaluation"
+      },
+      "D": {
+        "id": "fragmentasi",
+        "en": "fragmentation"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Kolaborasi adalah kerja sama antarpihak yang menggabungkan kontribusi atau keahlian untuk mencapai tujuan bersama.",
+      "en": "Collaboration is cooperation in which parties combine contributions or expertise to achieve a shared objective."
+    }
+  },
+  {
+    "id": "GEN-057",
+    "category": "general",
+    "difficulty": "easy",
+    "question": {
+      "id": "Apa nama bagian buku yang biasanya memuat daftar bab dan nomor halaman?",
+      "en": "What part of a book usually lists its chapters and page numbers?"
+    },
+    "options": {
+      "A": {
+        "id": "daftar isi",
+        "en": "table of contents"
+      },
+      "B": {
+        "id": "daftar pustaka",
+        "en": "bibliography"
+      },
+      "C": {
+        "id": "indeks istilah",
+        "en": "subject index"
+      },
+      "D": {
+        "id": "kata pengantar",
+        "en": "foreword"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Daftar isi menunjukkan susunan bab atau bagian beserta halaman awalnya sehingga pembaca dapat menemukan topik.",
+      "en": "A table of contents lists chapters or sections with their starting pages so readers can locate topics."
+    }
   }
 ]
