@@ -4474,5 +4474,671 @@
         "en": "8"
       }
     }
+  },
+  {
+    "id": "MAT-038",
+    "category": "math",
+    "difficulty": "easy",
+    "question": {
+      "id": "Berapakah hasil 3/5 × 250?",
+      "en": "What is 3/5 × 250?"
+    },
+    "options": {
+      "A": {
+        "id": "100",
+        "en": "100"
+      },
+      "B": {
+        "id": "125",
+        "en": "125"
+      },
+      "C": {
+        "id": "150",
+        "en": "150"
+      },
+      "D": {
+        "id": "175",
+        "en": "175"
+      }
+    },
+    "answer": "C",
+    "explanation": {
+      "id": "Bagi 250 dengan penyebut 5 untuk memperoleh 50, lalu kalikan dengan pembilang 3: 50 × 3 = 150.",
+      "en": "Divide 250 by the denominator 5 to get 50, then multiply by the numerator 3: 50 × 3 = 150."
+    },
+    "requiresCalculation": true,
+    "workedSolution": {
+      "formula": {
+        "id": "(p/q) × n = (n ÷ q) × p",
+        "en": "(p/q) × n = (n ÷ q) × p"
+      },
+      "variables": {
+        "id": {
+          "p": "3",
+          "q": "5",
+          "n": "250"
+        },
+        "en": {
+          "p": "3",
+          "q": "5",
+          "n": "250"
+        }
+      },
+      "steps": [
+        {
+          "id": "Bagi bilangan dengan penyebut: 250 ÷ 5 = 50.",
+          "en": "Divide the number by the denominator: 250 ÷ 5 = 50."
+        },
+        {
+          "id": "Kalikan hasilnya dengan pembilang: 50 × 3 = 150.",
+          "en": "Multiply the result by the numerator: 50 × 3 = 150."
+        }
+      ],
+      "result": {
+        "id": "150",
+        "en": "150"
+      }
+    }
+  },
+  {
+    "id": "MAT-039",
+    "category": "math",
+    "difficulty": "easy",
+    "question": {
+      "id": "Sebuah pita panjangnya 3,5 meter. Berapa panjang pita tersebut dalam sentimeter?",
+      "en": "A ribbon is 3.5 metres long. How long is it in centimetres?"
+    },
+    "options": {
+      "A": {
+        "id": "35 cm",
+        "en": "35 cm"
+      },
+      "B": {
+        "id": "350 cm",
+        "en": "350 cm"
+      },
+      "C": {
+        "id": "3.500 cm",
+        "en": "3,500 cm"
+      },
+      "D": {
+        "id": "0,35 cm",
+        "en": "0.35 cm"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Satu meter sama dengan 100 sentimeter. Jadi 3,5 m × 100 = 350 cm.",
+      "en": "One metre equals 100 centimetres. Therefore, 3.5 m × 100 = 350 cm."
+    },
+    "requiresCalculation": true,
+    "workedSolution": {
+      "formula": {
+        "id": "Sentimeter = meter × 100",
+        "en": "Centimetres = metres × 100"
+      },
+      "variables": {
+        "id": {
+          "panjang": "3,5 m",
+          "konversi": "1 m = 100 cm"
+        },
+        "en": {
+          "length": "3.5 m",
+          "conversion": "1 m = 100 cm"
+        }
+      },
+      "steps": [
+        {
+          "id": "Gunakan hubungan satuan: 1 m = 100 cm.",
+          "en": "Use the unit relationship: 1 m = 100 cm."
+        },
+        {
+          "id": "Kalikan 3,5 dengan 100: 3,5 × 100 = 350 cm.",
+          "en": "Multiply 3.5 by 100: 3.5 × 100 = 350 cm."
+        }
+      ],
+      "result": {
+        "id": "350 cm",
+        "en": "350 cm"
+      }
+    }
+  },
+  {
+    "id": "MAT-040",
+    "category": "math",
+    "difficulty": "medium",
+    "question": {
+      "id": "Sebuah balok memiliki panjang 8 cm, lebar 3 cm, dan tinggi 5 cm. Berapakah volumenya?",
+      "en": "A rectangular prism is 8 cm long, 3 cm wide, and 5 cm high. What is its volume?"
+    },
+    "options": {
+      "A": {
+        "id": "40 cm³",
+        "en": "40 cm³"
+      },
+      "B": {
+        "id": "80 cm³",
+        "en": "80 cm³"
+      },
+      "C": {
+        "id": "120 cm³",
+        "en": "120 cm³"
+      },
+      "D": {
+        "id": "160 cm³",
+        "en": "160 cm³"
+      }
+    },
+    "answer": "C",
+    "explanation": {
+      "id": "Volume balok = panjang × lebar × tinggi = 8 × 3 × 5 = 120 cm³.",
+      "en": "The volume of a rectangular prism is length × width × height = 8 × 3 × 5 = 120 cm³."
+    },
+    "requiresCalculation": true,
+    "workedSolution": {
+      "formula": {
+        "id": "Volume balok = p × l × t",
+        "en": "Rectangular prism volume = l × w × h"
+      },
+      "variables": {
+        "id": {
+          "panjang": "8 cm",
+          "lebar": "3 cm",
+          "tinggi": "5 cm"
+        },
+        "en": {
+          "length": "8 cm",
+          "width": "3 cm",
+          "height": "5 cm"
+        }
+      },
+      "steps": [
+        {
+          "id": "Masukkan ukuran ke rumus: V = 8 cm × 3 cm × 5 cm.",
+          "en": "Substitute the dimensions into the formula: V = 8 cm × 3 cm × 5 cm."
+        },
+        {
+          "id": "Hitung 8 × 3 = 24, lalu 24 × 5 = 120. Satuan cm³ berasal dari cm × cm × cm.",
+          "en": "Calculate 8 × 3 = 24, then 24 × 5 = 120. The unit cm³ comes from cm × cm × cm."
+        }
+      ],
+      "result": {
+        "id": "120 cm³",
+        "en": "120 cm³"
+      }
+    }
+  },
+  {
+    "id": "MAT-041",
+    "category": "math",
+    "difficulty": "medium",
+    "question": {
+      "id": "Tentukan suku ke-10 dari barisan aritmetika 4, 7, 10, 13, ...",
+      "en": "Find the 10th term of the arithmetic sequence 4, 7, 10, 13, ..."
+    },
+    "options": {
+      "A": {
+        "id": "28",
+        "en": "28"
+      },
+      "B": {
+        "id": "30",
+        "en": "30"
+      },
+      "C": {
+        "id": "31",
+        "en": "31"
+      },
+      "D": {
+        "id": "34",
+        "en": "34"
+      }
+    },
+    "answer": "C",
+    "explanation": {
+      "id": "Suku pertama 4 dan beda 3. Suku ke-10 = 4 + (10 − 1) × 3 = 31.",
+      "en": "The first term is 4 and the common difference is 3. The 10th term is 4 + (10 − 1) × 3 = 31."
+    },
+    "requiresCalculation": true,
+    "workedSolution": {
+      "formula": {
+        "id": "Uₙ = a + (n − 1)d",
+        "en": "aₙ = a + (n − 1)d"
+      },
+      "variables": {
+        "id": {
+          "a": "4 (suku pertama)",
+          "n": "10",
+          "d": "3 (beda)"
+        },
+        "en": {
+          "a": "4 (first term)",
+          "n": "10",
+          "d": "3 (common difference)"
+        }
+      },
+      "steps": [
+        {
+          "id": "Identifikasi a = 4, d = 7 − 4 = 3, dan n = 10.",
+          "en": "Identify a = 4, d = 7 − 4 = 3, and n = 10."
+        },
+        {
+          "id": "Masukkan ke rumus: U₁₀ = 4 + (10 − 1) × 3.",
+          "en": "Substitute into the formula: a₁₀ = 4 + (10 − 1) × 3."
+        },
+        {
+          "id": "Hitung 4 + 9 × 3 = 4 + 27 = 31.",
+          "en": "Calculate 4 + 9 × 3 = 4 + 27 = 31."
+        }
+      ],
+      "result": {
+        "id": "31",
+        "en": "31"
+      }
+    }
+  },
+  {
+    "id": "MAT-042",
+    "category": "math",
+    "difficulty": "medium",
+    "question": {
+      "id": "Jika 2x − 5 = 13, berapakah nilai x?",
+      "en": "If 2x − 5 = 13, what is the value of x?"
+    },
+    "options": {
+      "A": {
+        "id": "7",
+        "en": "7"
+      },
+      "B": {
+        "id": "8",
+        "en": "8"
+      },
+      "C": {
+        "id": "9",
+        "en": "9"
+      },
+      "D": {
+        "id": "10",
+        "en": "10"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Tambahkan 5 pada kedua ruas sehingga 2x = 18. Kemudian bagi kedua ruas dengan 2, sehingga x = 9.",
+      "en": "Add 5 to both sides to obtain 2x = 18. Then divide both sides by 2, so x = 9."
+    },
+    "requiresCalculation": true,
+    "workedSolution": {
+      "formula": {
+        "id": "Jika ax − b = c, maka x = (c + b) ÷ a",
+        "en": "If ax − b = c, then x = (c + b) ÷ a"
+      },
+      "variables": {
+        "id": {
+          "a": "2",
+          "b": "5",
+          "c": "13"
+        },
+        "en": {
+          "a": "2",
+          "b": "5",
+          "c": "13"
+        }
+      },
+      "steps": [
+        {
+          "id": "Persamaan awal: 2x − 5 = 13.",
+          "en": "Starting equation: 2x − 5 = 13."
+        },
+        {
+          "id": "Tambahkan 5 pada kedua ruas: 2x = 13 + 5 = 18.",
+          "en": "Add 5 to both sides: 2x = 13 + 5 = 18."
+        },
+        {
+          "id": "Bagi kedua ruas dengan 2: x = 18 ÷ 2 = 9.",
+          "en": "Divide both sides by 2: x = 18 ÷ 2 = 9."
+        }
+      ],
+      "result": {
+        "id": "x = 9",
+        "en": "x = 9"
+      }
+    }
+  },
+  {
+    "id": "MAT-043",
+    "category": "math",
+    "difficulty": "medium",
+    "question": {
+      "id": "Sebuah dadu bersisi enam yang adil dilempar sekali. Berapa peluang muncul angka genap?",
+      "en": "A fair six-sided die is rolled once. What is the probability of getting an even number?"
+    },
+    "options": {
+      "A": {
+        "id": "1/6",
+        "en": "1/6"
+      },
+      "B": {
+        "id": "1/3",
+        "en": "1/3"
+      },
+      "C": {
+        "id": "1/2",
+        "en": "1/2"
+      },
+      "D": {
+        "id": "2/3",
+        "en": "2/3"
+      }
+    },
+    "answer": "C",
+    "explanation": {
+      "id": "Angka genap yang mungkin adalah 2, 4, dan 6, yaitu 3 hasil dari 6 hasil yang sama peluangnya. Peluang = 3/6 = 1/2.",
+      "en": "The possible even outcomes are 2, 4, and 6: 3 outcomes out of 6 equally likely outcomes. Probability = 3/6 = 1/2."
+    },
+    "requiresCalculation": true,
+    "workedSolution": {
+      "formula": {
+        "id": "Peluang = jumlah hasil yang diinginkan ÷ jumlah seluruh hasil yang sama peluangnya",
+        "en": "Probability = number of favourable outcomes ÷ total number of equally likely outcomes"
+      },
+      "variables": {
+        "id": {
+          "hasil_diinginkan": "3 (2, 4, 6)",
+          "seluruh_hasil": "6 (1 sampai 6)"
+        },
+        "en": {
+          "favourable_outcomes": "3 (2, 4, 6)",
+          "total_outcomes": "6 (1 through 6)"
+        }
+      },
+      "steps": [
+        {
+          "id": "Ruang sampel dadu: {1, 2, 3, 4, 5, 6}, berjumlah 6 hasil.",
+          "en": "The die's sample space is {1, 2, 3, 4, 5, 6}, containing 6 outcomes."
+        },
+        {
+          "id": "Hasil genap adalah {2, 4, 6}, berjumlah 3 hasil.",
+          "en": "The even outcomes are {2, 4, 6}, containing 3 outcomes."
+        },
+        {
+          "id": "Hitung peluang: 3/6 = 1/2.",
+          "en": "Calculate the probability: 3/6 = 1/2."
+        }
+      ],
+      "result": {
+        "id": "1/2 atau 50%",
+        "en": "1/2 or 50%"
+      }
+    }
+  },
+  {
+    "id": "MAT-044",
+    "category": "math",
+    "difficulty": "hard",
+    "question": {
+      "id": "Sebuah trapesium memiliki sisi sejajar 10 cm dan 16 cm serta tinggi 5 cm. Berapakah luasnya?",
+      "en": "A trapezoid has parallel sides of 10 cm and 16 cm and a height of 5 cm. What is its area?"
+    },
+    "options": {
+      "A": {
+        "id": "55 cm²",
+        "en": "55 cm²"
+      },
+      "B": {
+        "id": "60 cm²",
+        "en": "60 cm²"
+      },
+      "C": {
+        "id": "65 cm²",
+        "en": "65 cm²"
+      },
+      "D": {
+        "id": "70 cm²",
+        "en": "70 cm²"
+      }
+    },
+    "answer": "C",
+    "explanation": {
+      "id": "Luas trapesium = 1/2 × jumlah sisi sejajar × tinggi = 1/2 × (10 + 16) × 5 = 65 cm².",
+      "en": "Trapezoid area = 1/2 × sum of parallel sides × height = 1/2 × (10 + 16) × 5 = 65 cm²."
+    },
+    "requiresCalculation": true,
+    "workedSolution": {
+      "formula": {
+        "id": "Luas = 1/2 × (a + b) × t",
+        "en": "Area = 1/2 × (a + b) × h"
+      },
+      "variables": {
+        "id": {
+          "a": "10 cm",
+          "b": "16 cm",
+          "t": "5 cm"
+        },
+        "en": {
+          "a": "10 cm",
+          "b": "16 cm",
+          "h": "5 cm"
+        }
+      },
+      "steps": [
+        {
+          "id": "Jumlahkan sisi sejajar: 10 + 16 = 26 cm.",
+          "en": "Add the parallel sides: 10 + 16 = 26 cm."
+        },
+        {
+          "id": "Kalikan dengan tinggi dan setengah: 1/2 × 26 × 5 = 65.",
+          "en": "Multiply by the height and one-half: 1/2 × 26 × 5 = 65."
+        },
+        {
+          "id": "Satuan luas adalah cm².",
+          "en": "The area unit is cm²."
+        }
+      ],
+      "result": {
+        "id": "65 cm²",
+        "en": "65 cm²"
+      }
+    }
+  },
+  {
+    "id": "MAT-045",
+    "category": "math",
+    "difficulty": "hard",
+    "question": {
+      "id": "Sebuah tangki berbentuk balok berukuran 50 cm × 40 cm × 30 cm terisi penuh air. Berapa volumenya dalam liter? (1.000 cm³ = 1 liter)",
+      "en": "A rectangular tank measuring 50 cm × 40 cm × 30 cm is full of water. What is its volume in litres? (1,000 cm³ = 1 litre)"
+    },
+    "options": {
+      "A": {
+        "id": "6 liter",
+        "en": "6 litres"
+      },
+      "B": {
+        "id": "60 liter",
+        "en": "60 litres"
+      },
+      "C": {
+        "id": "600 liter",
+        "en": "600 litres"
+      },
+      "D": {
+        "id": "6.000 liter",
+        "en": "6,000 litres"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Volume = 50 × 40 × 30 = 60.000 cm³. Konversi ke liter: 60.000 ÷ 1.000 = 60 liter.",
+      "en": "Volume = 50 × 40 × 30 = 60,000 cm³. Convert to litres: 60,000 ÷ 1,000 = 60 litres."
+    },
+    "requiresCalculation": true,
+    "workedSolution": {
+      "formula": {
+        "id": "Volume balok = p × l × t; liter = volume (cm³) ÷ 1.000",
+        "en": "Rectangular prism volume = l × w × h; litres = volume (cm³) ÷ 1,000"
+      },
+      "variables": {
+        "id": {
+          "panjang": "50 cm",
+          "lebar": "40 cm",
+          "tinggi": "30 cm"
+        },
+        "en": {
+          "length": "50 cm",
+          "width": "40 cm",
+          "height": "30 cm"
+        }
+      },
+      "steps": [
+        {
+          "id": "Hitung volume: 50 × 40 × 30 = 60.000 cm³.",
+          "en": "Calculate the volume: 50 × 40 × 30 = 60,000 cm³."
+        },
+        {
+          "id": "Gunakan konversi 1.000 cm³ = 1 liter.",
+          "en": "Use the conversion 1,000 cm³ = 1 litre."
+        },
+        {
+          "id": "Bagi 60.000 dengan 1.000: hasilnya 60 liter.",
+          "en": "Divide 60,000 by 1,000: the result is 60 litres."
+        }
+      ],
+      "result": {
+        "id": "60 liter",
+        "en": "60 litres"
+      }
+    }
+  },
+  {
+    "id": "MAT-046",
+    "category": "math",
+    "difficulty": "hard",
+    "question": {
+      "id": "Rata-rata dari lima bilangan adalah 12. Empat bilangan pertama berjumlah 44. Berapakah bilangan kelima?",
+      "en": "The mean of five numbers is 12. The first four numbers have a sum of 44. What is the fifth number?"
+    },
+    "options": {
+      "A": {
+        "id": "12",
+        "en": "12"
+      },
+      "B": {
+        "id": "14",
+        "en": "14"
+      },
+      "C": {
+        "id": "16",
+        "en": "16"
+      },
+      "D": {
+        "id": "18",
+        "en": "18"
+      }
+    },
+    "answer": "C",
+    "explanation": {
+      "id": "Jumlah lima bilangan = 5 × 12 = 60. Bilangan kelima = 60 − 44 = 16.",
+      "en": "The sum of the five numbers is 5 × 12 = 60. The fifth number is 60 − 44 = 16."
+    },
+    "requiresCalculation": true,
+    "workedSolution": {
+      "formula": {
+        "id": "Rata-rata = jumlah nilai ÷ banyak nilai; jumlah nilai = rata-rata × banyak nilai",
+        "en": "Mean = sum of values ÷ number of values; sum of values = mean × number of values"
+      },
+      "variables": {
+        "id": {
+          "rata_rata": "12",
+          "banyak_bilangan": "5",
+          "jumlah_empat_bilangan": "44"
+        },
+        "en": {
+          "mean": "12",
+          "number_of_values": "5",
+          "sum_of_first_four": "44"
+        }
+      },
+      "steps": [
+        {
+          "id": "Cari jumlah kelima bilangan: 12 × 5 = 60.",
+          "en": "Find the sum of all five numbers: 12 × 5 = 60."
+        },
+        {
+          "id": "Kurangi jumlah empat bilangan yang diketahui: 60 − 44 = 16.",
+          "en": "Subtract the known sum of the first four numbers: 60 − 44 = 16."
+        }
+      ],
+      "result": {
+        "id": "16",
+        "en": "16"
+      }
+    }
+  },
+  {
+    "id": "MAT-047",
+    "category": "math",
+    "difficulty": "hard",
+    "question": {
+      "id": "Sebuah pekerjaan dapat diselesaikan 6 pekerja dengan kecepatan sama dalam 10 hari. Jika jumlah pekerja menjadi 12 dan produktivitas tiap pekerja tetap, berapa hari yang diperlukan?",
+      "en": "Six workers can complete a job in 10 days at the same rate. If the workforce increases to 12 workers and each worker's productivity stays constant, how many days are needed?"
+    },
+    "options": {
+      "A": {
+        "id": "4 hari",
+        "en": "4 days"
+      },
+      "B": {
+        "id": "5 hari",
+        "en": "5 days"
+      },
+      "C": {
+        "id": "6 hari",
+        "en": "6 days"
+      },
+      "D": {
+        "id": "8 hari",
+        "en": "8 days"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Total pekerjaan tetap 6 × 10 = 60 hari-orang. Dengan 12 pekerja, waktu = 60 ÷ 12 = 5 hari. Ini mengasumsikan semua pekerja bekerja dengan laju sama dan tidak saling menghambat.",
+      "en": "The total work is 6 × 10 = 60 worker-days. With 12 workers, time = 60 ÷ 12 = 5 days. This assumes all workers work at the same rate without interfering with one another."
+    },
+    "requiresCalculation": true,
+    "workedSolution": {
+      "formula": {
+        "id": "Pekerjaan tetap: pekerja₁ × waktu₁ = pekerja₂ × waktu₂",
+        "en": "For a fixed amount of work: workers₁ × time₁ = workers₂ × time₂"
+      },
+      "variables": {
+        "id": {
+          "pekerja_awal": "6 orang",
+          "waktu_awal": "10 hari",
+          "pekerja_baru": "12 orang"
+        },
+        "en": {
+          "initial_workers": "6 workers",
+          "initial_time": "10 days",
+          "new_workers": "12 workers"
+        }
+      },
+      "steps": [
+        {
+          "id": "Hitung total beban kerja: 6 × 10 = 60 hari-orang.",
+          "en": "Calculate the total workload: 6 × 10 = 60 worker-days."
+        },
+        {
+          "id": "Bagi total beban kerja dengan 12 pekerja: 60 ÷ 12 = 5 hari.",
+          "en": "Divide the total workload by 12 workers: 60 ÷ 12 = 5 days."
+        }
+      ],
+      "result": {
+        "id": "5 hari",
+        "en": "5 days"
+      }
+    }
   }
 ]
