@@ -3846,5 +3846,545 @@
         "en": "IDR 120,000"
       }
     }
+  },
+  {
+    "id": "MAT-028",
+    "category": "math",
+    "difficulty": "easy",
+    "question": {
+      "id": "Berapakah hasil 3/4 × 20?",
+      "en": "What is 3/4 × 20?"
+    },
+    "options": {
+      "A": {
+        "id": "12",
+        "en": "12"
+      },
+      "B": {
+        "id": "15",
+        "en": "15"
+      },
+      "C": {
+        "id": "16",
+        "en": "16"
+      },
+      "D": {
+        "id": "18",
+        "en": "18"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Ubah perkalian pecahan menjadi 20 ÷ 4 × 3 = 5 × 3 = 15.",
+      "en": "Convert the fraction multiplication to 20 ÷ 4 × 3 = 5 × 3 = 15."
+    },
+    "requiresCalculation": true,
+    "workedSolution": {
+      "formula": {
+        "id": "3/4 × n = (n ÷ 4) × 3",
+        "en": "n = 20"
+      },
+      "variables": {
+        "id": {
+          "nilai": "20 ÷ 4 = 5; 5 × 3 = 15"
+        },
+        "en": {
+          "values": "20 ÷ 4 = 5; 5 × 3 = 15"
+        }
+      },
+      "steps": [
+        {
+          "id": "15",
+          "en": "15"
+        }
+      ],
+      "result": {}
+    }
+  },
+  {
+    "id": "MAT-029",
+    "category": "math",
+    "difficulty": "easy",
+    "question": {
+      "id": "Berapakah 15% dari 200?",
+      "en": "What is 15% of 200?"
+    },
+    "options": {
+      "A": {
+        "id": "20",
+        "en": "20"
+      },
+      "B": {
+        "id": "25",
+        "en": "25"
+      },
+      "C": {
+        "id": "30",
+        "en": "30"
+      },
+      "D": {
+        "id": "35",
+        "en": "35"
+      }
+    },
+    "answer": "C",
+    "explanation": {
+      "id": "15% = 15/100 = 0,15. Kemudian 0,15 × 200 = 30.",
+      "en": "15% = 15/100 = 0.15. Then 0.15 × 200 = 30."
+    },
+    "requiresCalculation": true,
+    "workedSolution": {
+      "formula": {
+        "id": "Bagian = persentase ÷ 100 × nilai keseluruhan",
+        "en": "persentase = 15%; nilai = 200"
+      },
+      "variables": {
+        "id": {
+          "nilai": "15 ÷ 100 = 0,15; 0,15 × 200 = 30"
+        },
+        "en": {
+          "values": "15 ÷ 100 = 0,15; 0,15 × 200 = 30"
+        }
+      },
+      "steps": [
+        {
+          "id": "30",
+          "en": "30"
+        }
+      ],
+      "result": {}
+    }
+  },
+  {
+    "id": "MAT-030",
+    "category": "math",
+    "difficulty": "medium",
+    "question": {
+      "id": "Sebuah persegi memiliki sisi 9 cm. Berapakah kelilingnya?",
+      "en": "A square has a side length of 9 cm. What is its perimeter?"
+    },
+    "options": {
+      "A": {
+        "id": "18 cm",
+        "en": "18 cm"
+      },
+      "B": {
+        "id": "27 cm",
+        "en": "27 cm"
+      },
+      "C": {
+        "id": "36 cm",
+        "en": "36 cm"
+      },
+      "D": {
+        "id": "81 cm",
+        "en": "81 cm"
+      }
+    },
+    "answer": "C",
+    "explanation": {
+      "id": "Keliling persegi adalah empat kali panjang sisi: 4 × 9 = 36 cm.",
+      "en": "A square's perimeter is four times its side length: 4 × 9 = 36 cm."
+    },
+    "requiresCalculation": true,
+    "workedSolution": {
+      "formula": {
+        "id": "Keliling = 4 × sisi",
+        "en": "sisi = 9 cm"
+      },
+      "variables": {
+        "id": {
+          "nilai": "K = 4 × 9 cm = 36 cm"
+        },
+        "en": {
+          "values": "K = 4 × 9 cm = 36 cm"
+        }
+      },
+      "steps": [
+        {
+          "id": "36 cm",
+          "en": "36 cm"
+        }
+      ],
+      "result": {}
+    }
+  },
+  {
+    "id": "MAT-031",
+    "category": "math",
+    "difficulty": "medium",
+    "question": {
+      "id": "Jika 5x = 45, berapakah nilai x?",
+      "en": "If 5x = 45, what is x?"
+    },
+    "options": {
+      "A": {
+        "id": "7",
+        "en": "7"
+      },
+      "B": {
+        "id": "8",
+        "en": "8"
+      },
+      "C": {
+        "id": "9",
+        "en": "9"
+      },
+      "D": {
+        "id": "10",
+        "en": "10"
+      }
+    },
+    "answer": "C",
+    "explanation": {
+      "id": "Bagi kedua ruas dengan 5: x = 45 ÷ 5 = 9.",
+      "en": "Divide both sides by 5: x = 45 ÷ 5 = 9."
+    },
+    "requiresCalculation": true,
+    "workedSolution": {
+      "formula": {
+        "id": "Jika ax = b, maka x = b ÷ a",
+        "en": "a = 5; b = 45"
+      },
+      "variables": {
+        "id": {
+          "nilai": "x = 45 ÷ 5 = 9"
+        },
+        "en": {
+          "values": "x = 45 ÷ 5 = 9"
+        }
+      },
+      "steps": [
+        {
+          "id": "x = 9",
+          "en": "x = 9"
+        }
+      ],
+      "result": {}
+    }
+  },
+  {
+    "id": "MAT-032",
+    "category": "math",
+    "difficulty": "medium",
+    "question": {
+      "id": "Sebuah barang dibeli seharga Rp80.000 dan dijual Rp100.000. Berapa persentase keuntungan terhadap harga beli?",
+      "en": "An item is bought for IDR 80,000 and sold for IDR 100,000. What is the profit percentage based on the purchase price?"
+    },
+    "options": {
+      "A": {
+        "id": "20%",
+        "en": "20%"
+      },
+      "B": {
+        "id": "25%",
+        "en": "25%"
+      },
+      "C": {
+        "id": "30%",
+        "en": "30%"
+      },
+      "D": {
+        "id": "35%",
+        "en": "35%"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Keuntungan = 100.000 − 80.000 = 20.000. Persentase = 20.000 ÷ 80.000 × 100% = 25%.",
+      "en": "Profit = 100,000 − 80,000 = 20,000. Percentage = 20,000 ÷ 80,000 × 100% = 25%."
+    },
+    "requiresCalculation": true,
+    "workedSolution": {
+      "formula": {
+        "id": "Persentase keuntungan = (harga jual − harga beli) ÷ harga beli × 100%",
+        "en": "harga beli = Rp80.000; harga jual = Rp100.000"
+      },
+      "variables": {
+        "id": {
+          "nilai": "Keuntungan = Rp20.000; 20.000 ÷ 80.000 × 100% = 25%"
+        },
+        "en": {
+          "values": "Keuntungan = Rp20.000; 20.000 ÷ 80.000 × 100% = 25%"
+        }
+      },
+      "steps": [
+        {
+          "id": "25%",
+          "en": "25%"
+        }
+      ],
+      "result": {}
+    }
+  },
+  {
+    "id": "MAT-033",
+    "category": "math",
+    "difficulty": "medium",
+    "question": {
+      "id": "Suhu naik dari 18°C menjadi 27°C. Berapa kenaikan suhunya?",
+      "en": "The temperature rises from 18°C to 27°C. What is the increase?"
+    },
+    "options": {
+      "A": {
+        "id": "7°C",
+        "en": "7°C"
+      },
+      "B": {
+        "id": "8°C",
+        "en": "8°C"
+      },
+      "C": {
+        "id": "9°C",
+        "en": "9°C"
+      },
+      "D": {
+        "id": "10°C",
+        "en": "10°C"
+      }
+    },
+    "answer": "C",
+    "explanation": {
+      "id": "Kenaikan suhu adalah suhu akhir dikurangi suhu awal: 27 − 18 = 9°C.",
+      "en": "The temperature increase is final temperature minus initial temperature: 27 − 18 = 9°C."
+    },
+    "requiresCalculation": true,
+    "workedSolution": {
+      "formula": {
+        "id": "Kenaikan = nilai akhir − nilai awal",
+        "en": "awal = 18°C; akhir = 27°C"
+      },
+      "variables": {
+        "id": {
+          "nilai": "27°C − 18°C = 9°C"
+        },
+        "en": {
+          "values": "27°C − 18°C = 9°C"
+        }
+      },
+      "steps": [
+        {
+          "id": "9°C",
+          "en": "9°C"
+        }
+      ],
+      "result": {}
+    }
+  },
+  {
+    "id": "MAT-034",
+    "category": "math",
+    "difficulty": "hard",
+    "question": {
+      "id": "Sebuah segitiga memiliki alas 12 cm dan tinggi 8 cm. Berapakah luasnya?",
+      "en": "A triangle has a base of 12 cm and a height of 8 cm. What is its area?"
+    },
+    "options": {
+      "A": {
+        "id": "36 cm²",
+        "en": "36 cm²"
+      },
+      "B": {
+        "id": "48 cm²",
+        "en": "48 cm²"
+      },
+      "C": {
+        "id": "72 cm²",
+        "en": "72 cm²"
+      },
+      "D": {
+        "id": "96 cm²",
+        "en": "96 cm²"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Luas segitiga = 1/2 × alas × tinggi = 1/2 × 12 × 8 = 48 cm².",
+      "en": "Triangle area = 1/2 × base × height = 1/2 × 12 × 8 = 48 cm²."
+    },
+    "requiresCalculation": true,
+    "workedSolution": {
+      "formula": {
+        "id": "Luas = 1/2 × alas × tinggi",
+        "en": "alas = 12 cm; tinggi = 8 cm"
+      },
+      "variables": {
+        "id": {
+          "nilai": "L = 1/2 × 12 × 8 = 48 cm²"
+        },
+        "en": {
+          "values": "L = 1/2 × 12 × 8 = 48 cm²"
+        }
+      },
+      "steps": [
+        {
+          "id": "48 cm²",
+          "en": "48 cm²"
+        }
+      ],
+      "result": {}
+    }
+  },
+  {
+    "id": "MAT-035",
+    "category": "math",
+    "difficulty": "hard",
+    "question": {
+      "id": "Sebuah kendaraan menempuh 180 km dengan kecepatan rata-rata 60 km/jam. Berapa waktu tempuhnya?",
+      "en": "A vehicle travels 180 km at an average speed of 60 km/h. How long does the trip take?"
+    },
+    "options": {
+      "A": {
+        "id": "2 jam",
+        "en": "2 jam"
+      },
+      "B": {
+        "id": "3 jam",
+        "en": "3 jam"
+      },
+      "C": {
+        "id": "4 jam",
+        "en": "4 jam"
+      },
+      "D": {
+        "id": "5 jam",
+        "en": "5 jam"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Waktu = jarak ÷ kecepatan = 180 ÷ 60 = 3 jam.",
+      "en": "Time = distance ÷ speed = 180 ÷ 60 = 3 hours."
+    },
+    "requiresCalculation": true,
+    "workedSolution": {
+      "formula": {
+        "id": "Waktu = jarak ÷ kecepatan",
+        "en": "jarak = 180 km; kecepatan = 60 km/jam"
+      },
+      "variables": {
+        "id": {
+          "nilai": "t = 180 ÷ 60 = 3 jam"
+        },
+        "en": {
+          "values": "t = 180 ÷ 60 = 3 jam"
+        }
+      },
+      "steps": [
+        {
+          "id": "3 jam",
+          "en": "3 jam"
+        }
+      ],
+      "result": {}
+    }
+  },
+  {
+    "id": "MAT-036",
+    "category": "math",
+    "difficulty": "hard",
+    "question": {
+      "id": "Hitung hasil 2,5 × 1,2.",
+      "en": "Calculate 2.5 × 1.2."
+    },
+    "options": {
+      "A": {
+        "id": "2,0",
+        "en": "2,0"
+      },
+      "B": {
+        "id": "2,5",
+        "en": "2,5"
+      },
+      "C": {
+        "id": "3,0",
+        "en": "3,0"
+      },
+      "D": {
+        "id": "3,5",
+        "en": "3,5"
+      }
+    },
+    "answer": "C",
+    "explanation": {
+      "id": "25 × 12 = 300. Karena ada dua angka di belakang koma secara keseluruhan, hasilnya 3,00 atau 3.",
+      "en": "25 × 12 = 300. Since there are two decimal places in total, the result is 3.00 or 3."
+    },
+    "requiresCalculation": true,
+    "workedSolution": {
+      "formula": {
+        "id": "Perkalian desimal: kalikan tanpa koma, lalu letakkan koma sesuai jumlah tempat desimal kedua faktor",
+        "en": "2,5 memiliki 1 tempat desimal; 1,2 memiliki 1 tempat desimal"
+      },
+      "variables": {
+        "id": {
+          "nilai": "25 × 12 = 300; dua tempat desimal menghasilkan 3,00"
+        },
+        "en": {
+          "values": "25 × 12 = 300; dua tempat desimal menghasilkan 3,00"
+        }
+      },
+      "steps": [
+        {
+          "id": "3,0",
+          "en": "3,0"
+        }
+      ],
+      "result": {}
+    }
+  },
+  {
+    "id": "MAT-037",
+    "category": "math",
+    "difficulty": "hard",
+    "question": {
+      "id": "Data 4, 6, 8, 10, dan 12 memiliki median berapa?",
+      "en": "What is the median of 4, 6, 8, 10, and 12?"
+    },
+    "options": {
+      "A": {
+        "id": "6",
+        "en": "6"
+      },
+      "B": {
+        "id": "7",
+        "en": "7"
+      },
+      "C": {
+        "id": "8",
+        "en": "8"
+      },
+      "D": {
+        "id": "10",
+        "en": "10"
+      }
+    },
+    "answer": "C",
+    "explanation": {
+      "id": "Data sudah berurutan dan berjumlah lima. Median adalah nilai tengah, yaitu nilai ketiga: 8.",
+      "en": "The data are ordered and contain five values. The median is the middle, third value: 8."
+    },
+    "requiresCalculation": true,
+    "workedSolution": {
+      "formula": {
+        "id": "Median untuk n ganjil = nilai pada posisi (n + 1) ÷ 2 setelah data diurutkan",
+        "en": "n = 5; posisi tengah = (5 + 1) ÷ 2 = 3"
+      },
+      "variables": {
+        "id": {
+          "nilai": "Nilai ke-3 dari 4, 6, 8, 10, 12 adalah 8"
+        },
+        "en": {
+          "values": "Nilai ke-3 dari 4, 6, 8, 10, 12 adalah 8"
+        }
+      },
+      "steps": [
+        {
+          "id": "8",
+          "en": "8"
+        }
+      ],
+      "result": {}
+    }
   }
 ]
