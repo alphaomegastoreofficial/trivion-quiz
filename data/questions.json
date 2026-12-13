@@ -7700,5 +7700,1245 @@
       "id": "RGB menggunakan merah, hijau, dan biru sebagai tiga komponen warna aditif.",
       "en": "RGB uses red, green, and blue as its three additive color components."
     }
+  },
+  {
+    "id": "TEC-001",
+    "category": "technology",
+    "difficulty": "easy",
+    "question": {
+      "id": "Apa fungsi utama sistem operasi pada komputer?",
+      "en": "What is the primary function of an operating system on a computer?"
+    },
+    "options": {
+      "A": {
+        "id": [
+          "Mengelola perangkat keras dan sumber daya perangkat lunak",
+          "Manage hardware and software resources",
+          "Mendesain situs web secara otomatis",
+          "Automatically design websites",
+          "Menggantikan seluruh komponen perangkat keras",
+          "Replace all hardware components",
+          "Menyediakan koneksi internet tanpa jaringan",
+          "Provide internet without a network"
+        ],
+        "en": "A"
+      },
+      "B": {
+        "id": "Sistem operasi mengelola sumber daya perangkat, menjalankan aplikasi, dan menyediakan antarmuka bagi pengguna.",
+        "en": "An operating system manages device resources, runs applications, and provides an interface for users."
+      },
+      "C": {},
+      "D": {}
+    },
+    "explanation": {}
+  },
+  {
+    "id": "TEC-002",
+    "category": "technology",
+    "difficulty": "easy",
+    "question": {
+      "id": "Apa kepanjangan dari URL?",
+      "en": "What does URL stand for?"
+    },
+    "options": {
+      "A": {
+        "id": [
+          "Uniform Resource Locator",
+          "Uniform Resource Locator",
+          "Universal Reading Link",
+          "Universal Reading Link",
+          "Unified Routing Language",
+          "Unified Routing Language",
+          "User Reference Location",
+          "User Reference Location"
+        ],
+        "en": "A"
+      },
+      "B": {
+        "id": "URL adalah alamat yang digunakan untuk menemukan sumber daya di internet.",
+        "en": "A URL is an address used to locate a resource on the internet."
+      },
+      "C": {},
+      "D": {}
+    },
+    "explanation": {}
+  },
+  {
+    "id": "TEC-003",
+    "category": "technology",
+    "difficulty": "medium",
+    "question": {
+      "id": "Standar Wi-Fi IEEE 802.11 terutama digunakan untuk komunikasi jenis apa?",
+      "en": "The IEEE 802.11 standard is primarily used for which type of communication?"
+    },
+    "options": {
+      "A": {
+        "id": [
+          "Jaringan nirkabel lokal",
+          "Wireless local networking",
+          "Penyimpanan optik",
+          "Optical storage",
+          "Pencetakan tiga dimensi",
+          "Three-dimensional printing",
+          "Komunikasi satelit navigasi",
+          "Navigation satellite communication"
+        ],
+        "en": "A"
+      },
+      "B": {
+        "id": "Keluarga standar IEEE 802.11 mendefinisikan teknologi jaringan area lokal nirkabel yang umum dikenal sebagai Wi-Fi.",
+        "en": "The IEEE 802.11 family defines wireless local area networking technologies commonly known as Wi-Fi."
+      },
+      "C": {},
+      "D": {}
+    },
+    "explanation": {}
+  },
+  {
+    "id": "TEC-004",
+    "category": "technology",
+    "difficulty": "easy",
+    "question": {
+      "id": "Apa fungsi utama peramban web?",
+      "en": "What is the main function of a web browser?"
+    },
+    "options": {
+      "A": {
+        "id": [
+          "Mengakses dan menampilkan halaman web",
+          "Access and display web pages",
+          "Mengatur tegangan listrik",
+          "Regulate electrical voltage",
+          "Mengompresi semua berkas secara permanen",
+          "Permanently compress all files",
+          "Menggantikan sistem operasi",
+          "Replace the operating system"
+        ],
+        "en": "A"
+      },
+      "B": {
+        "id": "Peramban meminta sumber daya web dan menampilkan konten seperti HTML, CSS, dan media kepada pengguna.",
+        "en": "A browser requests web resources and displays content such as HTML, CSS, and media to users."
+      },
+      "C": {},
+      "D": {}
+    },
+    "explanation": {}
+  },
+  {
+    "id": "TEC-005",
+    "category": "technology",
+    "difficulty": "medium",
+    "question": {
+      "id": "Dalam keamanan digital, autentikasi dua faktor menambahkan apa pada proses masuk?",
+      "en": "In digital security, what does two-factor authentication add to the sign-in process?"
+    },
+    "options": {
+      "A": {
+        "id": [
+          "Faktor verifikasi kedua yang berbeda",
+          "A second, distinct verification factor",
+          "Dua nama pengguna yang sama",
+          "Two identical usernames",
+          "Penghapusan kata sandi secara otomatis",
+          "Automatic password deletion",
+          "Akses administrator untuk semua pengguna",
+          "Administrator access for all users"
+        ],
+        "en": "A"
+      },
+      "B": {
+        "id": "Autentikasi dua faktor meminta dua bukti dari kategori faktor berbeda, misalnya kata sandi dan kode dari perangkat.",
+        "en": "Two-factor authentication requires two proofs from different factor categories, such as a password and a device-generated code."
+      },
+      "C": {},
+      "D": {}
+    },
+    "explanation": {}
+  },
+  {
+    "id": "TEC-006",
+    "category": "technology",
+    "difficulty": "easy",
+    "question": {
+      "id": "Apa kepanjangan CPU?",
+      "en": "What does CPU stand for?"
+    },
+    "options": {
+      "A": {
+        "id": [
+          "Central Processing Unit",
+          "Central Processing Unit",
+          "Computer Primary Utility",
+          "Computer Primary Utility",
+          "Central Program Upload",
+          "Central Program Upload",
+          "Core Peripheral Unit",
+          "Core Peripheral Unit"
+        ],
+        "en": "A"
+      },
+      "B": {
+        "id": "CPU adalah unit pemrosesan pusat yang menjalankan instruksi dan mengoordinasikan banyak operasi komputasi.",
+        "en": "The CPU is the central processing unit that executes instructions and coordinates many computing operations."
+      },
+      "C": {},
+      "D": {}
+    },
+    "explanation": {}
+  },
+  {
+    "id": "TEC-007",
+    "category": "technology",
+    "difficulty": "medium",
+    "question": {
+      "id": "Apa tujuan utama enkripsi data?",
+      "en": "What is the primary purpose of data encryption?"
+    },
+    "options": {
+      "A": {
+        "id": [
+          "Mengubah data agar hanya pihak berwenang dengan kunci yang sesuai dapat membacanya",
+          "Transform data so only authorized parties with the proper key can read it",
+          "Mempercepat semua koneksi internet",
+          "Speed up every internet connection",
+          "Menghapus kebutuhan pencadangan",
+          "Remove the need for backups",
+          "Membuat data selalu tersedia tanpa gangguan",
+          "Make data perpetually available"
+        ],
+        "en": "A"
+      },
+      "B": {
+        "id": "Enkripsi melindungi kerahasiaan dengan mengubah data menjadi bentuk yang tidak mudah dibaca tanpa kunci dekripsi.",
+        "en": "Encryption protects confidentiality by transforming data into a form that is not readily readable without a decryption key."
+      },
+      "C": {},
+      "D": {}
+    },
+    "explanation": {}
+  },
+  {
+    "id": "TEC-008",
+    "category": "technology",
+    "difficulty": "easy",
+    "question": {
+      "id": "Ekstensi berkas .pdf umumnya merujuk pada format apa?",
+      "en": "The .pdf file extension generally refers to which format?"
+    },
+    "options": {
+      "A": {
+        "id": [
+          "Portable Document Format",
+          "Portable Document Format",
+          "Personal Data Folder",
+          "Personal Data Folder",
+          "Program Design File",
+          "Program Design File",
+          "Public Display Font",
+          "Public Display Font"
+        ],
+        "en": "A"
+      },
+      "B": {
+        "id": "PDF dirancang untuk menyajikan dokumen secara konsisten di berbagai perangkat dan sistem.",
+        "en": "PDF is designed to present documents consistently across devices and systems."
+      },
+      "C": {},
+      "D": {}
+    },
+    "explanation": {}
+  },
+  {
+    "id": "GEO-001",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": {
+      "id": "Garis khatulistiwa membagi Bumi menjadi belahan apa?",
+      "en": "The equator divides Earth into which hemispheres?"
+    },
+    "options": {
+      "A": {
+        "id": [
+          "Utara dan Selatan",
+          "Northern and Southern",
+          "Timur dan Barat",
+          "Eastern and Western",
+          "Atas dan bawah",
+          "Upper and lower",
+          "Daratan dan lautan",
+          "Land and ocean"
+        ],
+        "en": "A"
+      },
+      "B": {
+        "id": "Khatulistiwa adalah garis lintang 0 derajat yang memisahkan belahan Bumi utara dan selatan.",
+        "en": "The equator is the zero-degree latitude line separating Earth's Northern and Southern Hemispheres."
+      },
+      "C": {},
+      "D": {}
+    },
+    "explanation": {}
+  },
+  {
+    "id": "GEO-002",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": {
+      "id": "Benua manakah yang seluruh wilayah daratannya berada di belahan Bumi Selatan?",
+      "en": "Which continent lies entirely in the Southern Hemisphere?"
+    },
+    "options": {
+      "A": {
+        "id": [
+          "Antarktika",
+          "Antarctica",
+          "Eropa",
+          "Europe",
+          "Amerika Utara",
+          "North America",
+          "Asia",
+          "Asia"
+        ],
+        "en": "A"
+      },
+      "B": {
+        "id": "Antarktika terletak mengelilingi Kutub Selatan dan seluruh wilayah benuanya berada di selatan khatulistiwa.",
+        "en": "Antarctica surrounds the South Pole, and the entire continent lies south of the equator."
+      },
+      "C": {},
+      "D": {}
+    },
+    "explanation": {}
+  },
+  {
+    "id": "GEO-003",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": {
+      "id": "Selat Malaka terletak di antara Semenanjung Malaya dan pulau apa?",
+      "en": "The Strait of Malacca lies between the Malay Peninsula and which island?"
+    },
+    "options": {
+      "A": {
+        "id": [
+          "Sumatra",
+          "Sumatra",
+          "Jawa",
+          "Java",
+          "Sulawesi",
+          "Sulawesi",
+          "Borneo bagian utara saja",
+          "Only northern Borneo"
+        ],
+        "en": "A"
+      },
+      "B": {
+        "id": "Selat Malaka memisahkan Semenanjung Malaya dari Pulau Sumatra dan menjadi jalur pelayaran penting.",
+        "en": "The Strait of Malacca separates the Malay Peninsula from Sumatra and is an important shipping route."
+      },
+      "C": {},
+      "D": {}
+    },
+    "explanation": {}
+  },
+  {
+    "id": "GEO-004",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": {
+      "id": "Apa nama garis lintang 0 derajat?",
+      "en": "What is the name of the zero-degree latitude line?"
+    },
+    "options": {
+      "A": {
+        "id": [
+          "Khatulistiwa",
+          "Equator",
+          "Meridian utama",
+          "Prime meridian",
+          "Garis balik utara",
+          "Tropic of Cancer",
+          "Lingkar Arktik",
+          "Arctic Circle"
+        ],
+        "en": "A"
+      },
+      "B": {
+        "id": "Khatulistiwa merupakan acuan lintang nol derajat.",
+        "en": "The equator is the reference line at zero degrees latitude."
+      },
+      "C": {},
+      "D": {}
+    },
+    "explanation": {}
+  },
+  {
+    "id": "GEO-005",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": {
+      "id": "Pegunungan Andes membentang terutama di sisi mana Benua Amerika Selatan?",
+      "en": "Along which side of South America do the Andes Mountains mainly extend?"
+    },
+    "options": {
+      "A": {
+        "id": [
+          "Barat",
+          "West",
+          "Timur",
+          "East",
+          "Utara saja",
+          "North only",
+          "Tenggara saja",
+          "Southeast only"
+        ],
+        "en": "A"
+      },
+      "B": {
+        "id": "Pegunungan Andes membentang panjang di sepanjang tepi barat Amerika Selatan.",
+        "en": "The Andes extend for a great distance along the western edge of South America."
+      },
+      "C": {},
+      "D": {}
+    },
+    "explanation": {}
+  },
+  {
+    "id": "GEO-006",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": {
+      "id": "Negara Jepang berada di kawasan dunia mana?",
+      "en": "In which world region is Japan located?"
+    },
+    "options": {
+      "A": {
+        "id": [
+          "Asia Timur",
+          "East Asia",
+          "Asia Barat",
+          "West Asia",
+          "Eropa Utara",
+          "Northern Europe",
+          "Afrika Selatan",
+          "Southern Africa"
+        ],
+        "en": "A"
+      },
+      "B": {
+        "id": "Jepang adalah negara kepulauan di Asia Timur, di Samudra Pasifik bagian barat laut.",
+        "en": "Japan is an island country in East Asia, in the northwestern Pacific Ocean."
+      },
+      "C": {},
+      "D": {}
+    },
+    "explanation": {}
+  },
+  {
+    "id": "GEO-007",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": {
+      "id": "Apa yang ditunjukkan oleh skala pada peta?",
+      "en": "What does a map scale indicate?"
+    },
+    "options": {
+      "A": {
+        "id": [
+          "Perbandingan jarak pada peta dengan jarak sebenarnya",
+          "The relationship between map distance and actual distance",
+          "Ketinggian semua gunung",
+          "The elevation of every mountain",
+          "Jumlah penduduk suatu negara",
+          "The population of a country",
+          "Arah angin harian",
+          "Daily wind direction"
+        ],
+        "en": "A"
+      },
+      "B": {
+        "id": "Skala peta menyatakan rasio antara ukuran pada peta dan jarak yang diwakilinya di permukaan bumi.",
+        "en": "A map scale expresses the ratio between a measurement on the map and the distance it represents on Earth."
+      },
+      "C": {},
+      "D": {}
+    },
+    "explanation": {}
+  },
+  {
+    "id": "GEO-008",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": {
+      "id": "Samudra yang berada di antara Afrika, Asia, dan Australia adalah samudra apa?",
+      "en": "Which ocean lies between Africa, Asia, and Australia?"
+    },
+    "options": {
+      "A": {
+        "id": [
+          "Samudra Hindia",
+          "Indian Ocean",
+          "Samudra Atlantik",
+          "Atlantic Ocean",
+          "Samudra Arktik",
+          "Arctic Ocean",
+          "Samudra Selatan saja",
+          "Southern Ocean only"
+        ],
+        "en": "A"
+      },
+      "B": {
+        "id": "Samudra Hindia berbatasan dengan Afrika di barat, Asia di utara, dan Australia di timur.",
+        "en": "The Indian Ocean is bordered by Africa to the west, Asia to the north, and Australia to the east."
+      },
+      "C": {},
+      "D": {}
+    },
+    "explanation": {}
+  },
+  {
+    "id": "CUL-001",
+    "category": "culture",
+    "difficulty": "easy",
+    "question": {
+      "id": "Apa nama kain tradisional Indonesia yang dibuat dengan teknik perintang warna menggunakan malam?",
+      "en": "What Indonesian traditional textile uses wax-resist dyeing?"
+    },
+    "options": {
+      "A": {
+        "id": [
+          "Batik",
+          "Batik",
+          "Songket",
+          "Songket",
+          "Ulos",
+          "Ulos",
+          "Tenun ikat saja",
+          "Ikat weaving only"
+        ],
+        "en": "A"
+      },
+      "B": {
+        "id": "Batik dibuat dengan menerapkan malam sebagai perintang warna pada kain sebelum proses pewarnaan.",
+        "en": "Batik is made by applying wax as a dye resist on fabric before the coloring process."
+      },
+      "C": {},
+      "D": {}
+    },
+    "explanation": {}
+  },
+  {
+    "id": "CUL-002",
+    "category": "culture",
+    "difficulty": "medium",
+    "question": {
+      "id": "Wayang kulit secara tradisional dimainkan dengan menggunakan media apa?",
+      "en": "What medium is traditionally used in wayang kulit performances?"
+    },
+    "options": {
+      "A": {
+        "id": [
+          "Boneka pipih dari kulit yang diproyeksikan sebagai bayangan",
+          "Flat leather puppets projected as shadows",
+          "Topeng logam yang diputar",
+          "Rotating metal masks",
+          "Boneka mekanis dari kaca",
+          "Mechanical glass puppets",
+          "Lukisan digital pada layar sentuh",
+          "Digital paintings on a touchscreen"
+        ],
+        "en": "A"
+      },
+      "B": {
+        "id": "Wayang kulit menggunakan tokoh pipih, umumnya dari kulit, yang dimainkan di depan layar dengan pencahayaan.",
+        "en": "Wayang kulit uses flat figures, commonly made of leather, performed before a screen with lighting."
+      },
+      "C": {},
+      "D": {}
+    },
+    "explanation": {}
+  },
+  {
+    "id": "CUL-003",
+    "category": "culture",
+    "difficulty": "easy",
+    "question": {
+      "id": "Bahasa resmi yang digunakan dalam administrasi negara Indonesia adalah bahasa apa?",
+      "en": "Which language is used as Indonesia's official language in state administration?"
+    },
+    "options": {
+      "A": {
+        "id": [
+          "Bahasa Indonesia",
+          "Indonesian",
+          "Bahasa Jawa",
+          "Javanese",
+          "Bahasa Sunda",
+          "Sundanese",
+          "Bahasa Inggris",
+          "English"
+        ],
+        "en": "A"
+      },
+      "B": {
+        "id": "Bahasa Indonesia ditetapkan sebagai bahasa negara dalam UUD 1945 Pasal 36.",
+        "en": "Indonesian is designated as the state language in Article 36 of the 1945 Constitution."
+      },
+      "C": {},
+      "D": {}
+    },
+    "explanation": {}
+  },
+  {
+    "id": "CUL-004",
+    "category": "culture",
+    "difficulty": "medium",
+    "question": {
+      "id": "Angklung tradisional dibuat terutama dari bahan apa?",
+      "en": "What material is traditional angklung primarily made from?"
+    },
+    "options": {
+      "A": {
+        "id": [
+          "Bambu",
+          "Bamboo",
+          "Besi",
+          "Iron",
+          "Kaca",
+          "Glass",
+          "Kulit hewan",
+          "Animal hide"
+        ],
+        "en": "A"
+      },
+      "B": {
+        "id": "Angklung merupakan alat musik bambu yang menghasilkan bunyi ketika tabungnya digoyangkan.",
+        "en": "Angklung is a bamboo musical instrument that produces sound when its tubes are shaken."
+      },
+      "C": {},
+      "D": {}
+    },
+    "explanation": {}
+  },
+  {
+    "id": "CUL-005",
+    "category": "culture",
+    "difficulty": "easy",
+    "question": {
+      "id": "Hari Raya Nyepi merupakan perayaan penting bagi umat agama apa di Bali?",
+      "en": "Nyepi is an important celebration for followers of which religion in Bali?"
+    },
+    "options": {
+      "A": {
+        "id": [
+          "Hindu",
+          "Hinduism",
+          "Buddha",
+          "Buddhism",
+          "Islam",
+          "Islam",
+          "Konghucu",
+          "Confucianism"
+        ],
+        "en": "A"
+      },
+      "B": {
+        "id": "Nyepi adalah Tahun Baru Saka yang dirayakan umat Hindu Bali dengan suasana hening dan refleksi diri.",
+        "en": "Nyepi is the Saka New Year observed by Balinese Hindus through silence and reflection."
+      },
+      "C": {},
+      "D": {}
+    },
+    "explanation": {}
+  },
+  {
+    "id": "CUL-006",
+    "category": "culture",
+    "difficulty": "medium",
+    "question": {
+      "id": "Apa fungsi utama museum dalam pelestarian budaya?",
+      "en": "What is a museum's main role in cultural preservation?"
+    },
+    "options": {
+      "A": {
+        "id": [
+          "Mengumpulkan, merawat, meneliti, dan mengomunikasikan warisan",
+          "Collect, preserve, study, and communicate heritage",
+          "Mengganti seluruh tradisi lokal",
+          "Replace all local traditions",
+          "Membatasi akses pengetahuan sejarah",
+          "Restrict access to historical knowledge",
+          "Menghapus benda lama dari masyarakat",
+          "Remove old objects from society"
+        ],
+        "en": "A"
+      },
+      "B": {
+        "id": "Museum menjaga koleksi dan menyampaikan nilai sejarah, ilmu pengetahuan, serta budaya kepada masyarakat.",
+        "en": "Museums care for collections and communicate historical, scientific, and cultural knowledge to the public."
+      },
+      "C": {},
+      "D": {}
+    },
+    "explanation": {}
+  },
+  {
+    "id": "CUL-007",
+    "category": "culture",
+    "difficulty": "easy",
+    "question": {
+      "id": "Tari Saman berasal dari provinsi mana di Indonesia?",
+      "en": "From which Indonesian province does the Saman dance originate?"
+    },
+    "options": {
+      "A": {
+        "id": [
+          "Aceh",
+          "Aceh",
+          "Bali",
+          "Bali",
+          "Papua",
+          "Papua",
+          "Kalimantan Timur",
+          "East Kalimantan"
+        ],
+        "en": "A"
+      },
+      "B": {
+        "id": "Tari Saman berasal dari masyarakat Gayo di Aceh dan dikenal dengan gerakan kompak berkelompok.",
+        "en": "The Saman dance originates from the Gayo people of Aceh and is known for synchronized group movements."
+      },
+      "C": {},
+      "D": {}
+    },
+    "explanation": {}
+  },
+  {
+    "id": "CUL-008",
+    "category": "culture",
+    "difficulty": "medium",
+    "question": {
+      "id": "Dalam musik, istilah tempo merujuk pada unsur apa?",
+      "en": "In music, what does the term tempo refer to?"
+    },
+    "options": {
+      "A": {
+        "id": [
+          "Kecepatan atau laju ketukan",
+          "The speed or pace of the beat",
+          "Tinggi-rendah nada saja",
+          "Pitch alone",
+          "Warna bahan alat musik",
+          "The color of an instrument's material",
+          "Jumlah pemain di panggung",
+          "The number of performers on stage"
+        ],
+        "en": "A"
+      },
+      "B": {
+        "id": "Tempo menunjukkan seberapa cepat atau lambat ketukan musik berlangsung.",
+        "en": "Tempo indicates how fast or slow the beats of music proceed."
+      },
+      "C": {},
+      "D": {}
+    },
+    "explanation": {}
+  },
+  {
+    "id": "SPO-001",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": {
+      "id": "Dalam pertandingan sepak bola, berapa jumlah pemain dari satu tim yang berada di lapangan pada awal pertandingan?",
+      "en": "How many players from one football team are on the field at the start of a match?"
+    },
+    "options": {
+      "A": {
+        "id": [
+          "11",
+          "11",
+          "9",
+          "9",
+          "10",
+          "10",
+          "12",
+          "12"
+        ],
+        "en": "A"
+      },
+      "B": {
+        "id": "Menurut Laws of the Game, setiap tim memulai pertandingan dengan paling banyak sebelas pemain, salah satunya penjaga gawang.",
+        "en": "Under the Laws of the Game, each team starts with up to eleven players, one of whom is the goalkeeper."
+      },
+      "C": {},
+      "D": {}
+    },
+    "explanation": {}
+  },
+  {
+    "id": "SPO-002",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": {
+      "id": "Dalam tenis, istilah love berarti skor berapa?",
+      "en": "In tennis, what score does the term love represent?"
+    },
+    "options": {
+      "A": {
+        "id": [
+          "Nol",
+          "Zero",
+          "Satu",
+          "One",
+          "Dua",
+          "Two",
+          "Tiga",
+          "Three"
+        ],
+        "en": "A"
+      },
+      "B": {
+        "id": "Dalam terminologi skor tenis, love berarti nol poin.",
+        "en": "In tennis scoring terminology, love means zero points."
+      },
+      "C": {},
+      "D": {}
+    },
+    "explanation": {}
+  },
+  {
+    "id": "SPO-003",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": {
+      "id": "Berapa panjang lintasan standar satu putaran di stadion atletik luar ruang?",
+      "en": "What is the standard length of one lap on an outdoor athletics track?"
+    },
+    "options": {
+      "A": {
+        "id": [
+          "400 meter",
+          "400 metres",
+          "200 meter",
+          "200 metres",
+          "800 meter",
+          "800 metres",
+          "100 meter",
+          "100 metres"
+        ],
+        "en": "A"
+      },
+      "B": {
+        "id": "Lintasan atletik standar luar ruang memiliki panjang 400 meter pada jalur ukur standar.",
+        "en": "A standard outdoor athletics track measures 400 metres along the standard measurement line."
+      },
+      "C": {},
+      "D": {}
+    },
+    "explanation": {}
+  },
+  {
+    "id": "SPO-004",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": {
+      "id": "Olahraga bulu tangkis menggunakan alat pemukul yang disebut apa?",
+      "en": "What is the striking implement used in badminton called?"
+    },
+    "options": {
+      "A": {
+        "id": [
+          "Raket",
+          "Racket",
+          "Tongkat",
+          "Bat",
+          "Klub",
+          "Club",
+          "Dayung",
+          "Paddle"
+        ],
+        "en": "A"
+      },
+      "B": {
+        "id": "Pemain bulu tangkis menggunakan raket untuk memukul kok melewati net.",
+        "en": "Badminton players use rackets to hit the shuttlecock over the net."
+      },
+      "C": {},
+      "D": {}
+    },
+    "explanation": {}
+  },
+  {
+    "id": "SPO-005",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": {
+      "id": "Dalam bola basket, berapa nilai tembakan bebas yang berhasil?",
+      "en": "How many points is a successful free throw worth in basketball?"
+    },
+    "options": {
+      "A": {
+        "id": [
+          "1 poin",
+          "1 point",
+          "2 poin",
+          "2 points",
+          "3 poin",
+          "3 points",
+          "4 poin",
+          "4 points"
+        ],
+        "en": "A"
+      },
+      "B": {
+        "id": "Tembakan bebas yang sah bernilai satu poin menurut aturan bola basket.",
+        "en": "A successful free throw is worth one point under basketball rules."
+      },
+      "C": {},
+      "D": {}
+    },
+    "explanation": {}
+  },
+  {
+    "id": "SPO-006",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": {
+      "id": "Turnamen Grand Slam tenis terdiri dari berapa kejuaraan utama setiap tahun?",
+      "en": "How many major championships make up the annual tennis Grand Slam calendar?"
+    },
+    "options": {
+      "A": {
+        "id": [
+          "4",
+          "4",
+          "3",
+          "3",
+          "5",
+          "5",
+          "6",
+          "6"
+        ],
+        "en": "A"
+      },
+      "B": {
+        "id": "Empat turnamen Grand Slam adalah Australian Open, French Open, Wimbledon, dan US Open.",
+        "en": "The four Grand Slam tournaments are the Australian Open, French Open, Wimbledon, and US Open."
+      },
+      "C": {},
+      "D": {}
+    },
+    "explanation": {}
+  },
+  {
+    "id": "SPO-007",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": {
+      "id": "Dalam renang gaya bebas, gaya apa yang paling umum digunakan perenang kompetitif?",
+      "en": "In freestyle swimming, which stroke is most commonly used by competitive swimmers?"
+    },
+    "options": {
+      "A": {
+        "id": [
+          "Gaya krol",
+          "Front crawl",
+          "Gaya dada",
+          "Breaststroke",
+          "Gaya punggung",
+          "Backstroke",
+          "Gaya kupu-kupu",
+          "Butterfly"
+        ],
+        "en": "A"
+      },
+      "B": {
+        "id": "Aturan gaya bebas mengizinkan gaya apa pun; front crawl paling cepat dan paling umum dipakai dalam perlombaan.",
+        "en": "Freestyle rules allow any stroke; the front crawl is the fastest and most commonly used in competition."
+      },
+      "C": {},
+      "D": {}
+    },
+    "explanation": {}
+  },
+  {
+    "id": "SPO-008",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": {
+      "id": "Cincin Olimpiade modern berjumlah berapa?",
+      "en": "How many rings are on the modern Olympic symbol?"
+    },
+    "options": {
+      "A": {
+        "id": [
+          "5",
+          "5",
+          "4",
+          "4",
+          "6",
+          "6",
+          "7",
+          "7"
+        ],
+        "en": "A"
+      },
+      "B": {
+        "id": "Simbol Olimpiade terdiri dari lima cincin yang saling terkait.",
+        "en": "The Olympic symbol consists of five interlaced rings."
+      },
+      "C": {},
+      "D": {}
+    },
+    "explanation": {}
+  },
+  {
+    "id": "ECO-001",
+    "category": "economics",
+    "difficulty": "easy",
+    "question": {
+      "id": "Dalam ekonomi, apa yang dimaksud dengan inflasi?",
+      "en": "In economics, what is meant by inflation?"
+    },
+    "options": {
+      "A": {
+        "id": [
+          "Kenaikan tingkat harga umum secara berkelanjutan",
+          "A sustained rise in the general price level",
+          "Penurunan seluruh harga menjadi nol",
+          "All prices falling to zero",
+          "Kenaikan produksi satu perusahaan saja",
+          "An increase in one company's output only",
+          "Penghapusan seluruh pajak",
+          "The abolition of all taxes"
+        ],
+        "en": "A"
+      },
+      "B": {
+        "id": "Inflasi adalah kenaikan tingkat harga barang dan jasa secara umum dan berkelanjutan, yang mengurangi daya beli uang.",
+        "en": "Inflation is a sustained increase in the general price level of goods and services, reducing money's purchasing power."
+      },
+      "C": {},
+      "D": {}
+    },
+    "explanation": {}
+  },
+  {
+    "id": "ECO-002",
+    "category": "economics",
+    "difficulty": "medium",
+    "question": {
+      "id": "Apa yang dimaksud dengan biaya peluang (opportunity cost)?",
+      "en": "What is meant by opportunity cost?"
+    },
+    "options": {
+      "A": {
+        "id": [
+          "Nilai alternatif terbaik yang dikorbankan ketika memilih",
+          "The value of the best alternative forgone when making a choice",
+          "Jumlah seluruh uang yang dimiliki",
+          "The total amount of money owned",
+          "Biaya yang selalu dibayar kepada pemerintah",
+          "A cost always paid to the government",
+          "Harga jual setelah diskon",
+          "The selling price after a discount"
+        ],
+        "en": "A"
+      },
+      "B": {
+        "id": "Biaya peluang mengukur manfaat alternatif terbaik yang tidak dipilih karena sumber daya terbatas.",
+        "en": "Opportunity cost measures the benefit of the best alternative not chosen because resources are scarce."
+      },
+      "C": {},
+      "D": {}
+    },
+    "explanation": {}
+  },
+  {
+    "id": "ECO-003",
+    "category": "economics",
+    "difficulty": "easy",
+    "question": {
+      "id": "Produk Domestik Bruto (PDB) mengukur nilai apa?",
+      "en": "What does Gross Domestic Product (GDP) measure?"
+    },
+    "options": {
+      "A": {
+        "id": [
+          "Nilai barang dan jasa akhir yang diproduksi di dalam suatu negara selama periode tertentu",
+          "The value of final goods and services produced within a country during a period",
+          "Jumlah uang tunai pemerintah saja",
+          "Only the government's cash holdings",
+          "Total kekayaan seluruh warga negara di luar negeri",
+          "All citizens' wealth abroad",
+          "Jumlah ekspor tanpa impor",
+          "Exports without imports"
+        ],
+        "en": "A"
+      },
+      "B": {
+        "id": "PDB menghitung nilai pasar barang dan jasa akhir yang diproduksi di wilayah ekonomi dalam periode tertentu.",
+        "en": "GDP measures the market value of final goods and services produced within an economy during a specified period."
+      },
+      "C": {},
+      "D": {}
+    },
+    "explanation": {}
+  },
+  {
+    "id": "ECO-004",
+    "category": "economics",
+    "difficulty": "medium",
+    "question": {
+      "id": "Jika bank sentral menaikkan suku bunga kebijakan, dampak yang umumnya diharapkan untuk menekan inflasi adalah apa?",
+      "en": "If a central bank raises its policy rate, what is the usual intended effect to curb inflation?"
+    },
+    "options": {
+      "A": {
+        "id": [
+          "Mendorong biaya pinjaman naik dan permintaan agregat melambat",
+          "Raise borrowing costs and moderate aggregate demand",
+          "Membuat semua pinjaman menjadi gratis",
+          "Make all borrowing free",
+          "Menghapus kebutuhan uang dalam ekonomi",
+          "Eliminate the need for money in the economy",
+          "Menjamin harga saham selalu naik",
+          "Guarantee stock prices always rise"
+        ],
+        "en": "A"
+      },
+      "B": {
+        "id": "Suku bunga lebih tinggi biasanya membuat kredit lebih mahal dan dapat mengurangi konsumsi serta investasi, meski dampaknya bergantung kondisi ekonomi.",
+        "en": "Higher interest rates usually make credit more expensive and can reduce consumption and investment, though effects depend on economic conditions."
+      },
+      "C": {},
+      "D": {}
+    },
+    "explanation": {}
+  },
+  {
+    "id": "ECO-005",
+    "category": "economics",
+    "difficulty": "easy",
+    "question": {
+      "id": "Apa fungsi utama diversifikasi dalam pengelolaan portofolio?",
+      "en": "What is the main purpose of diversification in portfolio management?"
+    },
+    "options": {
+      "A": {
+        "id": [
+          "Menyebarkan eksposur agar risiko tidak bergantung pada satu aset",
+          "Spread exposure so risk does not depend on a single asset",
+          "Menjamin keuntungan tanpa risiko",
+          "Guarantee profit without risk",
+          "Menghilangkan seluruh kemungkinan kerugian",
+          "Eliminate every possibility of loss",
+          "Memastikan semua aset bergerak searah",
+          "Ensure all assets move in the same direction"
+        ],
+        "en": "A"
+      },
+      "B": {
+        "id": "Diversifikasi dapat mengurangi risiko spesifik dengan menyebarkan investasi, tetapi tidak menghapus risiko pasar atau menjamin keuntungan.",
+        "en": "Diversification can reduce specific risk by spreading investments, but it does not eliminate market risk or guarantee returns."
+      },
+      "C": {},
+      "D": {}
+    },
+    "explanation": {}
+  },
+  {
+    "id": "ECO-006",
+    "category": "economics",
+    "difficulty": "medium",
+    "question": {
+      "id": "Apa arti likuiditas suatu aset?",
+      "en": "What does the liquidity of an asset mean?"
+    },
+    "options": {
+      "A": {
+        "id": [
+          "Kemudahan aset dikonversi menjadi uang tunai tanpa kehilangan nilai yang besar",
+          "How easily an asset can be converted into cash without a substantial loss in value",
+          "Besarnya pajak atas aset",
+          "The amount of tax on an asset",
+          "Jangka waktu aset pasti naik harga",
+          "The period in which an asset must rise in price",
+          "Jumlah pemilik aset sepanjang sejarah",
+          "The number of owners an asset has had"
+        ],
+        "en": "A"
+      },
+      "B": {
+        "id": "Likuiditas menggambarkan kemudahan dan kecepatan menjual aset pada harga yang wajar.",
+        "en": "Liquidity describes how easily and quickly an asset can be sold at a fair price."
+      },
+      "C": {},
+      "D": {}
+    },
+    "explanation": {}
+  },
+  {
+    "id": "ECO-007",
+    "category": "economics",
+    "difficulty": "easy",
+    "question": {
+      "id": "Dalam pasar saham, apa yang dimaksud dengan dividen?",
+      "en": "In the stock market, what is a dividend?"
+    },
+    "options": {
+      "A": {
+        "id": [
+          "Distribusi sebagian laba atau cadangan perusahaan kepada pemegang saham sesuai keputusan perusahaan",
+          "A distribution of part of a company's profits or reserves to shareholders under company decisions",
+          "Biaya wajib untuk membeli saham",
+          "A mandatory fee to buy shares",
+          "Jaminan harga saham tidak turun",
+          "A guarantee that a share price will not fall",
+          "Pinjaman otomatis dari bursa",
+          "An automatic loan from the exchange"
+        ],
+        "en": "A"
+      },
+      "B": {
+        "id": "Dividen adalah pembagian kepada pemegang saham; pembayaran dan besarannya tidak dijamin dan bergantung pada kebijakan serta kondisi perusahaan.",
+        "en": "A dividend is a distribution to shareholders; payment and amount are not guaranteed and depend on company policy and conditions."
+      },
+      "C": {},
+      "D": {}
+    },
+    "explanation": {}
+  },
+  {
+    "id": "ECO-008",
+    "category": "economics",
+    "difficulty": "medium",
+    "question": {
+      "id": "Apa perbedaan utama aset dan liabilitas dalam laporan keuangan?",
+      "en": "What is the main difference between assets and liabilities in financial statements?"
+    },
+    "options": {
+      "A": {
+        "id": [
+          "Aset adalah sumber daya yang dikendalikan; liabilitas adalah kewajiban kini",
+          "Assets are controlled resources; liabilities are present obligations",
+          "Aset selalu berupa uang tunai; liabilitas selalu berupa saham",
+          "Assets are always cash; liabilities are always shares",
+          "Aset adalah biaya; liabilitas adalah pendapatan",
+          "Assets are expenses; liabilities are revenue",
+          "Keduanya memiliki arti yang sama",
+          "They mean the same thing"
+        ],
+        "en": "A"
+      },
+      "B": {
+        "id": "Aset merupakan sumber daya ekonomi yang dikendalikan entitas, sedangkan liabilitas merupakan kewajiban kini untuk mentransfer sumber daya ekonomi.",
+        "en": "An asset is an economic resource controlled by an entity, while a liability is a present obligation to transfer economic resources."
+      },
+      "C": {},
+      "D": {}
+    },
+    "explanation": {}
   }
 ]
