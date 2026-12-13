@@ -7727,7 +7727,11 @@
         "en": "Provide internet without a network"
       }
     },
-    "explanation": {}
+    "explanation": {
+      "id": "Sistem operasi mengelola sumber daya perangkat keras dan perangkat lunak serta menyediakan layanan bagi aplikasi.",
+      "en": "An operating system manages hardware and software resources and provides services for applications."
+    },
+    "answer": "A"
   },
   {
     "id": "TEC-002",
@@ -7755,7 +7759,11 @@
         "en": "User Reference Location"
       }
     },
-    "explanation": {}
+    "explanation": {
+      "id": "URL adalah alamat standar untuk menemukan sumber daya, seperti halaman atau berkas, di internet.",
+      "en": "A URL is the standard address used to locate resources such as web pages or files on the internet."
+    },
+    "answer": "A"
   },
   {
     "id": "TEC-003",
@@ -7783,7 +7791,11 @@
         "en": "Navigation satellite communication"
       }
     },
-    "explanation": {}
+    "explanation": {
+      "id": "IEEE 802.11 adalah keluarga standar untuk jaringan area lokal nirkabel yang dikenal sebagai Wi-Fi.",
+      "en": "IEEE 802.11 is the family of standards for wireless local area networks commonly known as Wi-Fi."
+    },
+    "answer": "A"
   },
   {
     "id": "TEC-004",
@@ -7811,7 +7823,11 @@
         "en": "Replace the operating system"
       }
     },
-    "explanation": {}
+    "explanation": {
+      "id": "Peramban mengambil sumber daya dari web lalu menampilkan halaman dan media agar dapat digunakan oleh pengguna.",
+      "en": "A browser retrieves web resources and renders pages and media for users."
+    },
+    "answer": "A"
   },
   {
     "id": "TEC-005",
@@ -7839,7 +7855,11 @@
         "en": "Administrator access for all users"
       }
     },
-    "explanation": {}
+    "explanation": {
+      "id": "Autentikasi dua faktor memakai dua bukti dari kategori berbeda sehingga pencurian satu faktor saja tidak cukup untuk masuk.",
+      "en": "Two-factor authentication uses two proofs from different categories, so stealing one factor alone is insufficient to sign in."
+    },
+    "answer": "A"
   },
   {
     "id": "TEC-006",
@@ -7867,7 +7887,11 @@
         "en": "Core Peripheral Unit"
       }
     },
-    "explanation": {}
+    "explanation": {
+      "id": "CPU menjalankan instruksi program dan melakukan operasi pemrosesan utama komputer.",
+      "en": "The CPU executes program instructions and performs the computer's central processing operations."
+    },
+    "answer": "A"
   },
   {
     "id": "TEC-007",
@@ -7895,7 +7919,11 @@
         "en": "Make data perpetually available"
       }
     },
-    "explanation": {}
+    "explanation": {
+      "id": "Enkripsi menjaga kerahasiaan dengan membuat data tidak terbaca tanpa kunci dekripsi yang sesuai.",
+      "en": "Encryption protects confidentiality by making data unreadable without the appropriate decryption key."
+    },
+    "answer": "A"
   },
   {
     "id": "TEC-008",
@@ -7923,7 +7951,11 @@
         "en": "Public Display Font"
       }
     },
-    "explanation": {}
+    "explanation": {
+      "id": "PDF mempertahankan tata letak dokumen agar tampil relatif konsisten di berbagai perangkat dan sistem.",
+      "en": "PDF preserves document layout so it appears consistently across different devices and systems."
+    },
+    "answer": "A"
   },
   {
     "id": "GEO-001",
@@ -7951,7 +7983,11 @@
         "en": "Land and ocean"
       }
     },
-    "explanation": {}
+    "explanation": {
+      "id": "Khatulistiwa berada pada lintang nol derajat dan membagi Bumi menjadi belahan utara serta selatan.",
+      "en": "The equator lies at zero degrees latitude and divides Earth into the Northern and Southern Hemispheres."
+    },
+    "answer": "A"
   },
   {
     "id": "GEO-002",
@@ -7979,7 +8015,11 @@
         "en": "Asia"
       }
     },
-    "explanation": {}
+    "explanation": {
+      "id": "Antarktika mengelilingi Kutub Selatan dan seluruh daratannya berada di selatan khatulistiwa.",
+      "en": "Antarctica surrounds the South Pole, and all of its land lies south of the equator."
+    },
+    "answer": "A"
   },
   {
     "id": "GEO-003",
@@ -8007,7 +8047,11 @@
         "en": "Only northern Borneo"
       }
     },
-    "explanation": {}
+    "explanation": {
+      "id": "Selat Malaka membentang di antara Semenanjung Malaya dan Sumatra serta merupakan jalur pelayaran strategis.",
+      "en": "The Strait of Malacca lies between the Malay Peninsula and Sumatra and is a strategic shipping route."
+    },
+    "answer": "A"
   },
   {
     "id": "GEO-004",
@@ -8035,7 +8079,11 @@
         "en": "Arctic Circle"
       }
     },
-    "explanation": {}
+    "explanation": {
+      "id": "Khatulistiwa adalah garis lintang 0° yang menjadi acuan pembagian belahan Bumi utara dan selatan.",
+      "en": "The equator is the 0° latitude line used to distinguish Earth's northern and southern halves."
+    },
+    "answer": "A"
   },
   {
     "id": "GEO-005",
@@ -8063,7 +8111,11 @@
         "en": "Southeast only"
       }
     },
-    "explanation": {}
+    "explanation": {
+      "id": "Andes membentang di sepanjang sisi barat Amerika Selatan, sejajar dengan pesisir Pasifik.",
+      "en": "The Andes extend along the western side of South America, parallel to the Pacific coast."
+    },
+    "answer": "A"
   },
   {
     "id": "GEO-006",
@@ -8091,7 +8143,11 @@
         "en": "Southern Africa"
       }
     },
-    "explanation": {}
+    "explanation": {
+      "id": "Jepang merupakan negara kepulauan yang terletak di Asia Timur.",
+      "en": "Japan is an island country located in East Asia."
+    },
+    "answer": "A"
   },
   {
     "id": "GEO-007",
@@ -8119,7 +8175,11 @@
         "en": "Daily wind direction"
       }
     },
-    "explanation": {}
+    "explanation": {
+      "id": "Skala peta menunjukkan rasio jarak yang digambar terhadap jarak sebenarnya di lapangan.",
+      "en": "A map scale shows the ratio of a represented distance to the corresponding real-world distance."
+    },
+    "answer": "A"
   },
   {
     "id": "GEO-008",
@@ -8147,7 +8207,11 @@
         "en": "Southern Ocean only"
       }
     },
-    "explanation": {}
+    "explanation": {
+      "id": "Samudra Hindia berada di antara Afrika, Asia, dan Australia.",
+      "en": "The Indian Ocean lies between Africa, Asia, and Australia."
+    },
+    "answer": "A"
   },
   {
     "id": "CUL-001",
@@ -8175,7 +8239,11 @@
         "en": "Ikat weaving only"
       }
     },
-    "explanation": {}
+    "explanation": {
+      "id": "Batik menggunakan malam sebagai perintang agar bagian kain tertentu tidak terkena warna saat proses pencelupan.",
+      "en": "Batik uses wax as a resist so selected areas of fabric do not take dye during coloring."
+    },
+    "answer": "A"
   },
   {
     "id": "CUL-002",
@@ -8203,7 +8271,11 @@
         "en": "Digital paintings on a touchscreen"
       }
     },
-    "explanation": {}
+    "explanation": {
+      "id": "Wayang kulit memakai tokoh pipih, umumnya dari kulit, yang dimainkan sehingga bayangannya terlihat pada layar.",
+      "en": "Wayang kulit uses flat figures, usually made of leather, manipulated so their shadows appear on a screen."
+    },
+    "answer": "A"
   },
   {
     "id": "CUL-003",
@@ -8231,7 +8303,11 @@
         "en": "English"
       }
     },
-    "explanation": {}
+    "explanation": {
+      "id": "Bahasa Indonesia merupakan bahasa negara sebagaimana ditetapkan dalam Pasal 36 UUD 1945.",
+      "en": "Indonesian is the state language as established in Article 36 of the 1945 Constitution."
+    },
+    "answer": "A"
   },
   {
     "id": "CUL-004",
@@ -8259,7 +8335,11 @@
         "en": "Animal hide"
       }
     },
-    "explanation": {}
+    "explanation": {
+      "id": "Angklung dibuat dari tabung bambu yang menghasilkan nada ketika digoyangkan.",
+      "en": "Angklung is made from bamboo tubes that produce notes when shaken."
+    },
+    "answer": "A"
   },
   {
     "id": "CUL-005",
@@ -8287,7 +8367,11 @@
         "en": "Confucianism"
       }
     },
-    "explanation": {}
+    "explanation": {
+      "id": "Nyepi adalah perayaan Tahun Baru Saka yang dijalankan umat Hindu Bali melalui suasana hening.",
+      "en": "Nyepi is the Saka New Year observed by Balinese Hindus through a day of silence."
+    },
+    "answer": "A"
   },
   {
     "id": "CUL-006",
@@ -8315,7 +8399,11 @@
         "en": "Remove old objects from society"
       }
     },
-    "explanation": {}
+    "explanation": {
+      "id": "Museum berperan merawat koleksi, melakukan penelitian, dan menyampaikan warisan budaya serta pengetahuan kepada publik.",
+      "en": "Museums care for collections, conduct research, and communicate cultural heritage and knowledge to the public."
+    },
+    "answer": "A"
   },
   {
     "id": "CUL-007",
@@ -8343,7 +8431,11 @@
         "en": "East Kalimantan"
       }
     },
-    "explanation": {}
+    "explanation": {
+      "id": "Tari Saman berasal dari masyarakat Gayo di Aceh dan terkenal dengan gerakan kelompok yang serempak.",
+      "en": "The Saman dance originates from the Gayo people of Aceh and is known for synchronized group movements."
+    },
+    "answer": "A"
   },
   {
     "id": "CUL-008",
@@ -8371,7 +8463,11 @@
         "en": "The number of performers on stage"
       }
     },
-    "explanation": {}
+    "explanation": {
+      "id": "Tempo menunjukkan cepat atau lambatnya ketukan dalam musik.",
+      "en": "Tempo indicates how fast or slow the beats in music are."
+    },
+    "answer": "A"
   },
   {
     "id": "SPO-001",
@@ -8399,7 +8495,11 @@
         "en": "12"
       }
     },
-    "explanation": {}
+    "explanation": {
+      "id": "Sepak bola dimainkan oleh dua tim; setiap tim memulai dengan sebelas pemain termasuk penjaga gawang.",
+      "en": "Football is played by two teams; each team starts with eleven players including a goalkeeper."
+    },
+    "answer": "A"
   },
   {
     "id": "SPO-002",
@@ -8427,7 +8527,11 @@
         "en": "Three"
       }
     },
-    "explanation": {}
+    "explanation": {
+      "id": "Dalam istilah skor tenis, love berarti nol.",
+      "en": "In tennis scoring terminology, love means zero."
+    },
+    "answer": "A"
   },
   {
     "id": "SPO-003",
@@ -8455,7 +8559,11 @@
         "en": "100 metres"
       }
     },
-    "explanation": {}
+    "explanation": {
+      "id": "Satu putaran lintasan atletik standar luar ruang memiliki panjang 400 meter pada garis ukur resmi.",
+      "en": "One lap of a standard outdoor athletics track measures 400 metres along the official measurement line."
+    },
+    "answer": "A"
   },
   {
     "id": "SPO-004",
@@ -8483,7 +8591,11 @@
         "en": "Paddle"
       }
     },
-    "explanation": {}
+    "explanation": {
+      "id": "Raket digunakan untuk memukul kok melewati net dalam permainan bulu tangkis.",
+      "en": "A racket is used to strike the shuttlecock over the net in badminton."
+    },
+    "answer": "A"
   },
   {
     "id": "SPO-005",
@@ -8511,7 +8623,11 @@
         "en": "4 points"
       }
     },
-    "explanation": {}
+    "explanation": {
+      "id": "Tembakan bebas yang berhasil bernilai satu poin dalam bola basket.",
+      "en": "A successful free throw is worth one point in basketball."
+    },
+    "answer": "A"
   },
   {
     "id": "SPO-006",
@@ -8539,7 +8655,11 @@
         "en": "6"
       }
     },
-    "explanation": {}
+    "explanation": {
+      "id": "Kalender tenis Grand Slam terdiri dari empat kejuaraan utama: Australian Open, French Open, Wimbledon, dan US Open.",
+      "en": "The tennis Grand Slam calendar consists of four major championships: the Australian Open, French Open, Wimbledon, and US Open."
+    },
+    "answer": "A"
   },
   {
     "id": "SPO-007",
@@ -8567,7 +8687,11 @@
         "en": "Butterfly"
       }
     },
-    "explanation": {}
+    "explanation": {
+      "id": "Aturan gaya bebas mengizinkan berbagai gaya; front crawl paling umum dipakai karena sangat efisien dan cepat.",
+      "en": "Freestyle rules allow different strokes; the front crawl is most commonly used because it is highly efficient and fast."
+    },
+    "answer": "A"
   },
   {
     "id": "SPO-008",
@@ -8595,7 +8719,11 @@
         "en": "7"
       }
     },
-    "explanation": {}
+    "explanation": {
+      "id": "Simbol Olimpiade modern terdiri dari lima cincin yang saling terkait.",
+      "en": "The modern Olympic symbol consists of five interlaced rings."
+    },
+    "answer": "A"
   },
   {
     "id": "ECO-001",
@@ -8623,7 +8751,11 @@
         "en": "The abolition of all taxes"
       }
     },
-    "explanation": {}
+    "explanation": {
+      "id": "Inflasi adalah kenaikan tingkat harga umum secara berkelanjutan sehingga daya beli uang menurun.",
+      "en": "Inflation is a sustained increase in the general price level, reducing money's purchasing power."
+    },
+    "answer": "A"
   },
   {
     "id": "ECO-002",
@@ -8651,7 +8783,11 @@
         "en": "The selling price after a discount"
       }
     },
-    "explanation": {}
+    "explanation": {
+      "id": "Biaya peluang adalah nilai alternatif terbaik yang dilepaskan ketika sumber daya digunakan untuk pilihan lain.",
+      "en": "Opportunity cost is the value of the best alternative given up when resources are used for another choice."
+    },
+    "answer": "A"
   },
   {
     "id": "ECO-003",
@@ -8679,7 +8815,11 @@
         "en": "Exports without imports"
       }
     },
-    "explanation": {}
+    "explanation": {
+      "id": "PDB mengukur nilai pasar barang dan jasa akhir yang diproduksi di dalam wilayah ekonomi selama periode tertentu.",
+      "en": "GDP measures the market value of final goods and services produced within an economy during a specified period."
+    },
+    "answer": "A"
   },
   {
     "id": "ECO-004",
@@ -8707,7 +8847,11 @@
         "en": "Guarantee stock prices always rise"
       }
     },
-    "explanation": {}
+    "explanation": {
+      "id": "Kenaikan suku bunga kebijakan biasanya meningkatkan biaya pinjaman dan dapat memperlambat permintaan agregat untuk membantu menekan inflasi.",
+      "en": "A policy-rate increase usually raises borrowing costs and can moderate aggregate demand to help curb inflation."
+    },
+    "answer": "A"
   },
   {
     "id": "ECO-005",
@@ -8735,7 +8879,11 @@
         "en": "Ensure all assets move in the same direction"
       }
     },
-    "explanation": {}
+    "explanation": {
+      "id": "Diversifikasi menyebarkan investasi ke beberapa aset untuk mengurangi ketergantungan pada satu aset, tetapi tidak menjamin keuntungan.",
+      "en": "Diversification spreads investments across assets to reduce dependence on one asset, but it does not guarantee profit."
+    },
+    "answer": "A"
   },
   {
     "id": "ECO-006",
@@ -8763,7 +8911,11 @@
         "en": "The number of owners an asset has had"
       }
     },
-    "explanation": {}
+    "explanation": {
+      "id": "Likuiditas menggambarkan seberapa mudah dan cepat aset dijual menjadi uang tunai tanpa penurunan nilai yang besar.",
+      "en": "Liquidity describes how easily and quickly an asset can be converted into cash without a substantial loss in value."
+    },
+    "answer": "A"
   },
   {
     "id": "ECO-007",
@@ -8791,7 +8943,11 @@
         "en": "An automatic loan from the exchange"
       }
     },
-    "explanation": {}
+    "explanation": {
+      "id": "Dividen adalah distribusi kepada pemegang saham yang diputuskan perusahaan; pembayaran dan jumlahnya tidak dijamin.",
+      "en": "A dividend is a distribution to shareholders decided by a company; its payment and amount are not guaranteed."
+    },
+    "answer": "A"
   },
   {
     "id": "ECO-008",
@@ -8819,6 +8975,10 @@
         "en": "They mean the same thing"
       }
     },
-    "explanation": {}
+    "explanation": {
+      "id": "Aset adalah sumber daya ekonomi yang dikendalikan entitas, sedangkan liabilitas adalah kewajiban kini entitas.",
+      "en": "An asset is an economic resource controlled by an entity, while a liability is an entity's present obligation."
+    },
+    "answer": "A"
   }
 ]
