@@ -3,25 +3,25 @@
 Developer: Alpha Omega Store
 Repository: alphaomegastoreofficial/trivion-quiz
 Branch: feature/trivion-security-hardening
-Target: 8,800 questions (11 categories × 800 questions)
+Target: 8,700 questions across 11 categories (category quotas to be reconciled in the production tracker).
 Language: Indonesian (id) and English (en)
 
 IMPORTANT STATUS
-This cumulative master document currently contains 170 questions exported from data/questions.json (130 previously present + 40 newly authored in production batch GEN-018–GEN-057).
+This cumulative master document currently contains 210 questions exported from data/questions.json (170 previously present + 40 newly authored in production batch SCI-018–SCI-027, HIS-018–HIS-027, NAT-017–NAT-026, TRI-017–TRI-026).
 It is NOT complete. Remaining questions must be authored, checked for factual accuracy, checked for duplicates, and validated before release.
 Existing question wording and answer keys are preserved from the current JSON source.
 
 CURRENT CATEGORY COUNTS AND REMAINING TARGET
-GENERAL: 57/800 present; 743 still required.
-SCIENCE: 17/800 present; 783 still required.
+GENERAL: 57 present.
+SCIENCE: 27 present.
 TECHNOLOGY: 0/800 present; 800 still required.
-HISTORY: 17/800 present; 783 still required.
+HISTORY: 27 present.
 GEOGRAPHY: 0/800 present; 800 still required.
 MATH: 47/800 present; 753 still required.
-NATURE: 16/800 present; 784 still required.
+NATURE: 26 present.
 CULTURE: 0/800 present; 800 still required.
 SPORTS: 0/800 present; 800 still required.
-TRIVIA: 16/800 present; 784 still required.
+TRIVIA: 26 present.
 ECONOMICS: 0/800 present; 800 still required.
 
 PRODUCTION RULES
@@ -7008,5 +7008,1406 @@ NEW PRODUCTION BATCH — GENERAL GEN-018 TO GEN-057 (40 QUESTIONS)
   "explanation": {
     "id": "Daftar isi menunjukkan susunan bab atau bagian beserta halaman awalnya sehingga pembaca dapat menemukan topik.",
     "en": "A table of contents lists chapters or sections with their starting pages so readers can locate topics."
+  }
+}
+
+
+---
+
+{
+  "id": "SCI-018",
+  "category": "science",
+  "difficulty": "easy",
+  "question": {
+    "id": "Apa satuan SI untuk kuat arus listrik?",
+    "en": "What is the SI unit of electric current?"
+  },
+  "options": {
+    "A": {
+      "id": "ampere",
+      "en": "ampere"
+    },
+    "B": {
+      "id": "volt",
+      "en": "volt"
+    },
+    "C": {
+      "id": "ohm",
+      "en": "ohm"
+    },
+    "D": {
+      "id": "watt",
+      "en": "watt"
+    }
+  },
+  "answer": "A",
+  "explanation": {
+    "id": "Kuat arus listrik diukur dalam ampere, dengan simbol satuan A.",
+    "en": "Electric current is measured in amperes, with the unit symbol A."
+  }
+}
+
+---
+
+{
+  "id": "SCI-019",
+  "category": "science",
+  "difficulty": "easy",
+  "question": {
+    "id": "Gas apa yang paling banyak menyusun atmosfer Bumi?",
+    "en": "Which gas makes up the largest share of Earth's atmosphere?"
+  },
+  "options": {
+    "A": {
+      "id": "nitrogen",
+      "en": "nitrogen"
+    },
+    "B": {
+      "id": "oxygen",
+      "en": "oxygen"
+    },
+    "C": {
+      "id": "argon",
+      "en": "argon"
+    },
+    "D": {
+      "id": "carbon dioxide",
+      "en": "carbon dioxide"
+    }
+  },
+  "answer": "A",
+  "explanation": {
+    "id": "Nitrogen membentuk sekitar 78% atmosfer kering Bumi, jauh lebih banyak daripada gas lainnya.",
+    "en": "Nitrogen makes up about 78% of Earth's dry atmosphere, more than any other gas."
+  }
+}
+
+---
+
+{
+  "id": "SCI-020",
+  "category": "science",
+  "difficulty": "easy",
+  "question": {
+    "id": "Organel apa yang menjadi tempat utama respirasi sel aerob pada sel eukariotik?",
+    "en": "Which organelle is the main site of aerobic cellular respiration in eukaryotic cells?"
+  },
+  "options": {
+    "A": {
+      "id": "mitokondria",
+      "en": "mitochondrion"
+    },
+    "B": {
+      "id": "ribosom",
+      "en": "ribosome"
+    },
+    "C": {
+      "id": "badan Golgi",
+      "en": "Golgi apparatus"
+    },
+    "D": {
+      "id": "lisosom",
+      "en": "lysosome"
+    }
+  },
+  "answer": "A",
+  "explanation": {
+    "id": "Mitokondria menghasilkan sebagian besar ATP melalui respirasi aerob pada sel eukariotik.",
+    "en": "Mitochondria produce most ATP through aerobic respiration in eukaryotic cells."
+  }
+}
+
+---
+
+{
+  "id": "SCI-021",
+  "category": "science",
+  "difficulty": "medium",
+  "question": {
+    "id": "Apa nama perubahan wujud dari gas menjadi cair?",
+    "en": "What is the change of state from gas to liquid called?"
+  },
+  "options": {
+    "A": {
+      "id": "kondensasi",
+      "en": "condensation"
+    },
+    "B": {
+      "id": "sublimasi",
+      "en": "sublimation"
+    },
+    "C": {
+      "id": "deposisi",
+      "en": "deposition"
+    },
+    "D": {
+      "id": "peleburan",
+      "en": "melting"
+    }
+  },
+  "answer": "A",
+  "explanation": {
+    "id": "Kondensasi terjadi ketika gas kehilangan energi termal dan berubah menjadi cairan.",
+    "en": "Condensation occurs when a gas loses thermal energy and becomes a liquid."
+  }
+}
+
+---
+
+{
+  "id": "SCI-022",
+  "category": "science",
+  "difficulty": "medium",
+  "question": {
+    "id": "Partikel bermuatan negatif yang terdapat di sekitar inti atom adalah apa?",
+    "en": "Which negatively charged particle is found around an atomic nucleus?"
+  },
+  "options": {
+    "A": {
+      "id": "elektron",
+      "en": "electron"
+    },
+    "B": {
+      "id": "proton",
+      "en": "proton"
+    },
+    "C": {
+      "id": "neutron",
+      "en": "neutron"
+    },
+    "D": {
+      "id": "foton",
+      "en": "photon"
+    }
+  },
+  "answer": "A",
+  "explanation": {
+    "id": "Elektron bermuatan negatif; proton bermuatan positif dan neutron tidak bermuatan.",
+    "en": "Electrons carry negative charge; protons are positive and neutrons are neutral."
+  }
+}
+
+---
+
+{
+  "id": "SCI-023",
+  "category": "science",
+  "difficulty": "easy",
+  "question": {
+    "id": "Berapa nilai pH larutan netral pada suhu sekitar 25 derajat Celsius?",
+    "en": "What is the pH of a neutral solution at about 25 degrees Celsius?"
+  },
+  "options": {
+    "A": {
+      "id": "7",
+      "en": "7"
+    },
+    "B": {
+      "id": "0",
+      "en": "0"
+    },
+    "C": {
+      "id": "10",
+      "en": "10"
+    },
+    "D": {
+      "id": "14",
+      "en": "14"
+    }
+  },
+  "answer": "A",
+  "explanation": {
+    "id": "Pada sekitar 25°C, larutan netral memiliki pH 7 karena aktivitas ion hidrogen dan hidroksida seimbang.",
+    "en": "At about 25°C, a neutral solution has pH 7 because hydrogen and hydroxide ion activities are balanced."
+  }
+}
+
+---
+
+{
+  "id": "SCI-024",
+  "category": "science",
+  "difficulty": "medium",
+  "question": {
+    "id": "Hukum Newton yang menyatakan bahwa setiap aksi memiliki reaksi sama besar dan berlawanan arah adalah hukum ke berapa?",
+    "en": "Which Newton's law states that every action has an equal and opposite reaction?"
+  },
+  "options": {
+    "A": {
+      "id": "ketiga",
+      "en": "third"
+    },
+    "B": {
+      "id": "pertama",
+      "en": "first"
+    },
+    "C": {
+      "id": "kedua",
+      "en": "second"
+    },
+    "D": {
+      "id": "keempat",
+      "en": "fourth"
+    }
+  },
+  "answer": "A",
+  "explanation": {
+    "id": "Hukum Newton ketiga menjelaskan pasangan gaya aksi-reaksi yang bekerja pada dua benda berbeda.",
+    "en": "Newton's third law describes action-reaction force pairs acting on two different objects."
+  }
+}
+
+---
+
+{
+  "id": "SCI-025",
+  "category": "science",
+  "difficulty": "easy",
+  "question": {
+    "id": "Apa nama proses tumbuhan menggunakan energi cahaya untuk membentuk senyawa organik?",
+    "en": "What is the process by which plants use light energy to make organic compounds?"
+  },
+  "options": {
+    "A": {
+      "id": "fotosintesis",
+      "en": "photosynthesis"
+    },
+    "B": {
+      "id": "fermentasi",
+      "en": "fermentation"
+    },
+    "C": {
+      "id": "transpirasi",
+      "en": "transpiration"
+    },
+    "D": {
+      "id": "respirasi",
+      "en": "respiration"
+    }
+  },
+  "answer": "A",
+  "explanation": {
+    "id": "Fotosintesis mengubah energi cahaya menjadi energi kimia yang tersimpan dalam senyawa organik.",
+    "en": "Photosynthesis converts light energy into chemical energy stored in organic compounds."
+  }
+}
+
+---
+
+{
+  "id": "SCI-026",
+  "category": "science",
+  "difficulty": "medium",
+  "question": {
+    "id": "Lapisan atmosfer tempat sebagian besar fenomena cuaca berlangsung adalah apa?",
+    "en": "In which atmospheric layer does most weather occur?"
+  },
+  "options": {
+    "A": {
+      "id": "troposfer",
+      "en": "troposphere"
+    },
+    "B": {
+      "id": "stratosfer",
+      "en": "stratosphere"
+    },
+    "C": {
+      "id": "mesosfer",
+      "en": "mesosphere"
+    },
+    "D": {
+      "id": "termosfer",
+      "en": "thermosphere"
+    }
+  },
+  "answer": "A",
+  "explanation": {
+    "id": "Troposfer adalah lapisan atmosfer terbawah dan menjadi tempat awan, hujan, serta sebagian besar cuaca.",
+    "en": "The troposphere is the lowest atmospheric layer and hosts clouds, rain, and most weather."
+  }
+}
+
+---
+
+{
+  "id": "SCI-027",
+  "category": "science",
+  "difficulty": "easy",
+  "question": {
+    "id": "Apa nama tulang yang melindungi otak manusia?",
+    "en": "Which bone structure protects the human brain?"
+  },
+  "options": {
+    "A": {
+      "id": "tengkorak",
+      "en": "skull"
+    },
+    "B": {
+      "id": "tulang rusuk",
+      "en": "rib cage"
+    },
+    "C": {
+      "id": "tulang paha",
+      "en": "femur"
+    },
+    "D": {
+      "id": "tulang belikat",
+      "en": "scapula"
+    }
+  },
+  "answer": "A",
+  "explanation": {
+    "id": "Tengkorak membentuk pelindung keras di sekitar otak.",
+    "en": "The skull forms a hard protective structure around the brain."
+  }
+}
+
+---
+
+{
+  "id": "HIS-018",
+  "category": "history",
+  "difficulty": "easy",
+  "question": {
+    "id": "Pada tahun berapa Proklamasi Kemerdekaan Indonesia dibacakan?",
+    "en": "In what year was Indonesia's Proclamation of Independence read?"
+  },
+  "options": {
+    "A": {
+      "id": "1945",
+      "en": "1945"
+    },
+    "B": {
+      "id": "1942",
+      "en": "1942"
+    },
+    "C": {
+      "id": "1950",
+      "en": "1950"
+    },
+    "D": {
+      "id": "1965",
+      "en": "1965"
+    }
+  },
+  "answer": "A",
+  "explanation": {
+    "id": "Proklamasi Kemerdekaan Indonesia dibacakan pada 17 Agustus 1945.",
+    "en": "Indonesia's Proclamation of Independence was read on 17 August 1945."
+  }
+}
+
+---
+
+{
+  "id": "HIS-019",
+  "category": "history",
+  "difficulty": "medium",
+  "question": {
+    "id": "Siapa presiden pertama Republik Indonesia?",
+    "en": "Who was the first president of the Republic of Indonesia?"
+  },
+  "options": {
+    "A": {
+      "id": "Soekarno",
+      "en": "Soekarno"
+    },
+    "B": {
+      "id": "Mohammad Hatta",
+      "en": "Mohammad Hatta"
+    },
+    "C": {
+      "id": "Sutan Sjahrir",
+      "en": "Sutan Sjahrir"
+    },
+    "D": {
+      "id": "Soeharto",
+      "en": "Soeharto"
+    }
+  },
+  "answer": "A",
+  "explanation": {
+    "id": "Soekarno menjabat sebagai presiden pertama Indonesia setelah kemerdekaan.",
+    "en": "Soekarno served as Indonesia's first president after independence."
+  }
+}
+
+---
+
+{
+  "id": "HIS-020",
+  "category": "history",
+  "difficulty": "medium",
+  "question": {
+    "id": "Organisasi regional ASEAN didirikan melalui deklarasi yang ditandatangani di kota mana?",
+    "en": "In which city was the declaration establishing ASEAN signed?"
+  },
+  "options": {
+    "A": {
+      "id": "Bangkok",
+      "en": "Bangkok"
+    },
+    "B": {
+      "id": "Jakarta",
+      "en": "Jakarta"
+    },
+    "C": {
+      "id": "Manila",
+      "en": "Manila"
+    },
+    "D": {
+      "id": "Kuala Lumpur",
+      "en": "Kuala Lumpur"
+    }
+  },
+  "answer": "A",
+  "explanation": {
+    "id": "Deklarasi Bangkok ditandatangani pada 8 Agustus 1967 dan menjadi dasar pendirian ASEAN.",
+    "en": "The Bangkok Declaration was signed on 8 August 1967 and established the basis for ASEAN."
+  }
+}
+
+---
+
+{
+  "id": "HIS-021",
+  "category": "history",
+  "difficulty": "easy",
+  "question": {
+    "id": "Tembok Berlin mulai dibuka pada tahun berapa?",
+    "en": "In what year did the Berlin Wall begin to open?"
+  },
+  "options": {
+    "A": {
+      "id": "1989",
+      "en": "1989"
+    },
+    "B": {
+      "id": "1975",
+      "en": "1975"
+    },
+    "C": {
+      "id": "1995",
+      "en": "1995"
+    },
+    "D": {
+      "id": "2001",
+      "en": "2001"
+    }
+  },
+  "answer": "A",
+  "explanation": {
+    "id": "Pembukaan perbatasan Tembok Berlin pada November 1989 menjadi simbol penting berakhirnya pembagian Eropa era Perang Dingin.",
+    "en": "The opening of the Berlin Wall border in November 1989 became a major symbol of the end of Cold War-era division in Europe."
+  }
+}
+
+---
+
+{
+  "id": "HIS-022",
+  "category": "history",
+  "difficulty": "medium",
+  "question": {
+    "id": "Peradaban Mesir Kuno berkembang di sepanjang sungai apa?",
+    "en": "Along which river did Ancient Egyptian civilization develop?"
+  },
+  "options": {
+    "A": {
+      "id": "Nil",
+      "en": "Nile"
+    },
+    "B": {
+      "id": "Efrat",
+      "en": "Euphrates"
+    },
+    "C": {
+      "id": "Tigris",
+      "en": "Tigris"
+    },
+    "D": {
+      "id": "Gangga",
+      "en": "Ganges"
+    }
+  },
+  "answer": "A",
+  "explanation": {
+    "id": "Sungai Nil menyediakan air, tanah subur, dan jalur transportasi bagi masyarakat Mesir Kuno.",
+    "en": "The Nile provided water, fertile land, and transportation for Ancient Egyptian society."
+  }
+}
+
+---
+
+{
+  "id": "HIS-023",
+  "category": "history",
+  "difficulty": "easy",
+  "question": {
+    "id": "Naskah proklamasi Indonesia diketik oleh siapa?",
+    "en": "Who typed the Indonesian proclamation text?"
+  },
+  "options": {
+    "A": {
+      "id": "Sayuti Melik",
+      "en": "Sayuti Melik"
+    },
+    "B": {
+      "id": "Ahmad Soebardjo",
+      "en": "Ahmad Soebardjo"
+    },
+    "C": {
+      "id": "Sukarni",
+      "en": "Sukarni"
+    },
+    "D": {
+      "id": "Wikana",
+      "en": "Wikana"
+    }
+  },
+  "answer": "A",
+  "explanation": {
+    "id": "Sayuti Melik mengetik naskah proklamasi setelah perumusan teks tulisan tangan.",
+    "en": "Sayuti Melik typed the proclamation after the handwritten text had been drafted."
+  }
+}
+
+---
+
+{
+  "id": "HIS-024",
+  "category": "history",
+  "difficulty": "medium",
+  "question": {
+    "id": "Perang Dunia II berakhir pada tahun berapa?",
+    "en": "In what year did World War II end?"
+  },
+  "options": {
+    "A": {
+      "id": "1945",
+      "en": "1945"
+    },
+    "B": {
+      "id": "1939",
+      "en": "1939"
+    },
+    "C": {
+      "id": "1941",
+      "en": "1941"
+    },
+    "D": {
+      "id": "1950",
+      "en": "1950"
+    }
+  },
+  "answer": "A",
+  "explanation": {
+    "id": "Perang Dunia II berakhir pada 1945 setelah penyerahan Jerman dan Jepang.",
+    "en": "World War II ended in 1945 following the surrender of Germany and Japan."
+  }
+}
+
+---
+
+{
+  "id": "HIS-025",
+  "category": "history",
+  "difficulty": "easy",
+  "question": {
+    "id": "Siapa tokoh yang dikenal memimpin gerakan kemerdekaan India melalui perlawanan tanpa kekerasan?",
+    "en": "Who is known for leading India's independence movement through nonviolent resistance?"
+  },
+  "options": {
+    "A": {
+      "id": "Mahatma Gandhi",
+      "en": "Mahatma Gandhi"
+    },
+    "B": {
+      "id": "Jawaharlal Nehru",
+      "en": "Jawaharlal Nehru"
+    },
+    "C": {
+      "id": "Subhas Chandra Bose",
+      "en": "Subhas Chandra Bose"
+    },
+    "D": {
+      "id": "Rabindranath Tagore",
+      "en": "Rabindranath Tagore"
+    }
+  },
+  "answer": "A",
+  "explanation": {
+    "id": "Mahatma Gandhi menjadi tokoh penting dalam gerakan kemerdekaan India dan mengadvokasi perlawanan tanpa kekerasan.",
+    "en": "Mahatma Gandhi was a key figure in India's independence movement and advocated nonviolent resistance."
+  }
+}
+
+---
+
+{
+  "id": "HIS-026",
+  "category": "history",
+  "difficulty": "medium",
+  "question": {
+    "id": "Perjanjian yang secara resmi mengakhiri perang antara Kekaisaran Jepang dan Sekutu pada 1951 dikenal sebagai apa?",
+    "en": "What treaty signed in 1951 formally ended the state of war between Japan and many Allied powers?"
+  },
+  "options": {
+    "A": {
+      "id": "Perjanjian San Francisco",
+      "en": "Treaty of San Francisco"
+    },
+    "B": {
+      "id": "Perjanjian Versailles",
+      "en": "Treaty of Versailles"
+    },
+    "C": {
+      "id": "Perjanjian Tordesillas",
+      "en": "Treaty of Tordesillas"
+    },
+    "D": {
+      "id": "Perjanjian Utrecht",
+      "en": "Treaty of Utrecht"
+    }
+  },
+  "answer": "A",
+  "explanation": {
+    "id": "Perjanjian San Francisco ditandatangani pada 1951 dan mulai berlaku pada 1952 untuk mengakhiri keadaan perang dengan pihak-pihak penandatangan.",
+    "en": "The Treaty of San Francisco was signed in 1951 and entered into force in 1952, ending the state of war with its signatories."
+  }
+}
+
+---
+
+{
+  "id": "HIS-027",
+  "category": "history",
+  "difficulty": "easy",
+  "question": {
+    "id": "Sumpah Pemuda diperingati setiap tanggal berapa di Indonesia?",
+    "en": "On what date is Youth Pledge Day commemorated in Indonesia?"
+  },
+  "options": {
+    "A": {
+      "id": "28 Oktober",
+      "en": "28 October"
+    },
+    "B": {
+      "id": "17 Agustus",
+      "en": "17 August"
+    },
+    "C": {
+      "id": "1 Juni",
+      "en": "1 June"
+    },
+    "D": {
+      "id": "10 November",
+      "en": "10 November"
+    }
+  },
+  "answer": "A",
+  "explanation": {
+    "id": "Sumpah Pemuda diikrarkan pada 28 Oktober 1928 dan diperingati setiap tahun pada tanggal tersebut.",
+    "en": "The Youth Pledge was declared on 28 October 1928 and is commemorated annually on that date."
+  }
+}
+
+---
+
+{
+  "id": "NAT-017",
+  "category": "nature",
+  "difficulty": "easy",
+  "question": {
+    "id": "Hewan mamalia yang bertelur dan berasal dari Australia serta Papua adalah kelompok apa?",
+    "en": "What group of mammals lays eggs and is native to Australia and New Guinea?"
+  },
+  "options": {
+    "A": {
+      "id": "monotremata",
+      "en": "monotremes"
+    },
+    "B": {
+      "id": "marsupialia",
+      "en": "marsupials"
+    },
+    "C": {
+      "id": "primata",
+      "en": "primates"
+    },
+    "D": {
+      "id": "rodensia",
+      "en": "rodents"
+    }
+  },
+  "answer": "A",
+  "explanation": {
+    "id": "Monotremata adalah mamalia bertelur, termasuk platipus dan ekidna.",
+    "en": "Monotremes are egg-laying mammals, including the platypus and echidnas."
+  }
+}
+
+---
+
+{
+  "id": "NAT-018",
+  "category": "nature",
+  "difficulty": "medium",
+  "question": {
+    "id": "Apa istilah untuk hubungan ketika satu organisme diuntungkan dan organisme lain dirugikan?",
+    "en": "What is the term for a relationship in which one organism benefits and the other is harmed?"
+  },
+  "options": {
+    "A": {
+      "id": "parasitisme",
+      "en": "parasitism"
+    },
+    "B": {
+      "id": "mutualisme",
+      "en": "mutualism"
+    },
+    "C": {
+      "id": "komensalisme",
+      "en": "commensalism"
+    },
+    "D": {
+      "id": "netralisme",
+      "en": "neutralism"
+    }
+  },
+  "answer": "A",
+  "explanation": {
+    "id": "Dalam parasitisme, parasit memperoleh manfaat sementara inangnya mengalami kerugian.",
+    "en": "In parasitism, the parasite benefits while the host is harmed."
+  }
+}
+
+---
+
+{
+  "id": "NAT-019",
+  "category": "nature",
+  "difficulty": "easy",
+  "question": {
+    "id": "Bagian tumbuhan yang terutama menyerap air dan mineral dari tanah adalah apa?",
+    "en": "Which plant part primarily absorbs water and minerals from soil?"
+  },
+  "options": {
+    "A": {
+      "id": "akar",
+      "en": "roots"
+    },
+    "B": {
+      "id": "bunga",
+      "en": "flower"
+    },
+    "C": {
+      "id": "buah",
+      "en": "fruit"
+    },
+    "D": {
+      "id": "daun",
+      "en": "leaves"
+    }
+  },
+  "answer": "A",
+  "explanation": {
+    "id": "Akar menyerap air dan mineral serta membantu menambatkan tumbuhan pada tanah.",
+    "en": "Roots absorb water and minerals and help anchor plants in the soil."
+  }
+}
+
+---
+
+{
+  "id": "NAT-020",
+  "category": "nature",
+  "difficulty": "medium",
+  "question": {
+    "id": "Bioma yang didominasi rumput dengan sedikit pohon dan memiliki musim basah serta kering disebut apa?",
+    "en": "What biome is dominated by grasses with scattered trees and has wet and dry seasons?"
+  },
+  "options": {
+    "A": {
+      "id": "sabana",
+      "en": "savanna"
+    },
+    "B": {
+      "id": "tundra",
+      "en": "tundra"
+    },
+    "C": {
+      "id": "taiga",
+      "en": "taiga"
+    },
+    "D": {
+      "id": "hutan hujan temperate",
+      "en": "temperate rainforest"
+    }
+  },
+  "answer": "A",
+  "explanation": {
+    "id": "Sabana merupakan padang rumput tropis atau subtropis dengan pohon yang tersebar dan musim basah-kering.",
+    "en": "A savanna is a tropical or subtropical grassland with scattered trees and wet-dry seasons."
+  }
+}
+
+---
+
+{
+  "id": "NAT-021",
+  "category": "nature",
+  "difficulty": "easy",
+  "question": {
+    "id": "Apa nama lapisan luar Bumi yang kaku dan mencakup kerak serta bagian mantel atas?",
+    "en": "What is the rigid outer layer of Earth, comprising the crust and uppermost mantle, called?"
+  },
+  "options": {
+    "A": {
+      "id": "litosfer",
+      "en": "lithosphere"
+    },
+    "B": {
+      "id": "hidrosfer",
+      "en": "hydrosphere"
+    },
+    "C": {
+      "id": "atmosfer",
+      "en": "atmosphere"
+    },
+    "D": {
+      "id": "inti luar",
+      "en": "outer core"
+    }
+  },
+  "answer": "A",
+  "explanation": {
+    "id": "Litosfer adalah lapisan kaku yang terpecah menjadi lempeng tektonik.",
+    "en": "The lithosphere is the rigid layer divided into tectonic plates."
+  }
+}
+
+---
+
+{
+  "id": "NAT-022",
+  "category": "nature",
+  "difficulty": "medium",
+  "question": {
+    "id": "Proses penguraian bahan organik mati oleh organisme seperti bakteri dan jamur disebut apa?",
+    "en": "What is the breakdown of dead organic matter by organisms such as bacteria and fungi called?"
+  },
+  "options": {
+    "A": {
+      "id": "dekomposisi",
+      "en": "decomposition"
+    },
+    "B": {
+      "id": "evaporasi",
+      "en": "evaporation"
+    },
+    "C": {
+      "id": "infiltrasi",
+      "en": "infiltration"
+    },
+    "D": {
+      "id": "polinasi",
+      "en": "pollination"
+    }
+  },
+  "answer": "A",
+  "explanation": {
+    "id": "Dekomposer menguraikan sisa organisme dan mengembalikan unsur hara ke ekosistem.",
+    "en": "Decomposers break down remains and return nutrients to ecosystems."
+  }
+}
+
+---
+
+{
+  "id": "NAT-023",
+  "category": "nature",
+  "difficulty": "easy",
+  "question": {
+    "id": "Hewan apakah yang dikenal sebagai penyerbuk penting bagi banyak tanaman berbunga dan menghasilkan madu?",
+    "en": "Which animal is an important pollinator of many flowering plants and produces honey?"
+  },
+  "options": {
+    "A": {
+      "id": "lebah madu",
+      "en": "honey bee"
+    },
+    "B": {
+      "id": "capung",
+      "en": "dragonfly"
+    },
+    "C": {
+      "id": "belalang",
+      "en": "grasshopper"
+    },
+    "D": {
+      "id": "kumbang tanah",
+      "en": "ground beetle"
+    }
+  },
+  "answer": "A",
+  "explanation": {
+    "id": "Lebah madu memindahkan serbuk sari saat mengunjungi bunga dan mengumpulkan nektar untuk menghasilkan madu.",
+    "en": "Honey bees transfer pollen while visiting flowers and collect nectar to make honey."
+  }
+}
+
+---
+
+{
+  "id": "NAT-024",
+  "category": "nature",
+  "difficulty": "medium",
+  "question": {
+    "id": "Apa istilah bagi spesies yang hanya ditemukan secara alami di wilayah geografis tertentu?",
+    "en": "What term describes a species naturally found only in a particular geographic region?"
+  },
+  "options": {
+    "A": {
+      "id": "endemik",
+      "en": "endemic"
+    },
+    "B": {
+      "id": "invasif",
+      "en": "invasive"
+    },
+    "C": {
+      "id": "kosmopolitan",
+      "en": "cosmopolitan"
+    },
+    "D": {
+      "id": "domestik",
+      "en": "domesticated"
+    }
+  },
+  "answer": "A",
+  "explanation": {
+    "id": "Spesies endemik memiliki sebaran alami terbatas pada wilayah tertentu.",
+    "en": "An endemic species has a natural distribution restricted to a particular region."
+  }
+}
+
+---
+
+{
+  "id": "NAT-025",
+  "category": "nature",
+  "difficulty": "easy",
+  "question": {
+    "id": "Fenomena naik-turunnya permukaan laut secara berkala terutama dipengaruhi oleh gaya gravitasi benda langit apa?",
+    "en": "The periodic rise and fall of sea levels is mainly influenced by the gravity of which celestial bodies?"
+  },
+  "options": {
+    "A": {
+      "id": "Bulan dan Matahari",
+      "en": "the Moon and the Sun"
+    },
+    "B": {
+      "id": "Mars dan Venus",
+      "en": "Mars and Venus"
+    },
+    "C": {
+      "id": "Jupiter dan Saturnus",
+      "en": "Jupiter and Saturn"
+    },
+    "D": {
+      "id": "Merkurius dan Neptunus",
+      "en": "Mercury and Neptune"
+    }
+  },
+  "answer": "A",
+  "explanation": {
+    "id": "Pasang surut terutama dipengaruhi gaya gravitasi Bulan dan juga Matahari terhadap lautan Bumi.",
+    "en": "Tides are driven mainly by the Moon's gravity and also by the Sun's gravity acting on Earth's oceans."
+  }
+}
+
+---
+
+{
+  "id": "NAT-026",
+  "category": "nature",
+  "difficulty": "medium",
+  "question": {
+    "id": "Apa nama zona laut yang masih menerima cukup cahaya matahari untuk fotosintesis?",
+    "en": "What is the ocean zone that receives enough sunlight for photosynthesis called?"
+  },
+  "options": {
+    "A": {
+      "id": "zona fotik",
+      "en": "photic zone"
+    },
+    "B": {
+      "id": "zona abisal",
+      "en": "abyssal zone"
+    },
+    "C": {
+      "id": "zona hadal",
+      "en": "hadal zone"
+    },
+    "D": {
+      "id": "zona bentik dalam",
+      "en": "deep benthic zone"
+    }
+  },
+  "answer": "A",
+  "explanation": {
+    "id": "Zona fotik adalah lapisan perairan yang menerima cahaya memadai untuk mendukung fotosintesis.",
+    "en": "The photic zone is the water layer receiving enough light to support photosynthesis."
+  }
+}
+
+---
+
+{
+  "id": "TRI-017",
+  "category": "trivia",
+  "difficulty": "easy",
+  "question": {
+    "id": "Berapa jumlah sisi pada sebuah segi delapan?",
+    "en": "How many sides does an octagon have?"
+  },
+  "options": {
+    "A": {
+      "id": "8",
+      "en": "8"
+    },
+    "B": {
+      "id": "6",
+      "en": "6"
+    },
+    "C": {
+      "id": "7",
+      "en": "7"
+    },
+    "D": {
+      "id": "9",
+      "en": "9"
+    }
+  },
+  "answer": "A",
+  "explanation": {
+    "id": "Segi delapan atau oktagon memiliki delapan sisi dan delapan sudut.",
+    "en": "An octagon has eight sides and eight angles."
+  }
+}
+
+---
+
+{
+  "id": "TRI-018",
+  "category": "trivia",
+  "difficulty": "easy",
+  "question": {
+    "id": "Planet manakah yang memiliki cincin paling mencolok dan terkenal dalam tata surya?",
+    "en": "Which planet is best known for its prominent rings in the Solar System?"
+  },
+  "options": {
+    "A": {
+      "id": "Saturnus",
+      "en": "Saturn"
+    },
+    "B": {
+      "id": "Mars",
+      "en": "Mars"
+    },
+    "C": {
+      "id": "Bumi",
+      "en": "Earth"
+    },
+    "D": {
+      "id": "Merkurius",
+      "en": "Mercury"
+    }
+  },
+  "answer": "A",
+  "explanation": {
+    "id": "Saturnus memiliki sistem cincin luas dan terang yang tersusun terutama dari partikel es dan batuan.",
+    "en": "Saturn has an extensive, bright ring system composed mainly of ice and rocky particles."
+  }
+}
+
+---
+
+{
+  "id": "TRI-019",
+  "category": "trivia",
+  "difficulty": "medium",
+  "question": {
+    "id": "Dalam notasi musik standar, berapa jumlah garis pada paranada?",
+    "en": "In standard music notation, how many lines are in a staff?"
+  },
+  "options": {
+    "A": {
+      "id": "5",
+      "en": "5"
+    },
+    "B": {
+      "id": "4",
+      "en": "4"
+    },
+    "C": {
+      "id": "6",
+      "en": "6"
+    },
+    "D": {
+      "id": "7",
+      "en": "7"
+    }
+  },
+  "answer": "A",
+  "explanation": {
+    "id": "Paranada standar terdiri atas lima garis horizontal dan empat ruang di antaranya.",
+    "en": "A standard musical staff consists of five horizontal lines and four spaces."
+  }
+}
+
+---
+
+{
+  "id": "TRI-020",
+  "category": "trivia",
+  "difficulty": "easy",
+  "question": {
+    "id": "Apa nama alat untuk mengukur suhu?",
+    "en": "What instrument is used to measure temperature?"
+  },
+  "options": {
+    "A": {
+      "id": "termometer",
+      "en": "thermometer"
+    },
+    "B": {
+      "id": "barometer",
+      "en": "barometer"
+    },
+    "C": {
+      "id": "higrometer",
+      "en": "hygrometer"
+    },
+    "D": {
+      "id": "anemometer",
+      "en": "anemometer"
+    }
+  },
+  "answer": "A",
+  "explanation": {
+    "id": "Termometer mengukur suhu, sedangkan barometer mengukur tekanan atmosfer.",
+    "en": "A thermometer measures temperature, while a barometer measures atmospheric pressure."
+  }
+}
+
+---
+
+{
+  "id": "TRI-021",
+  "category": "trivia",
+  "difficulty": "medium",
+  "question": {
+    "id": "Bahasa pemrograman yang dibuat oleh Guido van Rossum dan pertama kali dirilis pada 1991 adalah apa?",
+    "en": "Which programming language was created by Guido van Rossum and first released in 1991?"
+  },
+  "options": {
+    "A": {
+      "id": "Python",
+      "en": "Python"
+    },
+    "B": {
+      "id": "Java",
+      "en": "Java"
+    },
+    "C": {
+      "id": "Ruby",
+      "en": "Ruby"
+    },
+    "D": {
+      "id": "Swift",
+      "en": "Swift"
+    }
+  },
+  "answer": "A",
+  "explanation": {
+    "id": "Python dikembangkan oleh Guido van Rossum dan pertama kali dirilis pada 1991.",
+    "en": "Python was created by Guido van Rossum and first released in 1991."
+  }
+}
+
+---
+
+{
+  "id": "TRI-022",
+  "category": "trivia",
+  "difficulty": "easy",
+  "question": {
+    "id": "Apa nama mata uang resmi Jepang?",
+    "en": "What is the official currency of Japan?"
+  },
+  "options": {
+    "A": {
+      "id": "yen",
+      "en": "yen"
+    },
+    "B": {
+      "id": "won",
+      "en": "won"
+    },
+    "C": {
+      "id": "yuan",
+      "en": "yuan"
+    },
+    "D": {
+      "id": "baht",
+      "en": "baht"
+    }
+  },
+  "answer": "A",
+  "explanation": {
+    "id": "Yen adalah mata uang Jepang dengan kode mata uang ISO 4217 JPY.",
+    "en": "The yen is Japan's currency, with the ISO 4217 currency code JPY."
+  }
+}
+
+---
+
+{
+  "id": "TRI-023",
+  "category": "trivia",
+  "difficulty": "medium",
+  "question": {
+    "id": "Dalam catur, bidak manakah yang dapat bergerak dalam pola huruf L?",
+    "en": "Which chess piece moves in an L-shaped pattern?"
+  },
+  "options": {
+    "A": {
+      "id": "kuda",
+      "en": "knight"
+    },
+    "B": {
+      "id": "benteng",
+      "en": "rook"
+    },
+    "C": {
+      "id": "menteri",
+      "en": "queen"
+    },
+    "D": {
+      "id": "raja",
+      "en": "king"
+    }
+  },
+  "answer": "A",
+  "explanation": {
+    "id": "Kuda bergerak dua petak ke satu arah dan satu petak tegak lurus, membentuk pola L.",
+    "en": "The knight moves two squares in one direction and one perpendicular square, forming an L shape."
+  }
+}
+
+---
+
+{
+  "id": "TRI-024",
+  "category": "trivia",
+  "difficulty": "easy",
+  "question": {
+    "id": "Apa nama samudra terbesar di Bumi?",
+    "en": "What is the largest ocean on Earth?"
+  },
+  "options": {
+    "A": {
+      "id": "Samudra Pasifik",
+      "en": "Pacific Ocean"
+    },
+    "B": {
+      "id": "Samudra Atlantik",
+      "en": "Atlantic Ocean"
+    },
+    "C": {
+      "id": "Samudra Hindia",
+      "en": "Indian Ocean"
+    },
+    "D": {
+      "id": "Samudra Arktik",
+      "en": "Arctic Ocean"
+    }
+  },
+  "answer": "A",
+  "explanation": {
+    "id": "Samudra Pasifik merupakan samudra terluas di Bumi.",
+    "en": "The Pacific Ocean is Earth's largest ocean."
+  }
+}
+
+---
+
+{
+  "id": "TRI-025",
+  "category": "trivia",
+  "difficulty": "medium",
+  "question": {
+    "id": "Apa istilah untuk kata yang memiliki makna berlawanan dengan kata lain?",
+    "en": "What is the term for a word with the opposite meaning of another word?"
+  },
+  "options": {
+    "A": {
+      "id": "antonim",
+      "en": "antonym"
+    },
+    "B": {
+      "id": "sinonim",
+      "en": "synonym"
+    },
+    "C": {
+      "id": "homonim",
+      "en": "homonym"
+    },
+    "D": {
+      "id": "akronim",
+      "en": "acronym"
+    }
+  },
+  "answer": "A",
+  "explanation": {
+    "id": "Antonim adalah kata yang maknanya berlawanan dengan kata lain.",
+    "en": "An antonym is a word whose meaning is opposite to that of another word."
+  }
+}
+
+---
+
+{
+  "id": "TRI-026",
+  "category": "trivia",
+  "difficulty": "easy",
+  "question": {
+    "id": "Berapa banyak warna utama yang biasanya disebut dalam model warna aditif RGB?",
+    "en": "How many primary colors are used in the additive RGB color model?"
+  },
+  "options": {
+    "A": {
+      "id": "3",
+      "en": "3"
+    },
+    "B": {
+      "id": "2",
+      "en": "2"
+    },
+    "C": {
+      "id": "4",
+      "en": "4"
+    },
+    "D": {
+      "id": "5",
+      "en": "5"
+    }
+  },
+  "answer": "A",
+  "explanation": {
+    "id": "RGB menggunakan merah, hijau, dan biru sebagai tiga komponen warna aditif.",
+    "en": "RGB uses red, green, and blue as its three additive color components."
   }
 }
