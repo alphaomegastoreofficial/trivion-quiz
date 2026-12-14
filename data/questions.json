@@ -16352,7 +16352,7 @@
   {
     "id": "MAT-058",
     "category": "math",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "question": {
       "id": "Berapa 25% dari 80?",
       "en": "What is 25% of 80?"
@@ -16460,7 +16460,7 @@
   {
     "id": "MAT-061",
     "category": "math",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "question": {
       "id": "Berapa luas persegi panjang 8 cm × 5 cm?",
       "en": "What is the area of an 8 cm by 5 cm rectangle?"
@@ -16498,7 +16498,7 @@
     "category": "math",
     "difficulty": "easy",
     "question": {
-      "id": "Berapa hasil 2/3 dari  thirty?",
+      "id": "Berapa hasil 2/3 dari 30?",
       "en": "What is 2/3 of 30?"
     },
     "options": {
@@ -16521,12 +16521,12 @@
     },
     "answer": "D",
     "explanation": {
-      "id": "Jawaban yang tepat adalah 20. Konsep ini penting untuk memahami berapa hasil 2/3 dari  thirty.",
-      "en": "The correct answer is 20. This concept is important for understanding what is 2/3 of 30."
-    },
-    "workedSolution": {
       "id": "2/3 × 30 = 30 ÷ 3 × 2 = 10 × 2 = 20.",
       "en": "2/3 × 30 = 30 ÷ 3 × 2 = 10 × 2 = 20."
+    },
+    "workedSolution": {
+      "id": "Langkah 1: 30 ÷ 3 = 10. Langkah 2: 10 × 2 = 20. Jadi hasilnya 20.",
+      "en": "Step 1: 30 ÷ 3 = 10. Step 2: 10 × 2 = 20. Therefore, the result is 20."
     }
   },
   {
@@ -16568,7 +16568,7 @@
   {
     "id": "MAT-064",
     "category": "math",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "question": {
       "id": "Berapa hasil 7²?",
       "en": "What is 7 squared?"
@@ -16676,7 +16676,7 @@
   {
     "id": "MAT-067",
     "category": "math",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "question": {
       "id": "Berapa 10% dari Rp350.000?",
       "en": "What is 10% of Rp350,000?"
@@ -16784,7 +16784,7 @@
   {
     "id": "MAT-070",
     "category": "math",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "question": {
       "id": "Berapa akar kuadrat 225?",
       "en": "What is the square root of 225?"
@@ -16892,7 +16892,7 @@
   {
     "id": "MAT-073",
     "category": "math",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "question": {
       "id": "Berapa sudut siku-siku?",
       "en": "How many degrees are in a right angle?"
