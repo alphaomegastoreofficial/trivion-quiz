@@ -7,26 +7,28 @@ Target: 8,700 questions across 11 categories.
 Language: Indonesian (id) and English (en)
 
 STATUS
-Cumulative master document synchronized with 250 questions from data/questions.json. This is an in-progress bank, not a completed release.
+Cumulative master document synchronized with 298 questions from data/questions.json. This is an in-progress bank, not a completed release.
 
 CATEGORY COUNTS
 GENERAL: 57
 SCIENCE: 27
-TECHNOLOGY: 8
+TECHNOLOGY: 16
 HISTORY: 27
-GEOGRAPHY: 8
-MATH: 47
+GEOGRAPHY: 16
+MATH: 55
 NATURE: 26
-CULTURE: 8
-SPORTS: 8
+CULTURE: 16
+SPORTS: 16
 TRIVIA: 26
-ECONOMICS: 8
+ECONOMICS: 16
 
 QUALITY RULES
 - Unique IDs; bilingual question, four bilingual options, one answer key, and meaningful bilingual explanation.
-- Calculation questions require formula, variable definitions, units, substitution, steps, and final result in both languages.
-- Structural validation does not constitute independent factual verification.
-- Do not mark the bank complete until all 8,700 records pass review and validation.
+- Calculation questions include formula, variable definitions, units, substitution, and step-by-step solution in both languages.
+- Facts and definitions must be checked against authoritative references before final release.
+- Educational content only; no individualized investment recommendations.
+
+--- QUESTION RECORDS ---
 
 {
   "id": "GEN-001",
@@ -9756,4 +9758,1684 @@ QUALITY RULES
     "en": "An asset is an economic resource controlled by an entity, while a liability is an entity's present obligation."
   },
   "answer": "A"
+}
+
+---
+
+{
+  "id": "TEC-009",
+  "category": "technology",
+  "difficulty": "easy",
+  "question": {
+    "id": "Apa fungsi utama sistem operasi pada komputer?",
+    "en": "What is the primary function of an operating system on a computer?"
+  },
+  "options": {
+    "A": {
+      "id": "Mengelola perangkat keras dan sumber daya perangkat lunak",
+      "en": "Manage hardware and software resources"
+    },
+    "B": {
+      "id": "Mencetak dokumen tanpa printer",
+      "en": "Print documents without a printer"
+    },
+    "C": {
+      "id": "Menggantikan seluruh aplikasi",
+      "en": "Replace all applications"
+    },
+    "D": {
+      "id": "Meningkatkan ukuran layar",
+      "en": "Increase screen size"
+    }
+  },
+  "answer": "A",
+  "explanation": {
+    "id": "Sistem operasi mengatur proses, memori, berkas, perangkat, dan menyediakan layanan bagi aplikasi.",
+    "en": "An operating system manages processes, memory, files, devices, and provides services to applications."
+  }
+}
+
+---
+
+{
+  "id": "TEC-010",
+  "category": "technology",
+  "difficulty": "easy",
+  "question": {
+    "id": "Apa kepanjangan URL dalam penggunaan internet?",
+    "en": "What does URL stand for in internet usage?"
+  },
+  "options": {
+    "A": {
+      "id": "Uniform Resource Locator",
+      "en": "Uniform Resource Locator"
+    },
+    "B": {
+      "id": "Universal Routing Language",
+      "en": "Universal Routing Language"
+    },
+    "C": {
+      "id": "Unified Reference Link",
+      "en": "Unified Reference Link"
+    },
+    "D": {
+      "id": "User Resource Login",
+      "en": "User Resource Login"
+    }
+  },
+  "answer": "A",
+  "explanation": {
+    "id": "URL adalah alamat yang menunjukkan lokasi suatu sumber daya di internet.",
+    "en": "A URL is an address that identifies the location of a resource on the internet."
+  }
+}
+
+---
+
+{
+  "id": "TEC-011",
+  "category": "technology",
+  "difficulty": "medium",
+  "question": {
+    "id": "Protokol HTTPS menambahkan perlindungan utama apa dibanding HTTP biasa?",
+    "en": "What main protection does HTTPS add compared with plain HTTP?"
+  },
+  "options": {
+    "A": {
+      "id": "Enkripsi dan autentikasi koneksi melalui TLS",
+      "en": "Encryption and connection authentication through TLS"
+    },
+    "B": {
+      "id": "Kapasitas penyimpanan tanpa batas",
+      "en": "Unlimited storage capacity"
+    },
+    "C": {
+      "id": "Jaminan situs bebas penipuan",
+      "en": "A guarantee that a site is free from fraud"
+    },
+    "D": {
+      "id": "Kecepatan internet selalu lebih tinggi",
+      "en": "Always higher internet speed"
+    }
+  },
+  "answer": "A",
+  "explanation": {
+    "id": "HTTPS menggunakan TLS untuk melindungi data saat transit dan membantu memverifikasi identitas server; HTTPS tidak menjamin isi situs dapat dipercaya.",
+    "en": "HTTPS uses TLS to protect data in transit and help verify the server's identity; it does not guarantee that a site's content is trustworthy."
+  }
+}
+
+---
+
+{
+  "id": "TEC-012",
+  "category": "technology",
+  "difficulty": "medium",
+  "question": {
+    "id": "Apa fungsi autentikasi multifaktor (MFA)?",
+    "en": "What is the purpose of multi-factor authentication (MFA)?"
+  },
+  "options": {
+    "A": {
+      "id": "Meminta dua atau lebih faktor bukti identitas",
+      "en": "Require two or more factors of identity evidence"
+    },
+    "B": {
+      "id": "Mengganti kata sandi dengan nama pengguna",
+      "en": "Replace passwords with usernames"
+    },
+    "C": {
+      "id": "Membagikan akun ke banyak orang",
+      "en": "Share an account with many people"
+    },
+    "D": {
+      "id": "Menghapus kebutuhan pembaruan perangkat",
+      "en": "Remove the need for device updates"
+    }
+  },
+  "answer": "A",
+  "explanation": {
+    "id": "MFA menggabungkan faktor berbeda, misalnya sesuatu yang diketahui dan sesuatu yang dimiliki, sehingga pencurian kata sandi saja tidak selalu cukup untuk masuk.",
+    "en": "MFA combines different factors, such as something known and something possessed, so a stolen password alone may not be enough to sign in."
+  }
+}
+
+---
+
+{
+  "id": "TEC-013",
+  "category": "technology",
+  "difficulty": "medium",
+  "question": {
+    "id": "Dalam basis data relasional, apa fungsi primary key?",
+    "en": "In a relational database, what is the purpose of a primary key?"
+  },
+  "options": {
+    "A": {
+      "id": "Mengidentifikasi setiap baris secara unik",
+      "en": "Uniquely identify each row"
+    },
+    "B": {
+      "id": "Menyimpan semua gambar secara otomatis",
+      "en": "Automatically store all images"
+    },
+    "C": {
+      "id": "Mengurutkan tabel berdasarkan warna",
+      "en": "Sort a table by color"
+    },
+    "D": {
+      "id": "Menghapus kebutuhan relasi antartabel",
+      "en": "Remove the need for relationships between tables"
+    }
+  },
+  "answer": "A",
+  "explanation": {
+    "id": "Primary key menjadi pengenal unik untuk setiap record dan tidak boleh memiliki nilai duplikat atau NULL.",
+    "en": "A primary key uniquely identifies each record and cannot contain duplicate or NULL values."
+  }
+}
+
+---
+
+{
+  "id": "TEC-014",
+  "category": "technology",
+  "difficulty": "hard",
+  "question": {
+    "id": "Apa prinsip least privilege dalam keamanan sistem?",
+    "en": "What is the principle of least privilege in system security?"
+  },
+  "options": {
+    "A": {
+      "id": "Memberi pengguna hak minimum yang diperlukan untuk tugasnya",
+      "en": "Give users only the minimum permissions needed for their tasks"
+    },
+    "B": {
+      "id": "Memberi semua pengguna akses administrator",
+      "en": "Give every user administrator access"
+    },
+    "C": {
+      "id": "Menonaktifkan seluruh pencatatan aktivitas",
+      "en": "Disable all activity logging"
+    },
+    "D": {
+      "id": "Menggunakan satu akun bersama untuk semua layanan",
+      "en": "Use one shared account for every service"
+    }
+  },
+  "answer": "A",
+  "explanation": {
+    "id": "Least privilege membatasi dampak kesalahan atau kompromi akun dengan hanya memberikan izin yang benar-benar diperlukan.",
+    "en": "Least privilege limits the impact of mistakes or account compromise by granting only the permissions that are genuinely required."
+  }
+}
+
+---
+
+{
+  "id": "TEC-015",
+  "category": "technology",
+  "difficulty": "hard",
+  "question": {
+    "id": "Apa tujuan utama Content Security Policy (CSP) pada aplikasi web?",
+    "en": "What is the main purpose of Content Security Policy (CSP) in a web application?"
+  },
+  "options": {
+    "A": {
+      "id": "Membatasi sumber konten yang boleh dimuat atau dijalankan browser",
+      "en": "Restrict which content sources the browser may load or execute"
+    },
+    "B": {
+      "id": "Mengenkripsi seluruh data di basis data secara otomatis",
+      "en": "Automatically encrypt all database data"
+    },
+    "C": {
+      "id": "Menggantikan kebutuhan validasi input",
+      "en": "Replace the need for input validation"
+    },
+    "D": {
+      "id": "Menjamin server tidak pernah mengalami gangguan",
+      "en": "Guarantee that a server never experiences outages"
+    }
+  },
+  "answer": "A",
+  "explanation": {
+    "id": "CSP mengurangi risiko injeksi konten seperti XSS dengan kebijakan sumber yang diizinkan, tetapi harus diterapkan dengan benar dan bukan pengganti validasi serta pengodean output.",
+    "en": "CSP reduces content-injection risks such as XSS through allowed-source policies, but it must be configured correctly and does not replace validation and output encoding."
+  }
+}
+
+---
+
+{
+  "id": "TEC-016",
+  "category": "technology",
+  "difficulty": "hard",
+  "question": {
+    "id": "Apa perbedaan hashing kriptografis dan enkripsi?",
+    "en": "What is the difference between cryptographic hashing and encryption?"
+  },
+  "options": {
+    "A": {
+      "id": "Hashing dirancang satu arah; enkripsi dapat dibalik dengan kunci yang sesuai",
+      "en": "Hashing is designed to be one-way; encryption can be reversed with the appropriate key"
+    },
+    "B": {
+      "id": "Keduanya selalu dapat dibalik tanpa kunci",
+      "en": "Both can always be reversed without a key"
+    },
+    "C": {
+      "id": "Hashing hanya digunakan untuk gambar",
+      "en": "Hashing is used only for images"
+    },
+    "D": {
+      "id": "Enkripsi tidak menggunakan algoritma",
+      "en": "Encryption does not use algorithms"
+    }
+  },
+  "answer": "A",
+  "explanation": {
+    "id": "Hash menghasilkan ringkasan berukuran tetap yang tidak dirancang untuk dipulihkan ke data asli; enkripsi melindungi kerahasiaan dan dapat didekripsi dengan kunci yang benar.",
+    "en": "A hash produces a fixed-size digest not designed to be reversed; encryption protects confidentiality and can be decrypted with the correct key."
+  }
+}
+
+---
+
+{
+  "id": "GEO-009",
+  "category": "geography",
+  "difficulty": "easy",
+  "question": {
+    "id": "Garis khatulistiwa membagi Bumi menjadi belahan apa?",
+    "en": "Into which hemispheres does the Equator divide Earth?"
+  },
+  "options": {
+    "A": {
+      "id": "Utara dan Selatan",
+      "en": "Northern and Southern"
+    },
+    "B": {
+      "id": "Timur dan Barat",
+      "en": "Eastern and Western"
+    },
+    "C": {
+      "id": "Daratan dan lautan",
+      "en": "Land and ocean"
+    },
+    "D": {
+      "id": "Tropis dan kutub",
+      "en": "Tropical and polar"
+    }
+  },
+  "answer": "A",
+  "explanation": {
+    "id": "Khatulistiwa berada pada lintang 0° dan memisahkan belahan Bumi utara serta selatan.",
+    "en": "The Equator lies at 0° latitude and separates Earth's Northern and Southern Hemispheres."
+  }
+}
+
+---
+
+{
+  "id": "GEO-010",
+  "category": "geography",
+  "difficulty": "easy",
+  "question": {
+    "id": "Apa ibu kota Provinsi Sumatera Selatan?",
+    "en": "What is the capital of South Sumatra Province?"
+  },
+  "options": {
+    "A": {
+      "id": "Palembang",
+      "en": "Palembang"
+    },
+    "B": {
+      "id": "Jambi",
+      "en": "Jambi"
+    },
+    "C": {
+      "id": "Bengkulu",
+      "en": "Bengkulu"
+    },
+    "D": {
+      "id": "Bandar Lampung",
+      "en": "Bandar Lampung"
+    }
+  },
+  "answer": "A",
+  "explanation": {
+    "id": "Palembang merupakan ibu kota Provinsi Sumatera Selatan di Indonesia.",
+    "en": "Palembang is the capital of South Sumatra Province in Indonesia."
+  }
+}
+
+---
+
+{
+  "id": "GEO-011",
+  "category": "geography",
+  "difficulty": "medium",
+  "question": {
+    "id": "Selat Sunda memisahkan Pulau Jawa dan pulau apa?",
+    "en": "The Sunda Strait separates Java from which island?"
+  },
+  "options": {
+    "A": {
+      "id": "Sumatra",
+      "en": "Sumatra"
+    },
+    "B": {
+      "id": "Bali",
+      "en": "Bali"
+    },
+    "C": {
+      "id": "Kalimantan",
+      "en": "Kalimantan"
+    },
+    "D": {
+      "id": "Lombok",
+      "en": "Lombok"
+    }
+  },
+  "answer": "A",
+  "explanation": {
+    "id": "Selat Sunda terletak di antara ujung barat Pulau Jawa dan ujung selatan Pulau Sumatra.",
+    "en": "The Sunda Strait lies between the western end of Java and the southern end of Sumatra."
+  }
+}
+
+---
+
+{
+  "id": "GEO-012",
+  "category": "geography",
+  "difficulty": "medium",
+  "question": {
+    "id": "Danau Toba yang terkenal di Indonesia berada di provinsi mana?",
+    "en": "In which Indonesian province is the famous Lake Toba located?"
+  },
+  "options": {
+    "A": {
+      "id": "Sumatera Utara",
+      "en": "North Sumatra"
+    },
+    "B": {
+      "id": "Sumatera Barat",
+      "en": "West Sumatra"
+    },
+    "C": {
+      "id": "Aceh",
+      "en": "Aceh"
+    },
+    "D": {
+      "id": "Riau",
+      "en": "Riau"
+    }
+  },
+  "answer": "A",
+  "explanation": {
+    "id": "Danau Toba berada di Sumatera Utara dan terbentuk dari sistem kaldera vulkanik.",
+    "en": "Lake Toba is in North Sumatra and formed within a volcanic caldera system."
+  }
+}
+
+---
+
+{
+  "id": "GEO-013",
+  "category": "geography",
+  "difficulty": "medium",
+  "question": {
+    "id": "Pegunungan Andes membentang terutama di kawasan mana?",
+    "en": "In which region do the Andes Mountains primarily extend?"
+  },
+  "options": {
+    "A": {
+      "id": "Amerika Selatan bagian barat",
+      "en": "Western South America"
+    },
+    "B": {
+      "id": "Eropa bagian utara",
+      "en": "Northern Europe"
+    },
+    "C": {
+      "id": "Afrika bagian timur",
+      "en": "Eastern Africa"
+    },
+    "D": {
+      "id": "Asia Tenggara",
+      "en": "Southeast Asia"
+    }
+  },
+  "answer": "A",
+  "explanation": {
+    "id": "Pegunungan Andes membentang di sepanjang sisi barat Amerika Selatan.",
+    "en": "The Andes Mountains extend along the western side of South America."
+  }
+}
+
+---
+
+{
+  "id": "GEO-014",
+  "category": "geography",
+  "difficulty": "hard",
+  "question": {
+    "id": "Apa nama garis bujur 0 derajat yang menjadi acuan pembagian bujur dunia?",
+    "en": "What is the name of the 0-degree longitude line used as the world's longitude reference?"
+  },
+  "options": {
+    "A": {
+      "id": "Meridian Greenwich",
+      "en": "Greenwich Meridian"
+    },
+    "B": {
+      "id": "Garis Khatulistiwa",
+      "en": "Equator"
+    },
+    "C": {
+      "id": "Garis Balik Utara",
+      "en": "Tropic of Cancer"
+    },
+    "D": {
+      "id": "Garis Tanggal Internasional",
+      "en": "International Date Line"
+    }
+  },
+  "answer": "A",
+  "explanation": {
+    "id": "Meridian utama melalui Greenwich, London, ditetapkan sebagai bujur 0° untuk sistem koordinat geografis.",
+    "en": "The prime meridian passes through Greenwich, London, and is defined as 0° longitude in the geographic coordinate system."
+  }
+}
+
+---
+
+{
+  "id": "GEO-015",
+  "category": "geography",
+  "difficulty": "hard",
+  "question": {
+    "id": "Mengapa wilayah pesisir sering memiliki amplitudo suhu harian lebih kecil daripada wilayah pedalaman?",
+    "en": "Why do coastal areas often have a smaller daily temperature range than inland areas?"
+  },
+  "options": {
+    "A": {
+      "id": "Air laut memanas dan mendingin lebih lambat daripada daratan",
+      "en": "Seawater heats and cools more slowly than land"
+    },
+    "B": {
+      "id": "Laut selalu menghasilkan suhu tetap",
+      "en": "The sea always produces a constant temperature"
+    },
+    "C": {
+      "id": "Angin tidak pernah bertiup di pesisir",
+      "en": "Wind never blows along coasts"
+    },
+    "D": {
+      "id": "Pesisir tidak menerima radiasi Matahari",
+      "en": "Coasts receive no solar radiation"
+    }
+  },
+  "answer": "A",
+  "explanation": {
+    "id": "Kapasitas panas air yang relatif tinggi membuat laut berubah suhu lebih lambat, sehingga dapat meredam perubahan suhu udara di pesisir.",
+    "en": "Water's relatively high heat capacity makes the sea change temperature more slowly, moderating air-temperature changes along coasts."
+  }
+}
+
+---
+
+{
+  "id": "GEO-016",
+  "category": "geography",
+  "difficulty": "hard",
+  "question": {
+    "id": "Fenomena El Niño di Pasifik tropis umumnya berkaitan dengan perubahan apa?",
+    "en": "El Niño in the tropical Pacific is generally associated with what change?"
+  },
+  "options": {
+    "A": {
+      "id": "Pemanasan anomali suhu permukaan laut di Pasifik tengah dan timur",
+      "en": "Anomalous warming of sea-surface temperatures in the central and eastern Pacific"
+    },
+    "B": {
+      "id": "Pendinginan permanen seluruh samudra",
+      "en": "Permanent cooling of all oceans"
+    },
+    "C": {
+      "id": "Berhentinya rotasi Bumi",
+      "en": "The stopping of Earth's rotation"
+    },
+    "D": {
+      "id": "Perubahan kemiringan sumbu Bumi setiap bulan",
+      "en": "A monthly change in Earth's axial tilt"
+    }
+  },
+  "answer": "A",
+  "explanation": {
+    "id": "El Niño merupakan fase hangat ENSO yang ditandai pemanasan anomali permukaan laut di Pasifik ekuatorial tengah-timur dan dapat mengubah pola hujan global.",
+    "en": "El Niño is the warm phase of ENSO, marked by anomalous sea-surface warming in the central-eastern equatorial Pacific, and can alter global rainfall patterns."
+  }
+}
+
+---
+
+{
+  "id": "CUL-009",
+  "category": "culture",
+  "difficulty": "easy",
+  "question": {
+    "id": "Batik Indonesia secara resmi diakui UNESCO sebagai warisan budaya takbenda pada tahun berapa?",
+    "en": "In what year did UNESCO officially recognize Indonesian batik as intangible cultural heritage?"
+  },
+  "options": {
+    "A": {
+      "id": "2009",
+      "en": "2009"
+    },
+    "B": {
+      "id": "1998",
+      "en": "1998"
+    },
+    "C": {
+      "id": "2015",
+      "en": "2015"
+    },
+    "D": {
+      "id": "2020",
+      "en": "2020"
+    }
+  },
+  "answer": "A",
+  "explanation": {
+    "id": "UNESCO memasukkan Batik Indonesia ke dalam Representative List of the Intangible Cultural Heritage of Humanity pada 2009.",
+    "en": "UNESCO inscribed Indonesian Batik on the Representative List of the Intangible Cultural Heritage of Humanity in 2009."
+  }
+}
+
+---
+
+{
+  "id": "CUL-010",
+  "category": "culture",
+  "difficulty": "easy",
+  "question": {
+    "id": "Angklung merupakan alat musik tradisional yang terutama terbuat dari bahan apa?",
+    "en": "Angklung is a traditional musical instrument primarily made from what material?"
+  },
+  "options": {
+    "A": {
+      "id": "Bambu",
+      "en": "Bamboo"
+    },
+    "B": {
+      "id": "Logam",
+      "en": "Metal"
+    },
+    "C": {
+      "id": "Kulit hewan",
+      "en": "Animal hide"
+    },
+    "D": {
+      "id": "Batu",
+      "en": "Stone"
+    }
+  },
+  "answer": "A",
+  "explanation": {
+    "id": "Angklung dibuat dari tabung-tabung bambu yang menghasilkan bunyi ketika digoyangkan.",
+    "en": "An angklung is made from bamboo tubes that produce sound when shaken."
+  }
+}
+
+---
+
+{
+  "id": "CUL-011",
+  "category": "culture",
+  "difficulty": "medium",
+  "question": {
+    "id": "Wayang kulit tradisional Indonesia umumnya menggunakan bahan utama apa untuk tokoh wayangnya?",
+    "en": "What is the main traditional material used for figures in Indonesian wayang kulit?"
+  },
+  "options": {
+    "A": {
+      "id": "Kulit yang dibentuk dan diukir",
+      "en": "Shaped and carved hide"
+    },
+    "B": {
+      "id": "Kaca bening",
+      "en": "Clear glass"
+    },
+    "C": {
+      "id": "Kertas aluminium",
+      "en": "Aluminium foil"
+    },
+    "D": {
+      "id": "Karet busa",
+      "en": "Foam rubber"
+    }
+  },
+  "answer": "A",
+  "explanation": {
+    "id": "Wayang kulit menggunakan lembaran kulit, umumnya kulit kerbau atau sapi, yang dipahat dan diberi detail.",
+    "en": "Wayang kulit uses sheets of hide, commonly buffalo or cattle hide, that are carved and detailed."
+  }
+}
+
+---
+
+{
+  "id": "CUL-012",
+  "category": "culture",
+  "difficulty": "medium",
+  "question": {
+    "id": "Rumah Gadang merupakan rumah adat yang berasal dari masyarakat mana?",
+    "en": "Rumah Gadang is the traditional house of which community?"
+  },
+  "options": {
+    "A": {
+      "id": "Minangkabau",
+      "en": "Minangkabau"
+    },
+    "B": {
+      "id": "Baduy",
+      "en": "Baduy"
+    },
+    "C": {
+      "id": "Toraja",
+      "en": "Toraja"
+    },
+    "D": {
+      "id": "Asmat",
+      "en": "Asmat"
+    }
+  },
+  "answer": "A",
+  "explanation": {
+    "id": "Rumah Gadang adalah rumah adat Minangkabau dari Sumatera Barat, dikenal dengan bentuk atap bergonjong.",
+    "en": "Rumah Gadang is the Minangkabau traditional house of West Sumatra, known for its horn-like roof forms."
+  }
+}
+
+---
+
+{
+  "id": "CUL-013",
+  "category": "culture",
+  "difficulty": "medium",
+  "question": {
+    "id": "Dalam seni rupa, perspektif linear digunakan terutama untuk menciptakan kesan apa?",
+    "en": "In visual art, what effect is linear perspective primarily used to create?"
+  },
+  "options": {
+    "A": {
+      "id": "Kedalaman ruang tiga dimensi pada bidang datar",
+      "en": "Three-dimensional spatial depth on a flat surface"
+    },
+    "B": {
+      "id": "Bunyi yang lebih keras",
+      "en": "Louder sound"
+    },
+    "C": {
+      "id": "Warna yang selalu lebih cerah",
+      "en": "Colors that are always brighter"
+    },
+    "D": {
+      "id": "Gerak nyata pada patung",
+      "en": "Actual movement in sculpture"
+    }
+  },
+  "answer": "A",
+  "explanation": {
+    "id": "Perspektif linear menggunakan garis konvergen menuju titik hilang untuk menggambarkan kedalaman pada permukaan dua dimensi.",
+    "en": "Linear perspective uses converging lines toward vanishing points to depict depth on a two-dimensional surface."
+  }
+}
+
+---
+
+{
+  "id": "CUL-014",
+  "category": "culture",
+  "difficulty": "hard",
+  "question": {
+    "id": "Apa makna umum istilah akulturasi dalam kajian budaya?",
+    "en": "What is the general meaning of acculturation in cultural studies?"
+  },
+  "options": {
+    "A": {
+      "id": "Perpaduan unsur budaya akibat kontak antarkelompok tanpa harus menghapus budaya asal",
+      "en": "The blending of cultural elements through contact between groups without necessarily erasing the original culture"
+    },
+    "B": {
+      "id": "Penolakan seluruh bentuk pertukaran budaya",
+      "en": "The rejection of all cultural exchange"
+    },
+    "C": {
+      "id": "Perpindahan penduduk tanpa interaksi budaya",
+      "en": "Population movement without cultural interaction"
+    },
+    "D": {
+      "id": "Penggunaan satu bahasa untuk semua negara",
+      "en": "The use of one language in every country"
+    }
+  },
+  "answer": "A",
+  "explanation": {
+    "id": "Akulturasi terjadi ketika kelompok budaya saling berhubungan dan unsur budaya saling memengaruhi, sementara ciri budaya asal dapat tetap bertahan.",
+    "en": "Acculturation occurs when cultural groups interact and influence one another, while original cultural traits may continue to persist."
+  }
+}
+
+---
+
+{
+  "id": "CUL-015",
+  "category": "culture",
+  "difficulty": "hard",
+  "question": {
+    "id": "Dalam musik, apa yang dimaksud dengan polifoni?",
+    "en": "In music, what does polyphony mean?"
+  },
+  "options": {
+    "A": {
+      "id": "Tekstur musik dengan beberapa garis melodi independen yang berlangsung bersamaan",
+      "en": "A musical texture with several independent melodic lines occurring simultaneously"
+    },
+    "B": {
+      "id": "Satu melodi tanpa iringan",
+      "en": "A single melody without accompaniment"
+    },
+    "C": {
+      "id": "Perubahan volume secara bertahap",
+      "en": "A gradual change in volume"
+    },
+    "D": {
+      "id": "Pengulangan satu nada terus-menerus",
+      "en": "The continuous repetition of one note"
+    }
+  },
+  "answer": "A",
+  "explanation": {
+    "id": "Polifoni menyusun dua atau lebih suara melodi yang relatif mandiri secara bersamaan, berbeda dari tekstur monofonik.",
+    "en": "Polyphony combines two or more relatively independent melodic voices at the same time, unlike monophonic texture."
+  }
+}
+
+---
+
+{
+  "id": "CUL-016",
+  "category": "culture",
+  "difficulty": "hard",
+  "question": {
+    "id": "Apa yang dimaksud dengan konservasi warisan budaya?",
+    "en": "What is meant by cultural heritage conservation?"
+  },
+  "options": {
+    "A": {
+      "id": "Upaya melindungi, merawat, dan menjaga keberlanjutan nilai warisan budaya",
+      "en": "Efforts to protect, care for, and sustain the values of cultural heritage"
+    },
+    "B": {
+      "id": "Mengubah semua bangunan lama menjadi bangunan baru",
+      "en": "Turn all old buildings into new buildings"
+    },
+    "C": {
+      "id": "Menghilangkan dokumentasi sejarah",
+      "en": "Eliminate historical documentation"
+    },
+    "D": {
+      "id": "Membatasi pengetahuan budaya hanya untuk ahli",
+      "en": "Restrict cultural knowledge to experts only"
+    }
+  },
+  "answer": "A",
+  "explanation": {
+    "id": "Konservasi mencakup perlindungan fisik maupun pelestarian pengetahuan, praktik, dan nilai budaya agar dapat diwariskan.",
+    "en": "Conservation includes physical protection and the preservation of cultural knowledge, practices, and values for future generations."
+  }
+}
+
+---
+
+{
+  "id": "SPO-009",
+  "category": "sports",
+  "difficulty": "easy",
+  "question": {
+    "id": "Dalam bola voli indoor, berapa pemain dari satu tim berada di lapangan saat permainan berlangsung?",
+    "en": "In indoor volleyball, how many players from one team are on court during play?"
+  },
+  "options": {
+    "A": {
+      "id": "6 pemain",
+      "en": "6 players"
+    },
+    "B": {
+      "id": "5 pemain",
+      "en": "5 players"
+    },
+    "C": {
+      "id": "7 pemain",
+      "en": "7 players"
+    },
+    "D": {
+      "id": "8 pemain",
+      "en": "8 players"
+    }
+  },
+  "answer": "A",
+  "explanation": {
+    "id": "Bola voli indoor dimainkan oleh enam pemain per tim di lapangan.",
+    "en": "Indoor volleyball is played with six players per team on the court."
+  }
+}
+
+---
+
+{
+  "id": "SPO-010",
+  "category": "sports",
+  "difficulty": "easy",
+  "question": {
+    "id": "Dalam bulu tangkis, berapa poin yang umumnya diperlukan untuk memenangkan satu gim menurut sistem rally point standar?",
+    "en": "In badminton, how many points are generally needed to win a game under the standard rally-point system?"
+  },
+  "options": {
+    "A": {
+      "id": "21 poin",
+      "en": "21 points"
+    },
+    "B": {
+      "id": "15 poin",
+      "en": "15 points"
+    },
+    "C": {
+      "id": "25 poin",
+      "en": "25 points"
+    },
+    "D": {
+      "id": "30 poin",
+      "en": "30 points"
+    }
+  },
+  "answer": "A",
+  "explanation": {
+    "id": "Satu gim biasanya dimenangkan oleh pihak yang mencapai 21 poin dengan selisih minimal dua; batas maksimum berlaku pada 30.",
+    "en": "A game is generally won by the side reaching 21 points with at least a two-point lead; a cap applies at 30."
+  }
+}
+
+---
+
+{
+  "id": "SPO-011",
+  "category": "sports",
+  "difficulty": "medium",
+  "question": {
+    "id": "Dalam atletik, nomor maraton memiliki jarak resmi berapa?",
+    "en": "In athletics, what is the official distance of a marathon?"
+  },
+  "options": {
+    "A": {
+      "id": "42,195 kilometer",
+      "en": "42.195 kilometres"
+    },
+    "B": {
+      "id": "40 kilometer",
+      "en": "40 kilometres"
+    },
+    "C": {
+      "id": "45 kilometer",
+      "en": "45 kilometres"
+    },
+    "D": {
+      "id": "50 kilometer",
+      "en": "50 kilometres"
+    }
+  },
+  "answer": "A",
+  "explanation": {
+    "id": "Jarak maraton resmi adalah 42,195 km, atau 26 mil dan 385 yard.",
+    "en": "The official marathon distance is 42.195 km, or 26 miles and 385 yards."
+  }
+}
+
+---
+
+{
+  "id": "SPO-012",
+  "category": "sports",
+  "difficulty": "medium",
+  "question": {
+    "id": "Dalam tenis meja, satu gim standar biasanya dimenangkan oleh pemain pertama yang mencapai berapa poin dengan selisih minimal dua?",
+    "en": "In table tennis, a standard game is usually won by the first player to reach how many points with at least a two-point lead?"
+  },
+  "options": {
+    "A": {
+      "id": "11 poin",
+      "en": "11 points"
+    },
+    "B": {
+      "id": "15 poin",
+      "en": "15 points"
+    },
+    "C": {
+      "id": "21 poin",
+      "en": "21 points"
+    },
+    "D": {
+      "id": "25 poin",
+      "en": "25 points"
+    }
+  },
+  "answer": "A",
+  "explanation": {
+    "id": "Satu gim tenis meja dimainkan hingga 11 poin; jika skor 10-10, pemain harus unggul dua poin.",
+    "en": "A table-tennis game is played to 11 points; at 10-10, a player must lead by two points."
+  }
+}
+
+---
+
+{
+  "id": "SPO-013",
+  "category": "sports",
+  "difficulty": "medium",
+  "question": {
+    "id": "Apa tugas utama seorang penjaga gawang dalam sepak bola?",
+    "en": "What is the main role of a goalkeeper in football?"
+  },
+  "options": {
+    "A": {
+      "id": "Mencegah bola masuk ke gawang timnya",
+      "en": "Prevent the ball from entering their team's goal"
+    },
+    "B": {
+      "id": "Menjadi satu-satunya pemain yang boleh mencetak gol",
+      "en": "Be the only player allowed to score"
+    },
+    "C": {
+      "id": "Mengatur waktu pertandingan resmi",
+      "en": "Control the official match clock"
+    },
+    "D": {
+      "id": "Menentukan keputusan wasit",
+      "en": "Make the referee's decisions"
+    }
+  },
+  "answer": "A",
+  "explanation": {
+    "id": "Penjaga gawang bertugas melindungi gawang; di area penalti sendiri ia memiliki hak khusus menggunakan tangan sesuai aturan.",
+    "en": "The goalkeeper protects the goal; within their own penalty area, they have special permission to use their hands under the rules."
+  }
+}
+
+---
+
+{
+  "id": "SPO-014",
+  "category": "sports",
+  "difficulty": "hard",
+  "question": {
+    "id": "Dalam olahraga anggar, apa nama senjata yang digunakan pada nomor foil?",
+    "en": "What is the weapon used in the foil discipline of fencing called?"
+  },
+  "options": {
+    "A": {
+      "id": "Foil",
+      "en": "Foil"
+    },
+    "B": {
+      "id": "Épée",
+      "en": "Épée"
+    },
+    "C": {
+      "id": "Sabre",
+      "en": "Sabre"
+    },
+    "D": {
+      "id": "Rapier berat",
+      "en": "Heavy rapier"
+    }
+  },
+  "answer": "A",
+  "explanation": {
+    "id": "Foil adalah salah satu dari tiga senjata anggar utama, bersama épée dan sabre, dengan area sasaran dan aturan khusus.",
+    "en": "Foil is one of the three main fencing weapons, alongside épée and sabre, each with its own target area and rules."
+  }
+}
+
+---
+
+{
+  "id": "SPO-015",
+  "category": "sports",
+  "difficulty": "hard",
+  "question": {
+    "id": "Apa yang dimaksud dengan offside dalam sepak bola secara umum?",
+    "en": "What does offside generally mean in football?"
+  },
+  "options": {
+    "A": {
+      "id": "Pemain berada pada posisi offside saat bola dimainkan rekan dan kemudian terlibat aktif dalam permainan",
+      "en": "A player is in an offside position when a teammate plays the ball and the player then becomes actively involved"
+    },
+    "B": {
+      "id": "Setiap pemain yang berada di setengah lapangan lawan",
+      "en": "Any player in the opponent's half"
+    },
+    "C": {
+      "id": "Pemain yang berdiri paling dekat dengan wasit",
+      "en": "The player standing closest to the referee"
+    },
+    "D": {
+      "id": "Pelanggaran setiap kali bola menyentuh tangan",
+      "en": "A foul whenever the ball touches a hand"
+    }
+  },
+  "answer": "A",
+  "explanation": {
+    "id": "Posisi offside saja bukan pelanggaran; hukuman diberikan bila pemain dalam posisi tersebut terlibat aktif sesuai definisi Laws of the Game.",
+    "en": "Being in an offside position alone is not an offence; a penalty is given when the player becomes involved as defined by the Laws of the Game."
+  }
+}
+
+---
+
+{
+  "id": "SPO-016",
+  "category": "sports",
+  "difficulty": "hard",
+  "question": {
+    "id": "Dalam renang kompetitif, gaya kupu-kupu mensyaratkan gerakan kaki seperti apa?",
+    "en": "In competitive swimming, what leg movement is required in the butterfly stroke?"
+  },
+  "options": {
+    "A": {
+      "id": "Kedua kaki bergerak bersama dalam gerakan dolphin kick",
+      "en": "Both legs move together in a dolphin kick"
+    },
+    "B": {
+      "id": "Kaki bergerak bergantian seperti berjalan",
+      "en": "Legs alternate as if walking"
+    },
+    "C": {
+      "id": "Kaki melakukan gerakan gunting bergantian",
+      "en": "Legs perform alternating scissor kicks"
+    },
+    "D": {
+      "id": "Kaki harus tetap diam sepanjang lintasan",
+      "en": "Legs must remain still throughout the length"
+    }
+  },
+  "answer": "A",
+  "explanation": {
+    "id": "Gaya kupu-kupu menggunakan gerakan kedua lengan secara bersamaan dan tendangan dolphin dengan kedua kaki bergerak bersama.",
+    "en": "The butterfly stroke uses simultaneous arm movements and a dolphin kick with both legs moving together."
+  }
+}
+
+---
+
+{
+  "id": "ECO-009",
+  "category": "economics",
+  "difficulty": "easy",
+  "question": {
+    "id": "Apa yang dimaksud dengan suku bunga dalam konteks pinjaman?",
+    "en": "What does an interest rate mean in the context of a loan?"
+  },
+  "options": {
+    "A": {
+      "id": "Biaya penggunaan uang yang dinyatakan sebagai persentase dalam periode tertentu",
+      "en": "The cost of using money expressed as a percentage over a period"
+    },
+    "B": {
+      "id": "Jumlah barang yang diproduksi perusahaan",
+      "en": "The number of goods produced by a company"
+    },
+    "C": {
+      "id": "Pajak tetap atas semua transaksi",
+      "en": "A fixed tax on all transactions"
+    },
+    "D": {
+      "id": "Nilai tukar dua mata uang saja",
+      "en": "Only the exchange rate between two currencies"
+    }
+  },
+  "answer": "A",
+  "explanation": {
+    "id": "Suku bunga menyatakan biaya pinjaman atau imbal hasil simpanan sebagai persentase per periode; ketentuan aktual bergantung pada kontrak dan jenis bunga.",
+    "en": "An interest rate expresses borrowing cost or deposit return as a percentage per period; actual terms depend on the contract and rate type."
+  }
+}
+
+---
+
+{
+  "id": "ECO-010",
+  "category": "economics",
+  "difficulty": "medium",
+  "question": {
+    "id": "Apa peran utama bank sentral dalam perekonomian modern?",
+    "en": "What is a central bank's main role in a modern economy?"
+  },
+  "options": {
+    "A": {
+      "id": "Menjalankan kebijakan moneter dan menjaga stabilitas moneter sesuai mandatnya",
+      "en": "Conduct monetary policy and maintain monetary stability under its mandate"
+    },
+    "B": {
+      "id": "Menentukan harga semua barang di pasar",
+      "en": "Set the prices of all goods in the market"
+    },
+    "C": {
+      "id": "Mengelola seluruh perusahaan swasta",
+      "en": "Manage all private companies"
+    },
+    "D": {
+      "id": "Menjamin setiap investor memperoleh laba",
+      "en": "Guarantee every investor a profit"
+    }
+  },
+  "answer": "A",
+  "explanation": {
+    "id": "Bank sentral menjalankan mandat seperti kebijakan moneter, stabilitas sistem pembayaran, dan fungsi lain sesuai kerangka hukum negara masing-masing.",
+    "en": "A central bank carries out mandates such as monetary policy, payment-system stability, and other functions defined by each country's legal framework."
+  }
+}
+
+---
+
+{
+  "id": "ECO-011",
+  "category": "economics",
+  "difficulty": "medium",
+  "question": {
+    "id": "Apa yang dimaksud dengan neraca perdagangan suatu negara?",
+    "en": "What is a country's trade balance?"
+  },
+  "options": {
+    "A": {
+      "id": "Selisih nilai ekspor barang dan impor barang dalam periode tertentu",
+      "en": "The difference between the value of goods exports and goods imports over a period"
+    },
+    "B": {
+      "id": "Jumlah seluruh pajak pendapatan warga",
+      "en": "The total amount of citizens' income taxes"
+    },
+    "C": {
+      "id": "Perbandingan jumlah penduduk kota dan desa",
+      "en": "The ratio of urban to rural population"
+    },
+    "D": {
+      "id": "Total simpanan pada satu bank",
+      "en": "Total deposits at one bank"
+    }
+  },
+  "answer": "A",
+  "explanation": {
+    "id": "Neraca perdagangan barang membandingkan nilai ekspor dan impor barang; surplus terjadi ketika ekspor melebihi impor.",
+    "en": "The merchandise trade balance compares the value of goods exports and imports; a surplus occurs when exports exceed imports."
+  }
+}
+
+---
+
+{
+  "id": "ECO-012",
+  "category": "economics",
+  "difficulty": "medium",
+  "question": {
+    "id": "Apa arti istilah diversifikasi usaha bagi perusahaan?",
+    "en": "What does business diversification mean for a company?"
+  },
+  "options": {
+    "A": {
+      "id": "Memperluas kegiatan atau produk ke bidang berbeda untuk menyebar sumber pendapatan dan risiko",
+      "en": "Expand activities or products into different areas to spread revenue sources and risk"
+    },
+    "B": {
+      "id": "Menjual satu produk saja selamanya",
+      "en": "Sell only one product forever"
+    },
+    "C": {
+      "id": "Menghentikan seluruh inovasi produk",
+      "en": "Stop all product innovation"
+    },
+    "D": {
+      "id": "Mengubah semua aset menjadi utang",
+      "en": "Convert all assets into debt"
+    }
+  },
+  "answer": "A",
+  "explanation": {
+    "id": "Diversifikasi dapat mengurangi ketergantungan pada satu pasar atau produk, tetapi juga menambah kompleksitas dan tidak menjamin keberhasilan.",
+    "en": "Diversification can reduce dependence on one market or product, but it also adds complexity and does not guarantee success."
+  }
+}
+
+---
+
+{
+  "id": "ECO-013",
+  "category": "economics",
+  "difficulty": "hard",
+  "question": {
+    "id": "Dalam analisis laporan keuangan, rasio lancar (current ratio) dihitung dengan rumus apa?",
+    "en": "In financial statement analysis, what is the formula for the current ratio?"
+  },
+  "options": {
+    "A": {
+      "id": "Aset lancar dibagi liabilitas lancar",
+      "en": "Current assets divided by current liabilities"
+    },
+    "B": {
+      "id": "Laba bersih dibagi total aset",
+      "en": "Net income divided by total assets"
+    },
+    "C": {
+      "id": "Total utang dibagi pendapatan",
+      "en": "Total debt divided by revenue"
+    },
+    "D": {
+      "id": "Kas dibagi jumlah saham",
+      "en": "Cash divided by number of shares"
+    }
+  },
+  "answer": "A",
+  "explanation": {
+    "id": "Rasio lancar = aset lancar ÷ liabilitas lancar. Rasio ini mengukur kemampuan memenuhi kewajiban jangka pendek, tetapi interpretasinya bergantung pada industri dan kualitas aset.",
+    "en": "Current ratio = current assets ÷ current liabilities. It measures the ability to meet short-term obligations, but interpretation depends on the industry and asset quality."
+  }
+}
+
+---
+
+{
+  "id": "ECO-014",
+  "category": "economics",
+  "difficulty": "hard",
+  "question": {
+    "id": "Apa prinsip margin of safety yang diasosiasikan dengan pendekatan investasi nilai Benjamin Graham?",
+    "en": "What is the margin-of-safety principle associated with Benjamin Graham's value-investing approach?"
+  },
+  "options": {
+    "A": {
+      "id": "Membeli dengan selisih antara estimasi nilai intrinsik dan harga pasar untuk memberi bantalan terhadap kesalahan",
+      "en": "Buy with a gap between estimated intrinsic value and market price to provide a buffer against error"
+    },
+    "B": {
+      "id": "Membeli aset apa pun yang sedang naik tanpa analisis",
+      "en": "Buy any asset that is rising without analysis"
+    },
+    "C": {
+      "id": "Menganggap harga pasar selalu sama dengan nilai intrinsik",
+      "en": "Assume market price always equals intrinsic value"
+    },
+    "D": {
+      "id": "Menggunakan utang maksimum untuk setiap pembelian",
+      "en": "Use maximum leverage for every purchase"
+    }
+  },
+  "answer": "A",
+  "explanation": {
+    "id": "Margin of safety adalah diskon terhadap estimasi nilai intrinsik yang membantu mengurangi risiko kesalahan estimasi; nilai intrinsik sendiri tidak diketahui secara pasti.",
+    "en": "Margin of safety is a discount to estimated intrinsic value that helps reduce estimation risk; intrinsic value itself is not known with certainty."
+  }
+}
+
+---
+
+{
+  "id": "ECO-015",
+  "category": "economics",
+  "difficulty": "hard",
+  "question": {
+    "id": "Apa fungsi utama lembaga pemeringkat kredit terhadap penerbit obligasi?",
+    "en": "What is the main function of a credit-rating agency regarding a bond issuer?"
+  },
+  "options": {
+    "A": {
+      "id": "Memberikan opini terukur tentang risiko kredit dan kemampuan memenuhi kewajiban",
+      "en": "Provide an analytical opinion on credit risk and the ability to meet obligations"
+    },
+    "B": {
+      "id": "Menjamin obligasi tidak pernah gagal bayar",
+      "en": "Guarantee that a bond will never default"
+    },
+    "C": {
+      "id": "Menentukan keuntungan investor secara pasti",
+      "en": "Determine an investor's profit with certainty"
+    },
+    "D": {
+      "id": "Menggantikan kewajiban membaca prospektus",
+      "en": "Replace the need to read a prospectus"
+    }
+  },
+  "answer": "A",
+  "explanation": {
+    "id": "Peringkat kredit merupakan opini mengenai risiko kredit, bukan jaminan pembayaran atau rekomendasi investasi personal.",
+    "en": "A credit rating is an opinion about credit risk, not a payment guarantee or a personal investment recommendation."
+  }
+}
+
+---
+
+{
+  "id": "ECO-016",
+  "category": "economics",
+  "difficulty": "hard",
+  "question": {
+    "id": "Dalam aset kripto berbasis proof-of-work, apa fungsi proses mining?",
+    "en": "In proof-of-work-based crypto assets, what is the function of mining?"
+  },
+  "options": {
+    "A": {
+      "id": "Memvalidasi transaksi dan membantu mengamankan jaringan melalui kompetisi komputasi",
+      "en": "Validate transactions and help secure the network through computational competition"
+    },
+    "B": {
+      "id": "Menjamin harga token selalu meningkat",
+      "en": "Guarantee that token prices always rise"
+    },
+    "C": {
+      "id": "Menghapus seluruh biaya transaksi",
+      "en": "Eliminate all transaction fees"
+    },
+    "D": {
+      "id": "Mengubah aset kripto menjadi mata uang legal di semua negara",
+      "en": "Make crypto assets legal tender in every country"
+    }
+  },
+  "answer": "A",
+  "explanation": {
+    "id": "Pada jaringan proof-of-work, penambang bersaing menyelesaikan pekerjaan komputasi untuk mengusulkan blok; mekanisme ini membantu konsensus dan keamanan, tetapi membutuhkan energi dan tidak menjamin nilai aset.",
+    "en": "In proof-of-work networks, miners compete to solve computational work to propose blocks; this supports consensus and security, but consumes energy and does not guarantee asset value."
+  }
+}
+
+---
+
+{
+  "id": "MAT-048",
+  "category": "math",
+  "difficulty": "easy",
+  "question": {
+    "id": "Sebuah toko menjual 3 buku dengan harga Rp12.000 per buku. Berapa total harga sebelum diskon?",
+    "en": "A shop sells 3 books at Rp12,000 each. What is the total price before discount?"
+  },
+  "options": {
+    "A": {
+      "id": "Rp36.000",
+      "en": "Rp36,000"
+    },
+    "B": {
+      "id": "Rp24.000",
+      "en": "Rp24,000"
+    },
+    "C": {
+      "id": "Rp15.000",
+      "en": "Rp15,000"
+    },
+    "D": {
+      "id": "Rp48.000",
+      "en": "Rp48,000"
+    }
+  },
+  "answer": "A",
+  "explanation": {
+    "id": "Rumus: total = jumlah barang × harga satuan. Jumlah = 3 buku; harga satuan = Rp12.000/buku. Substitusi: 3 × Rp12.000 = Rp36.000. Satuan buku saling habis sehingga hasilnya rupiah.",
+    "en": "Formula: total = quantity × unit price. Quantity = 3 books; unit price = Rp12,000/book. Substitute: 3 × Rp12,000 = Rp36,000. The book units cancel, leaving rupiah."
+  }
+}
+
+---
+
+{
+  "id": "MAT-049",
+  "category": "math",
+  "difficulty": "easy",
+  "question": {
+    "id": "Berapakah hasil dari 1/2 × 28?",
+    "en": "What is the result of 1/2 × 28?"
+  },
+  "options": {
+    "A": {
+      "id": "14",
+      "en": "14"
+    },
+    "B": {
+      "id": "12",
+      "en": "12"
+    },
+    "C": {
+      "id": "16",
+      "en": "16"
+    },
+    "D": {
+      "id": "56",
+      "en": "56"
+    }
+  },
+  "answer": "A",
+  "explanation": {
+    "id": "Rumus: pecahan × bilangan = (pembilang × bilangan) ÷ penyebut. Di sini (1 × 28) ÷ 2 = 28 ÷ 2 = 14. Jadi setengah dari 28 adalah 14.",
+    "en": "Formula: fraction × number = (numerator × number) ÷ denominator. Here (1 × 28) ÷ 2 = 28 ÷ 2 = 14. Half of 28 is 14."
+  }
+}
+
+---
+
+{
+  "id": "MAT-050",
+  "category": "math",
+  "difficulty": "medium",
+  "question": {
+    "id": "Sebuah barang seharga Rp80.000 mendapat diskon 25%. Berapa harga setelah diskon?",
+    "en": "An item priced at Rp80,000 receives a 25% discount. What is the price after the discount?"
+  },
+  "options": {
+    "A": {
+      "id": "Rp60.000",
+      "en": "Rp60,000"
+    },
+    "B": {
+      "id": "Rp55.000",
+      "en": "Rp55,000"
+    },
+    "C": {
+      "id": "Rp65.000",
+      "en": "Rp65,000"
+    },
+    "D": {
+      "id": "Rp75.000",
+      "en": "Rp75,000"
+    }
+  },
+  "answer": "A",
+  "explanation": {
+    "id": "Rumus diskon = persentase × harga awal; harga akhir = harga awal − diskon. Diskon = 25/100 × Rp80.000 = Rp20.000. Harga akhir = Rp80.000 − Rp20.000 = Rp60.000.",
+    "en": "Discount formula = percentage × original price; final price = original price − discount. Discount = 25/100 × Rp80,000 = Rp20,000. Final price = Rp80,000 − Rp20,000 = Rp60,000."
+  }
+}
+
+---
+
+{
+  "id": "MAT-051",
+  "category": "math",
+  "difficulty": "medium",
+  "question": {
+    "id": "Jika 5 pekerja menyelesaikan pekerjaan dalam 12 hari dengan laju sama, berapa hari diperlukan 10 pekerja untuk pekerjaan yang sama?",
+    "en": "If 5 workers complete a job in 12 days at the same rate, how many days will 10 workers need for the same job?"
+  },
+  "options": {
+    "A": {
+      "id": "6 hari",
+      "en": "6 days"
+    },
+    "B": {
+      "id": "8 hari",
+      "en": "8 days"
+    },
+    "C": {
+      "id": "10 hari",
+      "en": "10 days"
+    },
+    "D": {
+      "id": "24 hari",
+      "en": "24 days"
+    }
+  },
+  "answer": "A",
+  "explanation": {
+    "id": "Untuk pekerjaan tetap, pekerja × hari = konstan. Total beban = 5 × 12 = 60 hari-pekerja. Waktu untuk 10 pekerja = 60 ÷ 10 = 6 hari. Asumsi produktivitas tiap pekerja sama dan tidak ada hambatan tambahan.",
+    "en": "For a fixed job, workers × days = constant. Total work = 5 × 12 = 60 worker-days. Time for 10 workers = 60 ÷ 10 = 6 days, assuming equal productivity and no additional constraints."
+  }
+}
+
+---
+
+{
+  "id": "MAT-052",
+  "category": "math",
+  "difficulty": "medium",
+  "question": {
+    "id": "Sebuah kendaraan menempuh 150 km dalam 3 jam. Berapa kecepatan rata-ratanya?",
+    "en": "A vehicle travels 150 km in 3 hours. What is its average speed?"
+  },
+  "options": {
+    "A": {
+      "id": "50 km/jam",
+      "en": "50 km/h"
+    },
+    "B": {
+      "id": "45 km/jam",
+      "en": "45 km/h"
+    },
+    "C": {
+      "id": "60 km/jam",
+      "en": "60 km/h"
+    },
+    "D": {
+      "id": "75 km/jam",
+      "en": "75 km/h"
+    }
+  },
+  "answer": "A",
+  "explanation": {
+    "id": "Rumus kecepatan rata-rata: v = s ÷ t, dengan v = kecepatan, s = jarak (km), dan t = waktu (jam). Substitusi: 150 km ÷ 3 jam = 50 km/jam.",
+    "en": "Average speed formula: v = s ÷ t, where v = speed, s = distance (km), and t = time (hours). Substitute: 150 km ÷ 3 h = 50 km/h."
+  }
+}
+
+---
+
+{
+  "id": "MAT-053",
+  "category": "math",
+  "difficulty": "hard",
+  "question": {
+    "id": "Sebuah segitiga memiliki alas 12 cm dan tinggi 9 cm. Berapa luasnya?",
+    "en": "A triangle has a base of 12 cm and a height of 9 cm. What is its area?"
+  },
+  "options": {
+    "A": {
+      "id": "54 cm²",
+      "en": "54 cm²"
+    },
+    "B": {
+      "id": "108 cm²",
+      "en": "108 cm²"
+    },
+    "C": {
+      "id": "42 cm²",
+      "en": "42 cm²"
+    },
+    "D": {
+      "id": "21 cm²",
+      "en": "21 cm²"
+    }
+  },
+  "answer": "A",
+  "explanation": {
+    "id": "Rumus luas segitiga: L = 1/2 × alas × tinggi. L = 1/2 × 12 cm × 9 cm = 6 × 9 cm² = 54 cm². Satuan luas adalah cm².",
+    "en": "Triangle area formula: A = 1/2 × base × height. A = 1/2 × 12 cm × 9 cm = 6 × 9 cm² = 54 cm². Area is measured in cm²."
+  }
+}
+
+---
+
+{
+  "id": "MAT-054",
+  "category": "math",
+  "difficulty": "hard",
+  "question": {
+    "id": "Modal Rp2.000.000 memperoleh bunga sederhana 6% per tahun selama 2 tahun. Berapa besar bunganya?",
+    "en": "A principal of Rp2,000,000 earns simple interest at 6% per year for 2 years. How much interest is earned?"
+  },
+  "options": {
+    "A": {
+      "id": "Rp240.000",
+      "en": "Rp240,000"
+    },
+    "B": {
+      "id": "Rp120.000",
+      "en": "Rp120,000"
+    },
+    "C": {
+      "id": "Rp260.000",
+      "en": "Rp260,000"
+    },
+    "D": {
+      "id": "Rp400.000",
+      "en": "Rp400,000"
+    }
+  },
+  "answer": "A",
+  "explanation": {
+    "id": "Rumus bunga sederhana: I = P × r × t. I = bunga, P = pokok (Rp2.000.000), r = tingkat bunga per tahun (0,06), t = waktu (2 tahun). I = 2.000.000 × 0,06 × 2 = Rp240.000. Ini tidak memasukkan bunga berbunga.",
+    "en": "Simple-interest formula: I = P × r × t. I = interest, P = principal (Rp2,000,000), r = annual rate (0.06), t = time (2 years). I = 2,000,000 × 0.06 × 2 = Rp240,000. This excludes compounding."
+  }
+}
+
+---
+
+{
+  "id": "MAT-055",
+  "category": "math",
+  "difficulty": "hard",
+  "question": {
+    "id": "Nilai 3/4 dari 200 adalah berapa?",
+    "en": "What is 3/4 of 200?"
+  },
+  "options": {
+    "A": {
+      "id": "150",
+      "en": "150"
+    },
+    "B": {
+      "id": "125",
+      "en": "125"
+    },
+    "C": {
+      "id": "175",
+      "en": "175"
+    },
+    "D": {
+      "id": "100",
+      "en": "100"
+    }
+  },
+  "answer": "A",
+  "explanation": {
+    "id": "Rumus: pecahan × bilangan = (pembilang × bilangan) ÷ penyebut. Substitusi: (3 × 200) ÷ 4 = 600 ÷ 4 = 150. Jadi 3/4 dari 200 adalah 150.",
+    "en": "Formula: fraction × number = (numerator × number) ÷ denominator. Substitute: (3 × 200) ÷ 4 = 600 ÷ 4 = 150. Therefore, 3/4 of 200 is 150."
+  }
 }
