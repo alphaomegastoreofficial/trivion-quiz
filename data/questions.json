@@ -20260,5 +20260,3525 @@
       "id": "Checksum dibandingkan untuk membantu mendeteksi perubahan; checksum biasa bukan pengganti tanda tangan kriptografis.",
       "en": "A checksum is compared to help detect changes; an ordinary checksum is not a substitute for a cryptographic signature."
     }
+  },
+  {
+    "id": "GEN-086",
+    "category": "general",
+    "difficulty": "easy",
+    "question": {
+      "id": "Apa nama lembaga negara yang memeriksa pengelolaan dan tanggung jawab keuangan negara Indonesia?",
+      "en": "Which state institution audits the management and accountability of Indonesia's state finances?"
+    },
+    "options": {
+      "A": {
+        "id": "BPK",
+        "en": "BPK"
+      },
+      "B": {
+        "id": "KPK",
+        "en": "KPK"
+      },
+      "C": {
+        "id": "BI",
+        "en": "BI"
+      },
+      "D": {
+        "id": "OJK",
+        "en": "OJK"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "BPK adalah Badan Pemeriksa Keuangan, lembaga negara yang bertugas memeriksa pengelolaan dan tanggung jawab keuangan negara.",
+      "en": "BPK is the Audit Board of Indonesia, tasked with auditing state financial management and accountability."
+    }
+  },
+  {
+    "id": "GEN-087",
+    "category": "general",
+    "difficulty": "medium",
+    "question": {
+      "id": "Apa kepanjangan dari ASEAN?",
+      "en": "What does ASEAN stand for?"
+    },
+    "options": {
+      "A": {
+        "id": "Association of Southeast Asian Nations",
+        "en": "Association of Southeast Asian Nations"
+      },
+      "B": {
+        "id": "Asian Economic and Security Alliance",
+        "en": "Asian Economic and Security Alliance"
+      },
+      "C": {
+        "id": "Association of Southern East African Nations",
+        "en": "Association of Southern East African Nations"
+      },
+      "D": {
+        "id": "Asian States and European Nations",
+        "en": "Asian States and European Nations"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "ASEAN adalah Association of Southeast Asian Nations, organisasi kerja sama negara-negara Asia Tenggara.",
+      "en": "ASEAN stands for Association of Southeast Asian Nations, a regional organization in Southeast Asia."
+    }
+  },
+  {
+    "id": "GEN-088",
+    "category": "general",
+    "difficulty": "easy",
+    "question": {
+      "id": "Satuan SI untuk kuat arus listrik adalah?",
+      "en": "What is the SI unit of electric current?"
+    },
+    "options": {
+      "A": {
+        "id": "Volt",
+        "en": "Volt"
+      },
+      "B": {
+        "id": "Ampere",
+        "en": "Ampere"
+      },
+      "C": {
+        "id": "Ohm",
+        "en": "Ohm"
+      },
+      "D": {
+        "id": "Watt",
+        "en": "Watt"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Kuat arus listrik diukur dalam ampere (A), sedangkan volt adalah satuan tegangan.",
+      "en": "Electric current is measured in amperes (A), while volts measure electrical potential difference."
+    }
+  },
+  {
+    "id": "GEN-089",
+    "category": "general",
+    "difficulty": "easy",
+    "question": {
+      "id": "Apa nama proses pemilihan umum untuk memilih wakil rakyat di Indonesia?",
+      "en": "What is the election process for choosing people's representatives in Indonesia called?"
+    },
+    "options": {
+      "A": {
+        "id": "Pemilu legislatif",
+        "en": "Pemilu legislatif"
+      },
+      "B": {
+        "id": "Sensus penduduk",
+        "en": "Sensus penduduk"
+      },
+      "C": {
+        "id": "Referendum daerah",
+        "en": "Referendum daerah"
+      },
+      "D": {
+        "id": "Musyawarah desa",
+        "en": "Musyawarah desa"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Pemilu legislatif memilih anggota lembaga perwakilan seperti DPR dan DPRD.",
+      "en": "Legislative elections choose members of representative bodies such as the national and regional legislatures."
+    }
+  },
+  {
+    "id": "GEN-090",
+    "category": "general",
+    "difficulty": "medium",
+    "question": {
+      "id": "Benua dengan luas wilayah terbesar adalah?",
+      "en": "Which continent has the largest land area?"
+    },
+    "options": {
+      "A": {
+        "id": "Afrika",
+        "en": "Afrika"
+      },
+      "B": {
+        "id": "Asia",
+        "en": "Asia"
+      },
+      "C": {
+        "id": "Eropa",
+        "en": "Eropa"
+      },
+      "D": {
+        "id": "Amerika Selatan",
+        "en": "Amerika Selatan"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Asia merupakan benua terluas berdasarkan luas daratan.",
+      "en": "Asia is the largest continent by land area."
+    }
+  },
+  {
+    "id": "GEN-091",
+    "category": "general",
+    "difficulty": "easy",
+    "question": {
+      "id": "Apa fungsi utama vitamin D dalam tubuh?",
+      "en": "What is a primary function of vitamin D in the body?"
+    },
+    "options": {
+      "A": {
+        "id": "Membantu penyerapan kalsium",
+        "en": "Membantu penyerapan kalsium"
+      },
+      "B": {
+        "id": "Menghasilkan hemoglobin secara langsung",
+        "en": "Menghasilkan hemoglobin secara langsung"
+      },
+      "C": {
+        "id": "Menggantikan fungsi insulin",
+        "en": "Menggantikan fungsi insulin"
+      },
+      "D": {
+        "id": "Mencerna protein di lambung",
+        "en": "Mencerna protein di lambung"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Vitamin D membantu penyerapan kalsium dan fosfat yang penting bagi kesehatan tulang.",
+      "en": "Vitamin D helps the body absorb calcium and phosphate, which are important for bone health."
+    }
+  },
+  {
+    "id": "GEN-092",
+    "category": "general",
+    "difficulty": "easy",
+    "question": {
+      "id": "Lembaga yang menetapkan kebijakan moneter di Indonesia adalah?",
+      "en": "Which institution sets monetary policy in Indonesia?"
+    },
+    "options": {
+      "A": {
+        "id": "Kementerian Keuangan",
+        "en": "Kementerian Keuangan"
+      },
+      "B": {
+        "id": "Bank Indonesia",
+        "en": "Bank Indonesia"
+      },
+      "C": {
+        "id": "Badan Pusat Statistik",
+        "en": "Badan Pusat Statistik"
+      },
+      "D": {
+        "id": "Badan Pemeriksa Keuangan",
+        "en": "Badan Pemeriksa Keuangan"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Bank Indonesia adalah bank sentral yang memiliki mandat kebijakan moneter dan stabilitas rupiah.",
+      "en": "Bank Indonesia is the central bank with a mandate for monetary policy and rupiah stability."
+    }
+  },
+  {
+    "id": "GEN-093",
+    "category": "general",
+    "difficulty": "medium",
+    "question": {
+      "id": "Apa nama garis khayal yang membagi bumi menjadi belahan utara dan selatan?",
+      "en": "What is the imaginary line dividing Earth into the Northern and Southern Hemispheres?"
+    },
+    "options": {
+      "A": {
+        "id": "Garis balik",
+        "en": "Garis balik"
+      },
+      "B": {
+        "id": "Khatulistiwa",
+        "en": "Khatulistiwa"
+      },
+      "C": {
+        "id": "Meridian utama",
+        "en": "Meridian utama"
+      },
+      "D": {
+        "id": "Lingkar Arktik",
+        "en": "Lingkar Arktik"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Khatulistiwa atau ekuator berada pada lintang 0 derajat.",
+      "en": "The equator lies at zero degrees latitude."
+    }
+  },
+  {
+    "id": "GEN-094",
+    "category": "general",
+    "difficulty": "easy",
+    "question": {
+      "id": "Dalam komunikasi, apa arti singkatan FAQ?",
+      "en": "In communication, what does the abbreviation FAQ mean?"
+    },
+    "options": {
+      "A": {
+        "id": "Frequently Asked Questions",
+        "en": "Frequently Asked Questions"
+      },
+      "B": {
+        "id": "Fast Answer Quality",
+        "en": "Fast Answer Quality"
+      },
+      "C": {
+        "id": "Formal Access Query",
+        "en": "Formal Access Query"
+      },
+      "D": {
+        "id": "File Allocation Queue",
+        "en": "File Allocation Queue"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "FAQ adalah kumpulan pertanyaan yang sering diajukan beserta jawabannya.",
+      "en": "FAQ means Frequently Asked Questions, usually presented with their answers."
+    }
+  },
+  {
+    "id": "GEN-095",
+    "category": "general",
+    "difficulty": "easy",
+    "question": {
+      "id": "Apa tujuan utama pertolongan pertama?",
+      "en": "What is the primary goal of first aid?"
+    },
+    "options": {
+      "A": {
+        "id": "Menggantikan seluruh perawatan medis",
+        "en": "Menggantikan seluruh perawatan medis"
+      },
+      "B": {
+        "id": "Menjaga keselamatan dan mencegah kondisi memburuk",
+        "en": "Menjaga keselamatan dan mencegah kondisi memburuk"
+      },
+      "C": {
+        "id": "Memberi diagnosis pasti",
+        "en": "Memberi diagnosis pasti"
+      },
+      "D": {
+        "id": "Memberikan obat apa pun yang tersedia",
+        "en": "Memberikan obat apa pun yang tersedia"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Pertolongan pertama bertujuan menjaga keselamatan, mencegah perburukan, dan membantu sampai bantuan profesional tersedia.",
+      "en": "First aid aims to preserve safety, prevent deterioration, and help until professional assistance is available."
+    }
+  },
+  {
+    "id": "SCI-056",
+    "category": "science",
+    "difficulty": "easy",
+    "question": {
+      "id": "Organel sel yang menjadi tempat utama respirasi sel aerob adalah?",
+      "en": "Which cell organelle is the main site of aerobic cellular respiration?"
+    },
+    "options": {
+      "A": {
+        "id": "Ribosom",
+        "en": "Ribosom"
+      },
+      "B": {
+        "id": "Mitokondria",
+        "en": "Mitokondria"
+      },
+      "C": {
+        "id": "Lisosom",
+        "en": "Lisosom"
+      },
+      "D": {
+        "id": "Badan Golgi",
+        "en": "Badan Golgi"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Mitokondria menghasilkan sebagian besar ATP melalui proses respirasi sel aerob.",
+      "en": "Mitochondria produce most ATP through aerobic cellular respiration."
+    }
+  },
+  {
+    "id": "SCI-057",
+    "category": "science",
+    "difficulty": "medium",
+    "question": {
+      "id": "Apa nama partikel subatomik yang bermuatan negatif?",
+      "en": "Which subatomic particle carries a negative charge?"
+    },
+    "options": {
+      "A": {
+        "id": "Proton",
+        "en": "Proton"
+      },
+      "B": {
+        "id": "Neutron",
+        "en": "Neutron"
+      },
+      "C": {
+        "id": "Elektron",
+        "en": "Elektron"
+      },
+      "D": {
+        "id": "Foton",
+        "en": "Foton"
+      }
+    },
+    "answer": "C",
+    "explanation": {
+      "id": "Elektron memiliki muatan listrik negatif; proton positif dan neutron netral.",
+      "en": "Electrons carry negative electric charge; protons are positive and neutrons are neutral."
+    }
+  },
+  {
+    "id": "SCI-058",
+    "category": "science",
+    "difficulty": "easy",
+    "question": {
+      "id": "Perubahan wujud dari gas menjadi cair disebut?",
+      "en": "What is the change of state from gas to liquid called?"
+    },
+    "options": {
+      "A": {
+        "id": "Menguap",
+        "en": "Menguap"
+      },
+      "B": {
+        "id": "Mengembun",
+        "en": "Mengembun"
+      },
+      "C": {
+        "id": "Menyublim",
+        "en": "Menyublim"
+      },
+      "D": {
+        "id": "Mencair",
+        "en": "Mencair"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Pengembunan terjadi ketika gas kehilangan energi dan berubah menjadi cairan.",
+      "en": "Condensation occurs when a gas loses energy and becomes a liquid."
+    }
+  },
+  {
+    "id": "SCI-059",
+    "category": "science",
+    "difficulty": "easy",
+    "question": {
+      "id": "Apa fungsi utama DNA pada organisme?",
+      "en": "What is the primary function of DNA in organisms?"
+    },
+    "options": {
+      "A": {
+        "id": "Menyimpan informasi genetik",
+        "en": "Menyimpan informasi genetik"
+      },
+      "B": {
+        "id": "Mengangkut oksigen dalam darah",
+        "en": "Mengangkut oksigen dalam darah"
+      },
+      "C": {
+        "id": "Menghasilkan energi dari cahaya",
+        "en": "Menghasilkan energi dari cahaya"
+      },
+      "D": {
+        "id": "Mencerna lemak",
+        "en": "Mencerna lemak"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "DNA menyimpan instruksi genetik yang berperan dalam perkembangan, fungsi, dan pewarisan sifat.",
+      "en": "DNA stores genetic instructions involved in development, function, and inheritance."
+    }
+  },
+  {
+    "id": "SCI-060",
+    "category": "science",
+    "difficulty": "medium",
+    "question": {
+      "id": "Gas yang paling banyak terdapat di atmosfer bumi adalah?",
+      "en": "Which gas is most abundant in Earth's atmosphere?"
+    },
+    "options": {
+      "A": {
+        "id": "Oksigen",
+        "en": "Oksigen"
+      },
+      "B": {
+        "id": "Karbon dioksida",
+        "en": "Karbon dioksida"
+      },
+      "C": {
+        "id": "Nitrogen",
+        "en": "Nitrogen"
+      },
+      "D": {
+        "id": "Argon",
+        "en": "Argon"
+      }
+    },
+    "answer": "C",
+    "explanation": {
+      "id": "Atmosfer kering bumi mengandung sekitar 78 persen nitrogen berdasarkan volume.",
+      "en": "Dry Earth's atmosphere contains about 78 percent nitrogen by volume."
+    }
+  },
+  {
+    "id": "SCI-061",
+    "category": "science",
+    "difficulty": "easy",
+    "question": {
+      "id": "Apa nama gaya yang menarik benda bermassa satu sama lain?",
+      "en": "What is the force that attracts objects with mass to each other?"
+    },
+    "options": {
+      "A": {
+        "id": "Gesek",
+        "en": "Gesek"
+      },
+      "B": {
+        "id": "Gravitasi",
+        "en": "Gravitasi"
+      },
+      "C": {
+        "id": "Magnet saja",
+        "en": "Magnet saja"
+      },
+      "D": {
+        "id": "Apung",
+        "en": "Apung"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Gravitasi merupakan interaksi tarik-menarik antara benda yang memiliki massa.",
+      "en": "Gravity is the attractive interaction between objects that have mass."
+    }
+  },
+  {
+    "id": "SCI-062",
+    "category": "science",
+    "difficulty": "easy",
+    "question": {
+      "id": "Bagian tumbuhan yang terutama menyerap air dan mineral dari tanah adalah?",
+      "en": "Which plant part mainly absorbs water and minerals from soil?"
+    },
+    "options": {
+      "A": {
+        "id": "Daun",
+        "en": "Daun"
+      },
+      "B": {
+        "id": "Bunga",
+        "en": "Bunga"
+      },
+      "C": {
+        "id": "Akar",
+        "en": "Akar"
+      },
+      "D": {
+        "id": "Buah",
+        "en": "Buah"
+      }
+    },
+    "answer": "C",
+    "explanation": {
+      "id": "Akar, terutama rambut akar, menyerap air dan mineral dari tanah.",
+      "en": "Roots, especially root hairs, absorb water and minerals from soil."
+    }
+  },
+  {
+    "id": "SCI-063",
+    "category": "science",
+    "difficulty": "medium",
+    "question": {
+      "id": "Apa nama proses pembentukan RNA berdasarkan cetakan DNA?",
+      "en": "What is the process of making RNA from a DNA template called?"
+    },
+    "options": {
+      "A": {
+        "id": "Translasi",
+        "en": "Translasi"
+      },
+      "B": {
+        "id": "Transkripsi",
+        "en": "Transkripsi"
+      },
+      "C": {
+        "id": "Replikasi",
+        "en": "Replikasi"
+      },
+      "D": {
+        "id": "Fermentasi",
+        "en": "Fermentasi"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Transkripsi menyalin informasi dari DNA menjadi RNA.",
+      "en": "Transcription copies information from DNA into RNA."
+    }
+  },
+  {
+    "id": "SCI-064",
+    "category": "science",
+    "difficulty": "easy",
+    "question": {
+      "id": "Satuan SI untuk energi adalah?",
+      "en": "What is the SI unit of energy?"
+    },
+    "options": {
+      "A": {
+        "id": "Newton",
+        "en": "Newton"
+      },
+      "B": {
+        "id": "Joule",
+        "en": "Joule"
+      },
+      "C": {
+        "id": "Pascal",
+        "en": "Pascal"
+      },
+      "D": {
+        "id": "Tesla",
+        "en": "Tesla"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Energi diukur dalam joule (J) dalam Sistem Internasional.",
+      "en": "Energy is measured in joules (J) in the International System of Units."
+    }
+  },
+  {
+    "id": "SCI-065",
+    "category": "science",
+    "difficulty": "easy",
+    "question": {
+      "id": "Lapisan atmosfer tempat sebagian besar fenomena cuaca terjadi adalah?",
+      "en": "In which atmospheric layer does most weather occur?"
+    },
+    "options": {
+      "A": {
+        "id": "Stratosfer",
+        "en": "Stratosfer"
+      },
+      "B": {
+        "id": "Mesosfer",
+        "en": "Mesosfer"
+      },
+      "C": {
+        "id": "Troposfer",
+        "en": "Troposfer"
+      },
+      "D": {
+        "id": "Termosfer",
+        "en": "Termosfer"
+      }
+    },
+    "answer": "C",
+    "explanation": {
+      "id": "Sebagian besar awan, hujan, dan fenomena cuaca berlangsung di troposfer.",
+      "en": "Most clouds, rain, and weather phenomena occur in the troposphere."
+    }
+  },
+  {
+    "id": "TEC-046",
+    "category": "technology",
+    "difficulty": "easy",
+    "question": {
+      "id": "Apa fungsi DNS pada jaringan internet?",
+      "en": "What is the function of DNS on the internet?"
+    },
+    "options": {
+      "A": {
+        "id": "Menerjemahkan nama domain menjadi alamat IP",
+        "en": "Menerjemahkan nama domain menjadi alamat IP"
+      },
+      "B": {
+        "id": "Mengenkripsi semua berkas lokal",
+        "en": "Mengenkripsi semua berkas lokal"
+      },
+      "C": {
+        "id": "Mengisi daya perangkat",
+        "en": "Mengisi daya perangkat"
+      },
+      "D": {
+        "id": "Mengatur kecerahan layar",
+        "en": "Mengatur kecerahan layar"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "DNS membantu menerjemahkan nama domain yang mudah dibaca menjadi alamat IP yang digunakan jaringan.",
+      "en": "DNS helps translate human-readable domain names into IP addresses used by networks."
+    }
+  },
+  {
+    "id": "TEC-047",
+    "category": "technology",
+    "difficulty": "easy",
+    "question": {
+      "id": "Apa kepanjangan dari HTTPS?",
+      "en": "What does HTTPS stand for?"
+    },
+    "options": {
+      "A": {
+        "id": "Hypertext Transfer Protocol Secure",
+        "en": "Hypertext Transfer Protocol Secure"
+      },
+      "B": {
+        "id": "High Transfer Text Processing System",
+        "en": "High Transfer Text Processing System"
+      },
+      "C": {
+        "id": "Hyperlink Tracking Protocol Service",
+        "en": "Hyperlink Tracking Protocol Service"
+      },
+      "D": {
+        "id": "Host Transfer Program Standard",
+        "en": "Host Transfer Program Standard"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "HTTPS adalah HTTP yang dilindungi TLS untuk mengamankan komunikasi antara klien dan server.",
+      "en": "HTTPS is HTTP secured with TLS to protect communication between a client and a server."
+    }
+  },
+  {
+    "id": "TEC-048",
+    "category": "technology",
+    "difficulty": "medium",
+    "question": {
+      "id": "Dalam basis data relasional, apa fungsi primary key?",
+      "en": "What is the function of a primary key in a relational database?"
+    },
+    "options": {
+      "A": {
+        "id": "Mengidentifikasi baris secara unik",
+        "en": "Mengidentifikasi baris secara unik"
+      },
+      "B": {
+        "id": "Menyimpan gambar saja",
+        "en": "Menyimpan gambar saja"
+      },
+      "C": {
+        "id": "Menghapus seluruh tabel",
+        "en": "Menghapus seluruh tabel"
+      },
+      "D": {
+        "id": "Mengurutkan file di komputer",
+        "en": "Mengurutkan file di komputer"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Primary key menjadi pengenal unik untuk setiap baris dalam tabel.",
+      "en": "A primary key uniquely identifies each row in a table."
+    }
+  },
+  {
+    "id": "TEC-049",
+    "category": "technology",
+    "difficulty": "easy",
+    "question": {
+      "id": "Apa arti istilah open source?",
+      "en": "What does the term open source mean?"
+    },
+    "options": {
+      "A": {
+        "id": "Kode sumber tersedia dengan lisensi yang mengizinkan penggunaan dan modifikasi",
+        "en": "Kode sumber tersedia dengan lisensi yang mengizinkan penggunaan dan modifikasi"
+      },
+      "B": {
+        "id": "Semua perangkat lunak wajib gratis",
+        "en": "Semua perangkat lunak wajib gratis"
+      },
+      "C": {
+        "id": "Program tidak boleh diperbarui",
+        "en": "Program tidak boleh diperbarui"
+      },
+      "D": {
+        "id": "Aplikasi hanya dapat berjalan tanpa internet",
+        "en": "Aplikasi hanya dapat berjalan tanpa internet"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Perangkat lunak open source menyediakan kode sumber dengan hak penggunaan, pemeriksaan, dan modifikasi sesuai lisensinya.",
+      "en": "Open-source software provides source code with rights to use, inspect, and modify it under its license."
+    }
+  },
+  {
+    "id": "TEC-050",
+    "category": "technology",
+    "difficulty": "easy",
+    "question": {
+      "id": "Apa tujuan autentikasi multifaktor (MFA)?",
+      "en": "What is the purpose of multi-factor authentication (MFA)?"
+    },
+    "options": {
+      "A": {
+        "id": "Menambah lapisan verifikasi identitas",
+        "en": "Menambah lapisan verifikasi identitas"
+      },
+      "B": {
+        "id": "Mempercepat koneksi Wi-Fi",
+        "en": "Mempercepat koneksi Wi-Fi"
+      },
+      "C": {
+        "id": "Menghapus kebutuhan kata sandi di semua sistem",
+        "en": "Menghapus kebutuhan kata sandi di semua sistem"
+      },
+      "D": {
+        "id": "Menggandakan kapasitas penyimpanan",
+        "en": "Menggandakan kapasitas penyimpanan"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "MFA meminta dua atau lebih faktor verifikasi sehingga pencurian satu kredensial saja tidak selalu cukup untuk masuk.",
+      "en": "MFA requires two or more verification factors, so stealing one credential may not be enough to log in."
+    }
+  },
+  {
+    "id": "TEC-051",
+    "category": "technology",
+    "difficulty": "medium",
+    "question": {
+      "id": "Apa yang dimaksud dengan phishing?",
+      "en": "What is phishing?"
+    },
+    "options": {
+      "A": {
+        "id": "Upaya menipu korban agar memberikan informasi sensitif",
+        "en": "Upaya menipu korban agar memberikan informasi sensitif"
+      },
+      "B": {
+        "id": "Metode mempercepat prosesor",
+        "en": "Metode mempercepat prosesor"
+      },
+      "C": {
+        "id": "Teknik kompresi gambar",
+        "en": "Teknik kompresi gambar"
+      },
+      "D": {
+        "id": "Protokol pencadangan data",
+        "en": "Protokol pencadangan data"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Phishing menggunakan pesan atau situs palsu untuk memancing kata sandi, data keuangan, atau informasi sensitif lainnya.",
+      "en": "Phishing uses deceptive messages or websites to trick people into revealing passwords, financial data, or other sensitive information."
+    }
+  },
+  {
+    "id": "TEC-052",
+    "category": "technology",
+    "difficulty": "easy",
+    "question": {
+      "id": "Dalam pengembangan web, CSS terutama digunakan untuk?",
+      "en": "In web development, CSS is primarily used for what?"
+    },
+    "options": {
+      "A": {
+        "id": "Mengatur tampilan dan tata letak",
+        "en": "Mengatur tampilan dan tata letak"
+      },
+      "B": {
+        "id": "Mengelola server basis data",
+        "en": "Mengelola server basis data"
+      },
+      "C": {
+        "id": "Menjalankan sistem operasi",
+        "en": "Menjalankan sistem operasi"
+      },
+      "D": {
+        "id": "Mengirim email otomatis",
+        "en": "Mengirim email otomatis"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "CSS mengatur presentasi visual seperti warna, tipografi, jarak, dan tata letak halaman web.",
+      "en": "CSS controls visual presentation such as colors, typography, spacing, and webpage layout."
+    }
+  },
+  {
+    "id": "TEC-053",
+    "category": "technology",
+    "difficulty": "easy",
+    "question": {
+      "id": "Apa arti API dalam pengembangan perangkat lunak?",
+      "en": "What does API mean in software development?"
+    },
+    "options": {
+      "A": {
+        "id": "Application Programming Interface",
+        "en": "Application Programming Interface"
+      },
+      "B": {
+        "id": "Automated Program Internet",
+        "en": "Automated Program Internet"
+      },
+      "C": {
+        "id": "Advanced Processor Integration",
+        "en": "Advanced Processor Integration"
+      },
+      "D": {
+        "id": "Application Privacy Index",
+        "en": "Application Privacy Index"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "API adalah antarmuka yang memungkinkan komponen perangkat lunak berkomunikasi melalui aturan yang ditentukan.",
+      "en": "An API is an interface that lets software components communicate through defined rules."
+    }
+  },
+  {
+    "id": "TEC-054",
+    "category": "technology",
+    "difficulty": "medium",
+    "question": {
+      "id": "Apa manfaat utama pencadangan data (backup)?",
+      "en": "What is the main benefit of data backup?"
+    },
+    "options": {
+      "A": {
+        "id": "Memulihkan data setelah hilang atau rusak",
+        "en": "Memulihkan data setelah hilang atau rusak"
+      },
+      "B": {
+        "id": "Mencegah semua serangan siber",
+        "en": "Mencegah semua serangan siber"
+      },
+      "C": {
+        "id": "Menghilangkan kebutuhan pembaruan",
+        "en": "Menghilangkan kebutuhan pembaruan"
+      },
+      "D": {
+        "id": "Menjamin perangkat tidak rusak",
+        "en": "Menjamin perangkat tidak rusak"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Backup menyediakan salinan data untuk pemulihan ketika data utama hilang, rusak, atau tidak dapat diakses.",
+      "en": "A backup provides copies for recovery if primary data is lost, corrupted, or inaccessible."
+    }
+  },
+  {
+    "id": "TEC-055",
+    "category": "technology",
+    "difficulty": "easy",
+    "question": {
+      "id": "Apa yang dimaksud dengan komputasi awan (cloud computing)?",
+      "en": "What is cloud computing?"
+    },
+    "options": {
+      "A": {
+        "id": "Penyediaan sumber daya komputasi melalui jaringan sesuai kebutuhan",
+        "en": "Penyediaan sumber daya komputasi melalui jaringan sesuai kebutuhan"
+      },
+      "B": {
+        "id": "Menyimpan semua data hanya pada disket",
+        "en": "Menyimpan semua data hanya pada disket"
+      },
+      "C": {
+        "id": "Komputer tanpa sistem operasi",
+        "en": "Komputer tanpa sistem operasi"
+      },
+      "D": {
+        "id": "Pengolahan data tanpa perangkat keras",
+        "en": "Pengolahan data tanpa perangkat keras"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Cloud computing menyediakan layanan seperti komputasi, penyimpanan, dan basis data melalui jaringan.",
+      "en": "Cloud computing provides services such as compute, storage, and databases over a network."
+    }
+  },
+  {
+    "id": "HIS-056",
+    "category": "history",
+    "difficulty": "easy",
+    "question": {
+      "id": "Peristiwa Sumpah Pemuda berlangsung pada tahun?",
+      "en": "In what year did the Youth Pledge take place?"
+    },
+    "options": {
+      "A": {
+        "id": "1908",
+        "en": "1908"
+      },
+      "B": {
+        "id": "1928",
+        "en": "1928"
+      },
+      "C": {
+        "id": "1945",
+        "en": "1945"
+      },
+      "D": {
+        "id": "1955",
+        "en": "1955"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Sumpah Pemuda diikrarkan pada 28 Oktober 1928 dalam Kongres Pemuda II.",
+      "en": "The Youth Pledge was declared on 28 October 1928 during the Second Youth Congress."
+    }
+  },
+  {
+    "id": "HIS-057",
+    "category": "history",
+    "difficulty": "medium",
+    "question": {
+      "id": "Siapa tokoh yang dikenal sebagai Bapak Pendidikan Nasional Indonesia?",
+      "en": "Who is known as the Father of Indonesian Education?"
+    },
+    "options": {
+      "A": {
+        "id": "Ki Hadjar Dewantara",
+        "en": "Ki Hadjar Dewantara"
+      },
+      "B": {
+        "id": "Soekarno",
+        "en": "Soekarno"
+      },
+      "C": {
+        "id": "Mohammad Hatta",
+        "en": "Mohammad Hatta"
+      },
+      "D": {
+        "id": "Sutan Sjahrir",
+        "en": "Sutan Sjahrir"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Ki Hadjar Dewantara mendirikan Taman Siswa dan berpengaruh besar dalam pendidikan nasional.",
+      "en": "Ki Hadjar Dewantara founded Taman Siswa and greatly influenced national education."
+    }
+  },
+  {
+    "id": "HIS-058",
+    "category": "history",
+    "difficulty": "easy",
+    "question": {
+      "id": "Revolusi Industri pertama kali berkembang di negara?",
+      "en": "In which country did the First Industrial Revolution begin?"
+    },
+    "options": {
+      "A": {
+        "id": "Prancis",
+        "en": "Prancis"
+      },
+      "B": {
+        "id": "Jerman",
+        "en": "Jerman"
+      },
+      "C": {
+        "id": "Britania Raya",
+        "en": "Britania Raya"
+      },
+      "D": {
+        "id": "Jepang",
+        "en": "Jepang"
+      }
+    },
+    "answer": "C",
+    "explanation": {
+      "id": "Revolusi Industri pertama berkembang di Britania Raya pada abad ke-18.",
+      "en": "The First Industrial Revolution began in Great Britain in the eighteenth century."
+    }
+  },
+  {
+    "id": "HIS-059",
+    "category": "history",
+    "difficulty": "easy",
+    "question": {
+      "id": "Deklarasi Kemerdekaan Amerika Serikat diadopsi pada tahun?",
+      "en": "In what year was the United States Declaration of Independence adopted?"
+    },
+    "options": {
+      "A": {
+        "id": "1776",
+        "en": "1776"
+      },
+      "B": {
+        "id": "1789",
+        "en": "1789"
+      },
+      "C": {
+        "id": "1812",
+        "en": "1812"
+      },
+      "D": {
+        "id": "1865",
+        "en": "1865"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Kongres Kontinental mengadopsi Deklarasi Kemerdekaan pada 4 Juli 1776.",
+      "en": "The Continental Congress adopted the Declaration of Independence on 4 July 1776."
+    }
+  },
+  {
+    "id": "HIS-060",
+    "category": "history",
+    "difficulty": "medium",
+    "question": {
+      "id": "Siapa pemimpin India yang dikenal luas dengan perjuangan tanpa kekerasan?",
+      "en": "Which Indian leader is widely known for nonviolent resistance?"
+    },
+    "options": {
+      "A": {
+        "id": "Jawaharlal Nehru",
+        "en": "Jawaharlal Nehru"
+      },
+      "B": {
+        "id": "Mahatma Gandhi",
+        "en": "Mahatma Gandhi"
+      },
+      "C": {
+        "id": "Subhas Chandra Bose",
+        "en": "Subhas Chandra Bose"
+      },
+      "D": {
+        "id": "Indira Gandhi",
+        "en": "Indira Gandhi"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Mahatma Gandhi mempromosikan perlawanan tanpa kekerasan dalam gerakan kemerdekaan India.",
+      "en": "Mahatma Gandhi promoted nonviolent resistance in India's independence movement."
+    }
+  },
+  {
+    "id": "HIS-061",
+    "category": "history",
+    "difficulty": "easy",
+    "question": {
+      "id": "Konferensi Asia-Afrika tahun 1955 diselenggarakan di kota?",
+      "en": "In which city was the 1955 Asian-African Conference held?"
+    },
+    "options": {
+      "A": {
+        "id": "Jakarta",
+        "en": "Jakarta"
+      },
+      "B": {
+        "id": "Bandung",
+        "en": "Bandung"
+      },
+      "C": {
+        "id": "Yogyakarta",
+        "en": "Yogyakarta"
+      },
+      "D": {
+        "id": "Surabaya",
+        "en": "Surabaya"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Konferensi Asia-Afrika 1955 berlangsung di Bandung, Indonesia.",
+      "en": "The 1955 Asian-African Conference took place in Bandung, Indonesia."
+    }
+  },
+  {
+    "id": "HIS-062",
+    "category": "history",
+    "difficulty": "easy",
+    "question": {
+      "id": "Tembok Berlin mulai dibuka pada tahun?",
+      "en": "In what year did the Berlin Wall begin to open?"
+    },
+    "options": {
+      "A": {
+        "id": "1961",
+        "en": "1961"
+      },
+      "B": {
+        "id": "1975",
+        "en": "1975"
+      },
+      "C": {
+        "id": "1989",
+        "en": "1989"
+      },
+      "D": {
+        "id": "1999",
+        "en": "1999"
+      }
+    },
+    "answer": "C",
+    "explanation": {
+      "id": "Pembukaan perbatasan Tembok Berlin pada November 1989 menjadi simbol berakhirnya pembelahan Eropa pada Perang Dingin.",
+      "en": "The opening of the Berlin Wall border in November 1989 became a symbol of the end of Europe's Cold War division."
+    }
+  },
+  {
+    "id": "HIS-063",
+    "category": "history",
+    "difficulty": "medium",
+    "question": {
+      "id": "Kerajaan maritim besar yang berpusat di Sumatra dan berpengaruh di Asia Tenggara adalah?",
+      "en": "Which major maritime kingdom was based in Sumatra and influential in Southeast Asia?"
+    },
+    "options": {
+      "A": {
+        "id": "Majapahit",
+        "en": "Majapahit"
+      },
+      "B": {
+        "id": "Sriwijaya",
+        "en": "Sriwijaya"
+      },
+      "C": {
+        "id": "Mataram Kuno",
+        "en": "Mataram Kuno"
+      },
+      "D": {
+        "id": "Tarumanegara",
+        "en": "Tarumanegara"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Sriwijaya berkembang sebagai kekuatan maritim dan pusat pembelajaran Buddha di kawasan Asia Tenggara.",
+      "en": "Srivijaya developed as a maritime power and a center of Buddhist learning in Southeast Asia."
+    }
+  },
+  {
+    "id": "HIS-064",
+    "category": "history",
+    "difficulty": "easy",
+    "question": {
+      "id": "Siapa penulis novel perjuangan Indonesia 'Bumi Manusia'?",
+      "en": "Who wrote the Indonesian historical novel 'This Earth of Mankind'?"
+    },
+    "options": {
+      "A": {
+        "id": "Pramoedya Ananta Toer",
+        "en": "Pramoedya Ananta Toer"
+      },
+      "B": {
+        "id": "Andrea Hirata",
+        "en": "Andrea Hirata"
+      },
+      "C": {
+        "id": "Chairil Anwar",
+        "en": "Chairil Anwar"
+      },
+      "D": {
+        "id": "Nh. Dini",
+        "en": "Nh. Dini"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Bumi Manusia adalah karya Pramoedya Ananta Toer dan bagian dari Tetralogi Buru.",
+      "en": "This Earth of Mankind is by Pramoedya Ananta Toer and is part of the Buru Quartet."
+    }
+  },
+  {
+    "id": "HIS-065",
+    "category": "history",
+    "difficulty": "easy",
+    "question": {
+      "id": "Perserikatan Bangsa-Bangsa resmi berdiri pada tahun?",
+      "en": "In what year was the United Nations officially established?"
+    },
+    "options": {
+      "A": {
+        "id": "1919",
+        "en": "1919"
+      },
+      "B": {
+        "id": "1939",
+        "en": "1939"
+      },
+      "C": {
+        "id": "1945",
+        "en": "1945"
+      },
+      "D": {
+        "id": "1950",
+        "en": "1950"
+      }
+    },
+    "answer": "C",
+    "explanation": {
+      "id": "Piagam PBB mulai berlaku pada 24 Oktober 1945.",
+      "en": "The UN Charter entered into force on 24 October 1945."
+    }
+  },
+  {
+    "id": "GEO-046",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": {
+      "id": "Pegunungan Andes terletak di benua?",
+      "en": "On which continent are the Andes Mountains located?"
+    },
+    "options": {
+      "A": {
+        "id": "Asia",
+        "en": "Asia"
+      },
+      "B": {
+        "id": "Afrika",
+        "en": "Afrika"
+      },
+      "C": {
+        "id": "Amerika Selatan",
+        "en": "Amerika Selatan"
+      },
+      "D": {
+        "id": "Eropa",
+        "en": "Eropa"
+      }
+    },
+    "answer": "C",
+    "explanation": {
+      "id": "Pegunungan Andes membentang di sepanjang sisi barat Amerika Selatan.",
+      "en": "The Andes extend along the western side of South America."
+    }
+  },
+  {
+    "id": "GEO-047",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": {
+      "id": "Negara yang memiliki wilayah daratan terbesar di dunia adalah?",
+      "en": "Which country has the largest land area in the world?"
+    },
+    "options": {
+      "A": {
+        "id": "Kanada",
+        "en": "Kanada"
+      },
+      "B": {
+        "id": "China",
+        "en": "China"
+      },
+      "C": {
+        "id": "Amerika Serikat",
+        "en": "Amerika Serikat"
+      },
+      "D": {
+        "id": "Rusia",
+        "en": "Rusia"
+      }
+    },
+    "answer": "D",
+    "explanation": {
+      "id": "Rusia merupakan negara dengan wilayah daratan terluas di dunia.",
+      "en": "Russia is the world's largest country by land area."
+    }
+  },
+  {
+    "id": "GEO-048",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": {
+      "id": "Danau Toba berada di provinsi?",
+      "en": "Lake Toba is located in which Indonesian province?"
+    },
+    "options": {
+      "A": {
+        "id": "Sumatera Barat",
+        "en": "Sumatera Barat"
+      },
+      "B": {
+        "id": "Sumatera Utara",
+        "en": "Sumatera Utara"
+      },
+      "C": {
+        "id": "Riau",
+        "en": "Riau"
+      },
+      "D": {
+        "id": "Aceh",
+        "en": "Aceh"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Danau Toba berada di Sumatera Utara dan terbentuk dari kaldera gunung api purba.",
+      "en": "Lake Toba is in North Sumatra and occupies the caldera of an ancient volcano."
+    }
+  },
+  {
+    "id": "GEO-049",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": {
+      "id": "Gurun Sahara terletak di kawasan?",
+      "en": "The Sahara Desert is located in which region?"
+    },
+    "options": {
+      "A": {
+        "id": "Afrika Utara",
+        "en": "Afrika Utara"
+      },
+      "B": {
+        "id": "Afrika Selatan",
+        "en": "Afrika Selatan"
+      },
+      "C": {
+        "id": "Asia Tengah",
+        "en": "Asia Tengah"
+      },
+      "D": {
+        "id": "Australia Barat",
+        "en": "Australia Barat"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Sahara membentang luas di Afrika Utara.",
+      "en": "The Sahara extends across a large part of North Africa."
+    }
+  },
+  {
+    "id": "GEO-050",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": {
+      "id": "Selat yang memisahkan Pulau Jawa dan Sumatra adalah?",
+      "en": "Which strait separates Java and Sumatra?"
+    },
+    "options": {
+      "A": {
+        "id": "Selat Malaka",
+        "en": "Selat Malaka"
+      },
+      "B": {
+        "id": "Selat Sunda",
+        "en": "Selat Sunda"
+      },
+      "C": {
+        "id": "Selat Lombok",
+        "en": "Selat Lombok"
+      },
+      "D": {
+        "id": "Selat Makassar",
+        "en": "Selat Makassar"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Selat Sunda terletak di antara ujung barat Jawa dan ujung selatan Sumatra.",
+      "en": "The Sunda Strait lies between western Java and southern Sumatra."
+    }
+  },
+  {
+    "id": "GEO-051",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": {
+      "id": "Ibu kota negara Kanada adalah?",
+      "en": "What is the capital of Canada?"
+    },
+    "options": {
+      "A": {
+        "id": "Toronto",
+        "en": "Toronto"
+      },
+      "B": {
+        "id": "Vancouver",
+        "en": "Vancouver"
+      },
+      "C": {
+        "id": "Ottawa",
+        "en": "Ottawa"
+      },
+      "D": {
+        "id": "Montreal",
+        "en": "Montreal"
+      }
+    },
+    "answer": "C",
+    "explanation": {
+      "id": "Ottawa adalah ibu kota Kanada, meskipun Toronto merupakan kota terbesar.",
+      "en": "Ottawa is Canada's capital, although Toronto is its largest city."
+    }
+  },
+  {
+    "id": "GEO-052",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": {
+      "id": "Garis bujur 0 derajat melewati kawasan Greenwich di negara?",
+      "en": "The zero-degree longitude line passes through Greenwich in which country?"
+    },
+    "options": {
+      "A": {
+        "id": "Prancis",
+        "en": "Prancis"
+      },
+      "B": {
+        "id": "Britania Raya",
+        "en": "Britania Raya"
+      },
+      "C": {
+        "id": "Spanyol",
+        "en": "Spanyol"
+      },
+      "D": {
+        "id": "Italia",
+        "en": "Italia"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Meridian utama secara konvensional ditetapkan melalui Greenwich, London, Britania Raya.",
+      "en": "The prime meridian is conventionally defined through Greenwich, London, United Kingdom."
+    }
+  },
+  {
+    "id": "GEO-053",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": {
+      "id": "Pulau terbesar di dunia yang bukan benua adalah?",
+      "en": "What is the world's largest island that is not a continent?"
+    },
+    "options": {
+      "A": {
+        "id": "Madagaskar",
+        "en": "Madagaskar"
+      },
+      "B": {
+        "id": "Borneo",
+        "en": "Borneo"
+      },
+      "C": {
+        "id": "Greenland",
+        "en": "Greenland"
+      },
+      "D": {
+        "id": "Papua",
+        "en": "Papua"
+      }
+    },
+    "answer": "C",
+    "explanation": {
+      "id": "Greenland umumnya diklasifikasikan sebagai pulau terbesar di dunia; Australia diklasifikasikan sebagai benua.",
+      "en": "Greenland is generally classified as the world's largest island; Australia is classified as a continent."
+    }
+  },
+  {
+    "id": "GEO-054",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": {
+      "id": "Sungai Nil mengalir menuju laut?",
+      "en": "The Nile River flows into which sea?"
+    },
+    "options": {
+      "A": {
+        "id": "Laut Merah",
+        "en": "Laut Merah"
+      },
+      "B": {
+        "id": "Laut Tengah",
+        "en": "Laut Tengah"
+      },
+      "C": {
+        "id": "Laut Arab",
+        "en": "Laut Arab"
+      },
+      "D": {
+        "id": "Laut Hitam",
+        "en": "Laut Hitam"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Sungai Nil bermuara di Laut Tengah melalui delta di Mesir.",
+      "en": "The Nile empties into the Mediterranean Sea through its delta in Egypt."
+    }
+  },
+  {
+    "id": "GEO-055",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": {
+      "id": "Negara kepulauan yang ibu kotanya Manila adalah?",
+      "en": "Which archipelagic country has Manila as its capital?"
+    },
+    "options": {
+      "A": {
+        "id": "Filipina",
+        "en": "Filipina"
+      },
+      "B": {
+        "id": "Indonesia",
+        "en": "Indonesia"
+      },
+      "C": {
+        "id": "Maladewa",
+        "en": "Maladewa"
+      },
+      "D": {
+        "id": "Jepang",
+        "en": "Jepang"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Manila adalah ibu kota Filipina, negara kepulauan di Asia Tenggara.",
+      "en": "Manila is the capital of the Philippines, an archipelagic country in Southeast Asia."
+    }
+  },
+  {
+    "id": "MAT-076",
+    "category": "math",
+    "difficulty": "medium",
+    "question": {
+      "id": "Jika 3x + 5 = 20, berapakah nilai x?",
+      "en": "If 3x + 5 = 20, what is x?"
+    },
+    "options": {
+      "A": {
+        "id": "3",
+        "en": "3"
+      },
+      "B": {
+        "id": "5",
+        "en": "5"
+      },
+      "C": {
+        "id": "7",
+        "en": "7"
+      },
+      "D": {
+        "id": "15",
+        "en": "15"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Kurangi 5 dari kedua sisi: 3x = 15. Bagi 3: x = 5.",
+      "en": "Subtract 5 from both sides: 3x = 15. Divide by 3: x = 5."
+    }
+  },
+  {
+    "id": "MAT-077",
+    "category": "math",
+    "difficulty": "medium",
+    "question": {
+      "id": "Berapakah 15% dari 200?",
+      "en": "What is 15% of 200?"
+    },
+    "options": {
+      "A": {
+        "id": "15",
+        "en": "15"
+      },
+      "B": {
+        "id": "20",
+        "en": "20"
+      },
+      "C": {
+        "id": "30",
+        "en": "30"
+      },
+      "D": {
+        "id": "35",
+        "en": "35"
+      }
+    },
+    "answer": "C",
+    "explanation": {
+      "id": "Rumus: persentase × nilai. 15% × 200 = 0,15 × 200 = 30.",
+      "en": "Formula: percentage × value. 15% × 200 = 0.15 × 200 = 30."
+    }
+  },
+  {
+    "id": "MAT-078",
+    "category": "math",
+    "difficulty": "medium",
+    "question": {
+      "id": "Sebuah persegi memiliki sisi 8 cm. Berapa luasnya?",
+      "en": "A square has sides of 8 cm. What is its area?"
+    },
+    "options": {
+      "A": {
+        "id": "16 cm²",
+        "en": "16 cm²"
+      },
+      "B": {
+        "id": "32 cm²",
+        "en": "32 cm²"
+      },
+      "C": {
+        "id": "64 cm²",
+        "en": "64 cm²"
+      },
+      "D": {
+        "id": "80 cm²",
+        "en": "80 cm²"
+      }
+    },
+    "answer": "C",
+    "explanation": {
+      "id": "Rumus luas persegi A = s². Substitusi: A = 8 cm × 8 cm = 64 cm².",
+      "en": "Square area formula: A = s². Substitute: A = 8 cm × 8 cm = 64 cm²."
+    }
+  },
+  {
+    "id": "MAT-079",
+    "category": "math",
+    "difficulty": "medium",
+    "question": {
+      "id": "Berapakah rata-rata dari 6, 8, dan 10?",
+      "en": "What is the mean of 6, 8, and 10?"
+    },
+    "options": {
+      "A": {
+        "id": "6",
+        "en": "6"
+      },
+      "B": {
+        "id": "7",
+        "en": "7"
+      },
+      "C": {
+        "id": "8",
+        "en": "8"
+      },
+      "D": {
+        "id": "9",
+        "en": "9"
+      }
+    },
+    "answer": "C",
+    "explanation": {
+      "id": "Rata-rata = jumlah data ÷ banyak data = (6 + 8 + 10) ÷ 3 = 24 ÷ 3 = 8.",
+      "en": "Mean = sum of values ÷ number of values = (6 + 8 + 10) ÷ 3 = 24 ÷ 3 = 8."
+    }
+  },
+  {
+    "id": "MAT-080",
+    "category": "math",
+    "difficulty": "medium",
+    "question": {
+      "id": "Jika 2/5 dari suatu bilangan adalah 18, berapa bilangan tersebut?",
+      "en": "If 2/5 of a number is 18, what is the number?"
+    },
+    "options": {
+      "A": {
+        "id": "36",
+        "en": "36"
+      },
+      "B": {
+        "id": "40",
+        "en": "40"
+      },
+      "C": {
+        "id": "45",
+        "en": "45"
+      },
+      "D": {
+        "id": "50",
+        "en": "50"
+      }
+    },
+    "answer": "C",
+    "explanation": {
+      "id": "Misalkan bilangan n. (2/5)n = 18, maka n = 18 × 5 ÷ 2 = 45.",
+      "en": "Let the number be n. (2/5)n = 18, so n = 18 × 5 ÷ 2 = 45."
+    }
+  },
+  {
+    "id": "MAT-081",
+    "category": "math",
+    "difficulty": "medium",
+    "question": {
+      "id": "Keliling persegi panjang dengan panjang 12 cm dan lebar 5 cm adalah?",
+      "en": "What is the perimeter of a rectangle 12 cm long and 5 cm wide?"
+    },
+    "options": {
+      "A": {
+        "id": "17 cm",
+        "en": "17 cm"
+      },
+      "B": {
+        "id": "24 cm",
+        "en": "24 cm"
+      },
+      "C": {
+        "id": "34 cm",
+        "en": "34 cm"
+      },
+      "D": {
+        "id": "60 cm",
+        "en": "60 cm"
+      }
+    },
+    "answer": "C",
+    "explanation": {
+      "id": "Rumus keliling P = 2(p + l). P = 2(12 + 5) cm = 34 cm.",
+      "en": "Perimeter formula P = 2(L + W). P = 2(12 + 5) cm = 34 cm."
+    }
+  },
+  {
+    "id": "MAT-082",
+    "category": "math",
+    "difficulty": "medium",
+    "question": {
+      "id": "Sebuah barang seharga Rp80.000 mendapat diskon 25%. Berapa harga setelah diskon?",
+      "en": "An item costs Rp80,000 and receives a 25% discount. What is the discounted price?"
+    },
+    "options": {
+      "A": {
+        "id": "Rp20.000",
+        "en": "Rp20.000"
+      },
+      "B": {
+        "id": "Rp55.000",
+        "en": "Rp55.000"
+      },
+      "C": {
+        "id": "Rp60.000",
+        "en": "Rp60.000"
+      },
+      "D": {
+        "id": "Rp65.000",
+        "en": "Rp65.000"
+      }
+    },
+    "answer": "C",
+    "explanation": {
+      "id": "Diskon = 25% × Rp80.000 = Rp20.000. Harga akhir = Rp80.000 − Rp20.000 = Rp60.000.",
+      "en": "Discount = 25% × Rp80,000 = Rp20,000. Final price = Rp80,000 − Rp20,000 = Rp60,000."
+    }
+  },
+  {
+    "id": "MAT-083",
+    "category": "math",
+    "difficulty": "medium",
+    "question": {
+      "id": "Berapakah hasil 7² − 5²?",
+      "en": "What is 7² − 5²?"
+    },
+    "options": {
+      "A": {
+        "id": "12",
+        "en": "12"
+      },
+      "B": {
+        "id": "20",
+        "en": "20"
+      },
+      "C": {
+        "id": "24",
+        "en": "24"
+      },
+      "D": {
+        "id": "49",
+        "en": "49"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "7² = 49 dan 5² = 25. Selisihnya 49 − 25 = 24.",
+      "en": "7² = 49 and 5² = 25. Their difference is 49 − 25 = 24."
+    }
+  },
+  {
+    "id": "MAT-084",
+    "category": "math",
+    "difficulty": "medium",
+    "question": {
+      "id": "Sebuah kendaraan menempuh 150 km dalam 3 jam. Berapa kecepatan rata-ratanya?",
+      "en": "A vehicle travels 150 km in 3 hours. What is its average speed?"
+    },
+    "options": {
+      "A": {
+        "id": "30 km/jam",
+        "en": "30 km/jam"
+      },
+      "B": {
+        "id": "45 km/jam",
+        "en": "45 km/jam"
+      },
+      "C": {
+        "id": "50 km/jam",
+        "en": "50 km/jam"
+      },
+      "D": {
+        "id": "60 km/jam",
+        "en": "60 km/jam"
+      }
+    },
+    "answer": "C",
+    "explanation": {
+      "id": "Rumus kecepatan v = jarak ÷ waktu. v = 150 km ÷ 3 jam = 50 km/jam.",
+      "en": "Speed formula v = distance ÷ time. v = 150 km ÷ 3 h = 50 km/h."
+    }
+  },
+  {
+    "id": "MAT-085",
+    "category": "math",
+    "difficulty": "medium",
+    "question": {
+      "id": "Berapakah nilai 0,4 × 0,5?",
+      "en": "What is 0.4 × 0.5?"
+    },
+    "options": {
+      "A": {
+        "id": "0,02",
+        "en": "0,02"
+      },
+      "B": {
+        "id": "0,2",
+        "en": "0,2"
+      },
+      "C": {
+        "id": "2",
+        "en": "2"
+      },
+      "D": {
+        "id": "20",
+        "en": "20"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Kalikan 4 × 5 = 20. Ada dua angka di belakang koma secara total, sehingga hasilnya 0,20 = 0,2.",
+      "en": "Multiply 4 × 5 = 20. There are two decimal places in total, so the result is 0.20 = 0.2."
+    }
+  },
+  {
+    "id": "NAT-055",
+    "category": "nature",
+    "difficulty": "easy",
+    "question": {
+      "id": "Hewan mamalia yang bertelur termasuk kelompok?",
+      "en": "Egg-laying mammals belong to which group?"
+    },
+    "options": {
+      "A": {
+        "id": "Marsupial",
+        "en": "Marsupial"
+      },
+      "B": {
+        "id": "Monotremata",
+        "en": "Monotremata"
+      },
+      "C": {
+        "id": "Primata",
+        "en": "Primata"
+      },
+      "D": {
+        "id": "Cetacea",
+        "en": "Cetacea"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Monotremata adalah mamalia yang bertelur, contohnya platipus dan ekidna.",
+      "en": "Monotremes are egg-laying mammals, including the platypus and echidnas."
+    }
+  },
+  {
+    "id": "NAT-056",
+    "category": "nature",
+    "difficulty": "easy",
+    "question": {
+      "id": "Hubungan antara lebah dan bunga yang saling menguntungkan disebut?",
+      "en": "The mutually beneficial relationship between bees and flowers is called what?"
+    },
+    "options": {
+      "A": {
+        "id": "Parasitisme",
+        "en": "Parasitisme"
+      },
+      "B": {
+        "id": "Komensalisme",
+        "en": "Komensalisme"
+      },
+      "C": {
+        "id": "Mutualisme",
+        "en": "Mutualisme"
+      },
+      "D": {
+        "id": "Predasi",
+        "en": "Predasi"
+      }
+    },
+    "answer": "C",
+    "explanation": {
+      "id": "Lebah memperoleh nektar, sedangkan bunga terbantu proses penyerbukannya; keduanya mendapat manfaat.",
+      "en": "Bees obtain nectar while flowers receive pollination services; both benefit."
+    }
+  },
+  {
+    "id": "NAT-057",
+    "category": "nature",
+    "difficulty": "medium",
+    "question": {
+      "id": "Apa istilah untuk spesies yang hanya ditemukan secara alami di wilayah tertentu?",
+      "en": "What is the term for a species naturally found only in a particular region?"
+    },
+    "options": {
+      "A": {
+        "id": "Kosmopolitan",
+        "en": "Kosmopolitan"
+      },
+      "B": {
+        "id": "Endemik",
+        "en": "Endemik"
+      },
+      "C": {
+        "id": "Invasif",
+        "en": "Invasif"
+      },
+      "D": {
+        "id": "Domestik",
+        "en": "Domestik"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Spesies endemik memiliki sebaran alami terbatas pada wilayah tertentu.",
+      "en": "An endemic species has a natural range restricted to a particular region."
+    }
+  },
+  {
+    "id": "NAT-058",
+    "category": "nature",
+    "difficulty": "easy",
+    "question": {
+      "id": "Proses perpindahan serbuk sari ke kepala putik disebut?",
+      "en": "What is the transfer of pollen to a flower's stigma called?"
+    },
+    "options": {
+      "A": {
+        "id": "Fotosintesis",
+        "en": "Fotosintesis"
+      },
+      "B": {
+        "id": "Penyerbukan",
+        "en": "Penyerbukan"
+      },
+      "C": {
+        "id": "Transpirasi",
+        "en": "Transpirasi"
+      },
+      "D": {
+        "id": "Respirasi",
+        "en": "Respirasi"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Penyerbukan adalah perpindahan serbuk sari ke kepala putik, yang dapat memungkinkan pembuahan.",
+      "en": "Pollination is the transfer of pollen to a stigma and can enable fertilization."
+    }
+  },
+  {
+    "id": "NAT-059",
+    "category": "nature",
+    "difficulty": "easy",
+    "question": {
+      "id": "Hewan yang aktif terutama pada malam hari disebut?",
+      "en": "Animals primarily active at night are called?"
+    },
+    "options": {
+      "A": {
+        "id": "Diurnal",
+        "en": "Diurnal"
+      },
+      "B": {
+        "id": "Nokturnal",
+        "en": "Nokturnal"
+      },
+      "C": {
+        "id": "Krepuskular",
+        "en": "Krepuskular"
+      },
+      "D": {
+        "id": "Akuatik",
+        "en": "Akuatik"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Hewan nokturnal beraktivitas terutama pada malam hari.",
+      "en": "Nocturnal animals are primarily active at night."
+    }
+  },
+  {
+    "id": "NAT-060",
+    "category": "nature",
+    "difficulty": "medium",
+    "question": {
+      "id": "Apa peran utama dekomposer dalam ekosistem?",
+      "en": "What is the main role of decomposers in an ecosystem?"
+    },
+    "options": {
+      "A": {
+        "id": "Menghasilkan cahaya matahari",
+        "en": "Menghasilkan cahaya matahari"
+      },
+      "B": {
+        "id": "Menguraikan bahan organik dan mendaur ulang nutrien",
+        "en": "Menguraikan bahan organik dan mendaur ulang nutrien"
+      },
+      "C": {
+        "id": "Menghentikan fotosintesis",
+        "en": "Menghentikan fotosintesis"
+      },
+      "D": {
+        "id": "Mengubah air menjadi oksigen",
+        "en": "Mengubah air menjadi oksigen"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Dekomposer seperti bakteri dan jamur menguraikan sisa organisme sehingga nutrien kembali ke lingkungan.",
+      "en": "Decomposers such as bacteria and fungi break down remains, returning nutrients to the environment."
+    }
+  },
+  {
+    "id": "NAT-061",
+    "category": "nature",
+    "difficulty": "easy",
+    "question": {
+      "id": "Mangrove umumnya tumbuh pada lingkungan?",
+      "en": "Mangroves generally grow in which environment?"
+    },
+    "options": {
+      "A": {
+        "id": "Hutan pegunungan bersalju",
+        "en": "Hutan pegunungan bersalju"
+      },
+      "B": {
+        "id": "Pesisir pasang surut",
+        "en": "Pesisir pasang surut"
+      },
+      "C": {
+        "id": "Gurun kering",
+        "en": "Gurun kering"
+      },
+      "D": {
+        "id": "Padang rumput alpine",
+        "en": "Padang rumput alpine"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Mangrove beradaptasi pada kawasan pesisir tropis dan subtropis yang dipengaruhi pasang surut.",
+      "en": "Mangroves are adapted to tropical and subtropical coastal areas influenced by tides."
+    }
+  },
+  {
+    "id": "NAT-062",
+    "category": "nature",
+    "difficulty": "easy",
+    "question": {
+      "id": "Apa yang dimaksud dengan biodiversitas?",
+      "en": "What does biodiversity mean?"
+    },
+    "options": {
+      "A": {
+        "id": "Keanekaragaman kehidupan pada tingkat gen, spesies, dan ekosistem",
+        "en": "Keanekaragaman kehidupan pada tingkat gen, spesies, dan ekosistem"
+      },
+      "B": {
+        "id": "Jumlah gedung di kota",
+        "en": "Jumlah gedung di kota"
+      },
+      "C": {
+        "id": "Kadar garam laut",
+        "en": "Kadar garam laut"
+      },
+      "D": {
+        "id": "Kecepatan angin",
+        "en": "Kecepatan angin"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Biodiversitas mencakup variasi genetik, spesies, dan ekosistem.",
+      "en": "Biodiversity includes genetic, species, and ecosystem variety."
+    }
+  },
+  {
+    "id": "NAT-063",
+    "category": "nature",
+    "difficulty": "medium",
+    "question": {
+      "id": "Organisme yang membuat makanan sendiri menggunakan energi cahaya disebut?",
+      "en": "Organisms that make their own food using light energy are called?"
+    },
+    "options": {
+      "A": {
+        "id": "Konsumen",
+        "en": "Konsumen"
+      },
+      "B": {
+        "id": "Produsen fotoautotrof",
+        "en": "Produsen fotoautotrof"
+      },
+      "C": {
+        "id": "Pengurai",
+        "en": "Pengurai"
+      },
+      "D": {
+        "id": "Parasit obligat",
+        "en": "Parasit obligat"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Fotoautotrof menggunakan energi cahaya untuk menyintesis senyawa organik dari bahan anorganik.",
+      "en": "Photoautotrophs use light energy to synthesize organic compounds from inorganic materials."
+    }
+  },
+  {
+    "id": "NAT-064",
+    "category": "nature",
+    "difficulty": "easy",
+    "question": {
+      "id": "Apa dampak utama fragmentasi habitat terhadap satwa liar?",
+      "en": "What is a major impact of habitat fragmentation on wildlife?"
+    },
+    "options": {
+      "A": {
+        "id": "Selalu meningkatkan populasi",
+        "en": "Selalu meningkatkan populasi"
+      },
+      "B": {
+        "id": "Memisahkan populasi dan menghambat pergerakan",
+        "en": "Memisahkan populasi dan menghambat pergerakan"
+      },
+      "C": {
+        "id": "Menghilangkan semua predator",
+        "en": "Menghilangkan semua predator"
+      },
+      "D": {
+        "id": "Meningkatkan luas habitat utuh",
+        "en": "Meningkatkan luas habitat utuh"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Fragmentasi memecah habitat menjadi bagian terpisah, sehingga pergerakan dan aliran gen dapat terganggu.",
+      "en": "Fragmentation divides habitat into isolated patches, potentially disrupting movement and gene flow."
+    }
+  },
+  {
+    "id": "CUL-045",
+    "category": "culture",
+    "difficulty": "medium",
+    "question": {
+      "id": "Batik Indonesia diakui UNESCO sebagai warisan budaya takbenda pada tahun?",
+      "en": "In what year did UNESCO recognize Indonesian batik as intangible cultural heritage?"
+    },
+    "options": {
+      "A": {
+        "id": "2005",
+        "en": "2005"
+      },
+      "B": {
+        "id": "2009",
+        "en": "2009"
+      },
+      "C": {
+        "id": "2012",
+        "en": "2012"
+      },
+      "D": {
+        "id": "2015",
+        "en": "2015"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "UNESCO memasukkan batik Indonesia ke Representative List of the Intangible Cultural Heritage of Humanity pada 2009.",
+      "en": "UNESCO inscribed Indonesian batik on the Representative List of the Intangible Cultural Heritage of Humanity in 2009."
+    }
+  },
+  {
+    "id": "CUL-046",
+    "category": "culture",
+    "difficulty": "easy",
+    "question": {
+      "id": "Alat musik angklung tradisional dibuat terutama dari?",
+      "en": "Traditional angklung instruments are primarily made from what material?"
+    },
+    "options": {
+      "A": {
+        "id": "Bambu",
+        "en": "Bambu"
+      },
+      "B": {
+        "id": "Logam",
+        "en": "Logam"
+      },
+      "C": {
+        "id": "Kaca",
+        "en": "Kaca"
+      },
+      "D": {
+        "id": "Kulit hewan",
+        "en": "Kulit hewan"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Angklung dibuat dari tabung-tabung bambu yang menghasilkan nada ketika digoyangkan.",
+      "en": "Angklung is made from bamboo tubes that produce notes when shaken."
+    }
+  },
+  {
+    "id": "CUL-047",
+    "category": "culture",
+    "difficulty": "easy",
+    "question": {
+      "id": "Tari Saman berasal dari daerah?",
+      "en": "The Saman dance originates from which region?"
+    },
+    "options": {
+      "A": {
+        "id": "Aceh",
+        "en": "Aceh"
+      },
+      "B": {
+        "id": "Bali",
+        "en": "Bali"
+      },
+      "C": {
+        "id": "Papua",
+        "en": "Papua"
+      },
+      "D": {
+        "id": "Jawa Timur",
+        "en": "Jawa Timur"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Tari Saman berasal dari masyarakat Gayo di Aceh.",
+      "en": "The Saman dance originates among the Gayo people of Aceh."
+    }
+  },
+  {
+    "id": "CUL-048",
+    "category": "culture",
+    "difficulty": "medium",
+    "question": {
+      "id": "Rumah adat Tongkonan merupakan rumah tradisional masyarakat?",
+      "en": "Tongkonan is the traditional house of which community?"
+    },
+    "options": {
+      "A": {
+        "id": "Minangkabau",
+        "en": "Minangkabau"
+      },
+      "B": {
+        "id": "Toraja",
+        "en": "Toraja"
+      },
+      "C": {
+        "id": "Baduy",
+        "en": "Baduy"
+      },
+      "D": {
+        "id": "Asmat",
+        "en": "Asmat"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Tongkonan merupakan rumah adat masyarakat Toraja di Sulawesi Selatan.",
+      "en": "Tongkonan is the traditional house of the Toraja people in South Sulawesi."
+    }
+  },
+  {
+    "id": "CUL-049",
+    "category": "culture",
+    "difficulty": "easy",
+    "question": {
+      "id": "Kain songket dikenal memiliki ciri hiasan berupa?",
+      "en": "Songket fabric is known for which decorative feature?"
+    },
+    "options": {
+      "A": {
+        "id": "Tenunan benang tambahan berkilau",
+        "en": "Tenunan benang tambahan berkilau"
+      },
+      "B": {
+        "id": "Cetakan plastik",
+        "en": "Cetakan plastik"
+      },
+      "C": {
+        "id": "Lukisan cat minyak",
+        "en": "Lukisan cat minyak"
+      },
+      "D": {
+        "id": "Sulaman kulit",
+        "en": "Sulaman kulit"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Songket menggunakan teknik menambahkan benang emas atau perak pada tenunan untuk membentuk motif.",
+      "en": "Songket uses supplementary gold or silver threads woven into the fabric to create patterns."
+    }
+  },
+  {
+    "id": "CUL-050",
+    "category": "culture",
+    "difficulty": "easy",
+    "question": {
+      "id": "Wayang kulit tradisional biasanya menggunakan bahan utama?",
+      "en": "Traditional wayang kulit puppets are usually made primarily from what?"
+    },
+    "options": {
+      "A": {
+        "id": "Kulit",
+        "en": "Kulit"
+      },
+      "B": {
+        "id": "Kertas kaca",
+        "en": "Kertas kaca"
+      },
+      "C": {
+        "id": "Batu",
+        "en": "Batu"
+      },
+      "D": {
+        "id": "Kain wol",
+        "en": "Kain wol"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Wayang kulit dibuat dari lembaran kulit yang dipahat dan diberi warna.",
+      "en": "Wayang kulit puppets are made from carved and painted sheets of hide."
+    }
+  },
+  {
+    "id": "CUL-051",
+    "category": "culture",
+    "difficulty": "medium",
+    "question": {
+      "id": "Hari Batik Nasional di Indonesia diperingati setiap tanggal?",
+      "en": "On what date is Indonesia's National Batik Day observed?"
+    },
+    "options": {
+      "A": {
+        "id": "2 Mei",
+        "en": "2 Mei"
+      },
+      "B": {
+        "id": "17 Agustus",
+        "en": "17 Agustus"
+      },
+      "C": {
+        "id": "2 Oktober",
+        "en": "2 Oktober"
+      },
+      "D": {
+        "id": "10 November",
+        "en": "10 November"
+      }
+    },
+    "answer": "C",
+    "explanation": {
+      "id": "Hari Batik Nasional diperingati setiap 2 Oktober, terkait pengakuan UNESCO pada 2009.",
+      "en": "National Batik Day is observed on 2 October, associated with UNESCO's 2009 recognition."
+    }
+  },
+  {
+    "id": "CUL-052",
+    "category": "culture",
+    "difficulty": "easy",
+    "question": {
+      "id": "Bahasa daerah yang banyak digunakan di Jawa Barat adalah?",
+      "en": "Which regional language is widely spoken in West Java?"
+    },
+    "options": {
+      "A": {
+        "id": "Sunda",
+        "en": "Sunda"
+      },
+      "B": {
+        "id": "Bugis",
+        "en": "Bugis"
+      },
+      "C": {
+        "id": "Batak Toba",
+        "en": "Batak Toba"
+      },
+      "D": {
+        "id": "Madura",
+        "en": "Madura"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Bahasa Sunda merupakan bahasa daerah utama yang digunakan oleh masyarakat Sunda di Jawa Barat dan sekitarnya.",
+      "en": "Sundanese is a major regional language used by Sundanese communities in West Java and nearby areas."
+    }
+  },
+  {
+    "id": "CUL-053",
+    "category": "culture",
+    "difficulty": "easy",
+    "question": {
+      "id": "Upacara Ngaben merupakan tradisi pemakaman yang dikenal dari?",
+      "en": "The Ngaben cremation ceremony is associated with which region?"
+    },
+    "options": {
+      "A": {
+        "id": "Bali",
+        "en": "Bali"
+      },
+      "B": {
+        "id": "Kalimantan Timur",
+        "en": "Kalimantan Timur"
+      },
+      "C": {
+        "id": "Maluku Utara",
+        "en": "Maluku Utara"
+      },
+      "D": {
+        "id": "Sumatera Selatan",
+        "en": "Sumatera Selatan"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Ngaben adalah upacara kremasi dalam tradisi Hindu Bali.",
+      "en": "Ngaben is a cremation ceremony in Balinese Hindu tradition."
+    }
+  },
+  {
+    "id": "CUL-054",
+    "category": "culture",
+    "difficulty": "medium",
+    "question": {
+      "id": "Sasando adalah alat musik tradisional yang berasal dari?",
+      "en": "The sasando is a traditional musical instrument from where?"
+    },
+    "options": {
+      "A": {
+        "id": "Nusa Tenggara Timur",
+        "en": "Nusa Tenggara Timur"
+      },
+      "B": {
+        "id": "Kepulauan Riau",
+        "en": "Kepulauan Riau"
+      },
+      "C": {
+        "id": "Sulawesi Utara",
+        "en": "Sulawesi Utara"
+      },
+      "D": {
+        "id": "Banten",
+        "en": "Banten"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Sasando berasal dari Pulau Rote, Nusa Tenggara Timur.",
+      "en": "The sasando originates from Rote Island in East Nusa Tenggara."
+    }
+  },
+  {
+    "id": "SPO-045",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": {
+      "id": "Dalam sepak bola, berapa jumlah pemain satu tim yang berada di lapangan saat pertandingan normal dimulai?",
+      "en": "How many players per football team are on the field when a normal match begins?"
+    },
+    "options": {
+      "A": {
+        "id": "9",
+        "en": "9"
+      },
+      "B": {
+        "id": "10",
+        "en": "10"
+      },
+      "C": {
+        "id": "11",
+        "en": "11"
+      },
+      "D": {
+        "id": "12",
+        "en": "12"
+      }
+    },
+    "answer": "C",
+    "explanation": {
+      "id": "Satu tim sepak bola memainkan pertandingan dengan 11 pemain di lapangan, termasuk penjaga gawang.",
+      "en": "A football team starts a match with 11 players on the field, including the goalkeeper."
+    }
+  },
+  {
+    "id": "SPO-046",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": {
+      "id": "Dalam bola basket, berapa poin nilai tembakan bebas yang berhasil?",
+      "en": "How many points is a successful free throw worth in basketball?"
+    },
+    "options": {
+      "A": {
+        "id": "1",
+        "en": "1"
+      },
+      "B": {
+        "id": "2",
+        "en": "2"
+      },
+      "C": {
+        "id": "3",
+        "en": "3"
+      },
+      "D": {
+        "id": "4",
+        "en": "4"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Tembakan bebas yang sah bernilai satu poin.",
+      "en": "A successful free throw is worth one point."
+    }
+  },
+  {
+    "id": "SPO-047",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": {
+      "id": "Olahraga bulu tangkis menggunakan alat pemukul yang disebut?",
+      "en": "What is the striking implement in badminton called?"
+    },
+    "options": {
+      "A": {
+        "id": "Tongkat",
+        "en": "Tongkat"
+      },
+      "B": {
+        "id": "Raket",
+        "en": "Raket"
+      },
+      "C": {
+        "id": "Bet",
+        "en": "Bet"
+      },
+      "D": {
+        "id": "Klub",
+        "en": "Klub"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Pemain bulu tangkis memukul kok menggunakan raket.",
+      "en": "Badminton players strike the shuttlecock with a racket."
+    }
+  },
+  {
+    "id": "SPO-048",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": {
+      "id": "Dalam tenis, skor nol disebut?",
+      "en": "In tennis, what is a score of zero called?"
+    },
+    "options": {
+      "A": {
+        "id": "Love",
+        "en": "Love"
+      },
+      "B": {
+        "id": "Deuce",
+        "en": "Deuce"
+      },
+      "C": {
+        "id": "Advantage",
+        "en": "Advantage"
+      },
+      "D": {
+        "id": "Fault",
+        "en": "Fault"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Istilah skor nol dalam tenis adalah love.",
+      "en": "The term for a zero score in tennis is love."
+    }
+  },
+  {
+    "id": "SPO-049",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": {
+      "id": "Jarak resmi lomba maraton adalah sekitar?",
+      "en": "What is the official marathon race distance?"
+    },
+    "options": {
+      "A": {
+        "id": "21,097 km",
+        "en": "21,097 km"
+      },
+      "B": {
+        "id": "30 km",
+        "en": "30 km"
+      },
+      "C": {
+        "id": "42,195 km",
+        "en": "42,195 km"
+      },
+      "D": {
+        "id": "50 km",
+        "en": "50 km"
+      }
+    },
+    "answer": "C",
+    "explanation": {
+      "id": "Maraton memiliki jarak 42,195 kilometer.",
+      "en": "A marathon is 42.195 kilometers long."
+    }
+  },
+  {
+    "id": "SPO-050",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": {
+      "id": "Dalam permainan bola voli, berapa sentuhan maksimal satu tim sebelum mengembalikan bola (tidak termasuk blok)?",
+      "en": "How many team hits are allowed in volleyball before returning the ball, excluding a block?"
+    },
+    "options": {
+      "A": {
+        "id": "2",
+        "en": "2"
+      },
+      "B": {
+        "id": "3",
+        "en": "3"
+      },
+      "C": {
+        "id": "4",
+        "en": "4"
+      },
+      "D": {
+        "id": "5",
+        "en": "5"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Satu tim umumnya boleh melakukan maksimal tiga sentuhan sebelum mengirim bola melewati net.",
+      "en": "A team is generally allowed up to three hits before sending the ball over the net."
+    }
+  },
+  {
+    "id": "SPO-051",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": {
+      "id": "Turnamen tenis Grand Slam yang dimainkan di lapangan tanah liat adalah?",
+      "en": "Which Grand Slam tennis tournament is played on clay courts?"
+    },
+    "options": {
+      "A": {
+        "id": "Wimbledon",
+        "en": "Wimbledon"
+      },
+      "B": {
+        "id": "US Open",
+        "en": "US Open"
+      },
+      "C": {
+        "id": "Australian Open",
+        "en": "Australian Open"
+      },
+      "D": {
+        "id": "French Open",
+        "en": "French Open"
+      }
+    },
+    "answer": "D",
+    "explanation": {
+      "id": "French Open atau Roland-Garros dimainkan di lapangan tanah liat.",
+      "en": "The French Open, or Roland-Garros, is played on clay courts."
+    }
+  },
+  {
+    "id": "SPO-052",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": {
+      "id": "Dalam catur, bidak yang mencapai baris terakhir lawan dapat mengalami?",
+      "en": "In chess, what can happen when a pawn reaches the opponent's last rank?"
+    },
+    "options": {
+      "A": {
+        "id": "Promosi",
+        "en": "Promosi"
+      },
+      "B": {
+        "id": "Skak otomatis",
+        "en": "Skak otomatis"
+      },
+      "C": {
+        "id": "Kehilangan giliran",
+        "en": "Kehilangan giliran"
+      },
+      "D": {
+        "id": "Kembali ke posisi awal",
+        "en": "Kembali ke posisi awal"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Pion yang mencapai baris terakhir dapat dipromosikan menjadi ratu, benteng, gajah, atau kuda.",
+      "en": "A pawn reaching the last rank can be promoted to a queen, rook, bishop, or knight."
+    }
+  },
+  {
+    "id": "SPO-053",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": {
+      "id": "Berapa cincin yang terdapat pada simbol Olimpiade modern?",
+      "en": "How many rings appear in the modern Olympic symbol?"
+    },
+    "options": {
+      "A": {
+        "id": "3",
+        "en": "3"
+      },
+      "B": {
+        "id": "4",
+        "en": "4"
+      },
+      "C": {
+        "id": "5",
+        "en": "5"
+      },
+      "D": {
+        "id": "6",
+        "en": "6"
+      }
+    },
+    "answer": "C",
+    "explanation": {
+      "id": "Simbol Olimpiade modern terdiri dari lima cincin yang saling terhubung.",
+      "en": "The modern Olympic symbol consists of five interlaced rings."
+    }
+  },
+  {
+    "id": "SPO-054",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": {
+      "id": "Dalam olahraga renang, gaya yang juga dikenal sebagai freestyle pada kompetisi umumnya adalah?",
+      "en": "In competitive swimming, which stroke is generally used for freestyle?"
+    },
+    "options": {
+      "A": {
+        "id": "Gaya dada",
+        "en": "Gaya dada"
+      },
+      "B": {
+        "id": "Gaya bebas/front crawl",
+        "en": "Gaya bebas/front crawl"
+      },
+      "C": {
+        "id": "Gaya punggung",
+        "en": "Gaya punggung"
+      },
+      "D": {
+        "id": "Gaya kupu-kupu",
+        "en": "Gaya kupu-kupu"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Pada nomor gaya bebas, perenang umumnya menggunakan front crawl karena cepat dan efisien.",
+      "en": "In freestyle events, swimmers generally use the front crawl because it is fast and efficient."
+    }
+  },
+  {
+    "id": "TRI-055",
+    "category": "trivia",
+    "difficulty": "easy",
+    "question": {
+      "id": "Warna yang dihasilkan dari pencampuran cahaya merah dan hijau adalah?",
+      "en": "What color results from mixing red and green light?"
+    },
+    "options": {
+      "A": {
+        "id": "Kuning",
+        "en": "Kuning"
+      },
+      "B": {
+        "id": "Ungu",
+        "en": "Ungu"
+      },
+      "C": {
+        "id": "Biru",
+        "en": "Biru"
+      },
+      "D": {
+        "id": "Hitam",
+        "en": "Hitam"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Dalam pencampuran cahaya aditif, merah dan hijau menghasilkan cahaya kuning.",
+      "en": "In additive light mixing, red and green produce yellow light."
+    }
+  },
+  {
+    "id": "TRI-056",
+    "category": "trivia",
+    "difficulty": "easy",
+    "question": {
+      "id": "Berapa jumlah sisi pada segi enam?",
+      "en": "How many sides does a hexagon have?"
+    },
+    "options": {
+      "A": {
+        "id": "5",
+        "en": "5"
+      },
+      "B": {
+        "id": "6",
+        "en": "6"
+      },
+      "C": {
+        "id": "7",
+        "en": "7"
+      },
+      "D": {
+        "id": "8",
+        "en": "8"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Awalan heksa berarti enam, sehingga segi enam memiliki enam sisi.",
+      "en": "The prefix hexa means six, so a hexagon has six sides."
+    }
+  },
+  {
+    "id": "TRI-057",
+    "category": "trivia",
+    "difficulty": "medium",
+    "question": {
+      "id": "Planet yang terkenal dengan cincin paling mencolok adalah?",
+      "en": "Which planet is famous for its prominent rings?"
+    },
+    "options": {
+      "A": {
+        "id": "Mars",
+        "en": "Mars"
+      },
+      "B": {
+        "id": "Venus",
+        "en": "Venus"
+      },
+      "C": {
+        "id": "Saturnus",
+        "en": "Saturnus"
+      },
+      "D": {
+        "id": "Merkurius",
+        "en": "Merkurius"
+      }
+    },
+    "answer": "C",
+    "explanation": {
+      "id": "Saturnus memiliki sistem cincin luas yang sangat jelas terlihat melalui teleskop.",
+      "en": "Saturn has an extensive ring system that is readily visible through a telescope."
+    }
+  },
+  {
+    "id": "TRI-058",
+    "category": "trivia",
+    "difficulty": "easy",
+    "question": {
+      "id": "Berapakah jumlah bulan dalam satu tahun kalender Masehi biasa?",
+      "en": "How many months are in a common Gregorian calendar year?"
+    },
+    "options": {
+      "A": {
+        "id": "10",
+        "en": "10"
+      },
+      "B": {
+        "id": "11",
+        "en": "11"
+      },
+      "C": {
+        "id": "12",
+        "en": "12"
+      },
+      "D": {
+        "id": "13",
+        "en": "13"
+      }
+    },
+    "answer": "C",
+    "explanation": {
+      "id": "Satu tahun kalender Masehi terdiri dari 12 bulan.",
+      "en": "A Gregorian calendar year has 12 months."
+    }
+  },
+  {
+    "id": "TRI-059",
+    "category": "trivia",
+    "difficulty": "easy",
+    "question": {
+      "id": "Apa nama alat untuk mengukur suhu?",
+      "en": "What instrument is used to measure temperature?"
+    },
+    "options": {
+      "A": {
+        "id": "Barometer",
+        "en": "Barometer"
+      },
+      "B": {
+        "id": "Termometer",
+        "en": "Termometer"
+      },
+      "C": {
+        "id": "Higrometer",
+        "en": "Higrometer"
+      },
+      "D": {
+        "id": "Anemometer",
+        "en": "Anemometer"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Termometer digunakan untuk mengukur suhu.",
+      "en": "A thermometer is used to measure temperature."
+    }
+  },
+  {
+    "id": "TRI-060",
+    "category": "trivia",
+    "difficulty": "medium",
+    "question": {
+      "id": "Bahan utama pembuatan kaca biasa adalah?",
+      "en": "What is the main raw material used to make ordinary glass?"
+    },
+    "options": {
+      "A": {
+        "id": "Pasir silika",
+        "en": "Pasir silika"
+      },
+      "B": {
+        "id": "Garam dapur",
+        "en": "Garam dapur"
+      },
+      "C": {
+        "id": "Batu bara murni",
+        "en": "Batu bara murni"
+      },
+      "D": {
+        "id": "Kapur tulis",
+        "en": "Kapur tulis"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Kaca soda-kapur umum dibuat terutama dari silika, dengan soda dan kapur sebagai bahan tambahan.",
+      "en": "Common soda-lime glass is made mainly from silica, with soda and lime as additives."
+    }
+  },
+  {
+    "id": "TRI-061",
+    "category": "trivia",
+    "difficulty": "easy",
+    "question": {
+      "id": "Berapa banyak warna utama pada model warna cetak CMYK?",
+      "en": "How many primary components are in the CMYK printing color model?"
+    },
+    "options": {
+      "A": {
+        "id": "2",
+        "en": "2"
+      },
+      "B": {
+        "id": "3",
+        "en": "3"
+      },
+      "C": {
+        "id": "4",
+        "en": "4"
+      },
+      "D": {
+        "id": "5",
+        "en": "5"
+      }
+    },
+    "answer": "C",
+    "explanation": {
+      "id": "CMYK terdiri dari cyan, magenta, yellow, dan key/black.",
+      "en": "CMYK consists of cyan, magenta, yellow, and key/black."
+    }
+  },
+  {
+    "id": "TRI-062",
+    "category": "trivia",
+    "difficulty": "easy",
+    "question": {
+      "id": "Apa nama mata uang resmi Jepang?",
+      "en": "What is the official currency of Japan?"
+    },
+    "options": {
+      "A": {
+        "id": "Won",
+        "en": "Won"
+      },
+      "B": {
+        "id": "Yuan",
+        "en": "Yuan"
+      },
+      "C": {
+        "id": "Yen",
+        "en": "Yen"
+      },
+      "D": {
+        "id": "Baht",
+        "en": "Baht"
+      }
+    },
+    "answer": "C",
+    "explanation": {
+      "id": "Mata uang resmi Jepang adalah yen, dengan kode mata uang JPY.",
+      "en": "Japan's official currency is the yen, currency code JPY."
+    }
+  },
+  {
+    "id": "TRI-063",
+    "category": "trivia",
+    "difficulty": "medium",
+    "question": {
+      "id": "Berapa derajat sudut siku-siku?",
+      "en": "How many degrees are in a right angle?"
+    },
+    "options": {
+      "A": {
+        "id": "45°",
+        "en": "45°"
+      },
+      "B": {
+        "id": "60°",
+        "en": "60°"
+      },
+      "C": {
+        "id": "90°",
+        "en": "90°"
+      },
+      "D": {
+        "id": "180°",
+        "en": "180°"
+      }
+    },
+    "answer": "C",
+    "explanation": {
+      "id": "Sudut siku-siku besarnya tepat 90 derajat.",
+      "en": "A right angle measures exactly 90 degrees."
+    }
+  },
+  {
+    "id": "TRI-064",
+    "category": "trivia",
+    "difficulty": "easy",
+    "question": {
+      "id": "Apa nama lapisan terluar pada struktur bumi?",
+      "en": "What is the outermost layer of Earth's structure called?"
+    },
+    "options": {
+      "A": {
+        "id": "Inti dalam",
+        "en": "Inti dalam"
+      },
+      "B": {
+        "id": "Inti luar",
+        "en": "Inti luar"
+      },
+      "C": {
+        "id": "Mantel",
+        "en": "Mantel"
+      },
+      "D": {
+        "id": "Kerak",
+        "en": "Kerak"
+      }
+    },
+    "answer": "D",
+    "explanation": {
+      "id": "Kerak bumi merupakan lapisan terluar yang padat di atas mantel.",
+      "en": "Earth's crust is the outermost solid layer above the mantle."
+    }
+  },
+  {
+    "id": "ECO-045",
+    "category": "economics",
+    "difficulty": "medium",
+    "question": {
+      "id": "Apa yang dimaksud dengan inflasi?",
+      "en": "What is inflation?"
+    },
+    "options": {
+      "A": {
+        "id": "Penurunan umum tingkat harga",
+        "en": "Penurunan umum tingkat harga"
+      },
+      "B": {
+        "id": "Kenaikan umum tingkat harga secara berkelanjutan",
+        "en": "Kenaikan umum tingkat harga secara berkelanjutan"
+      },
+      "C": {
+        "id": "Kenaikan produksi satu perusahaan",
+        "en": "Kenaikan produksi satu perusahaan"
+      },
+      "D": {
+        "id": "Penurunan nilai ekspor saja",
+        "en": "Penurunan nilai ekspor saja"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Inflasi adalah kenaikan tingkat harga barang dan jasa secara umum dan berkelanjutan dalam suatu perekonomian.",
+      "en": "Inflation is a sustained increase in the general price level of goods and services in an economy."
+    }
+  },
+  {
+    "id": "ECO-046",
+    "category": "economics",
+    "difficulty": "easy",
+    "question": {
+      "id": "Produk Domestik Bruto (PDB) mengukur apa?",
+      "en": "What does Gross Domestic Product (GDP) measure?"
+    },
+    "options": {
+      "A": {
+        "id": "Nilai pasar barang dan jasa akhir yang diproduksi di wilayah ekonomi dalam periode tertentu",
+        "en": "Nilai pasar barang dan jasa akhir yang diproduksi di wilayah ekonomi dalam periode tertentu"
+      },
+      "B": {
+        "id": "Total kekayaan pribadi seluruh warga sepanjang hidup",
+        "en": "Total kekayaan pribadi seluruh warga sepanjang hidup"
+      },
+      "C": {
+        "id": "Jumlah uang tunai di bank sentral saja",
+        "en": "Jumlah uang tunai di bank sentral saja"
+      },
+      "D": {
+        "id": "Nilai ekspor tanpa impor",
+        "en": "Nilai ekspor tanpa impor"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "PDB menjumlahkan nilai pasar barang dan jasa akhir yang diproduksi di dalam wilayah suatu ekonomi selama periode tertentu.",
+      "en": "GDP measures the market value of final goods and services produced within an economy during a given period."
+    }
+  },
+  {
+    "id": "ECO-047",
+    "category": "economics",
+    "difficulty": "easy",
+    "question": {
+      "id": "Jika bank sentral menaikkan suku bunga kebijakan, tujuan yang lazim adalah?",
+      "en": "If a central bank raises its policy rate, a common objective is to?"
+    },
+    "options": {
+      "A": {
+        "id": "Mendorong pinjaman tanpa batas",
+        "en": "Mendorong pinjaman tanpa batas"
+      },
+      "B": {
+        "id": "Meredam tekanan inflasi dan permintaan",
+        "en": "Meredam tekanan inflasi dan permintaan"
+      },
+      "C": {
+        "id": "Menetapkan harga semua saham",
+        "en": "Menetapkan harga semua saham"
+      },
+      "D": {
+        "id": "Menghapus pajak penghasilan",
+        "en": "Menghapus pajak penghasilan"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Kenaikan suku bunga dapat memperketat kondisi keuangan dan menahan permintaan, meski dampaknya bergantung pada kondisi ekonomi.",
+      "en": "Higher rates can tighten financial conditions and restrain demand, though effects depend on economic conditions."
+    }
+  },
+  {
+    "id": "ECO-048",
+    "category": "economics",
+    "difficulty": "medium",
+    "question": {
+      "id": "Apa arti diversifikasi dalam pengelolaan portofolio?",
+      "en": "What does diversification mean in portfolio management?"
+    },
+    "options": {
+      "A": {
+        "id": "Menempatkan seluruh dana pada satu aset",
+        "en": "Menempatkan seluruh dana pada satu aset"
+      },
+      "B": {
+        "id": "Menyebar investasi ke berbagai aset untuk mengurangi risiko spesifik",
+        "en": "Menyebar investasi ke berbagai aset untuk mengurangi risiko spesifik"
+      },
+      "C": {
+        "id": "Meminjam dana sebanyak mungkin",
+        "en": "Meminjam dana sebanyak mungkin"
+      },
+      "D": {
+        "id": "Membeli aset hanya saat harga naik",
+        "en": "Membeli aset hanya saat harga naik"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Diversifikasi menyebarkan eksposur ke aset berbeda agar risiko yang spesifik pada satu aset atau penerbit dapat dikurangi; risiko pasar tetap ada.",
+      "en": "Diversification spreads exposure across assets to reduce asset- or issuer-specific risk; market risk remains."
+    }
+  },
+  {
+    "id": "ECO-049",
+    "category": "economics",
+    "difficulty": "easy",
+    "question": {
+      "id": "Apa yang dimaksud dengan biaya peluang (opportunity cost)?",
+      "en": "What is opportunity cost?"
+    },
+    "options": {
+      "A": {
+        "id": "Biaya administrasi bank",
+        "en": "Biaya administrasi bank"
+      },
+      "B": {
+        "id": "Nilai alternatif terbaik yang dikorbankan ketika memilih suatu tindakan",
+        "en": "Nilai alternatif terbaik yang dikorbankan ketika memilih suatu tindakan"
+      },
+      "C": {
+        "id": "Pajak yang dibayar perusahaan",
+        "en": "Pajak yang dibayar perusahaan"
+      },
+      "D": {
+        "id": "Harga jual setelah diskon",
+        "en": "Harga jual setelah diskon"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Biaya peluang adalah nilai dari alternatif terbaik yang dilepas ketika sumber daya digunakan untuk pilihan tertentu.",
+      "en": "Opportunity cost is the value of the best alternative forgone when resources are used for a particular choice."
+    }
+  },
+  {
+    "id": "ECO-050",
+    "category": "economics",
+    "difficulty": "easy",
+    "question": {
+      "id": "Dalam laporan keuangan, aset adalah?",
+      "en": "In financial statements, what is an asset?"
+    },
+    "options": {
+      "A": {
+        "id": "Sumber daya ekonomi yang dikendalikan entitas akibat peristiwa masa lalu",
+        "en": "Sumber daya ekonomi yang dikendalikan entitas akibat peristiwa masa lalu"
+      },
+      "B": {
+        "id": "Seluruh biaya yang sudah dibayar",
+        "en": "Seluruh biaya yang sudah dibayar"
+      },
+      "C": {
+        "id": "Kewajiban kepada pemasok",
+        "en": "Kewajiban kepada pemasok"
+      },
+      "D": {
+        "id": "Modal yang selalu berbentuk uang tunai",
+        "en": "Modal yang selalu berbentuk uang tunai"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Aset merupakan sumber daya ekonomi yang dikendalikan entitas dan memiliki potensi menghasilkan manfaat ekonomi.",
+      "en": "An asset is an economic resource controlled by an entity with the potential to produce economic benefits."
+    }
+  },
+  {
+    "id": "ECO-051",
+    "category": "economics",
+    "difficulty": "medium",
+    "question": {
+      "id": "Apa fungsi utama pasar modal?",
+      "en": "What is the main function of a capital market?"
+    },
+    "options": {
+      "A": {
+        "id": "Mempertemukan pihak yang membutuhkan dan menyediakan dana jangka menengah/panjang",
+        "en": "Mempertemukan pihak yang membutuhkan dan menyediakan dana jangka menengah/panjang"
+      },
+      "B": {
+        "id": "Menentukan harga kebutuhan pokok harian",
+        "en": "Menentukan harga kebutuhan pokok harian"
+      },
+      "C": {
+        "id": "Menggantikan seluruh fungsi bank sentral",
+        "en": "Menggantikan seluruh fungsi bank sentral"
+      },
+      "D": {
+        "id": "Menjamin keuntungan investor",
+        "en": "Menjamin keuntungan investor"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Pasar modal menjadi sarana pendanaan jangka menengah dan panjang bagi penerbit serta sarana investasi bagi pemodal.",
+      "en": "Capital markets provide medium- and long-term financing for issuers and investment opportunities for investors."
+    }
+  },
+  {
+    "id": "ECO-052",
+    "category": "economics",
+    "difficulty": "easy",
+    "question": {
+      "id": "Apa yang dimaksud dengan blockchain?",
+      "en": "What is a blockchain?"
+    },
+    "options": {
+      "A": {
+        "id": "Basis data terdistribusi yang menyimpan catatan dalam blok yang saling terhubung",
+        "en": "Basis data terdistribusi yang menyimpan catatan dalam blok yang saling terhubung"
+      },
+      "B": {
+        "id": "Satu komputer pusat tanpa salinan",
+        "en": "Satu komputer pusat tanpa salinan"
+      },
+      "C": {
+        "id": "Jenis mata uang kertas",
+        "en": "Jenis mata uang kertas"
+      },
+      "D": {
+        "id": "Metode menghapus transaksi lama tanpa jejak",
+        "en": "Metode menghapus transaksi lama tanpa jejak"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Blockchain adalah jenis buku besar terdistribusi yang menghubungkan blok catatan melalui teknik kriptografi; implementasinya berbeda-beda.",
+      "en": "A blockchain is a type of distributed ledger linking record blocks using cryptographic techniques; implementations vary."
+    }
+  },
+  {
+    "id": "ECO-053",
+    "category": "economics",
+    "difficulty": "easy",
+    "question": {
+      "id": "Apa prinsip investasi yang sering diasosiasikan dengan Warren Buffett?",
+      "en": "Which investing principle is often associated with Warren Buffett?"
+    },
+    "options": {
+      "A": {
+        "id": "Membeli tanpa memahami bisnis",
+        "en": "Membeli tanpa memahami bisnis"
+      },
+      "B": {
+        "id": "Berfokus pada bisnis yang dipahami dan nilai jangka panjang",
+        "en": "Berfokus pada bisnis yang dipahami dan nilai jangka panjang"
+      },
+      "C": {
+        "id": "Menghindari analisis laporan keuangan",
+        "en": "Menghindari analisis laporan keuangan"
+      },
+      "D": {
+        "id": "Menganggap harga selalu sama dengan nilai intrinsik",
+        "en": "Menganggap harga selalu sama dengan nilai intrinsik"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Buffett sering menekankan lingkar kompetensi, kualitas bisnis, nilai intrinsik, dan orientasi jangka panjang; ini bukan jaminan hasil.",
+      "en": "Buffett often emphasizes a circle of competence, business quality, intrinsic value, and a long-term horizon; this does not guarantee results."
+    }
+  },
+  {
+    "id": "ECO-054",
+    "category": "economics",
+    "difficulty": "medium",
+    "question": {
+      "id": "Apa perbedaan utama saham dan obligasi?",
+      "en": "What is a key difference between stocks and bonds?"
+    },
+    "options": {
+      "A": {
+        "id": "Saham umumnya mewakili kepemilikan, sedangkan obligasi merupakan surat utang",
+        "en": "Saham umumnya mewakili kepemilikan, sedangkan obligasi merupakan surat utang"
+      },
+      "B": {
+        "id": "Keduanya selalu memberi hak suara yang sama",
+        "en": "Keduanya selalu memberi hak suara yang sama"
+      },
+      "C": {
+        "id": "Obligasi selalu bebas risiko",
+        "en": "Obligasi selalu bebas risiko"
+      },
+      "D": {
+        "id": "Saham memiliki tanggal jatuh tempo tetap",
+        "en": "Saham memiliki tanggal jatuh tempo tetap"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Saham umumnya memberikan kepemilikan residual pada perusahaan, sedangkan obligasi mewakili kewajiban utang penerbit kepada pemegangnya.",
+      "en": "Stocks generally represent residual ownership in a company, while bonds represent debt obligations of the issuer to holders."
+    }
   }
 ]
