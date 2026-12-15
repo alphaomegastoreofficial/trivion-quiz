@@ -26660,5 +26660,357 @@
       "id": "Arus kas operasi menunjukkan kas yang dihasilkan atau digunakan oleh aktivitas operasi utama perusahaan.",
       "en": "Operating cash flow shows cash generated or used by a company's main operating activities."
     }
+  },
+  {
+    "id": "GEN-105",
+    "category": "general",
+    "difficulty": "medium",
+    "question": {
+      "id": "Mengapa pencatatan waktu penerimaan surat penting dalam administrasi?",
+      "en": "Why is recording the receipt time of correspondence important in administration?"
+    },
+    "options": {
+      "A": {
+        "id": "Untuk membuktikan urutan penerimaan dan membantu pemantauan tenggat",
+        "en": "To establish receipt order and help monitor deadlines"
+      },
+      "B": {
+        "id": [
+          "Untuk mengubah kewenangan pengirim",
+          "To change the sender's authority",
+          "Untuk menghapus kebutuhan disposisi",
+          "To eliminate the need for routing instructions",
+          "Untuk menggantikan isi surat",
+          "To replace the letter's content"
+        ],
+        "en": "Catatan waktu membantu pelacakan, pembuktian administrasi, dan pengendalian tindak lanjut."
+      },
+      "C": {
+        "id": "A timestamp supports tracking, administrative evidence, and follow-up control."
+      },
+      "D": {}
+    },
+    "answer": "A",
+    "explanation": {}
+  },
+  {
+    "id": "SCI-075",
+    "category": "science",
+    "difficulty": "medium",
+    "question": {
+      "id": "Apa nama proses ketika tumbuhan melepaskan uap air melalui stomata?",
+      "en": "What is the process by which plants release water vapor through stomata?"
+    },
+    "options": {
+      "A": {
+        "id": [
+          "Respirasi",
+          "Respiration",
+          "Penyerbukan",
+          "Pollination",
+          "Fiksasi nitrogen",
+          "Nitrogen fixation"
+        ],
+        "en": "Transpirasi adalah kehilangan air sebagai uap, terutama melalui stomata pada daun."
+      },
+      "B": {
+        "id": "Transpirasi",
+        "en": "Transpiration"
+      },
+      "C": {
+        "id": "Transpiration is water loss as vapor, mainly through leaf stomata."
+      },
+      "D": {}
+    },
+    "answer": "B",
+    "explanation": {}
+  },
+  {
+    "id": "TEC-064",
+    "category": "technology",
+    "difficulty": "medium",
+    "question": {
+      "id": "Mengapa pembaruan perangkat lunak keamanan perlu dipasang?",
+      "en": "Why should security software updates be installed?"
+    },
+    "options": {
+      "A": {
+        "id": [
+          "Untuk menjamin perangkat tidak pernah diretas",
+          "To guarantee a device can never be hacked",
+          "Untuk menonaktifkan pencadangan",
+          "To disable backups",
+          "Untuk menghapus semua kebutuhan autentikasi",
+          "To remove all need for authentication"
+        ],
+        "en": "Pembaruan dapat menutup celah keamanan yang telah diketahui, tetapi tidak menjamin keamanan mutlak."
+      },
+      "B": {
+        "id": "Updates can close known security gaps, but they do not guarantee absolute security."
+      },
+      "C": {
+        "id": "Untuk memperbaiki kerentanan dan kesalahan yang diketahui",
+        "en": "To fix known vulnerabilities and defects"
+      },
+      "D": {}
+    },
+    "answer": "C",
+    "explanation": {}
+  },
+  {
+    "id": "HIS-074",
+    "category": "history",
+    "difficulty": "medium",
+    "question": {
+      "id": "Peristiwa Proklamasi Kemerdekaan Indonesia berlangsung pada tanggal?",
+      "en": "On what date was Indonesia's Proclamation of Independence made?"
+    },
+    "options": {
+      "A": {
+        "id": [
+          "1 Juni 1945",
+          "1 June 1945",
+          "28 Oktober 1928",
+          "28 October 1928",
+          "10 November 1945",
+          "10 November 1945"
+        ],
+        "en": "Proklamasi kemerdekaan Indonesia dibacakan pada 17 Agustus 1945 di Jakarta."
+      },
+      "B": {
+        "id": "Indonesia's proclamation of independence was read on 17 August 1945 in Jakarta."
+      },
+      "C": {},
+      "D": {
+        "id": "17 Agustus 1945",
+        "en": "17 August 1945"
+      }
+    },
+    "answer": "D",
+    "explanation": {}
+  },
+  {
+    "id": "GEO-064",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": {
+      "id": "Danau Toba terletak di provinsi?",
+      "en": "Lake Toba is located in which Indonesian province?"
+    },
+    "options": {
+      "A": {
+        "id": "Sumatera Utara",
+        "en": "North Sumatra"
+      },
+      "B": {
+        "id": [
+          "Sumatera Barat",
+          "West Sumatra",
+          "Jambi",
+          "Jambi",
+          "Riau",
+          "Riau"
+        ],
+        "en": "Danau Toba berada di Sumatera Utara dan terbentuk dalam kaldera gunung api besar."
+      },
+      "C": {
+        "id": "Lake Toba is in North Sumatra and occupies the caldera of a large volcano."
+      },
+      "D": {}
+    },
+    "answer": "A",
+    "explanation": {}
+  },
+  {
+    "id": "MAT-094",
+    "category": "math",
+    "difficulty": "easy",
+    "question": {
+      "id": "Berapakah 15 × 12?",
+      "en": "What is 15 × 12?"
+    },
+    "options": {
+      "A": {
+        "id": [
+          "150",
+          "150",
+          "170",
+          "170",
+          "190",
+          "190"
+        ],
+        "en": "15 × 12 = 15 × (10 + 2) = 150 + 30 = 180."
+      },
+      "B": {
+        "id": "180",
+        "en": "180"
+      },
+      "C": {
+        "id": "15 × 12 = 15 × (10 + 2) = 150 + 30 = 180."
+      },
+      "D": {}
+    },
+    "answer": "B",
+    "explanation": {}
+  },
+  {
+    "id": "NAT-073",
+    "category": "nature",
+    "difficulty": "medium",
+    "question": {
+      "id": "Apa peran utama klorofil pada tumbuhan?",
+      "en": "What is the main role of chlorophyll in plants?"
+    },
+    "options": {
+      "A": {
+        "id": [
+          "Mengangkut oksigen dalam darah",
+          "To transport oxygen in blood",
+          "Menguraikan protein di akar",
+          "To digest protein in roots",
+          "Membentuk mineral tanah",
+          "To form soil minerals"
+        ],
+        "en": "Klorofil menyerap energi cahaya yang digunakan dalam reaksi fotosintesis."
+      },
+      "B": {
+        "id": "Chlorophyll absorbs light energy used in photosynthesis."
+      },
+      "C": {
+        "id": "Menyerap energi cahaya untuk fotosintesis",
+        "en": "To absorb light energy for photosynthesis"
+      },
+      "D": {}
+    },
+    "answer": "C",
+    "explanation": {}
+  },
+  {
+    "id": "CUL-063",
+    "category": "culture",
+    "difficulty": "medium",
+    "question": {
+      "id": "Sasando merupakan alat musik tradisional yang berasal dari?",
+      "en": "Sasando is a traditional musical instrument originating from?"
+    },
+    "options": {
+      "A": {
+        "id": [
+          "Pulau Bali",
+          "Bali Island",
+          "Kalimantan Selatan",
+          "South Kalimantan",
+          "Sumatera Selatan",
+          "South Sumatra"
+        ],
+        "en": "Sasando adalah alat musik petik tradisional dari Pulau Rote di Nusa Tenggara Timur."
+      },
+      "B": {
+        "id": "Sasando is a traditional plucked instrument from Rote Island in East Nusa Tenggara."
+      },
+      "C": {},
+      "D": {
+        "id": "Pulau Rote, Nusa Tenggara Timur",
+        "en": "Rote Island, East Nusa Tenggara"
+      }
+    },
+    "answer": "D",
+    "explanation": {}
+  },
+  {
+    "id": "SPO-063",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": {
+      "id": "Dalam permainan bulu tangkis, satu game reguler umumnya dimenangkan oleh pemain yang lebih dahulu mencapai?",
+      "en": "In standard badminton, a game is generally won by the player who first reaches?"
+    },
+    "options": {
+      "A": {
+        "id": "21 poin dengan selisih minimal dua poin",
+        "en": "21 points with at least a two-point lead"
+      },
+      "B": {
+        "id": [
+          "15 poin tanpa syarat",
+          "15 points without conditions",
+          "25 poin tepat",
+          "Exactly 25 points",
+          "30 poin dengan selisih lima",
+          "30 points with a five-point lead"
+        ],
+        "en": "Sistem standar menggunakan 21 poin; pada 20-20 pemain harus unggul dua poin, dengan batas maksimum 30."
+      },
+      "C": {
+        "id": "The standard game uses 21 points; at 20-all, a player must lead by two, up to a maximum of 30."
+      },
+      "D": {}
+    },
+    "answer": "A",
+    "explanation": {}
+  },
+  {
+    "id": "TRI-073",
+    "category": "trivia",
+    "difficulty": "medium",
+    "question": {
+      "id": "Apa nama ilmiah satuan yang setara dengan satu newton meter?",
+      "en": "What is the named SI unit equivalent to one newton meter?"
+    },
+    "options": {
+      "A": {
+        "id": [
+          "Watt",
+          "Watt",
+          "Pascal",
+          "Pascal",
+          "Ampere",
+          "Ampere"
+        ],
+        "en": "Satu joule setara dengan satu newton meter dan merupakan satuan energi atau usaha."
+      },
+      "B": {
+        "id": "Joule",
+        "en": "Joule"
+      },
+      "C": {
+        "id": "One joule equals one newton meter and is a unit of energy or work."
+      },
+      "D": {}
+    },
+    "answer": "B",
+    "explanation": {}
+  },
+  {
+    "id": "ECO-063",
+    "category": "economics",
+    "difficulty": "medium",
+    "question": {
+      "id": "Dalam pasar, surplus terjadi ketika?",
+      "en": "In a market, when does a surplus occur?"
+    },
+    "options": {
+      "A": {
+        "id": [
+          "Jumlah diminta melebihi jumlah ditawarkan",
+          "Quantity demanded exceeds quantity supplied",
+          "Harga sama dengan nol",
+          "Price equals zero",
+          "Tidak ada penjual maupun pembeli",
+          "There are no sellers or buyers"
+        ],
+        "en": "Surplus muncul ketika penawaran lebih besar daripada permintaan pada tingkat harga yang berlaku."
+      },
+      "B": {
+        "id": "A surplus occurs when supply exceeds demand at the prevailing price."
+      },
+      "C": {
+        "id": "Jumlah yang ditawarkan melebihi jumlah yang diminta pada harga tertentu",
+        "en": "Quantity supplied exceeds quantity demanded at a given price"
+      },
+      "D": {}
+    },
+    "answer": "C",
+    "explanation": {}
   }
 ]
