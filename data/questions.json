@@ -26675,23 +26675,23 @@
         "en": "To establish receipt order and help monitor deadlines"
       },
       "B": {
-        "id": [
-          "Untuk mengubah kewenangan pengirim",
-          "To change the sender's authority",
-          "Untuk menghapus kebutuhan disposisi",
-          "To eliminate the need for routing instructions",
-          "Untuk menggantikan isi surat",
-          "To replace the letter's content"
-        ],
-        "en": "Catatan waktu membantu pelacakan, pembuktian administrasi, dan pengendalian tindak lanjut."
+        "id": "Untuk mengubah kewenangan pengirim",
+        "en": "To change the sender's authority"
       },
       "C": {
-        "id": "A timestamp supports tracking, administrative evidence, and follow-up control."
+        "id": "Untuk menghapus kebutuhan disposisi",
+        "en": "To eliminate the need for routing instructions"
       },
-      "D": {}
+      "D": {
+        "id": "Untuk menggantikan isi surat",
+        "en": "To replace the letter's content"
+      }
     },
     "answer": "A",
-    "explanation": {}
+    "explanation": {
+      "id": "Pencatatan waktu membantu membuktikan kapan surat diterima, menentukan urutan administrasi, dan memantau tenggat tindak lanjut.",
+      "en": "Recording receipt time helps establish when a letter arrived, determine administrative order, and monitor follow-up deadlines."
+    }
   },
   {
     "id": "SCI-075",
@@ -26703,27 +26703,27 @@
     },
     "options": {
       "A": {
-        "id": [
-          "Respirasi",
-          "Respiration",
-          "Penyerbukan",
-          "Pollination",
-          "Fiksasi nitrogen",
-          "Nitrogen fixation"
-        ],
-        "en": "Transpirasi adalah kehilangan air sebagai uap, terutama melalui stomata pada daun."
+        "id": "Respirasi",
+        "en": "Respiration"
       },
       "B": {
         "id": "Transpirasi",
         "en": "Transpiration"
       },
       "C": {
-        "id": "Transpiration is water loss as vapor, mainly through leaf stomata."
+        "id": "Penyerbukan",
+        "en": "Pollination"
       },
-      "D": {}
+      "D": {
+        "id": "Fiksasi nitrogen",
+        "en": "Nitrogen fixation"
+      }
     },
     "answer": "B",
-    "explanation": {}
+    "explanation": {
+      "id": "Transpirasi adalah pelepasan uap air dari tumbuhan, terutama melalui stomata pada daun.",
+      "en": "Transpiration is the release of water vapor from plants, mainly through leaf stomata."
+    }
   },
   {
     "id": "TEC-064",
@@ -26735,27 +26735,27 @@
     },
     "options": {
       "A": {
-        "id": [
-          "Untuk menjamin perangkat tidak pernah diretas",
-          "To guarantee a device can never be hacked",
-          "Untuk menonaktifkan pencadangan",
-          "To disable backups",
-          "Untuk menghapus semua kebutuhan autentikasi",
-          "To remove all need for authentication"
-        ],
-        "en": "Pembaruan dapat menutup celah keamanan yang telah diketahui, tetapi tidak menjamin keamanan mutlak."
+        "id": "Untuk menjamin perangkat tidak pernah diretas",
+        "en": "To guarantee a device can never be hacked"
       },
       "B": {
-        "id": "Updates can close known security gaps, but they do not guarantee absolute security."
+        "id": "Untuk menonaktifkan pencadangan",
+        "en": "To disable backups"
       },
       "C": {
         "id": "Untuk memperbaiki kerentanan dan kesalahan yang diketahui",
         "en": "To fix known vulnerabilities and defects"
       },
-      "D": {}
+      "D": {
+        "id": "Untuk menghapus semua kebutuhan autentikasi",
+        "en": "To remove all need for authentication"
+      }
     },
     "answer": "C",
-    "explanation": {}
+    "explanation": {
+      "id": "Pembaruan perangkat lunak sering memperbaiki kerentanan dan bug yang diketahui. Pembaruan mengurangi risiko, tetapi tidak menjamin keamanan mutlak.",
+      "en": "Software updates often fix known vulnerabilities and bugs. They reduce risk but cannot guarantee absolute security."
+    }
   },
   {
     "id": "HIS-074",
@@ -26767,27 +26767,27 @@
     },
     "options": {
       "A": {
-        "id": [
-          "1 Juni 1945",
-          "1 June 1945",
-          "28 Oktober 1928",
-          "28 October 1928",
-          "10 November 1945",
-          "10 November 1945"
-        ],
-        "en": "Proklamasi kemerdekaan Indonesia dibacakan pada 17 Agustus 1945 di Jakarta."
+        "id": "1 Juni 1945",
+        "en": "1 June 1945"
       },
       "B": {
-        "id": "Indonesia's proclamation of independence was read on 17 August 1945 in Jakarta."
+        "id": "28 Oktober 1928",
+        "en": "28 October 1928"
       },
-      "C": {},
+      "C": {
+        "id": "10 November 1945",
+        "en": "10 November 1945"
+      },
       "D": {
         "id": "17 Agustus 1945",
         "en": "17 August 1945"
       }
     },
     "answer": "D",
-    "explanation": {}
+    "explanation": {
+      "id": "Proklamasi Kemerdekaan Indonesia dibacakan oleh Soekarno didampingi Mohammad Hatta pada 17 Agustus 1945.",
+      "en": "Indonesia's Proclamation of Independence was read by Sukarno, accompanied by Mohammad Hatta, on 17 August 1945."
+    }
   },
   {
     "id": "GEO-064",
@@ -26803,23 +26803,23 @@
         "en": "North Sumatra"
       },
       "B": {
-        "id": [
-          "Sumatera Barat",
-          "West Sumatra",
-          "Jambi",
-          "Jambi",
-          "Riau",
-          "Riau"
-        ],
-        "en": "Danau Toba berada di Sumatera Utara dan terbentuk dalam kaldera gunung api besar."
+        "id": "Sumatera Barat",
+        "en": "West Sumatra"
       },
       "C": {
-        "id": "Lake Toba is in North Sumatra and occupies the caldera of a large volcano."
+        "id": "Jambi",
+        "en": "Jambi"
       },
-      "D": {}
+      "D": {
+        "id": "Riau",
+        "en": "Riau"
+      }
     },
     "answer": "A",
-    "explanation": {}
+    "explanation": {
+      "id": "Danau Toba berada di Provinsi Sumatera Utara. Danau ini menempati kaldera gunung api besar.",
+      "en": "Lake Toba is in North Sumatra Province. The lake occupies a large volcanic caldera."
+    }
   },
   {
     "id": "MAT-094",
@@ -26831,27 +26831,27 @@
     },
     "options": {
       "A": {
-        "id": [
-          "150",
-          "150",
-          "170",
-          "170",
-          "190",
-          "190"
-        ],
-        "en": "15 × 12 = 15 × (10 + 2) = 150 + 30 = 180."
+        "id": "150",
+        "en": "150"
       },
       "B": {
         "id": "180",
         "en": "180"
       },
       "C": {
-        "id": "15 × 12 = 15 × (10 + 2) = 150 + 30 = 180."
+        "id": "170",
+        "en": "170"
       },
-      "D": {}
+      "D": {
+        "id": "190",
+        "en": "190"
+      }
     },
     "answer": "B",
-    "explanation": {}
+    "explanation": {
+      "id": "Gunakan sifat distributif: 15 × 12 = 15 × (10 + 2) = 150 + 30 = 180. Jadi jawabannya 180.",
+      "en": "Use the distributive property: 15 × 12 = 15 × (10 + 2) = 150 + 30 = 180. Therefore, the answer is 180."
+    }
   },
   {
     "id": "NAT-073",
@@ -26863,27 +26863,27 @@
     },
     "options": {
       "A": {
-        "id": [
-          "Mengangkut oksigen dalam darah",
-          "To transport oxygen in blood",
-          "Menguraikan protein di akar",
-          "To digest protein in roots",
-          "Membentuk mineral tanah",
-          "To form soil minerals"
-        ],
-        "en": "Klorofil menyerap energi cahaya yang digunakan dalam reaksi fotosintesis."
+        "id": "Mengangkut oksigen dalam darah",
+        "en": "To transport oxygen in blood"
       },
       "B": {
-        "id": "Chlorophyll absorbs light energy used in photosynthesis."
+        "id": "Menguraikan protein di akar",
+        "en": "To digest protein in roots"
       },
       "C": {
         "id": "Menyerap energi cahaya untuk fotosintesis",
         "en": "To absorb light energy for photosynthesis"
       },
-      "D": {}
+      "D": {
+        "id": "Membentuk mineral tanah",
+        "en": "To form soil minerals"
+      }
     },
     "answer": "C",
-    "explanation": {}
+    "explanation": {
+      "id": "Klorofil adalah pigmen yang menyerap energi cahaya. Energi tersebut digunakan dalam proses fotosintesis.",
+      "en": "Chlorophyll is a pigment that absorbs light energy. That energy is used in photosynthesis."
+    }
   },
   {
     "id": "CUL-063",
@@ -26895,27 +26895,27 @@
     },
     "options": {
       "A": {
-        "id": [
-          "Pulau Bali",
-          "Bali Island",
-          "Kalimantan Selatan",
-          "South Kalimantan",
-          "Sumatera Selatan",
-          "South Sumatra"
-        ],
-        "en": "Sasando adalah alat musik petik tradisional dari Pulau Rote di Nusa Tenggara Timur."
+        "id": "Pulau Bali",
+        "en": "Bali Island"
       },
       "B": {
-        "id": "Sasando is a traditional plucked instrument from Rote Island in East Nusa Tenggara."
+        "id": "Kalimantan Selatan",
+        "en": "South Kalimantan"
       },
-      "C": {},
+      "C": {
+        "id": "Sumatera Selatan",
+        "en": "South Sumatra"
+      },
       "D": {
         "id": "Pulau Rote, Nusa Tenggara Timur",
         "en": "Rote Island, East Nusa Tenggara"
       }
     },
     "answer": "D",
-    "explanation": {}
+    "explanation": {
+      "id": "Sasando adalah alat musik petik tradisional yang berasal dari Pulau Rote, Nusa Tenggara Timur.",
+      "en": "The sasando is a traditional plucked instrument originating from Rote Island in East Nusa Tenggara."
+    }
   },
   {
     "id": "SPO-063",
@@ -26931,23 +26931,23 @@
         "en": "21 points with at least a two-point lead"
       },
       "B": {
-        "id": [
-          "15 poin tanpa syarat",
-          "15 points without conditions",
-          "25 poin tepat",
-          "Exactly 25 points",
-          "30 poin dengan selisih lima",
-          "30 points with a five-point lead"
-        ],
-        "en": "Sistem standar menggunakan 21 poin; pada 20-20 pemain harus unggul dua poin, dengan batas maksimum 30."
+        "id": "15 poin tanpa syarat",
+        "en": "15 points without conditions"
       },
       "C": {
-        "id": "The standard game uses 21 points; at 20-all, a player must lead by two, up to a maximum of 30."
+        "id": "25 poin tepat",
+        "en": "Exactly 25 points"
       },
-      "D": {}
+      "D": {
+        "id": "30 poin dengan selisih lima",
+        "en": "30 points with a five-point lead"
+      }
     },
     "answer": "A",
-    "explanation": {}
+    "explanation": {
+      "id": "Dalam sistem standar, satu game dimainkan hingga 21 poin. Pada skor 20-20, pemain harus unggul dua poin; skor dibatasi maksimum 30.",
+      "en": "Under standard scoring, a game is played to 21 points. At 20-all, a player must lead by two; the score is capped at 30."
+    }
   },
   {
     "id": "TRI-073",
@@ -26959,27 +26959,27 @@
     },
     "options": {
       "A": {
-        "id": [
-          "Watt",
-          "Watt",
-          "Pascal",
-          "Pascal",
-          "Ampere",
-          "Ampere"
-        ],
-        "en": "Satu joule setara dengan satu newton meter dan merupakan satuan energi atau usaha."
+        "id": "Watt",
+        "en": "Watt"
       },
       "B": {
         "id": "Joule",
         "en": "Joule"
       },
       "C": {
-        "id": "One joule equals one newton meter and is a unit of energy or work."
+        "id": "Pascal",
+        "en": "Pascal"
       },
-      "D": {}
+      "D": {
+        "id": "Ampere",
+        "en": "Ampere"
+      }
     },
     "answer": "B",
-    "explanation": {}
+    "explanation": {
+      "id": "Satu joule setara dengan satu newton meter (1 J = 1 N·m) dan merupakan satuan SI untuk energi atau usaha.",
+      "en": "One joule equals one newton meter (1 J = 1 N·m) and is the SI unit of energy or work."
+    }
   },
   {
     "id": "ECO-063",
@@ -26991,26 +26991,26 @@
     },
     "options": {
       "A": {
-        "id": [
-          "Jumlah diminta melebihi jumlah ditawarkan",
-          "Quantity demanded exceeds quantity supplied",
-          "Harga sama dengan nol",
-          "Price equals zero",
-          "Tidak ada penjual maupun pembeli",
-          "There are no sellers or buyers"
-        ],
-        "en": "Surplus muncul ketika penawaran lebih besar daripada permintaan pada tingkat harga yang berlaku."
+        "id": "Jumlah diminta melebihi jumlah ditawarkan",
+        "en": "Quantity demanded exceeds quantity supplied"
       },
       "B": {
-        "id": "A surplus occurs when supply exceeds demand at the prevailing price."
+        "id": "Harga sama dengan nol",
+        "en": "Price equals zero"
       },
       "C": {
         "id": "Jumlah yang ditawarkan melebihi jumlah yang diminta pada harga tertentu",
         "en": "Quantity supplied exceeds quantity demanded at a given price"
       },
-      "D": {}
+      "D": {
+        "id": "Tidak ada penjual maupun pembeli",
+        "en": "There are no sellers or buyers"
+      }
     },
     "answer": "C",
-    "explanation": {}
+    "explanation": {
+      "id": "Surplus terjadi ketika jumlah barang yang ditawarkan lebih besar daripada jumlah yang diminta pada tingkat harga tertentu.",
+      "en": "A surplus occurs when the quantity supplied is greater than the quantity demanded at a given price."
+    }
   }
 ]
