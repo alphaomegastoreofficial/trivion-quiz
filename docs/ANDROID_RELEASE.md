@@ -4,9 +4,9 @@
 
 TRIVION is a static bilingual web/PWA game packaged as an Android application with Capacitor. The Android build workflow creates a clean `www/` web bundle from the approved app files, generates exact-size launcher/PWA PNG icons from the existing original TRIVION artwork `assets/icons/IMG_9462.png`, generates the Capacitor Android project, and builds a release Android App Bundle.
 
-- Capacitor packages are pinned to 9.0.0.
+- Capacitor packages are pinned to 8.6.0.
 - Node.js 22 and Java 21 are used by CI.
-- Capacitor 9 targets Android API 37. Google Play's current requirement for new apps is API 36 or higher, so API 37 exceeds that minimum.
+- Capacitor 8.6.0 targets Android API 36. Google Play's current requirement for new apps is API 36 or higher, so API 36 exceeds that minimum.
 - Minimum Android SDK is 26 (Android 8.0).
 - Web assets are copied to `www/` using a strict allowlist. The generated Android project is not copied into the WebView assets.
 - The PWA icons are resized from the existing original TRIVION artwork. No replacement logo is drawn.
