@@ -22,7 +22,7 @@
     document.querySelector("#form-title").textContent = group.title;
     document.querySelector("#form-description").textContent = group.description;
     const select = document.querySelector("#category");
-    select.innerHTML = "";
+    while (select.firstChild) select.removeChild(select.firstChild);
     group.categories.forEach(id => {
       const item = categories.find(entry => entry[0] === id);
       const option = document.createElement("option");
