@@ -19306,31 +19306,31 @@
     "category": "trivia",
     "difficulty": "easy",
     "question": {
-      "id": "Simbol kimia Fe mewakili unsur apa?",
-      "en": "Which element is represented by the chemical symbol Fe?"
+      "id": "Berapakah jumlah huruf vokal dalam alfabet bahasa Indonesia?",
+      "en": "How many vowel letters are commonly used in the Indonesian alphabet?"
     },
     "options": {
       "A": {
-        "id": "Fluorin",
-        "en": "Fluorine"
+        "id": "3",
+        "en": "3"
       },
       "B": {
-        "id": "Fermium",
-        "en": "Fermium"
+        "id": "4",
+        "en": "4"
       },
       "C": {
-        "id": "Besi",
-        "en": "Iron"
+        "id": "5",
+        "en": "5"
       },
       "D": {
-        "id": "Fosfor",
-        "en": "Phosphorus"
+        "id": "6",
+        "en": "6"
       }
     },
     "answer": "C",
     "explanation": {
-      "id": "Fe berasal dari nama Latin ferrum dan merupakan simbol kimia untuk besi.",
-      "en": "Fe comes from the Latin word ferrum and is the chemical symbol for iron."
+      "id": "Huruf vokal yang umum diajarkan dalam bahasa Indonesia adalah a, i, u, e, dan o.",
+      "en": "The five vowel letters commonly taught in Indonesian are a, i, u, e, and o."
     }
   },
   {
@@ -20330,31 +20330,31 @@
     "category": "general",
     "difficulty": "easy",
     "question": {
-      "id": "Satuan SI untuk kuat arus listrik adalah?",
-      "en": "What is the SI unit of electric current?"
+      "id": "Apa nama alat yang digunakan untuk mengukur tekanan udara?",
+      "en": "Which instrument is used to measure atmospheric pressure?"
     },
     "options": {
       "A": {
-        "id": "Volt",
-        "en": "Volt"
+        "id": "Termometer",
+        "en": "Thermometer"
       },
       "B": {
-        "id": "Ampere",
-        "en": "Ampere"
+        "id": "Barometer",
+        "en": "Barometer"
       },
       "C": {
-        "id": "Ohm",
-        "en": "Ohm"
+        "id": "Anemometer",
+        "en": "Anemometer"
       },
       "D": {
-        "id": "Watt",
-        "en": "Watt"
+        "id": "Higrometer",
+        "en": "Hygrometer"
       }
     },
     "answer": "B",
     "explanation": {
-      "id": "Kuat arus listrik diukur dalam ampere (A), sedangkan volt adalah satuan tegangan.",
-      "en": "Electric current is measured in amperes (A), while volts measure electrical potential difference."
+      "id": "Barometer mengukur tekanan atmosfer; alat ini digunakan dalam pengamatan dan prakiraan cuaca.",
+      "en": "A barometer measures atmospheric pressure and is used in weather observation and forecasting."
     }
   },
   {
@@ -20648,33 +20648,33 @@
   {
     "id": "SCI-058",
     "category": "science",
-    "difficulty": "easy",
+    "difficulty": "medium",
     "question": {
-      "id": "Perubahan wujud dari gas menjadi cair disebut?",
-      "en": "What is the change of state from gas to liquid called?"
+      "id": "Apa nama proses ketika zat padat berubah langsung menjadi gas tanpa melewati fase cair?",
+      "en": "What is the process in which a solid changes directly into a gas without becoming liquid first?"
     },
     "options": {
       "A": {
-        "id": "Menguap",
-        "en": "Menguap"
+        "id": "Kondensasi",
+        "en": "Condensation"
       },
       "B": {
-        "id": "Mengembun",
-        "en": "Mengembun"
+        "id": "Sublimasi",
+        "en": "Sublimation"
       },
       "C": {
-        "id": "Menyublim",
-        "en": "Menyublim"
+        "id": "Pembekuan",
+        "en": "Freezing"
       },
       "D": {
-        "id": "Mencair",
-        "en": "Mencair"
+        "id": "Peleburan",
+        "en": "Melting"
       }
     },
     "answer": "B",
     "explanation": {
-      "id": "Pengembunan terjadi ketika gas kehilangan energi dan berubah menjadi cairan.",
-      "en": "Condensation occurs when a gas loses energy and becomes a liquid."
+      "id": "Sublimasi adalah perubahan fase langsung dari padat menjadi gas, contohnya pada kapur barus.",
+      "en": "Sublimation is a direct phase change from solid to gas, as seen with naphthalene mothballs."
     }
   },
   {
@@ -20714,31 +20714,31 @@
     "category": "science",
     "difficulty": "medium",
     "question": {
-      "id": "Gas yang paling banyak terdapat di atmosfer bumi adalah?",
-      "en": "Which gas is most abundant in Earth's atmosphere?"
+      "id": "Gas mulia yang paling banyak terdapat di atmosfer Bumi setelah nitrogen dan oksigen adalah apa?",
+      "en": "Which noble gas is the most abundant in Earth's atmosphere?"
     },
     "options": {
       "A": {
-        "id": "Oksigen",
-        "en": "Oksigen"
+        "id": "Helium",
+        "en": "Helium"
       },
       "B": {
-        "id": "Karbon dioksida",
-        "en": "Karbon dioksida"
+        "id": "Neon",
+        "en": "Neon"
       },
       "C": {
-        "id": "Nitrogen",
-        "en": "Nitrogen"
-      },
-      "D": {
         "id": "Argon",
         "en": "Argon"
+      },
+      "D": {
+        "id": "Kripton",
+        "en": "Krypton"
       }
     },
     "answer": "C",
     "explanation": {
-      "id": "Atmosfer kering bumi mengandung sekitar 78 persen nitrogen berdasarkan volume.",
-      "en": "Dry Earth's atmosphere contains about 78 percent nitrogen by volume."
+      "id": "Argon menyusun sekitar 0,93 persen atmosfer kering Bumi dan merupakan gas mulia atmosfer yang paling melimpah.",
+      "en": "Argon makes up about 0.93 percent of dry Earth's atmosphere and is its most abundant noble gas."
     }
   },
   {
@@ -20842,63 +20842,63 @@
     "category": "science",
     "difficulty": "easy",
     "question": {
-      "id": "Satuan SI untuk energi adalah?",
-      "en": "What is the SI unit of energy?"
+      "id": "Besaran fisika yang menyatakan laju perubahan kecepatan terhadap waktu disebut apa?",
+      "en": "What physical quantity describes the rate of change of velocity over time?"
     },
     "options": {
       "A": {
-        "id": "Newton",
-        "en": "Newton"
+        "id": "Percepatan",
+        "en": "Acceleration"
       },
       "B": {
-        "id": "Joule",
-        "en": "Joule"
+        "id": "Momentum",
+        "en": "Momentum"
       },
       "C": {
-        "id": "Pascal",
-        "en": "Pascal"
+        "id": "Massa jenis",
+        "en": "Density"
       },
       "D": {
-        "id": "Tesla",
-        "en": "Tesla"
+        "id": "Tekanan",
+        "en": "Pressure"
       }
     },
-    "answer": "B",
+    "answer": "A",
     "explanation": {
-      "id": "Energi diukur dalam joule (J) dalam Sistem Internasional.",
-      "en": "Energy is measured in joules (J) in the International System of Units."
+      "id": "Percepatan adalah perubahan kecepatan per satuan waktu dan dalam SI diukur dalam meter per sekon kuadrat (m/s²).",
+      "en": "Acceleration is the change in velocity per unit time and is measured in metres per second squared (m/s²) in SI."
     }
   },
   {
     "id": "SCI-065",
     "category": "science",
-    "difficulty": "easy",
+    "difficulty": "medium",
     "question": {
-      "id": "Lapisan atmosfer tempat sebagian besar fenomena cuaca terjadi adalah?",
-      "en": "In which atmospheric layer does most weather occur?"
+      "id": "Lapisan atmosfer yang mengandung sebagian besar ozon pelindung Bumi dikenal sebagai apa?",
+      "en": "Which atmospheric layer contains most of Earth's protective ozone layer?"
     },
     "options": {
       "A": {
-        "id": "Stratosfer",
-        "en": "Stratosfer"
+        "id": "Troposfer",
+        "en": "Troposphere"
       },
       "B": {
-        "id": "Mesosfer",
-        "en": "Mesosfer"
+        "id": "Stratosfer",
+        "en": "Stratosphere"
       },
       "C": {
-        "id": "Troposfer",
-        "en": "Troposfer"
+        "id": "Mesosfer",
+        "en": "Mesosphere"
       },
       "D": {
         "id": "Termosfer",
-        "en": "Termosfer"
+        "en": "Thermosphere"
       }
     },
-    "answer": "C",
+    "answer": "B",
     "explanation": {
-      "id": "Sebagian besar awan, hujan, dan fenomena cuaca berlangsung di troposfer.",
-      "en": "Most clouds, rain, and weather phenomena occur in the troposphere."
+      "id": "Sebagian besar ozon atmosfer berada di stratosfer, tempat ozon menyerap radiasi ultraviolet Matahari.",
+      "en": "Most atmospheric ozone is in the stratosphere, where it absorbs ultraviolet radiation from the Sun."
     }
   },
   {
@@ -20970,31 +20970,31 @@
     "category": "technology",
     "difficulty": "medium",
     "question": {
-      "id": "Dalam basis data relasional, apa fungsi primary key?",
-      "en": "What is the function of a primary key in a relational database?"
+      "id": "Perintah SQL apa yang digunakan untuk mengambil data dari tabel?",
+      "en": "Which SQL statement is used to retrieve data from a table?"
     },
     "options": {
       "A": {
-        "id": "Mengidentifikasi baris secara unik",
-        "en": "Mengidentifikasi baris secara unik"
+        "id": "SELECT",
+        "en": "SELECT"
       },
       "B": {
-        "id": "Menyimpan gambar saja",
-        "en": "Menyimpan gambar saja"
+        "id": "DELETE",
+        "en": "DELETE"
       },
       "C": {
-        "id": "Menghapus seluruh tabel",
-        "en": "Menghapus seluruh tabel"
+        "id": "DROP",
+        "en": "DROP"
       },
       "D": {
-        "id": "Mengurutkan file di komputer",
-        "en": "Mengurutkan file di komputer"
+        "id": "ALTER",
+        "en": "ALTER"
       }
     },
     "answer": "A",
     "explanation": {
-      "id": "Primary key menjadi pengenal unik untuk setiap baris dalam tabel.",
-      "en": "A primary key uniquely identifies each row in a table."
+      "id": "SELECT digunakan untuk membaca atau mengambil baris dan kolom dari satu atau beberapa tabel.",
+      "en": "SELECT is used to read or retrieve rows and columns from one or more tables."
     }
   },
   {
@@ -21034,31 +21034,31 @@
     "category": "technology",
     "difficulty": "easy",
     "question": {
-      "id": "Apa tujuan autentikasi multifaktor (MFA)?",
-      "en": "What is the purpose of multi-factor authentication (MFA)?"
+      "id": "Apa fungsi utama firewall dalam keamanan jaringan?",
+      "en": "What is the primary function of a firewall in network security?"
     },
     "options": {
       "A": {
-        "id": "Menambah lapisan verifikasi identitas",
-        "en": "Menambah lapisan verifikasi identitas"
+        "id": "Menyaring lalu lintas jaringan berdasarkan aturan keamanan",
+        "en": "Filter network traffic according to security rules"
       },
       "B": {
-        "id": "Mempercepat koneksi Wi-Fi",
-        "en": "Mempercepat koneksi Wi-Fi"
+        "id": "Meningkatkan resolusi layar",
+        "en": "Increase screen resolution"
       },
       "C": {
-        "id": "Menghapus kebutuhan kata sandi di semua sistem",
-        "en": "Menghapus kebutuhan kata sandi di semua sistem"
+        "id": "Mengganti sistem operasi",
+        "en": "Replace the operating system"
       },
       "D": {
-        "id": "Menggandakan kapasitas penyimpanan",
-        "en": "Menggandakan kapasitas penyimpanan"
+        "id": "Memperbesar kapasitas baterai",
+        "en": "Increase battery capacity"
       }
     },
     "answer": "A",
     "explanation": {
-      "id": "MFA meminta dua atau lebih faktor verifikasi sehingga pencurian satu kredensial saja tidak selalu cukup untuk masuk.",
-      "en": "MFA requires two or more verification factors, so stealing one credential may not be enough to log in."
+      "id": "Firewall memantau dan mengizinkan atau memblokir lalu lintas jaringan berdasarkan kebijakan yang ditetapkan.",
+      "en": "A firewall monitors and allows or blocks network traffic according to defined security policies."
     }
   },
   {
@@ -21066,31 +21066,31 @@
     "category": "technology",
     "difficulty": "medium",
     "question": {
-      "id": "Apa yang dimaksud dengan phishing?",
-      "en": "What is phishing?"
+      "id": "Apa tujuan utama penggunaan hash kriptografis pada berkas yang diunduh?",
+      "en": "What is the main purpose of using a cryptographic hash for a downloaded file?"
     },
     "options": {
       "A": {
-        "id": "Upaya menipu korban agar memberikan informasi sensitif",
-        "en": "Upaya menipu korban agar memberikan informasi sensitif"
+        "id": "Memeriksa integritas berkas",
+        "en": "Verify file integrity"
       },
       "B": {
-        "id": "Metode mempercepat prosesor",
-        "en": "Metode mempercepat prosesor"
+        "id": "Mengubah format berkas",
+        "en": "Change the file format"
       },
       "C": {
-        "id": "Teknik kompresi gambar",
-        "en": "Teknik kompresi gambar"
+        "id": "Mempercepat monitor",
+        "en": "Speed up a monitor"
       },
       "D": {
-        "id": "Protokol pencadangan data",
-        "en": "Protokol pencadangan data"
+        "id": "Menghapus metadata secara otomatis",
+        "en": "Automatically remove metadata"
       }
     },
     "answer": "A",
     "explanation": {
-      "id": "Phishing menggunakan pesan atau situs palsu untuk memancing kata sandi, data keuangan, atau informasi sensitif lainnya.",
-      "en": "Phishing uses deceptive messages or websites to trick people into revealing passwords, financial data, or other sensitive information."
+      "id": "Nilai hash dapat dibandingkan dengan nilai tepercaya untuk mendeteksi perubahan atau kerusakan berkas.",
+      "en": "A hash can be compared with a trusted value to detect file changes or corruption."
     }
   },
   {
@@ -21226,31 +21226,31 @@
     "category": "history",
     "difficulty": "easy",
     "question": {
-      "id": "Peristiwa Sumpah Pemuda berlangsung pada tahun?",
-      "en": "In what year did the Youth Pledge take place?"
+      "id": "Organisasi pergerakan nasional Indonesia yang berdiri pada 20 Mei 1908 adalah apa?",
+      "en": "Which Indonesian national movement organization was founded on 20 May 1908?"
     },
     "options": {
       "A": {
-        "id": "1908",
-        "en": "1908"
+        "id": "Budi Utomo",
+        "en": "Budi Utomo"
       },
       "B": {
-        "id": "1928",
-        "en": "1928"
+        "id": "Indische Partij",
+        "en": "Indische Partij"
       },
       "C": {
-        "id": "1945",
-        "en": "1945"
+        "id": "Perhimpunan Indonesia",
+        "en": "Indonesian Association"
       },
       "D": {
-        "id": "1955",
-        "en": "1955"
+        "id": "Sarekat Islam",
+        "en": "Sarekat Islam"
       }
     },
-    "answer": "B",
+    "answer": "A",
     "explanation": {
-      "id": "Sumpah Pemuda diikrarkan pada 28 Oktober 1928 dalam Kongres Pemuda II.",
-      "en": "The Youth Pledge was declared on 28 October 1928 during the Second Youth Congress."
+      "id": "Budi Utomo berdiri pada 20 Mei 1908 dan tanggal tersebut diperingati di Indonesia sebagai Hari Kebangkitan Nasional.",
+      "en": "Budi Utomo was founded on 20 May 1908, a date commemorated in Indonesia as National Awakening Day."
     }
   },
   {
@@ -21288,33 +21288,33 @@
   {
     "id": "HIS-058",
     "category": "history",
-    "difficulty": "easy",
+    "difficulty": "medium",
     "question": {
-      "id": "Revolusi Industri pertama kali berkembang di negara?",
-      "en": "In which country did the First Industrial Revolution begin?"
+      "id": "Mesin uap yang disempurnakan James Watt berperan penting dalam revolusi apa?",
+      "en": "James Watt's improvements to the steam engine played an important role in which revolution?"
     },
     "options": {
       "A": {
-        "id": "Prancis",
-        "en": "Prancis"
+        "id": "Revolusi Neolitik",
+        "en": "Neolithic Revolution"
       },
       "B": {
-        "id": "Jerman",
-        "en": "Jerman"
+        "id": "Revolusi Industri",
+        "en": "Industrial Revolution"
       },
       "C": {
-        "id": "Britania Raya",
-        "en": "Britania Raya"
+        "id": "Revolusi Hijau",
+        "en": "Green Revolution"
       },
       "D": {
-        "id": "Jepang",
-        "en": "Jepang"
+        "id": "Revolusi Digital",
+        "en": "Digital Revolution"
       }
     },
-    "answer": "C",
+    "answer": "B",
     "explanation": {
-      "id": "Revolusi Industri pertama berkembang di Britania Raya pada abad ke-18.",
-      "en": "The First Industrial Revolution began in Great Britain in the eighteenth century."
+      "id": "Penyempurnaan mesin uap meningkatkan efisiensi tenaga mekanis dan membantu perkembangan pabrik serta transportasi pada Revolusi Industri.",
+      "en": "Improvements to the steam engine increased mechanical power efficiency and supported factories and transport during the Industrial Revolution."
     }
   },
   {
@@ -21386,31 +21386,31 @@
     "category": "history",
     "difficulty": "easy",
     "question": {
-      "id": "Konferensi Asia-Afrika tahun 1955 diselenggarakan di kota?",
-      "en": "In which city was the 1955 Asian-African Conference held?"
+      "id": "Apa nama gedung bersejarah di Bandung yang menjadi tempat sidang pembukaan Konferensi Asia-Afrika 1955?",
+      "en": "What historic Bandung building hosted the opening plenary of the 1955 Asian-African Conference?"
     },
     "options": {
       "A": {
-        "id": "Jakarta",
-        "en": "Jakarta"
+        "id": "Gedung Merdeka",
+        "en": "Merdeka Building"
       },
       "B": {
-        "id": "Bandung",
-        "en": "Bandung"
+        "id": "Gedung Sate",
+        "en": "Gedung Sate"
       },
       "C": {
-        "id": "Yogyakarta",
-        "en": "Yogyakarta"
+        "id": "Lawang Sewu",
+        "en": "Lawang Sewu"
       },
       "D": {
-        "id": "Surabaya",
-        "en": "Surabaya"
+        "id": "Istana Bogor",
+        "en": "Bogor Palace"
       }
     },
-    "answer": "B",
+    "answer": "A",
     "explanation": {
-      "id": "Konferensi Asia-Afrika 1955 berlangsung di Bandung, Indonesia.",
-      "en": "The 1955 Asian-African Conference took place in Bandung, Indonesia."
+      "id": "Gedung Merdeka di Bandung menjadi lokasi utama sidang Konferensi Asia-Afrika pada April 1955.",
+      "en": "Merdeka Building in Bandung was the principal venue for the Asian-African Conference sessions in April 1955."
     }
   },
   {
