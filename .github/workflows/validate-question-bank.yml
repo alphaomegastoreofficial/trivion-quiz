@@ -23,5 +23,8 @@ jobs:
         uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
         with:
           node-version: 22
+      - name: Audit every duplicate and category gap
+        continue-on-error: true
+        run: node scripts/audit-question-bank.mjs
       - name: Validate bilingual questions and category totals
         run: node scripts/validate-question-bank.mjs
