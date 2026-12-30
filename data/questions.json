@@ -24554,31 +24554,31 @@
     "category": "technology",
     "difficulty": "medium",
     "question": {
-      "id": "Apa yang dimaksud dengan API dalam pengembangan perangkat lunak?",
-      "en": "What does API mean in software development?"
+      "id": "Apa kepanjangan dari CSS dalam pengembangan web?",
+      "en": "What does CSS stand for in web development?"
     },
     "options": {
       "A": {
-        "id": "Antarmuka yang memungkinkan sistem perangkat lunak saling berkomunikasi",
-        "en": "An interface that lets software systems communicate"
+        "id": "Cascading Style Sheets",
+        "en": "Cascading Style Sheets"
       },
       "B": {
-        "id": "Jenis kabel jaringan",
-        "en": "A type of network cable"
+        "id": "Computer System Security",
+        "en": "Computer System Security"
       },
       "C": {
-        "id": "Format gambar raster",
-        "en": "A raster image format"
+        "id": "Central Server Script",
+        "en": "Central Server Script"
       },
       "D": {
-        "id": "Sistem operasi khusus server",
-        "en": "A server-only operating system"
+        "id": "Creative Software Syntax",
+        "en": "Creative Software Syntax"
       }
     },
     "answer": "A",
     "explanation": {
-      "id": "API menetapkan cara komponen atau aplikasi meminta layanan dan bertukar data melalui antarmuka yang ditentukan.",
-      "en": "An API defines how components or applications request services and exchange data through a specified interface."
+      "id": "CSS adalah Cascading Style Sheets, bahasa yang digunakan untuk mengatur tampilan dan tata letak dokumen web.",
+      "en": "CSS stands for Cascading Style Sheets, a language used to control the presentation and layout of web documents."
     }
   },
   {
@@ -24712,33 +24712,33 @@
   {
     "id": "HIS-069",
     "category": "history",
-    "difficulty": "easy",
+    "difficulty": "medium",
     "question": {
-      "id": "Konferensi Asia-Afrika tahun 1955 diselenggarakan di kota?",
-      "en": "In which city was the 1955 Asian-African Conference held?"
+      "id": "Perjanjian yang mengakhiri Perang Dunia I secara resmi antara Jerman dan Sekutu pada 1919 adalah apa?",
+      "en": "Which 1919 treaty formally ended the state of war between Germany and the Allied Powers after World War I?"
     },
     "options": {
       "A": {
-        "id": "Jakarta",
-        "en": "Jakarta"
+        "id": "Perjanjian Versailles",
+        "en": "Treaty of Versailles"
       },
       "B": {
-        "id": "Bandung",
-        "en": "Bandung"
+        "id": "Perjanjian Utrecht",
+        "en": "Treaty of Utrecht"
       },
       "C": {
-        "id": "Yogyakarta",
-        "en": "Yogyakarta"
+        "id": "Perjanjian Tordesillas",
+        "en": "Treaty of Tordesillas"
       },
       "D": {
-        "id": "Surabaya",
-        "en": "Surabaya"
+        "id": "Perjanjian Maastricht",
+        "en": "Maastricht Treaty"
       }
     },
-    "answer": "B",
+    "answer": "A",
     "explanation": {
-      "id": "Konferensi Asia-Afrika berlangsung di Bandung pada April 1955.",
-      "en": "The Asian-African Conference took place in Bandung in April 1955."
+      "id": "Perjanjian Versailles ditandatangani pada 28 Juni 1919 dan menetapkan ketentuan perdamaian bagi Jerman.",
+      "en": "The Treaty of Versailles was signed on 28 June 1919 and set the peace terms imposed on Germany."
     }
   },
   {
@@ -24874,31 +24874,31 @@
     "category": "geography",
     "difficulty": "easy",
     "question": {
-      "id": "Pegunungan Andes terletak di benua?",
-      "en": "On which continent are the Andes Mountains located?"
+      "id": "Terusan Suez menghubungkan Laut Tengah dengan laut apa?",
+      "en": "The Suez Canal connects the Mediterranean Sea with which sea?"
     },
     "options": {
       "A": {
-        "id": "Afrika",
-        "en": "Africa"
+        "id": "Laut Merah",
+        "en": "Red Sea"
       },
       "B": {
-        "id": "Asia",
-        "en": "Asia"
+        "id": "Laut Hitam",
+        "en": "Black Sea"
       },
       "C": {
-        "id": "Amerika Selatan",
-        "en": "South America"
+        "id": "Laut Kaspia",
+        "en": "Caspian Sea"
       },
       "D": {
-        "id": "Eropa",
-        "en": "Europe"
+        "id": "Laut Baltik",
+        "en": "Baltic Sea"
       }
     },
-    "answer": "C",
+    "answer": "A",
     "explanation": {
-      "id": "Pegunungan Andes membentang di sepanjang sisi barat Amerika Selatan.",
-      "en": "The Andes extend along the western side of South America."
+      "id": "Terusan Suez di Mesir menghubungkan Laut Tengah dengan Laut Merah dan menjadi jalur pelayaran penting.",
+      "en": "The Suez Canal in Egypt links the Mediterranean Sea with the Red Sea and is a major shipping route."
     }
   },
   {
@@ -24906,31 +24906,31 @@
     "category": "geography",
     "difficulty": "easy",
     "question": {
-      "id": "Ibu kota Kanada adalah?",
-      "en": "What is the capital of Canada?"
+      "id": "Negara manakah yang memiliki kota Istanbul yang berada di dua benua?",
+      "en": "Which country contains Istanbul, a city spanning two continents?"
     },
     "options": {
       "A": {
-        "id": "Toronto",
-        "en": "Toronto"
+        "id": "Yunani",
+        "en": "Greece"
       },
       "B": {
-        "id": "Vancouver",
-        "en": "Vancouver"
+        "id": "Turki",
+        "en": "Türkiye"
       },
       "C": {
-        "id": "Ottawa",
-        "en": "Ottawa"
+        "id": "Bulgaria",
+        "en": "Bulgaria"
       },
       "D": {
-        "id": "Montreal",
-        "en": "Montreal"
+        "id": "Georgia",
+        "en": "Georgia"
       }
     },
-    "answer": "C",
+    "answer": "B",
     "explanation": {
-      "id": "Ottawa merupakan ibu kota federal Kanada, meskipun Toronto adalah kota dengan populasi terbesar.",
-      "en": "Ottawa is Canada's federal capital, although Toronto is its largest city by population."
+      "id": "Istanbul berada di Türkiye dan membentang di sisi Eropa serta Asia yang dipisahkan Selat Bosporus.",
+      "en": "Istanbul is in Türkiye and spans European and Asian sides separated by the Bosporus Strait."
     }
   },
   {
@@ -24970,31 +24970,31 @@
     "category": "geography",
     "difficulty": "easy",
     "question": {
-      "id": "Danau Toba berada di provinsi?",
-      "en": "In which Indonesian province is Lake Toba located?"
+      "id": "Gunung tertinggi di Indonesia berdasarkan ketinggian di atas permukaan laut adalah apa?",
+      "en": "What is the highest mountain in Indonesia by elevation above sea level?"
     },
     "options": {
       "A": {
-        "id": "Sumatera Barat",
-        "en": "West Sumatra"
+        "id": "Gunung Kerinci",
+        "en": "Mount Kerinci"
       },
       "B": {
-        "id": "Sumatera Utara",
-        "en": "North Sumatra"
+        "id": "Puncak Jaya",
+        "en": "Puncak Jaya"
       },
       "C": {
-        "id": "Riau",
-        "en": "Riau"
+        "id": "Gunung Semeru",
+        "en": "Mount Semeru"
       },
       "D": {
-        "id": "Aceh",
-        "en": "Aceh"
+        "id": "Gunung Rinjani",
+        "en": "Mount Rinjani"
       }
     },
     "answer": "B",
     "explanation": {
-      "id": "Danau Toba terletak di Sumatera Utara dan terbentuk dari kaldera gunung api besar.",
-      "en": "Lake Toba is in North Sumatra and occupies the caldera of a large volcano."
+      "id": "Puncak Jaya di Papua memiliki ketinggian sekitar 4.884 meter di atas permukaan laut dan merupakan puncak tertinggi Indonesia.",
+      "en": "Puncak Jaya in Papua rises to about 4,884 metres above sea level and is Indonesia's highest summit."
     }
   },
   {
@@ -25002,31 +25002,31 @@
     "category": "geography",
     "difficulty": "easy",
     "question": {
-      "id": "Selat yang memisahkan Pulau Jawa dan Sumatra adalah?",
-      "en": "Which strait separates Java and Sumatra?"
+      "id": "Garis lintang 23,5° LU dikenal sebagai garis apa?",
+      "en": "What is the 23.5° north latitude line known as?"
     },
     "options": {
       "A": {
-        "id": "Selat Makassar",
-        "en": "Makassar Strait"
+        "id": "Garis Balik Utara",
+        "en": "Tropic of Cancer"
       },
       "B": {
-        "id": "Selat Sunda",
-        "en": "Sunda Strait"
+        "id": "Garis Balik Selatan",
+        "en": "Tropic of Capricorn"
       },
       "C": {
-        "id": "Selat Lombok",
-        "en": "Lombok Strait"
+        "id": "Lingkar Arktik",
+        "en": "Arctic Circle"
       },
       "D": {
-        "id": "Selat Karimata",
-        "en": "Karimata Strait"
+        "id": "Garis Khatulistiwa",
+        "en": "Equator"
       }
     },
-    "answer": "B",
+    "answer": "A",
     "explanation": {
-      "id": "Selat Sunda berada di antara ujung barat Jawa dan bagian selatan Sumatra.",
-      "en": "The Sunda Strait lies between western Java and southern Sumatra."
+      "id": "Garis Balik Utara atau Tropic of Cancer terletak sekitar 23,5° lintang utara.",
+      "en": "The Tropic of Cancer lies at approximately 23.5° north latitude."
     }
   },
   {
@@ -25066,31 +25066,31 @@
     "category": "geography",
     "difficulty": "easy",
     "question": {
-      "id": "Negara kepulauan yang ibu kotanya Manila adalah?",
-      "en": "Which archipelagic country has Manila as its capital?"
+      "id": "Pegunungan Alpen terutama membentang di kawasan benua mana?",
+      "en": "The Alps mountain range is primarily located on which continent?"
     },
     "options": {
       "A": {
-        "id": "Indonesia",
-        "en": "Indonesia"
+        "id": "Eropa",
+        "en": "Europe"
       },
       "B": {
-        "id": "Filipina",
-        "en": "Philippines"
+        "id": "Afrika",
+        "en": "Africa"
       },
       "C": {
-        "id": "Maladewa",
-        "en": "Maldives"
+        "id": "Asia",
+        "en": "Asia"
       },
       "D": {
-        "id": "Jepang",
-        "en": "Japan"
+        "id": "Amerika Utara",
+        "en": "North America"
       }
     },
-    "answer": "B",
+    "answer": "A",
     "explanation": {
-      "id": "Manila adalah ibu kota Filipina, negara kepulauan di Asia Tenggara.",
-      "en": "Manila is the capital of the Philippines, an archipelagic country in Southeast Asia."
+      "id": "Pegunungan Alpen membentang melintasi beberapa negara Eropa, termasuk Prancis, Swiss, Italia, dan Austria.",
+      "en": "The Alps span several European countries, including France, Switzerland, Italy, and Austria."
     }
   },
   {
@@ -25130,72 +25130,72 @@
     "category": "math",
     "difficulty": "easy",
     "question": {
-      "id": "Jika 15% dari 200 adalah ..., berapakah hasilnya?",
-      "en": "What is 15% of 200?"
+      "id": "Berapakah hasil dari 7 × 8 − 12?",
+      "en": "What is the value of 7 × 8 − 12?"
     },
     "options": {
       "A": {
-        "id": "20",
-        "en": "20"
+        "id": "42",
+        "en": "42"
       },
       "B": {
-        "id": "25",
-        "en": "25"
+        "id": "44",
+        "en": "44"
       },
       "C": {
-        "id": "30",
-        "en": "30"
+        "id": "48",
+        "en": "48"
       },
       "D": {
-        "id": "35",
-        "en": "35"
+        "id": "56",
+        "en": "56"
       }
     },
-    "answer": "C",
+    "answer": "B",
     "explanation": {
-      "id": "Rumus: persentase × nilai. 15% = 0,15; 0,15 × 200 = 30. Jadi hasilnya 30.",
-      "en": "Formula: percentage × value. 15% = 0.15; 0.15 × 200 = 30. The result is 30."
+      "id": "Kerjakan perkalian terlebih dahulu: 7 × 8 = 56. Kemudian kurangi 12: 56 − 12 = 44.",
+      "en": "Perform multiplication first: 7 × 8 = 56. Then subtract 12: 56 − 12 = 44."
     }
   },
   {
     "id": "MAT-087",
     "category": "math",
-    "difficulty": "easy",
+    "difficulty": "medium",
     "question": {
-      "id": "Sebuah persegi memiliki sisi 9 cm. Berapa luasnya?",
-      "en": "A square has a side length of 9 cm. What is its area?"
+      "id": "Jika sebuah sudut berpelurus dengan sudut 65°, berapa besar sudut pasangannya?",
+      "en": "If an angle forms a linear pair with a 65° angle, how large is the other angle?"
     },
     "options": {
       "A": {
-        "id": "18 cm²",
-        "en": "18 cm²"
+        "id": "25°",
+        "en": "25°"
       },
       "B": {
-        "id": "36 cm²",
-        "en": "36 cm²"
+        "id": "65°",
+        "en": "65°"
       },
       "C": {
-        "id": "72 cm²",
-        "en": "72 cm²"
+        "id": "115°",
+        "en": "115°"
       },
       "D": {
-        "id": "81 cm²",
-        "en": "81 cm²"
+        "id": "125°",
+        "en": "125°"
       }
     },
-    "answer": "D",
+    "answer": "C",
     "explanation": {
-      "id": "Rumus luas persegi: L = s². Dengan s = 9 cm, L = 9 × 9 = 81 cm².",
-      "en": "Square area formula: A = s². With s = 9 cm, A = 9 × 9 = 81 cm²."
+      "id": "Sudut berpelurus berjumlah 180°. Sudut pasangan = 180° − 65° = 115°.",
+      "en": "Angles in a linear pair sum to 180°. The other angle = 180° − 65° = 115°."
     }
   },
   {
     "id": "MAT-088",
     "category": "math",
-    "difficulty": "easy",
+    "difficulty": "medium",
     "question": {
-      "id": "Rata-rata dari 6, 8, dan 10 adalah?",
-      "en": "What is the mean of 6, 8, and 10?"
+      "id": "Data 4, 7, 9, 10, dan 15 memiliki median berapa?",
+      "en": "What is the median of the data set 4, 7, 9, 10, and 15?"
     },
     "options": {
       "A": {
@@ -25203,22 +25203,22 @@
         "en": "7"
       },
       "B": {
-        "id": "8",
-        "en": "8"
-      },
-      "C": {
         "id": "9",
         "en": "9"
       },
-      "D": {
+      "C": {
         "id": "10",
         "en": "10"
+      },
+      "D": {
+        "id": "11",
+        "en": "11"
       }
     },
     "answer": "B",
     "explanation": {
-      "id": "Rata-rata = jumlah data ÷ banyak data = (6 + 8 + 10) ÷ 3 = 24 ÷ 3 = 8.",
-      "en": "Mean = sum of values ÷ number of values = (6 + 8 + 10) ÷ 3 = 24 ÷ 3 = 8."
+      "id": "Data sudah berurutan dan berjumlah lima nilai. Nilai tengah pada posisi ketiga adalah 9.",
+      "en": "The five values are already ordered. The middle, third value is 9."
     }
   },
   {
@@ -25256,33 +25256,33 @@
   {
     "id": "MAT-090",
     "category": "math",
-    "difficulty": "easy",
+    "difficulty": "medium",
     "question": {
-      "id": "Keliling persegi panjang dengan panjang 12 cm dan lebar 5 cm adalah?",
-      "en": "What is the perimeter of a rectangle 12 cm long and 5 cm wide?"
+      "id": "Sebuah kubus memiliki panjang rusuk 4 cm. Berapa volumenya?",
+      "en": "A cube has an edge length of 4 cm. What is its volume?"
     },
     "options": {
       "A": {
-        "id": "17 cm",
-        "en": "17 cm"
+        "id": "16 cm³",
+        "en": "16 cm³"
       },
       "B": {
-        "id": "24 cm",
-        "en": "24 cm"
+        "id": "32 cm³",
+        "en": "32 cm³"
       },
       "C": {
-        "id": "34 cm",
-        "en": "34 cm"
+        "id": "48 cm³",
+        "en": "48 cm³"
       },
       "D": {
-        "id": "60 cm",
-        "en": "60 cm"
+        "id": "64 cm³",
+        "en": "64 cm³"
       }
     },
-    "answer": "C",
+    "answer": "D",
     "explanation": {
-      "id": "Rumus keliling: K = 2(p + l) = 2(12 + 5) = 2 × 17 = 34 cm.",
-      "en": "Perimeter formula: P = 2(l + w) = 2(12 + 5) = 2 × 17 = 34 cm."
+      "id": "Rumus volume kubus V = s³. Substitusi: 4 cm × 4 cm × 4 cm = 64 cm³.",
+      "en": "Cube volume formula: V = s³. Substitute: 4 cm × 4 cm × 4 cm = 64 cm³."
     }
   },
   {
@@ -25352,33 +25352,33 @@
   {
     "id": "MAT-093",
     "category": "math",
-    "difficulty": "easy",
+    "difficulty": "medium",
     "question": {
-      "id": "Sebuah kendaraan menempuh 150 km dalam 3 jam. Berapa kecepatan rata-ratanya?",
-      "en": "A vehicle travels 150 km in 3 hours. What is its average speed?"
+      "id": "Jika 5 buku berharga Rp75.000 dengan harga satuan sama, berapa harga 8 buku?",
+      "en": "If 5 books cost Rp75,000 at the same unit price, how much do 8 books cost?"
     },
     "options": {
       "A": {
-        "id": "30 km/jam",
-        "en": "30 km/h"
+        "id": "Rp100.000",
+        "en": "Rp100,000"
       },
       "B": {
-        "id": "40 km/jam",
-        "en": "40 km/h"
+        "id": "Rp110.000",
+        "en": "Rp110,000"
       },
       "C": {
-        "id": "50 km/jam",
-        "en": "50 km/h"
+        "id": "Rp120.000",
+        "en": "Rp120,000"
       },
       "D": {
-        "id": "60 km/jam",
-        "en": "60 km/h"
+        "id": "Rp125.000",
+        "en": "Rp125,000"
       }
     },
     "answer": "C",
     "explanation": {
-      "id": "Kecepatan = jarak ÷ waktu = 150 km ÷ 3 jam = 50 km/jam.",
-      "en": "Speed = distance ÷ time = 150 km ÷ 3 hours = 50 km/h."
+      "id": "Harga satu buku = Rp75.000 ÷ 5 = Rp15.000. Harga 8 buku = 8 × Rp15.000 = Rp120.000.",
+      "en": "Unit price = Rp75,000 ÷ 5 = Rp15,000. Cost for 8 books = 8 × Rp15,000 = Rp120,000."
     }
   },
   {
