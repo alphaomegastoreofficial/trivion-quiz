@@ -23242,31 +23242,31 @@
     "category": "trivia",
     "difficulty": "easy",
     "question": {
-      "id": "Berapakah jumlah bulan dalam satu tahun kalender Masehi biasa?",
-      "en": "How many months are in a common Gregorian calendar year?"
+      "id": "Bahan alami yang dihasilkan lebah dan digunakan untuk membangun sarang disebut apa?",
+      "en": "What natural material produced by bees is used to build their honeycombs?"
     },
     "options": {
       "A": {
-        "id": "10",
-        "en": "10"
+        "id": "Lilin lebah",
+        "en": "Beeswax"
       },
       "B": {
-        "id": "11",
-        "en": "11"
+        "id": "Lateks",
+        "en": "Latex"
       },
       "C": {
-        "id": "12",
-        "en": "12"
+        "id": "Sutra",
+        "en": "Silk"
       },
       "D": {
-        "id": "13",
-        "en": "13"
+        "id": "Resin pinus",
+        "en": "Pine resin"
       }
     },
-    "answer": "C",
+    "answer": "A",
     "explanation": {
-      "id": "Satu tahun kalender Masehi terdiri dari 12 bulan.",
-      "en": "A Gregorian calendar year has 12 months."
+      "id": "Lebah pekerja menghasilkan lilin dari kelenjar khusus di perutnya untuk membangun struktur sarang.",
+      "en": "Worker bees produce wax from specialized abdominal glands to construct honeycomb structures."
     }
   },
   {
@@ -23370,31 +23370,31 @@
     "category": "trivia",
     "difficulty": "easy",
     "question": {
-      "id": "Apa nama mata uang resmi Jepang?",
-      "en": "What is the official currency of Japan?"
+      "id": "Apa nama garis khayal yang menghubungkan Kutub Utara dan Kutub Selatan pada peta?",
+      "en": "What are the imaginary lines connecting the North and South Poles called on maps?"
     },
     "options": {
       "A": {
-        "id": "Won",
-        "en": "Won"
+        "id": "Garis lintang",
+        "en": "Lines of latitude"
       },
       "B": {
-        "id": "Yuan",
-        "en": "Yuan"
+        "id": "Garis bujur",
+        "en": "Lines of longitude"
       },
       "C": {
-        "id": "Yen",
-        "en": "Yen"
+        "id": "Garis kontur",
+        "en": "Contour lines"
       },
       "D": {
-        "id": "Baht",
-        "en": "Baht"
+        "id": "Isobar",
+        "en": "Isobars"
       }
     },
-    "answer": "C",
+    "answer": "B",
     "explanation": {
-      "id": "Mata uang resmi Jepang adalah yen, dengan kode mata uang JPY.",
-      "en": "Japan's official currency is the yen, currency code JPY."
+      "id": "Garis bujur atau meridian membentang dari Kutub Utara ke Kutub Selatan dan digunakan untuk menyatakan posisi timur-barat.",
+      "en": "Lines of longitude, or meridians, run from the North Pole to the South Pole and describe east-west position."
     }
   },
   {
@@ -23402,31 +23402,31 @@
     "category": "trivia",
     "difficulty": "medium",
     "question": {
-      "id": "Berapa derajat sudut siku-siku?",
-      "en": "How many degrees are in a right angle?"
+      "id": "Apa nama alat optik yang menggunakan lensa untuk melihat benda sangat kecil?",
+      "en": "What optical instrument uses lenses to view very small objects?"
     },
     "options": {
       "A": {
-        "id": "45°",
-        "en": "45°"
+        "id": "Teleskop",
+        "en": "Telescope"
       },
       "B": {
-        "id": "60°",
-        "en": "60°"
+        "id": "Mikroskop",
+        "en": "Microscope"
       },
       "C": {
-        "id": "90°",
-        "en": "90°"
+        "id": "Periskop",
+        "en": "Periscope"
       },
       "D": {
-        "id": "180°",
-        "en": "180°"
+        "id": "Kamera",
+        "en": "Camera"
       }
     },
-    "answer": "C",
+    "answer": "B",
     "explanation": {
-      "id": "Sudut siku-siku besarnya tepat 90 derajat.",
-      "en": "A right angle measures exactly 90 degrees."
+      "id": "Mikroskop memperbesar citra objek kecil agar detailnya dapat diamati oleh mata atau sensor.",
+      "en": "A microscope magnifies images of small objects so their details can be observed by the eye or a sensor."
     }
   },
   {
@@ -23498,31 +23498,31 @@
     "category": "economics",
     "difficulty": "easy",
     "question": {
-      "id": "Produk Domestik Bruto (PDB) mengukur apa?",
-      "en": "What does Gross Domestic Product (GDP) measure?"
+      "id": "Dalam ekonomi, inflasi berarti kenaikan apa secara umum dan berkelanjutan?",
+      "en": "In economics, what does inflation mean is rising generally and persistently?"
     },
     "options": {
       "A": {
-        "id": "Nilai pasar barang dan jasa akhir yang diproduksi di wilayah ekonomi dalam periode tertentu",
-        "en": "Nilai pasar barang dan jasa akhir yang diproduksi di wilayah ekonomi dalam periode tertentu"
+        "id": "Tingkat harga barang dan jasa",
+        "en": "The price level of goods and services"
       },
       "B": {
-        "id": "Total kekayaan pribadi seluruh warga sepanjang hidup",
-        "en": "Total kekayaan pribadi seluruh warga sepanjang hidup"
+        "id": "Jumlah penduduk usia sekolah",
+        "en": "The school-age population"
       },
       "C": {
-        "id": "Jumlah uang tunai di bank sentral saja",
-        "en": "Jumlah uang tunai di bank sentral saja"
+        "id": "Nilai produksi satu perusahaan saja",
+        "en": "The output of a single company only"
       },
       "D": {
-        "id": "Nilai ekspor tanpa impor",
-        "en": "Nilai ekspor tanpa impor"
+        "id": "Jumlah hari kerja",
+        "en": "The number of working days"
       }
     },
     "answer": "A",
     "explanation": {
-      "id": "PDB menjumlahkan nilai pasar barang dan jasa akhir yang diproduksi di dalam wilayah suatu ekonomi selama periode tertentu.",
-      "en": "GDP measures the market value of final goods and services produced within an economy during a given period."
+      "id": "Inflasi adalah kenaikan tingkat harga umum secara luas dan berkelanjutan sehingga daya beli uang cenderung menurun.",
+      "en": "Inflation is a broad, sustained increase in the general price level, which tends to reduce money's purchasing power."
     }
   },
   {
@@ -23594,31 +23594,31 @@
     "category": "economics",
     "difficulty": "easy",
     "question": {
-      "id": "Apa yang dimaksud dengan biaya peluang (opportunity cost)?",
-      "en": "What is opportunity cost?"
+      "id": "Jika permintaan meningkat sementara faktor lain tetap, apa yang cenderung terjadi pada harga keseimbangan?",
+      "en": "If demand increases while other factors remain constant, what tends to happen to the equilibrium price?"
     },
     "options": {
       "A": {
-        "id": "Biaya administrasi bank",
-        "en": "Biaya administrasi bank"
+        "id": "Naik",
+        "en": "Rise"
       },
       "B": {
-        "id": "Nilai alternatif terbaik yang dikorbankan ketika memilih suatu tindakan",
-        "en": "Nilai alternatif terbaik yang dikorbankan ketika memilih suatu tindakan"
+        "id": "Turun",
+        "en": "Fall"
       },
       "C": {
-        "id": "Pajak yang dibayar perusahaan",
-        "en": "Pajak yang dibayar perusahaan"
+        "id": "Selalu menjadi nol",
+        "en": "Always become zero"
       },
       "D": {
-        "id": "Harga jual setelah diskon",
-        "en": "Harga jual setelah diskon"
+        "id": "Tidak mungkin berubah",
+        "en": "Cannot change"
       }
     },
-    "answer": "B",
+    "answer": "A",
     "explanation": {
-      "id": "Biaya peluang adalah nilai dari alternatif terbaik yang dilepas ketika sumber daya digunakan untuk pilihan tertentu.",
-      "en": "Opportunity cost is the value of the best alternative forgone when resources are used for a particular choice."
+      "id": "Dengan kurva penawaran tetap, kenaikan permintaan menggeser keseimbangan ke harga dan kuantitas yang lebih tinggi.",
+      "en": "With supply unchanged, an increase in demand shifts equilibrium toward a higher price and quantity."
     }
   },
   {
@@ -23882,31 +23882,31 @@
     "category": "general",
     "difficulty": "easy",
     "question": {
-      "id": "Satuan internasional untuk intensitas arus listrik adalah?",
-      "en": "What is the SI unit of electric current?"
+      "id": "Apa nama cabang ilmu yang mempelajari cuaca dan atmosfer?",
+      "en": "What is the scientific field that studies weather and the atmosphere called?"
     },
     "options": {
       "A": {
-        "id": "Volt",
-        "en": "Volt"
+        "id": "Geologi",
+        "en": "Geology"
       },
       "B": {
-        "id": "Ohm",
-        "en": "Ohm"
+        "id": "Meteorologi",
+        "en": "Meteorology"
       },
       "C": {
-        "id": "Ampere",
-        "en": "Ampere"
+        "id": "Ekologi",
+        "en": "Ecology"
       },
       "D": {
-        "id": "Watt",
-        "en": "Watt"
+        "id": "Seismologi",
+        "en": "Seismology"
       }
     },
-    "answer": "C",
+    "answer": "B",
     "explanation": {
-      "id": "Ampere (A) adalah satuan dasar SI untuk kuat arus listrik.",
-      "en": "The ampere (A) is the SI base unit for electric current."
+      "id": "Meteorologi mempelajari atmosfer, proses cuaca, dan prakiraan kondisi atmosfer.",
+      "en": "Meteorology studies the atmosphere, weather processes, and atmospheric forecasting."
     }
   },
   {
@@ -24106,31 +24106,31 @@
     "category": "science",
     "difficulty": "easy",
     "question": {
-      "id": "Perubahan wujud dari gas menjadi cair disebut?",
-      "en": "What is the change of state from gas to liquid called?"
+      "id": "Apa nama proses perpindahan panas melalui gelombang elektromagnetik tanpa memerlukan medium?",
+      "en": "What is heat transfer by electromagnetic waves without requiring a medium called?"
     },
     "options": {
       "A": {
-        "id": "Menyublim",
-        "en": "Sublimation"
+        "id": "Konduksi",
+        "en": "Conduction"
       },
       "B": {
-        "id": "Mengembun",
-        "en": "Condensation"
+        "id": "Konveksi",
+        "en": "Convection"
       },
       "C": {
-        "id": "Mencair",
-        "en": "Melting"
+        "id": "Radiasi",
+        "en": "Radiation"
       },
       "D": {
-        "id": "Membeku",
-        "en": "Freezing"
+        "id": "Difusi",
+        "en": "Diffusion"
       }
     },
-    "answer": "B",
+    "answer": "C",
     "explanation": {
-      "id": "Kondensasi terjadi ketika gas kehilangan energi dan berubah menjadi cairan.",
-      "en": "Condensation occurs when a gas loses energy and becomes a liquid."
+      "id": "Radiasi memindahkan energi melalui gelombang elektromagnetik dan dapat berlangsung di ruang hampa.",
+      "en": "Radiation transfers energy through electromagnetic waves and can occur through a vacuum."
     }
   },
   {
@@ -24234,31 +24234,31 @@
     "category": "science",
     "difficulty": "easy",
     "question": {
-      "id": "Satuan SI untuk gaya adalah?",
-      "en": "What is the SI unit of force?"
+      "id": "Apa nama besaran yang menyatakan banyaknya massa per satuan volume?",
+      "en": "What quantity describes mass per unit volume?"
     },
     "options": {
       "A": {
-        "id": "Joule",
-        "en": "Joule"
+        "id": "Massa jenis",
+        "en": "Density"
       },
       "B": {
-        "id": "Pascal",
-        "en": "Pascal"
+        "id": "Gaya",
+        "en": "Force"
       },
       "C": {
-        "id": "Newton",
-        "en": "Newton"
+        "id": "Daya",
+        "en": "Power"
       },
       "D": {
-        "id": "Watt",
-        "en": "Watt"
+        "id": "Suhu",
+        "en": "Temperature"
       }
     },
-    "answer": "C",
+    "answer": "A",
     "explanation": {
-      "id": "Gaya diukur dalam newton (N), setara dengan kilogram meter per detik kuadrat.",
-      "en": "Force is measured in newtons (N), equivalent to kilogram metres per second squared."
+      "id": "Massa jenis dihitung dengan rumus ρ = m/V, yaitu massa dibagi volume; satuan SI-nya kg/m³.",
+      "en": "Density is calculated as ρ = m/V, mass divided by volume; its SI unit is kg/m³."
     }
   },
   {
@@ -24298,31 +24298,31 @@
     "category": "science",
     "difficulty": "easy",
     "question": {
-      "id": "Lapisan atmosfer tempat sebagian besar fenomena cuaca terjadi adalah?",
-      "en": "In which atmospheric layer does most weather occur?"
+      "id": "Apa nama lapisan terluar Bumi yang tersusun atas kerak dan bagian paling atas mantel?",
+      "en": "What is the Earth's rigid outer layer, consisting of the crust and uppermost mantle, called?"
     },
     "options": {
       "A": {
-        "id": "Stratosfer",
-        "en": "Stratosphere"
+        "id": "Inti dalam",
+        "en": "Inner core"
       },
       "B": {
-        "id": "Mesosfer",
-        "en": "Mesosphere"
+        "id": "Litosfer",
+        "en": "Lithosphere"
       },
       "C": {
-        "id": "Troposfer",
-        "en": "Troposphere"
+        "id": "Inti luar",
+        "en": "Outer core"
       },
       "D": {
-        "id": "Termosfer",
-        "en": "Thermosphere"
+        "id": "Astenosfer",
+        "en": "Asthenosphere"
       }
     },
-    "answer": "C",
+    "answer": "B",
     "explanation": {
-      "id": "Troposfer adalah lapisan atmosfer terbawah dan tempat berlangsungnya sebagian besar cuaca.",
-      "en": "The troposphere is the lowest atmospheric layer and where most weather occurs."
+      "id": "Litosfer adalah lapisan kaku terluar Bumi yang mencakup kerak dan bagian paling atas mantel.",
+      "en": "The lithosphere is Earth's rigid outer layer, comprising the crust and the uppermost mantle."
     }
   },
   {
@@ -24362,31 +24362,31 @@
     "category": "technology",
     "difficulty": "easy",
     "question": {
-      "id": "Apa fungsi DNS pada jaringan internet?",
-      "en": "What is the function of DNS on the internet?"
+      "id": "Dalam pengembangan perangkat lunak, apa fungsi utama sistem version control seperti Git?",
+      "en": "In software development, what is the main purpose of a version control system such as Git?"
     },
     "options": {
       "A": {
-        "id": "Mengenkripsi semua file",
-        "en": "Encrypt all files"
+        "id": "Melacak perubahan kode dan membantu kolaborasi",
+        "en": "Track code changes and support collaboration"
       },
       "B": {
-        "id": "Menerjemahkan nama domain ke alamat IP",
-        "en": "Translate domain names to IP addresses"
+        "id": "Menggantikan semua pengujian",
+        "en": "Replace all testing"
       },
       "C": {
-        "id": "Mengisi daya perangkat",
-        "en": "Charge devices"
+        "id": "Meningkatkan kecepatan internet",
+        "en": "Increase internet speed"
       },
       "D": {
-        "id": "Mengatur kecerahan layar",
-        "en": "Control screen brightness"
+        "id": "Mengenkripsi layar monitor",
+        "en": "Encrypt the monitor display"
       }
     },
-    "answer": "B",
+    "answer": "A",
     "explanation": {
-      "id": "DNS membantu menemukan alamat IP yang terkait dengan nama domain agar perangkat dapat menghubungi layanan tujuan.",
-      "en": "DNS helps find the IP address associated with a domain name so devices can reach the intended service."
+      "id": "Version control mencatat riwayat perubahan, memungkinkan percabangan, penggabungan, dan kolaborasi tim.",
+      "en": "Version control records change history and enables branching, merging, and team collaboration."
     }
   },
   {
@@ -24554,31 +24554,31 @@
     "category": "technology",
     "difficulty": "medium",
     "question": {
-      "id": "Apa arti istilah open source?",
-      "en": "What does the term open source mean?"
+      "id": "Apa yang dimaksud dengan API dalam pengembangan perangkat lunak?",
+      "en": "What does API mean in software development?"
     },
     "options": {
       "A": {
-        "id": "Kode sumber tersedia menurut lisensi yang mengizinkan penggunaan tertentu",
-        "en": "Source code is available under a license permitting specified uses"
+        "id": "Antarmuka yang memungkinkan sistem perangkat lunak saling berkomunikasi",
+        "en": "An interface that lets software systems communicate"
       },
       "B": {
-        "id": "Perangkat lunak selalu gratis tanpa syarat",
-        "en": "Software is always free without conditions"
+        "id": "Jenis kabel jaringan",
+        "en": "A type of network cable"
       },
       "C": {
-        "id": "Program tidak boleh dimodifikasi",
-        "en": "Programs cannot be modified"
+        "id": "Format gambar raster",
+        "en": "A raster image format"
       },
       "D": {
-        "id": "Aplikasi hanya berjalan offline",
-        "en": "Apps only run offline"
+        "id": "Sistem operasi khusus server",
+        "en": "A server-only operating system"
       }
     },
     "answer": "A",
     "explanation": {
-      "id": "Open source berarti lisensi memberi hak tertentu untuk melihat, menggunakan, memodifikasi, dan mendistribusikan kode sesuai ketentuannya.",
-      "en": "Open source means the license grants specified rights to inspect, use, modify, and distribute code under its terms."
+      "id": "API menetapkan cara komponen atau aplikasi meminta layanan dan bertukar data melalui antarmuka yang ditentukan.",
+      "en": "An API defines how components or applications request services and exchange data through a specified interface."
     }
   },
   {
@@ -24650,31 +24650,31 @@
     "category": "history",
     "difficulty": "easy",
     "question": {
-      "id": "Siapa tokoh yang dikenal sebagai Bapak Pendidikan Nasional Indonesia?",
-      "en": "Who is known as the Father of Indonesian National Education?"
+      "id": "Pada masa kerajaan Majapahit, kitab Negarakertagama ditulis oleh siapa?",
+      "en": "Who wrote the Nagarakretagama during the Majapahit era?"
     },
     "options": {
       "A": {
-        "id": "Ki Hadjar Dewantara",
-        "en": "Ki Hadjar Dewantara"
+        "id": "Mpu Prapanca",
+        "en": "Mpu Prapanca"
       },
       "B": {
-        "id": "Sutan Sjahrir",
-        "en": "Sutan Sjahrir"
+        "id": "Mpu Tantular",
+        "en": "Mpu Tantular"
       },
       "C": {
-        "id": "Mohammad Hatta",
-        "en": "Mohammad Hatta"
+        "id": "Mpu Kanwa",
+        "en": "Mpu Kanwa"
       },
       "D": {
-        "id": "Tan Malaka",
-        "en": "Tan Malaka"
+        "id": "Mpu Sedah",
+        "en": "Mpu Sedah"
       }
     },
     "answer": "A",
     "explanation": {
-      "id": "Ki Hadjar Dewantara mendirikan Taman Siswa dan memperjuangkan pendidikan bagi masyarakat Indonesia.",
-      "en": "Ki Hadjar Dewantara founded Taman Siswa and championed education for Indonesians."
+      "id": "Negarakertagama disusun oleh Mpu Prapanca pada abad ke-14 dan menjadi sumber penting sejarah Majapahit.",
+      "en": "The Nagarakretagama was composed by Mpu Prapanca in the 14th century and is an important source on Majapahit history."
     }
   },
   {
