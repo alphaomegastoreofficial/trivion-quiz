@@ -25418,31 +25418,31 @@
     "category": "nature",
     "difficulty": "easy",
     "question": {
-      "id": "Hubungan antara lebah dan bunga yang saling menguntungkan disebut?",
-      "en": "What is the mutually beneficial relationship between bees and flowers called?"
+      "id": "Bagian tumbuhan yang umumnya menyerap air dan mineral dari tanah adalah apa?",
+      "en": "Which plant structure generally absorbs water and minerals from the soil?"
     },
     "options": {
       "A": {
-        "id": "Parasitisme",
-        "en": "Parasitism"
+        "id": "Bunga",
+        "en": "Flower"
       },
       "B": {
-        "id": "Kompetisi",
-        "en": "Competition"
+        "id": "Akar",
+        "en": "Roots"
       },
       "C": {
-        "id": "Mutualisme",
-        "en": "Mutualism"
+        "id": "Buah",
+        "en": "Fruit"
       },
       "D": {
-        "id": "Predasi",
-        "en": "Predation"
+        "id": "Biji",
+        "en": "Seed"
       }
     },
-    "answer": "C",
+    "answer": "B",
     "explanation": {
-      "id": "Lebah memperoleh nektar atau serbuk sari, sementara bunga terbantu dalam proses penyerbukan.",
-      "en": "Bees obtain nectar or pollen, while flowers benefit from pollination."
+      "id": "Akar menyerap air dan mineral dari tanah serta membantu menambatkan tumbuhan.",
+      "en": "Roots absorb water and minerals from the soil and help anchor the plant."
     }
   },
   {
@@ -25610,31 +25610,31 @@
     "category": "nature",
     "difficulty": "easy",
     "question": {
-      "id": "Hewan yang aktif terutama pada malam hari disebut?",
-      "en": "What are animals primarily active at night called?"
+      "id": "Hewan yang menghabiskan sebagian besar hidupnya di pepohonan disebut hewan apa?",
+      "en": "What are animals that spend much of their lives in trees called?"
     },
     "options": {
       "A": {
-        "id": "Diurnal",
-        "en": "Diurnal"
-      },
-      "B": {
-        "id": "Nokturnal",
-        "en": "Nocturnal"
-      },
-      "C": {
         "id": "Arboreal",
         "en": "Arboreal"
       },
+      "B": {
+        "id": "Terestrial",
+        "en": "Terrestrial"
+      },
+      "C": {
+        "id": "Pelagik",
+        "en": "Pelagic"
+      },
       "D": {
-        "id": "Akuatik",
-        "en": "Aquatic"
+        "id": "Fosorial",
+        "en": "Fossorial"
       }
     },
-    "answer": "B",
+    "answer": "A",
     "explanation": {
-      "id": "Hewan nokturnal memiliki pola aktivitas utama pada malam hari.",
-      "en": "Nocturnal animals are primarily active during the night."
+      "id": "Hewan arboreal beradaptasi untuk hidup atau mencari makan di pepohonan, misalnya orangutan dan beberapa jenis tupai.",
+      "en": "Arboreal animals are adapted to live or forage in trees, such as orangutans and some squirrels."
     }
   },
   {
@@ -25834,63 +25834,63 @@
     "category": "culture",
     "difficulty": "easy",
     "question": {
-      "id": "Tari Saman berasal dari wilayah?",
-      "en": "The Saman dance originates from which region?"
+      "id": "Alat musik sasando secara tradisional berasal dari pulau mana?",
+      "en": "The sasando musical instrument traditionally originates from which island?"
     },
     "options": {
       "A": {
-        "id": "Aceh",
-        "en": "Aceh"
+        "id": "Rote",
+        "en": "Rote"
       },
       "B": {
-        "id": "Papua",
-        "en": "Papua"
+        "id": "Bangka",
+        "en": "Bangka"
       },
       "C": {
-        "id": "Banten",
-        "en": "Banten"
+        "id": "Nias",
+        "en": "Nias"
       },
       "D": {
-        "id": "Lampung",
-        "en": "Lampung"
+        "id": "Madura",
+        "en": "Madura"
       }
     },
     "answer": "A",
     "explanation": {
-      "id": "Tari Saman berasal dari masyarakat Gayo di Aceh dan dikenal dengan gerak serempak.",
-      "en": "The Saman dance originates among the Gayo people of Aceh and is known for synchronized movements."
+      "id": "Sasando merupakan alat musik petik tradisional yang berasal dari Pulau Rote, Nusa Tenggara Timur.",
+      "en": "The sasando is a traditional plucked string instrument originating from Rote Island in East Nusa Tenggara."
     }
   },
   {
     "id": "CUL-062",
     "category": "culture",
-    "difficulty": "easy",
+    "difficulty": "medium",
     "question": {
-      "id": "Batik Indonesia diakui UNESCO sebagai Warisan Budaya Takbenda pada tahun?",
-      "en": "In which year did UNESCO inscribe Indonesian batik as Intangible Cultural Heritage?"
+      "id": "Upacara Ngaben dalam tradisi Hindu Bali berkaitan dengan prosesi apa?",
+      "en": "In Balinese Hindu tradition, the Ngaben ceremony is associated with which rite?"
     },
     "options": {
       "A": {
-        "id": "2003",
-        "en": "2003"
+        "id": "Pernikahan",
+        "en": "Marriage"
       },
       "B": {
-        "id": "2009",
-        "en": "2009"
+        "id": "Kremasi atau pembakaran jenazah",
+        "en": "Cremation"
       },
       "C": {
-        "id": "2012",
-        "en": "2012"
+        "id": "Panen padi",
+        "en": "Rice harvest"
       },
       "D": {
-        "id": "2015",
-        "en": "2015"
+        "id": "Pemberian nama bayi",
+        "en": "Naming a baby"
       }
     },
     "answer": "B",
     "explanation": {
-      "id": "UNESCO memasukkan batik Indonesia ke dalam Representative List of the Intangible Cultural Heritage of Humanity pada 2009.",
-      "en": "UNESCO inscribed Indonesian batik on the Representative List of the Intangible Cultural Heritage of Humanity in 2009."
+      "id": "Ngaben adalah upacara kremasi dalam tradisi Hindu Bali yang merupakan bagian dari rangkaian ritual kematian.",
+      "en": "Ngaben is a cremation ceremony in Balinese Hindu tradition and part of the rites surrounding death."
     }
   },
   {
@@ -26090,31 +26090,31 @@
     "category": "sports",
     "difficulty": "medium",
     "question": {
-      "id": "Dalam catur, bidak yang mencapai baris terakhir lawan dapat mengalami?",
-      "en": "In chess, what can a pawn do when it reaches the opponent's last rank?"
+      "id": "Dalam pertandingan tenis meja, berapa poin yang umumnya diperlukan untuk memenangkan satu gim dengan selisih minimal dua poin?",
+      "en": "In table tennis, how many points are generally needed to win a game by at least a two-point margin?"
     },
     "options": {
       "A": {
-        "id": "Promosi",
-        "en": "Promotion"
+        "id": "9",
+        "en": "9"
       },
       "B": {
-        "id": "En passant otomatis",
-        "en": "Automatic en passant"
+        "id": "11",
+        "en": "11"
       },
       "C": {
-        "id": "Castling",
-        "en": "Castling"
+        "id": "15",
+        "en": "15"
       },
       "D": {
-        "id": "Skakmat otomatis",
-        "en": "Automatic checkmate"
+        "id": "21",
+        "en": "21"
       }
     },
-    "answer": "A",
+    "answer": "B",
     "explanation": {
-      "id": "Pion yang mencapai baris terakhir harus dipromosikan menjadi ratu, benteng, gajah, atau kuda.",
-      "en": "A pawn reaching the last rank must be promoted to a queen, rook, bishop, or knight."
+      "id": "Satu gim tenis meja biasanya dimenangkan oleh pemain pertama yang mencapai 11 poin dengan keunggulan minimal dua poin.",
+      "en": "A table tennis game is normally won by the first player to reach 11 points with at least a two-point lead."
     }
   },
   {
@@ -26314,31 +26314,31 @@
     "category": "trivia",
     "difficulty": "easy",
     "question": {
-      "id": "Mata uang resmi Jepang adalah?",
-      "en": "What is the official currency of Japan?"
+      "id": "Simbol unsur kimia Na merujuk pada unsur apa?",
+      "en": "Which chemical element is represented by the symbol Na?"
     },
     "options": {
       "A": {
-        "id": "Won",
-        "en": "Won"
+        "id": "Nikel",
+        "en": "Nickel"
       },
       "B": {
-        "id": "Yuan",
-        "en": "Yuan"
+        "id": "Natrium",
+        "en": "Sodium"
       },
       "C": {
-        "id": "Yen",
-        "en": "Yen"
+        "id": "Nitrogen",
+        "en": "Nitrogen"
       },
       "D": {
-        "id": "Baht",
-        "en": "Baht"
+        "id": "Neon",
+        "en": "Neon"
       }
     },
-    "answer": "C",
+    "answer": "B",
     "explanation": {
-      "id": "Yen adalah mata uang Jepang dengan kode mata uang ISO 4217 JPY.",
-      "en": "The yen is Japan's currency, with ISO 4217 code JPY."
+      "id": "Na adalah simbol kimia natrium, berasal dari nama Latin natrium.",
+      "en": "Na is the chemical symbol for sodium, derived from the Latin name natrium."
     }
   },
   {
@@ -26442,31 +26442,31 @@
     "category": "economics",
     "difficulty": "medium",
     "question": {
-      "id": "Produk Domestik Bruto (PDB) mengukur nilai?",
-      "en": "What does Gross Domestic Product (GDP) measure?"
+      "id": "Dalam pasar persaingan sempurna, perusahaan secara individual umumnya bertindak sebagai apa terhadap harga pasar?",
+      "en": "In perfect competition, how does an individual firm generally behave toward the market price?"
     },
     "options": {
       "A": {
-        "id": "Barang akhir dan jasa yang diproduksi di dalam wilayah ekonomi selama periode tertentu",
-        "en": "Final goods and services produced within an economy during a period"
+        "id": "Price taker",
+        "en": "Price taker"
       },
       "B": {
-        "id": "Seluruh kekayaan warga di luar negeri",
-        "en": "All wealth owned by citizens abroad"
+        "id": "Price maker tunggal",
+        "en": "A sole price maker"
       },
       "C": {
-        "id": "Hanya penerimaan pajak pemerintah",
-        "en": "Government tax revenue only"
+        "id": "Penentu seluruh permintaan",
+        "en": "The setter of all demand"
       },
       "D": {
-        "id": "Jumlah uang tunai di bank",
-        "en": "The amount of cash in banks"
+        "id": "Pengatur kebijakan moneter",
+        "en": "A monetary policy setter"
       }
     },
     "answer": "A",
     "explanation": {
-      "id": "PDB mengukur nilai pasar barang dan jasa akhir yang diproduksi di dalam wilayah suatu negara selama periode tertentu.",
-      "en": "GDP measures the market value of final goods and services produced within a country's borders during a given period."
+      "id": "Dalam model persaingan sempurna, setiap perusahaan terlalu kecil untuk memengaruhi harga pasar sehingga menerima harga yang terbentuk di pasar.",
+      "en": "In the perfect competition model, each firm is too small to influence the market price and therefore takes the prevailing price."
     }
   },
   {
@@ -26794,31 +26794,31 @@
     "category": "geography",
     "difficulty": "medium",
     "question": {
-      "id": "Danau Toba terletak di provinsi?",
-      "en": "Lake Toba is located in which Indonesian province?"
+      "id": "Negara yang dilalui Sungai Nil paling panjang dan memiliki ibu kota Kairo adalah apa?",
+      "en": "Which country, with Cairo as its capital, is crossed by the Nile River?"
     },
     "options": {
       "A": {
-        "id": "Sumatera Utara",
-        "en": "North Sumatra"
+        "id": "Mesir",
+        "en": "Egypt"
       },
       "B": {
-        "id": "Sumatera Barat",
-        "en": "West Sumatra"
+        "id": "Maroko",
+        "en": "Morocco"
       },
       "C": {
-        "id": "Jambi",
-        "en": "Jambi"
+        "id": "Tunisia",
+        "en": "Tunisia"
       },
       "D": {
-        "id": "Riau",
-        "en": "Riau"
+        "id": "Aljazair",
+        "en": "Algeria"
       }
     },
     "answer": "A",
     "explanation": {
-      "id": "Danau Toba berada di Provinsi Sumatera Utara. Danau ini menempati kaldera gunung api besar.",
-      "en": "Lake Toba is in North Sumatra Province. The lake occupies a large volcanic caldera."
+      "id": "Sungai Nil mengalir melalui Mesir dan Kairo terletak di dekat bagian hilir sungai tersebut.",
+      "en": "The Nile flows through Egypt, and Cairo lies near the river's lower reaches."
     }
   },
   {
