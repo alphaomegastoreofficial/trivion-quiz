@@ -24,7 +24,8 @@ function walk(directory) {
 const sourceFiles = [
   "index.html",
   "service-worker.js",
-  ...walk(path.join(root, "src")).map((file) => path.relative(root, file))
+  ...walk(path.join(root, "src")).map((file) => path.relative(root, file)),
+  ...walk(path.join(root, "community")).map((file) => path.relative(root, file))
 ];
 
 const forbiddenPatterns = [
