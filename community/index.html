@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#0b1020">
+  <meta name="description" content="Sampaikan ide, kritik, dan rekomendasi untuk pengembangan TRIVION.">
+  <title>TRIVION Community Voice — Alpha Omega Store</title>
+  <link rel="stylesheet" href="./community.css">
+  <script src="./community.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="./" aria-label="TRIVION Community Voice home">
+      <span class="brand-mark">T.</span><span><strong>TRIVION</strong><small>COMMUNITY VOICE</small></span>
+    </a>
+    <span class="developer">DEVELOPED BY ALPHA OMEGA STORE</span>
+  </header>
+  <main class="shell">
+    <section class="hero">
+      <p class="eyebrow">YOUR IDEAS. YOUR VOICE. OUR NEXT INNOVATION.</p>
+      <h1>Bantu Kami<br><em>Membangun TRIVION.</em></h1>
+      <p class="intro">Punya ide, kritik, saran, atau menemukan masalah? Ceritakan kepada kami. Masukanmu akan menjadi bahan evaluasi untuk membuat TRIVION lebih inovatif, edukatif, nyaman, aman, dan menyenangkan.</p>
+      <a class="primary" href="#pilih-formulir">Sampaikan Rekomendasi <span aria-hidden="true">↗</span></a>
+      <div class="hero-note"><span></span> Terbuka untuk pemain, calon pemain, pelajar, dan komunitas.</div>
+    </section>
+
+    <section class="section" id="pilih-formulir">
+      <div class="section-heading"><p class="eyebrow">CHOOSE YOUR TOPIC</p><h2>Pilih formulir yang sesuai</h2><p>Setiap topik memiliki alamat tersendiri. Semua masukan dirancang untuk dikelola melalui satu sistem terpusat.</p></div>
+      <div class="form-grid">
+        <a class="form-card" href="?form=gameplay"><span class="number">01</span><h3>Fitur & Gameplay</h3><p>Mode permainan, multiplayer, leaderboard, achievement, dan tantangan.</p><b>Buka formulir ↗</b></a>
+        <a class="form-card" href="?form=questions"><span class="number">02</span><h3>Bank Soal & Edukasi</h3><p>Kategori, kualitas pertanyaan, penjelasan, bahasa, dan pengalaman belajar.</p><b>Buka formulir ↗</b></a>
+        <a class="form-card" href="?form=experience"><span class="number">03</span><h3>Tampilan & Pengalaman</h3><p>UI/UX, aksesibilitas, animasi, audio, dan kenyamanan penggunaan.</p><b>Buka formulir ↗</b></a>
+        <a class="form-card" href="?form=security"><span class="number">04</span><h3>Keamanan & Privasi</h3><p>Keamanan akun, perlindungan data, privasi, dan laporan kerentanan.</p><b>Buka formulir ↗</b></a>
+        <a class="form-card" href="?form=bug"><span class="number">05</span><h3>Laporan Bug & Teknis</h3><p>Masalah aplikasi, performa, kompatibilitas perangkat, dan gangguan teknis.</p><b>Buka formulir ↗</b></a>
+        <a class="form-card" href="?form=ideas"><span class="number">06</span><h3>Ide Kreatif Lainnya</h3><p>Monetisasi, komunitas, ide lintas kategori, dan rekomendasi bebas.</p><b>Buka formulir ↗</b></a>
+      </div>
+    </section>
+
+    <section class="section form-section" id="form-section" hidden>
+      <a class="back-link" href="./">← Semua kategori formulir</a>
+      <div class="section-heading"><p class="eyebrow">COMMUNITY SUBMISSION</p><h2 id="form-title">Kirim rekomendasi</h2><p id="form-description">Masukan yang jelas membantu tim memahami kebutuhan pemain.</p></div>
+      <form id="feedback-form" novalidate>
+        <div class="field-row">
+          <label>Nama / nama panggilan <span>Opsional</span><input name="displayName" maxlength="80" autocomplete="nickname" placeholder="Boleh dikosongkan untuk anonim"></label>
+          <label>Email atau kontak <span>Opsional</span><input name="contact" maxlength="160" autocomplete="email" placeholder="Hanya jika ingin dihubungi"></label>
+        </div>
+        <label>Kategori rekomendasi <b>*</b><select name="category" id="category" required></select></label>
+        <label>Judul ide atau laporan <b>*</b><input name="title" required minlength="5" maxlength="120" placeholder="Ringkas dan jelas"></label>
+        <label>Penjelasan lengkap <b>*</b><textarea name="description" required minlength="20" maxlength="5000" rows="6" placeholder="Ceritakan ide, saran, atau masalah yang kamu temukan..."></textarea></label>
+        <label>Masalah yang ingin diselesaikan <span>Opsional</span><textarea name="problem" maxlength="2000" rows="3" placeholder="Masalah atau kebutuhan yang melatarbelakangi ide ini"></textarea></label>
+        <label>Manfaat bagi pemain dan TRIVION <span>Opsional</span><textarea name="benefit" maxlength="2000" rows="3" placeholder="Apa dampak positif yang diharapkan?"></textarea></label>
+        <div class="field-row">
+          <label>Prioritas <span>Opsional</span><select name="priority"><option value="medium">Medium — peningkatan kualitas</option><option value="low">Low — ide tambahan</option><option value="high">High — penting untuk pengalaman pemain</option><option value="critical">Critical — masalah serius / keamanan</option></select></label>
+          <label>Lampiran referensi <span>Opsional · belum aktif</span><input type="file" disabled aria-describedby="attachment-note"><small id="attachment-note">Unggah lampiran akan diaktifkan setelah penyimpanan aman tersedia.</small></label>
+        </div>
+        <label class="check"><input type="checkbox" name="consent" required><span>Saya setuju masukan ini digunakan oleh Alpha Omega Store untuk evaluasi dan pengembangan TRIVION. Saya memahami bahwa masukan tidak menjamin implementasi dan data pribadi tidak akan dipublikasikan. <b>*</b></span></label>
+        <p class="privacy">Jangan mengirim password, OTP, data pembayaran, atau informasi pribadi sensitif. Kontak bersifat opsional.</p>
+        <button class="primary submit" type="submit">Periksa pengiriman <span aria-hidden="true">→</span></button>
+        <p class="form-status" id="form-status" role="status" aria-live="polite">Formulir ini sedang dalam tahap persiapan. Pengiriman publik belum diaktifkan sampai backend dan database aman selesai dikonfigurasi.</p>
+      </form>
+    </section>
+
+    <section class="section process">
+      <div><p class="eyebrow">HOW IT WORKS</p><h2>Setiap masukan melalui evaluasi.</h2><p>Tim akan menilai manfaat, kesesuaian visi, kelayakan teknis, keamanan, biaya, waktu, dan dampak terhadap pengalaman bermain. Tidak semua ide otomatis diterapkan.</p></div>
+      <ol><li><b>Received</b><span>Masukan diterima</span></li><li><b>Under Review</b><span>Ditinjau tim</span></li><li><b>Planned / In Development</b><span>Direncanakan atau dikerjakan</span></li><li><b>Implemented / Rejected</b><span>Keputusan akhir dicatat</span></li></ol>
+    </section>
+  </main>
+  <footer><strong>TRIVION</strong> · THE ULTIMATE QUIZ EXPERIENCE <span>Developed by Alpha Omega Store</span></footer>
+</body>
+</html>

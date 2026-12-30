@@ -28,6 +28,7 @@ jobs:
       - name: Check JavaScript syntax
         run: |
           node --check src/js/app.js
+          node --check community/community.js
           node --check service-worker.js
           node --check scripts/security-check.mjs
 
