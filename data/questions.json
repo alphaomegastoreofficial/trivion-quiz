@@ -21416,33 +21416,33 @@
   {
     "id": "HIS-062",
     "category": "history",
-    "difficulty": "easy",
+    "difficulty": "medium",
     "question": {
-      "id": "Tembok Berlin mulai dibuka pada tahun?",
-      "en": "In what year did the Berlin Wall begin to open?"
+      "id": "Kebijakan glasnost dan perestroika dikaitkan dengan pemimpin Uni Soviet yang mana?",
+      "en": "Which Soviet leader is associated with the policies of glasnost and perestroika?"
     },
     "options": {
       "A": {
-        "id": "1961",
-        "en": "1961"
+        "id": "Joseph Stalin",
+        "en": "Joseph Stalin"
       },
       "B": {
-        "id": "1975",
-        "en": "1975"
+        "id": "Mikhail Gorbachev",
+        "en": "Mikhail Gorbachev"
       },
       "C": {
-        "id": "1989",
-        "en": "1989"
+        "id": "Vladimir Lenin",
+        "en": "Vladimir Lenin"
       },
       "D": {
-        "id": "1999",
-        "en": "1999"
+        "id": "Nikita Khrushchev",
+        "en": "Nikita Khrushchev"
       }
     },
-    "answer": "C",
+    "answer": "B",
     "explanation": {
-      "id": "Pembukaan perbatasan Tembok Berlin pada November 1989 menjadi simbol berakhirnya pembelahan Eropa pada Perang Dingin.",
-      "en": "The opening of the Berlin Wall border in November 1989 became a symbol of the end of Europe's Cold War division."
+      "id": "Mikhail Gorbachev memperkenalkan glasnost (keterbukaan) dan perestroika (restrukturisasi) pada era akhir Uni Soviet.",
+      "en": "Mikhail Gorbachev introduced glasnost (openness) and perestroika (restructuring) during the late Soviet era."
     }
   },
   {
@@ -21674,31 +21674,31 @@
     "category": "geography",
     "difficulty": "easy",
     "question": {
-      "id": "Selat yang memisahkan Pulau Jawa dan Sumatra adalah?",
-      "en": "Which strait separates Java and Sumatra?"
+      "id": "Pulau Komodo termasuk wilayah administratif provinsi mana di Indonesia?",
+      "en": "Komodo Island is administratively part of which Indonesian province?"
     },
     "options": {
       "A": {
-        "id": "Selat Malaka",
-        "en": "Selat Malaka"
+        "id": "Bali",
+        "en": "Bali"
       },
       "B": {
-        "id": "Selat Sunda",
-        "en": "Selat Sunda"
+        "id": "Nusa Tenggara Timur",
+        "en": "East Nusa Tenggara"
       },
       "C": {
-        "id": "Selat Lombok",
-        "en": "Selat Lombok"
+        "id": "Maluku",
+        "en": "Maluku"
       },
       "D": {
-        "id": "Selat Makassar",
-        "en": "Selat Makassar"
+        "id": "Sulawesi Utara",
+        "en": "North Sulawesi"
       }
     },
     "answer": "B",
     "explanation": {
-      "id": "Selat Sunda terletak di antara ujung barat Jawa dan ujung selatan Sumatra.",
-      "en": "The Sunda Strait lies between western Java and southern Sumatra."
+      "id": "Pulau Komodo berada di Kabupaten Manggarai Barat, Provinsi Nusa Tenggara Timur.",
+      "en": "Komodo Island is in West Manggarai Regency, East Nusa Tenggara Province."
     }
   },
   {
@@ -21706,31 +21706,31 @@
     "category": "geography",
     "difficulty": "medium",
     "question": {
-      "id": "Ibu kota negara Kanada adalah?",
-      "en": "What is the capital of Canada?"
+      "id": "Gurun Sahara terutama terletak di kawasan benua mana?",
+      "en": "The Sahara Desert is primarily located on which continent?"
     },
     "options": {
       "A": {
-        "id": "Toronto",
-        "en": "Toronto"
+        "id": "Asia",
+        "en": "Asia"
       },
       "B": {
-        "id": "Vancouver",
-        "en": "Vancouver"
+        "id": "Afrika",
+        "en": "Africa"
       },
       "C": {
-        "id": "Ottawa",
-        "en": "Ottawa"
+        "id": "Australia",
+        "en": "Australia"
       },
       "D": {
-        "id": "Montreal",
-        "en": "Montreal"
+        "id": "Amerika Selatan",
+        "en": "South America"
       }
     },
-    "answer": "C",
+    "answer": "B",
     "explanation": {
-      "id": "Ottawa adalah ibu kota Kanada, meskipun Toronto merupakan kota terbesar.",
-      "en": "Ottawa is Canada's capital, although Toronto is its largest city."
+      "id": "Gurun Sahara membentang luas di Afrika Utara dan merupakan gurun panas terbesar di dunia.",
+      "en": "The Sahara spans much of North Africa and is the world's largest hot desert."
     }
   },
   {
@@ -21866,31 +21866,31 @@
     "category": "math",
     "difficulty": "medium",
     "question": {
-      "id": "Jika 3x + 5 = 20, berapakah nilai x?",
-      "en": "If 3x + 5 = 20, what is x?"
+      "id": "Sebuah segitiga memiliki alas 10 cm dan tinggi 6 cm. Berapa luasnya?",
+      "en": "A triangle has a base of 10 cm and a height of 6 cm. What is its area?"
     },
     "options": {
       "A": {
-        "id": "3",
-        "en": "3"
+        "id": "16 cm²",
+        "en": "16 cm²"
       },
       "B": {
-        "id": "5",
-        "en": "5"
+        "id": "30 cm²",
+        "en": "30 cm²"
       },
       "C": {
-        "id": "7",
-        "en": "7"
+        "id": "60 cm²",
+        "en": "60 cm²"
       },
       "D": {
-        "id": "15",
-        "en": "15"
+        "id": "120 cm²",
+        "en": "120 cm²"
       }
     },
     "answer": "B",
     "explanation": {
-      "id": "Kurangi 5 dari kedua sisi: 3x = 15. Bagi 3: x = 5.",
-      "en": "Subtract 5 from both sides: 3x = 15. Divide by 3: x = 5."
+      "id": "Rumus luas segitiga A = ½ × alas × tinggi. Substitusi: ½ × 10 cm × 6 cm = 30 cm².",
+      "en": "Triangle area formula: A = ½ × base × height. Substitute: ½ × 10 cm × 6 cm = 30 cm²."
     }
   },
   {
@@ -21898,31 +21898,31 @@
     "category": "math",
     "difficulty": "medium",
     "question": {
-      "id": "Berapakah 15% dari 200?",
-      "en": "What is 15% of 200?"
+      "id": "Sebuah toko membeli barang Rp120.000 dan menjualnya Rp150.000. Berapa keuntungan kotor per barang?",
+      "en": "A shop buys an item for Rp120,000 and sells it for Rp150,000. What is the gross profit per item?"
     },
     "options": {
       "A": {
-        "id": "15",
-        "en": "15"
+        "id": "Rp20.000",
+        "en": "Rp20,000"
       },
       "B": {
-        "id": "20",
-        "en": "20"
+        "id": "Rp25.000",
+        "en": "Rp25,000"
       },
       "C": {
-        "id": "30",
-        "en": "30"
+        "id": "Rp30.000",
+        "en": "Rp30,000"
       },
       "D": {
-        "id": "35",
-        "en": "35"
+        "id": "Rp35.000",
+        "en": "Rp35,000"
       }
     },
     "answer": "C",
     "explanation": {
-      "id": "Rumus: persentase × nilai. 15% × 200 = 0,15 × 200 = 30.",
-      "en": "Formula: percentage × value. 15% × 200 = 0.15 × 200 = 30."
+      "id": "Keuntungan kotor = harga jual − harga beli = Rp150.000 − Rp120.000 = Rp30.000 per barang.",
+      "en": "Gross profit = selling price − purchase cost = Rp150,000 − Rp120,000 = Rp30,000 per item."
     }
   },
   {
@@ -22058,31 +22058,31 @@
     "category": "math",
     "difficulty": "medium",
     "question": {
-      "id": "Sebuah barang seharga Rp80.000 mendapat diskon 25%. Berapa harga setelah diskon?",
-      "en": "An item costs Rp80,000 and receives a 25% discount. What is the discounted price?"
+      "id": "Berapa nilai 2³ + 3²?",
+      "en": "What is the value of 2³ + 3²?"
     },
     "options": {
       "A": {
-        "id": "Rp20.000",
-        "en": "Rp20.000"
+        "id": "13",
+        "en": "13"
       },
       "B": {
-        "id": "Rp55.000",
-        "en": "Rp55.000"
+        "id": "17",
+        "en": "17"
       },
       "C": {
-        "id": "Rp60.000",
-        "en": "Rp60.000"
+        "id": "25",
+        "en": "25"
       },
       "D": {
-        "id": "Rp65.000",
-        "en": "Rp65.000"
+        "id": "36",
+        "en": "36"
       }
     },
-    "answer": "C",
+    "answer": "B",
     "explanation": {
-      "id": "Diskon = 25% × Rp80.000 = Rp20.000. Harga akhir = Rp80.000 − Rp20.000 = Rp60.000.",
-      "en": "Discount = 25% × Rp80,000 = Rp20,000. Final price = Rp80,000 − Rp20,000 = Rp60,000."
+      "id": "Hitung pangkat terlebih dahulu: 2³ = 8 dan 3² = 9. Jumlahnya 8 + 9 = 17.",
+      "en": "Evaluate the powers first: 2³ = 8 and 3² = 9. Their sum is 8 + 9 = 17."
     }
   },
   {
@@ -22122,31 +22122,31 @@
     "category": "math",
     "difficulty": "medium",
     "question": {
-      "id": "Sebuah kendaraan menempuh 150 km dalam 3 jam. Berapa kecepatan rata-ratanya?",
-      "en": "A vehicle travels 150 km in 3 hours. What is its average speed?"
+      "id": "Sebuah lingkaran memiliki jari-jari 7 cm. Berapa kelilingnya jika π = 22/7?",
+      "en": "A circle has a radius of 7 cm. What is its circumference if π = 22/7?"
     },
     "options": {
       "A": {
-        "id": "30 km/jam",
-        "en": "30 km/jam"
+        "id": "22 cm",
+        "en": "22 cm"
       },
       "B": {
-        "id": "45 km/jam",
-        "en": "45 km/jam"
+        "id": "44 cm",
+        "en": "44 cm"
       },
       "C": {
-        "id": "50 km/jam",
-        "en": "50 km/jam"
+        "id": "49 cm",
+        "en": "49 cm"
       },
       "D": {
-        "id": "60 km/jam",
-        "en": "60 km/jam"
+        "id": "154 cm",
+        "en": "154 cm"
       }
     },
-    "answer": "C",
+    "answer": "B",
     "explanation": {
-      "id": "Rumus kecepatan v = jarak ÷ waktu. v = 150 km ÷ 3 jam = 50 km/jam.",
-      "en": "Speed formula v = distance ÷ time. v = 150 km ÷ 3 h = 50 km/h."
+      "id": "Rumus keliling lingkaran K = 2πr. Substitusi: 2 × 22/7 × 7 cm = 44 cm.",
+      "en": "Circle circumference formula: C = 2πr. Substitute: 2 × 22/7 × 7 cm = 44 cm."
     }
   },
   {
@@ -22186,31 +22186,31 @@
     "category": "nature",
     "difficulty": "easy",
     "question": {
-      "id": "Hewan mamalia yang bertelur termasuk kelompok?",
-      "en": "Egg-laying mammals belong to which group?"
+      "id": "Hewan yang mengalami perubahan bentuk melalui tahap telur, larva, pupa, dan dewasa mengalami metamorfosis jenis apa?",
+      "en": "An animal that develops through egg, larva, pupa, and adult stages undergoes which type of metamorphosis?"
     },
     "options": {
       "A": {
-        "id": "Marsupial",
-        "en": "Marsupial"
+        "id": "Metamorfosis sempurna",
+        "en": "Complete metamorphosis"
       },
       "B": {
-        "id": "Monotremata",
-        "en": "Monotremata"
+        "id": "Metamorfosis tidak sempurna",
+        "en": "Incomplete metamorphosis"
       },
       "C": {
-        "id": "Primata",
-        "en": "Primata"
+        "id": "Regenerasi",
+        "en": "Regeneration"
       },
       "D": {
-        "id": "Cetacea",
-        "en": "Cetacea"
+        "id": "Fragmentasi",
+        "en": "Fragmentation"
       }
     },
-    "answer": "B",
+    "answer": "A",
     "explanation": {
-      "id": "Monotremata adalah mamalia yang bertelur, contohnya platipus dan ekidna.",
-      "en": "Monotremes are egg-laying mammals, including the platypus and echidnas."
+      "id": "Metamorfosis sempurna memiliki empat tahap berbeda: telur, larva, pupa, dan imago atau dewasa.",
+      "en": "Complete metamorphosis has four distinct stages: egg, larva, pupa, and adult."
     }
   },
   {
@@ -22346,31 +22346,31 @@
     "category": "nature",
     "difficulty": "medium",
     "question": {
-      "id": "Apa peran utama dekomposer dalam ekosistem?",
-      "en": "What is the main role of decomposers in an ecosystem?"
+      "id": "Zona laut yang masih menerima cahaya cukup untuk fotosintesis disebut zona apa?",
+      "en": "What is the ocean zone that receives enough light for photosynthesis called?"
     },
     "options": {
       "A": {
-        "id": "Menghasilkan cahaya matahari",
-        "en": "Menghasilkan cahaya matahari"
+        "id": "Zona afotik",
+        "en": "Aphotic zone"
       },
       "B": {
-        "id": "Menguraikan bahan organik dan mendaur ulang nutrien",
-        "en": "Menguraikan bahan organik dan mendaur ulang nutrien"
+        "id": "Zona fotik",
+        "en": "Photic zone"
       },
       "C": {
-        "id": "Menghentikan fotosintesis",
-        "en": "Menghentikan fotosintesis"
+        "id": "Zona hadal",
+        "en": "Hadal zone"
       },
       "D": {
-        "id": "Mengubah air menjadi oksigen",
-        "en": "Mengubah air menjadi oksigen"
+        "id": "Zona bentik dalam",
+        "en": "Deep benthic zone"
       }
     },
     "answer": "B",
     "explanation": {
-      "id": "Dekomposer seperti bakteri dan jamur menguraikan sisa organisme sehingga nutrien kembali ke lingkungan.",
-      "en": "Decomposers such as bacteria and fungi break down remains, returning nutrients to the environment."
+      "id": "Zona fotik adalah lapisan perairan yang menerima cahaya memadai untuk mendukung fotosintesis organisme seperti fitoplankton.",
+      "en": "The photic zone receives enough light to support photosynthesis by organisms such as phytoplankton."
     }
   },
   {
@@ -22858,31 +22858,31 @@
     "category": "sports",
     "difficulty": "easy",
     "question": {
-      "id": "Dalam bola basket, berapa poin nilai tembakan bebas yang berhasil?",
-      "en": "How many points is a successful free throw worth in basketball?"
+      "id": "Dalam tenis, istilah love menunjukkan skor berapa?",
+      "en": "In tennis scoring, what numerical score does the term love represent?"
     },
     "options": {
       "A": {
-        "id": "1",
-        "en": "1"
+        "id": "Nol",
+        "en": "Zero"
       },
       "B": {
-        "id": "2",
-        "en": "2"
+        "id": "Lima belas",
+        "en": "Fifteen"
       },
       "C": {
-        "id": "3",
-        "en": "3"
+        "id": "Tiga puluh",
+        "en": "Thirty"
       },
       "D": {
-        "id": "4",
-        "en": "4"
+        "id": "Empat puluh",
+        "en": "Forty"
       }
     },
     "answer": "A",
     "explanation": {
-      "id": "Tembakan bebas yang sah bernilai satu poin.",
-      "en": "A successful free throw is worth one point."
+      "id": "Dalam sistem skor tenis, love berarti nol poin untuk pemain atau pasangan yang bersangkutan.",
+      "en": "In tennis scoring, love means zero points for the player or pair concerned."
     }
   },
   {
@@ -23178,8 +23178,8 @@
     "category": "trivia",
     "difficulty": "easy",
     "question": {
-      "id": "Berapa jumlah sisi pada segi enam?",
-      "en": "How many sides does a hexagon have?"
+      "id": "Berapakah jumlah pemain dari satu tim bola voli yang berada di lapangan saat permainan berlangsung?",
+      "en": "How many players from one volleyball team are on the court during play?"
     },
     "options": {
       "A": {
@@ -23201,8 +23201,8 @@
     },
     "answer": "B",
     "explanation": {
-      "id": "Awalan heksa berarti enam, sehingga segi enam memiliki enam sisi.",
-      "en": "The prefix hexa means six, so a hexagon has six sides."
+      "id": "Dalam bola voli indoor standar, setiap tim memainkan enam pemain di lapangan.",
+      "en": "In standard indoor volleyball, each team has six players on the court."
     }
   },
   {
@@ -23274,31 +23274,31 @@
     "category": "trivia",
     "difficulty": "easy",
     "question": {
-      "id": "Apa nama alat untuk mengukur suhu?",
-      "en": "What instrument is used to measure temperature?"
+      "id": "Apa nama proses ilmiah untuk memisahkan campuran berdasarkan perbedaan titik didih?",
+      "en": "What scientific process separates a mixture based on differences in boiling points?"
     },
     "options": {
       "A": {
-        "id": "Barometer",
-        "en": "Barometer"
+        "id": "Filtrasi",
+        "en": "Filtration"
       },
       "B": {
-        "id": "Termometer",
-        "en": "Termometer"
+        "id": "Distilasi",
+        "en": "Distillation"
       },
       "C": {
-        "id": "Higrometer",
-        "en": "Higrometer"
+        "id": "Kromatografi",
+        "en": "Chromatography"
       },
       "D": {
-        "id": "Anemometer",
-        "en": "Anemometer"
+        "id": "Dekantasi",
+        "en": "Decantation"
       }
     },
     "answer": "B",
     "explanation": {
-      "id": "Termometer digunakan untuk mengukur suhu.",
-      "en": "A thermometer is used to measure temperature."
+      "id": "Distilasi memisahkan komponen campuran dengan penguapan dan pengembunan berdasarkan perbedaan volatilitas atau titik didih.",
+      "en": "Distillation separates mixture components through evaporation and condensation based on differences in volatility or boiling points."
     }
   },
   {
