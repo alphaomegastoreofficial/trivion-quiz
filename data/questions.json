@@ -11416,33 +11416,33 @@
   {
     "id": "HIS-032",
     "category": "history",
-    "difficulty": "easy",
+    "difficulty": "medium",
     "question": {
-      "id": "Konferensi Asia-Afrika tahun 1955 diselenggarakan di kota mana?",
-      "en": "In which city was the 1955 Asian-African Conference held?"
+      "id": "Siapa ketua delegasi Indonesia dalam Konferensi Asia-Afrika 1955?",
+      "en": "Who led Indonesia's delegation at the 1955 Asian-African Conference?"
     },
     "options": {
       "A": {
-        "id": "Bandung",
-        "en": "Bandung"
+        "id": "Ali Sastroamidjojo",
+        "en": "Ali Sastroamidjojo"
       },
       "B": {
-        "id": "Jakarta",
-        "en": "Jakarta"
+        "id": "Mohammad Natsir",
+        "en": "Mohammad Natsir"
       },
       "C": {
-        "id": "Yogyakarta",
-        "en": "Yogyakarta"
+        "id": "Sutan Sjahrir",
+        "en": "Sutan Sjahrir"
       },
       "D": {
-        "id": "Surabaya",
-        "en": "Surabaya"
+        "id": "Adam Malik",
+        "en": "Adam Malik"
       }
     },
     "answer": "A",
     "explanation": {
-      "id": "Konferensi Asia-Afrika berlangsung di Bandung pada April 1955 dan menjadi tonggak solidaritas negara Asia-Afrika.",
-      "en": "The Asian-African Conference took place in Bandung in April 1955 and became a milestone in Asian-African solidarity."
+      "id": "Perdana Menteri Ali Sastroamidjojo memimpin peran Indonesia sebagai tuan rumah dan tokoh penting konferensi 1955.",
+      "en": "Prime Minister Ali Sastroamidjojo led Indonesia's role as host and was a key figure at the 1955 conference."
     }
   },
   {
@@ -11834,63 +11834,63 @@
     "category": "nature",
     "difficulty": "easy",
     "question": {
-      "id": "Apa istilah untuk hubungan ketika kedua organisme memperoleh manfaat?",
-      "en": "What is the term for a relationship in which both organisms benefit?"
+      "id": "Organisme yang menguraikan sisa makhluk hidup menjadi zat sederhana disebut apa?",
+      "en": "What are organisms that break down dead matter into simpler substances called?"
     },
     "options": {
       "A": {
-        "id": "Parasitisme",
-        "en": "Parasitism"
+        "id": "Produsen",
+        "en": "Producers"
       },
       "B": {
-        "id": "Kompetisi",
-        "en": "Competition"
+        "id": "Dekomposer",
+        "en": "Decomposers"
       },
       "C": {
-        "id": "Predasi",
-        "en": "Predation"
+        "id": "Konsumen primer",
+        "en": "Primary consumers"
       },
       "D": {
-        "id": "Mutualisme",
-        "en": "Mutualism"
+        "id": "Predator puncak",
+        "en": "Apex predators"
       }
     },
-    "answer": "D",
+    "answer": "B",
     "explanation": {
-      "id": "Dalam mutualisme, kedua organisme memperoleh manfaat dari interaksi tersebut.",
-      "en": "In mutualism, both organisms benefit from the interaction."
+      "id": "Dekomposer seperti bakteri dan jamur menguraikan bahan organik sehingga unsur hara kembali ke ekosistem.",
+      "en": "Decomposers such as bacteria and fungi break down organic matter, returning nutrients to ecosystems."
     }
   },
   {
     "id": "NAT-029",
     "category": "nature",
-    "difficulty": "easy",
+    "difficulty": "medium",
     "question": {
-      "id": "Lapisan atmosfer tempat sebagian besar fenomena cuaca berlangsung adalah?",
-      "en": "In which atmospheric layer does most weather occur?"
+      "id": "Lapisan ozon yang menyerap sebagian besar radiasi ultraviolet berenergi tinggi terutama berada di lapisan atmosfer mana?",
+      "en": "In which atmospheric layer is the ozone layer that absorbs much of the Sun's high-energy ultraviolet radiation mainly found?"
     },
     "options": {
       "A": {
-        "id": "Mesosfer",
-        "en": "Mesosphere"
-      },
-      "B": {
-        "id": "Termosfer",
-        "en": "Thermosphere"
-      },
-      "C": {
         "id": "Troposfer",
         "en": "Troposphere"
       },
-      "D": {
+      "B": {
         "id": "Stratosfer",
         "en": "Stratosphere"
+      },
+      "C": {
+        "id": "Mesosfer",
+        "en": "Mesosphere"
+      },
+      "D": {
+        "id": "Eksosfer",
+        "en": "Exosphere"
       }
     },
-    "answer": "C",
+    "answer": "B",
     "explanation": {
-      "id": "Sebagian besar awan, hujan, dan peristiwa cuaca berlangsung di troposfer.",
-      "en": "Most clouds, rain, and weather events occur in the troposphere."
+      "id": "Konsentrasi ozon terbesar berada di stratosfer dan menyerap sebagian besar radiasi UV-B serta hampir seluruh UV-C Matahari.",
+      "en": "The highest ozone concentrations occur in the stratosphere, absorbing most solar UV-B and nearly all UV-C radiation."
     }
   },
   {
@@ -12250,31 +12250,31 @@
     "category": "culture",
     "difficulty": "medium",
     "question": {
-      "id": "Apa fungsi utama museum dalam pelestarian budaya?",
-      "en": "What is a museum's main role in cultural preservation?"
+      "id": "Dalam seni pertunjukan wayang kulit Jawa, dalang terutama bertugas melakukan apa?",
+      "en": "In Javanese wayang kulit performances, what is the dalang primarily responsible for?"
     },
     "options": {
       "A": {
-        "id": "Mengubah semua koleksi menjadi barang dagangan",
-        "en": "Turn every collection into merchandise"
+        "id": "Membuat gamelan",
+        "en": "Making gamelan instruments"
       },
       "B": {
-        "id": "Membatasi akses pengetahuan",
-        "en": "Restrict access to knowledge"
+        "id": "Mengatur tata cahaya gedung",
+        "en": "Managing venue lighting"
       },
       "C": {
-        "id": "Mengumpulkan, merawat, meneliti, dan mengomunikasikan koleksi warisan",
-        "en": "Collect, preserve, research, and communicate heritage collections"
+        "id": "Memainkan wayang dan menyampaikan cerita",
+        "en": "Manipulating the puppets and narrating the story"
       },
       "D": {
-        "id": "Menghilangkan benda bersejarah",
-        "en": "Eliminate historical objects"
+        "id": "Menjual tiket pertunjukan",
+        "en": "Selling performance tickets"
       }
     },
     "answer": "C",
     "explanation": {
-      "id": "Museum menjaga koleksi dan menyampaikan pengetahuan kepada masyarakat melalui konservasi, penelitian, dan edukasi.",
-      "en": "Museums care for collections and share knowledge with the public through conservation, research, and education."
+      "id": "Dalang menggerakkan tokoh wayang, mengisi suara, dan memandu alur cerita pertunjukan.",
+      "en": "The dalang manipulates the puppets, voices characters, and guides the performance's narrative."
     }
   },
   {
@@ -12570,31 +12570,31 @@
     "category": "trivia",
     "difficulty": "easy",
     "question": {
-      "id": "Berapa jumlah sisi pada segi enam?",
-      "en": "How many sides does a hexagon have?"
+      "id": "Bangun datar dengan tiga sisi disebut apa?",
+      "en": "What is a polygon with three sides called?"
     },
     "options": {
       "A": {
-        "id": "Enam",
-        "en": "Six"
+        "id": "Segitiga",
+        "en": "Triangle"
       },
       "B": {
-        "id": "Lima",
-        "en": "Five"
+        "id": "Segi empat",
+        "en": "Quadrilateral"
       },
       "C": {
-        "id": "Tujuh",
-        "en": "Seven"
+        "id": "Segi lima",
+        "en": "Pentagon"
       },
       "D": {
-        "id": "Delapan",
-        "en": "Eight"
+        "id": "Segi enam",
+        "en": "Hexagon"
       }
     },
     "answer": "A",
     "explanation": {
-      "id": "Awalan heksa berarti enam; segi enam memiliki enam sisi.",
-      "en": "The prefix hexa means six; a hexagon has six sides."
+      "id": "Segitiga adalah poligon yang memiliki tiga sisi dan tiga sudut.",
+      "en": "A triangle is a polygon with three sides and three angles."
     }
   },
   {
@@ -15258,31 +15258,31 @@
     "category": "history",
     "difficulty": "hard",
     "question": {
-      "id": "Tahun Revolusi Prancis dimulai?",
-      "en": "In what year did the French Revolution begin?"
+      "id": "Peristiwa apa yang menjadi pemicu langsung penyerbuan Bastille pada 14 Juli 1789?",
+      "en": "What immediate event helped trigger the storming of the Bastille on 14 July 1789?"
     },
     "options": {
       "A": {
-        "id": "1945",
-        "en": "1945"
+        "id": "Krisis politik dan kekhawatiran rakyat terhadap tindakan kerajaan",
+        "en": "Political crisis and popular fears of royal action"
       },
       "B": {
-        "id": "1789",
-        "en": "1789"
+        "id": "Penandatanganan Magna Carta",
+        "en": "The signing of the Magna Carta"
       },
       "C": {
-        "id": "Dapunta Hyang",
-        "en": "Dapunta Hyang"
+        "id": "Penyatuan Jerman",
+        "en": "German unification"
       },
       "D": {
-        "id": "Soekarno",
-        "en": "Soekarno"
+        "id": "Kongres Wina",
+        "en": "The Congress of Vienna"
       }
     },
-    "answer": "B",
+    "answer": "A",
     "explanation": {
-      "id": "Jawaban yang tepat adalah 1789. Konsep ini penting untuk memahami tahun revolusi prancis dimulai.",
-      "en": "The correct answer is 1789. This concept is important for understanding in what year did the french revolution begin."
+      "id": "Ketegangan di Paris meningkat di tengah krisis politik dan kekhawatiran bahwa pasukan kerajaan akan menindak warga serta Majelis Nasional.",
+      "en": "Tensions in Paris escalated amid political crisis and fears that royal troops would move against residents and the National Assembly."
     }
   },
   {
@@ -16186,31 +16186,31 @@
     "category": "geography",
     "difficulty": "hard",
     "question": {
-      "id": "Ibu kota Provinsi Sumatera Selatan?",
-      "en": "What is the capital of South Sumatra Province?"
+      "id": "Sungai terpanjang yang mengalir melalui wilayah Provinsi Sumatera Selatan adalah sungai apa?",
+      "en": "Which major river flows through South Sumatra Province?"
     },
     "options": {
       "A": {
-        "id": "Buenos Aires",
-        "en": "Buenos Aires"
+        "id": "Sungai Musi",
+        "en": "Musi River"
       },
       "B": {
-        "id": "Danau Toba",
-        "en": "Lake Toba"
+        "id": "Sungai Kapuas",
+        "en": "Kapuas River"
       },
       "C": {
-        "id": "Nairobi",
-        "en": "Nairobi"
+        "id": "Sungai Mahakam",
+        "en": "Mahakam River"
       },
       "D": {
-        "id": "Palembang",
-        "en": "Palembang"
+        "id": "Sungai Brantas",
+        "en": "Brantas River"
       }
     },
-    "answer": "D",
+    "answer": "A",
     "explanation": {
-      "id": "Jawaban yang tepat adalah Palembang. Konsep ini penting untuk memahami ibu kota provinsi sumatera selatan.",
-      "en": "The correct answer is Palembang. This concept is important for understanding what is the capital of south sumatra province."
+      "id": "Sungai Musi merupakan sungai utama Sumatera Selatan dan mengalir melalui Kota Palembang.",
+      "en": "The Musi is South Sumatra's principal river and flows through Palembang."
     }
   },
   {
@@ -17162,31 +17162,31 @@
     "category": "nature",
     "difficulty": "hard",
     "question": {
-      "id": "Apa penyebab utama pasang surut laut?",
-      "en": "What is the main cause of ocean tides?"
+      "id": "Fenomena upwelling di laut dapat meningkatkan produktivitas perairan karena membawa apa ke permukaan?",
+      "en": "Why can ocean upwelling increase marine productivity?"
     },
     "options": {
       "A": {
-        "id": "Menyerap energi cahaya",
-        "en": "Absorb light energy"
+        "id": "Air hangat miskin nutrien dari permukaan",
+        "en": "Warm, nutrient-poor surface water"
       },
       "B": {
-        "id": "Tarikan gravitasi Bulan dan Matahari",
-        "en": "Gravitational pull of the Moon and Sun"
+        "id": "Air dalam yang kaya nutrien",
+        "en": "Nutrient-rich deep water"
       },
       "C": {
-        "id": "Energi angin",
-        "en": "Wind energy"
+        "id": "Air tawar dari gletser",
+        "en": "Fresh water from glaciers"
       },
       "D": {
-        "id": "Hidrofita",
-        "en": "Hydrophytes"
+        "id": "Gelembung oksigen murni",
+        "en": "Pure oxygen bubbles"
       }
     },
     "answer": "B",
     "explanation": {
-      "id": "Jawaban yang tepat adalah Tarikan gravitasi Bulan dan Matahari. Konsep ini penting untuk memahami apa penyebab utama pasang surut laut.",
-      "en": "The correct answer is Gravitational pull of the Moon and Sun. This concept is important for understanding what is the main cause of ocean tides."
+      "id": "Upwelling membawa air laut dalam yang kaya nutrien ke zona bercahaya, mendukung fitoplankton dan rantai makanan.",
+      "en": "Upwelling brings nutrient-rich deep water into the sunlit zone, supporting phytoplankton and the food web."
     }
   },
   {
@@ -17514,31 +17514,31 @@
     "category": "nature",
     "difficulty": "medium",
     "question": {
-      "id": "Apa gas rumah kaca utama dari pembakaran bahan bakar fosil?",
-      "en": "Which major greenhouse gas is released by burning fossil fuels?"
+      "id": "Proses ketika tumbuhan melepaskan uap air melalui stomata daun disebut apa?",
+      "en": "What is the process by which plants release water vapor through leaf stomata called?"
     },
     "options": {
       "A": {
-        "id": "Metamorfosis",
-        "en": "Metamorphosis"
+        "id": "Transpirasi",
+        "en": "Transpiration"
       },
       "B": {
-        "id": "Batuan beku",
-        "en": "Igneous rocks"
+        "id": "Fotosintesis",
+        "en": "Photosynthesis"
       },
       "C": {
-        "id": "Karbon dioksida",
-        "en": "Carbon dioxide"
+        "id": "Fermentasi",
+        "en": "Fermentation"
       },
       "D": {
-        "id": "Menyerap energi cahaya",
-        "en": "Absorb light energy"
+        "id": "Fiksasi nitrogen",
+        "en": "Nitrogen fixation"
       }
     },
-    "answer": "C",
+    "answer": "A",
     "explanation": {
-      "id": "Jawaban yang tepat adalah Karbon dioksida. Konsep ini penting untuk memahami apa gas rumah kaca utama dari pembakaran bahan bakar fosil.",
-      "en": "The correct answer is Carbon dioxide. This concept is important for understanding which major greenhouse gas is released by burning fossil fuels."
+      "id": "Transpirasi adalah kehilangan air sebagai uap, terutama melalui stomata, dan membantu pergerakan air dalam tumbuhan.",
+      "en": "Transpiration is water loss as vapor, mainly through stomata, and helps drive water movement through plants."
     }
   },
   {
@@ -19178,31 +19178,31 @@
     "category": "trivia",
     "difficulty": "hard",
     "question": {
-      "id": "Berapa jumlah sisi pada oktagon?",
-      "en": "How many sides does an octagon have?"
+      "id": "Berapa jumlah bulan dalam satu tahun kalender Masehi biasa?",
+      "en": "How many months are in a common Gregorian calendar year?"
     },
     "options": {
       "A": {
-        "id": "Au",
-        "en": "Au"
+        "id": "10",
+        "en": "10"
       },
       "B": {
-        "id": "Proxima Centauri",
-        "en": "Proxima Centauri"
+        "id": "11",
+        "en": "11"
       },
       "C": {
-        "id": "8",
-        "en": "8"
+        "id": "12",
+        "en": "12"
       },
       "D": {
-        "id": "Madrid",
-        "en": "Madrid"
+        "id": "13",
+        "en": "13"
       }
     },
     "answer": "C",
     "explanation": {
-      "id": "Jawaban yang tepat adalah 8. Konsep ini penting untuk memahami berapa jumlah sisi pada oktagon.",
-      "en": "The correct answer is 8. This concept is important for understanding how many sides does an octagon have."
+      "id": "Satu tahun kalender Masehi terdiri dari 12 bulan, baik tahun biasa maupun tahun kabisat.",
+      "en": "A Gregorian calendar year has 12 months, in both common and leap years."
     }
   },
   {
@@ -19274,31 +19274,31 @@
     "category": "trivia",
     "difficulty": "hard",
     "question": {
-      "id": "Apa nama planet yang dikenal sebagai Planet Merah?",
-      "en": "Which planet is known as the Red Planet?"
+      "id": "Apa nama satelit alami terbesar yang mengorbit planet Saturnus?",
+      "en": "What is the name of the largest natural satellite orbiting Saturn?"
     },
     "options": {
       "A": {
-        "id": "Merah",
-        "en": "Red"
+        "id": "Europa",
+        "en": "Europa"
       },
       "B": {
+        "id": "Titan",
+        "en": "Titan"
+      },
+      "C": {
         "id": "Phobos",
         "en": "Phobos"
       },
-      "C": {
-        "id": "8",
-        "en": "8"
-      },
       "D": {
-        "id": "Mars",
-        "en": "Mars"
+        "id": "Ganymede",
+        "en": "Ganymede"
       }
     },
-    "answer": "D",
+    "answer": "B",
     "explanation": {
-      "id": "Jawaban yang tepat adalah Mars. Konsep ini penting untuk memahami apa nama planet yang dikenal sebagai planet merah.",
-      "en": "The correct answer is Mars. This concept is important for understanding which planet is known as the red planet."
+      "id": "Titan adalah satelit terbesar Saturnus dan memiliki atmosfer tebal yang didominasi nitrogen.",
+      "en": "Titan is Saturn's largest moon and has a thick atmosphere dominated by nitrogen."
     }
   },
   {
@@ -19306,31 +19306,31 @@
     "category": "trivia",
     "difficulty": "easy",
     "question": {
-      "id": "Apa satuan dasar SI untuk massa?",
-      "en": "What is the SI base unit of mass?"
+      "id": "Simbol kimia Fe mewakili unsur apa?",
+      "en": "Which element is represented by the chemical symbol Fe?"
     },
     "options": {
       "A": {
-        "id": "Franc Swiss",
-        "en": "Swiss franc"
+        "id": "Fluorin",
+        "en": "Fluorine"
       },
       "B": {
-        "id": "Afrika",
-        "en": "Africa"
+        "id": "Fermium",
+        "en": "Fermium"
       },
       "C": {
-        "id": "Kilogram",
-        "en": "Kilogram"
+        "id": "Besi",
+        "en": "Iron"
       },
       "D": {
-        "id": "12",
-        "en": "12"
+        "id": "Fosfor",
+        "en": "Phosphorus"
       }
     },
     "answer": "C",
     "explanation": {
-      "id": "Jawaban yang tepat adalah Kilogram. Konsep ini penting untuk memahami apa satuan dasar si untuk massa.",
-      "en": "The correct answer is Kilogram. This concept is important for understanding what is the si base unit of mass."
+      "id": "Fe berasal dari nama Latin ferrum dan merupakan simbol kimia untuk besi.",
+      "en": "Fe comes from the Latin word ferrum and is the chemical symbol for iron."
     }
   },
   {
