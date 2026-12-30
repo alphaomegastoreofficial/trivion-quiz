@@ -5178,31 +5178,31 @@
     "category": "general",
     "difficulty": "easy",
     "question": {
-      "id": "Berapakah jumlah sisi pada sebuah segi enam?",
-      "en": "How many sides does a hexagon have?"
+      "id": "Alat musik tradisional angklung berasal dari provinsi mana?",
+      "en": "Which Indonesian province is traditionally associated with the angklung?"
     },
     "options": {
       "A": {
-        "id": "5",
-        "en": "5"
+        "id": "Jawa Barat",
+        "en": "West Java"
       },
       "B": {
-        "id": "6",
-        "en": "6"
+        "id": "Sumatera Barat",
+        "en": "West Sumatra"
       },
       "C": {
-        "id": "7",
-        "en": "7"
+        "id": "Bali",
+        "en": "Bali"
       },
       "D": {
-        "id": "8",
-        "en": "8"
+        "id": "Sulawesi Selatan",
+        "en": "South Sulawesi"
       }
     },
-    "answer": "B",
+    "answer": "A",
     "explanation": {
-      "id": "Awalan Yunani “hexa” berarti enam, sehingga segi enam memiliki enam sisi.",
-      "en": "The Greek prefix “hexa” means six, so a hexagon has six sides."
+      "id": "Angklung merupakan alat musik bambu yang kuat kaitannya dengan budaya Sunda di Jawa Barat.",
+      "en": "The angklung is a bamboo instrument strongly associated with Sundanese culture in West Java."
     }
   },
   {
@@ -6522,31 +6522,31 @@
     "category": "science",
     "difficulty": "medium",
     "question": {
-      "id": "Apa nama perubahan wujud dari gas menjadi cair?",
-      "en": "What is the change of state from gas to liquid called?"
+      "id": "Partikel bermuatan negatif yang mengelilingi inti atom disebut apa?",
+      "en": "What are the negatively charged particles surrounding an atomic nucleus called?"
     },
     "options": {
       "A": {
-        "id": "kondensasi",
-        "en": "condensation"
+        "id": "Proton",
+        "en": "Protons"
       },
       "B": {
-        "id": "sublimasi",
-        "en": "sublimation"
+        "id": "Neutron",
+        "en": "Neutrons"
       },
       "C": {
-        "id": "deposisi",
-        "en": "deposition"
+        "id": "Elektron",
+        "en": "Electrons"
       },
       "D": {
-        "id": "peleburan",
-        "en": "melting"
+        "id": "Foton",
+        "en": "Photons"
       }
     },
-    "answer": "A",
+    "answer": "C",
     "explanation": {
-      "id": "Kondensasi terjadi ketika gas kehilangan energi termal dan berubah menjadi cairan.",
-      "en": "Condensation occurs when a gas loses thermal energy and becomes a liquid."
+      "id": "Elektron memiliki muatan listrik negatif dan berada pada orbital di sekitar inti atom.",
+      "en": "Electrons carry a negative electric charge and occupy orbitals around the atomic nucleus."
     }
   },
   {
@@ -6778,31 +6778,31 @@
     "category": "history",
     "difficulty": "medium",
     "question": {
-      "id": "Siapa presiden pertama Republik Indonesia?",
-      "en": "Who was the first president of the Republic of Indonesia?"
+      "id": "Dokumen yang dibacakan saat Proklamasi Kemerdekaan Indonesia dikenal sebagai apa?",
+      "en": "What is the document read during Indonesia's independence proclamation commonly called?"
     },
     "options": {
       "A": {
-        "id": "Soekarno",
-        "en": "Soekarno"
+        "id": "Teks Proklamasi",
+        "en": "Proclamation text"
       },
       "B": {
-        "id": "Mohammad Hatta",
-        "en": "Mohammad Hatta"
+        "id": "Sumpah Pemuda",
+        "en": "Youth Pledge"
       },
       "C": {
-        "id": "Sutan Sjahrir",
-        "en": "Sutan Sjahrir"
+        "id": "Piagam Jakarta",
+        "en": "Jakarta Charter"
       },
       "D": {
-        "id": "Soeharto",
-        "en": "Soeharto"
+        "id": "Dekrit Presiden",
+        "en": "Presidential Decree"
       }
     },
     "answer": "A",
     "explanation": {
-      "id": "Soekarno menjabat sebagai presiden pertama Indonesia setelah kemerdekaan.",
-      "en": "Soekarno served as Indonesia's first president after independence."
+      "id": "Teks Proklamasi menyatakan kemerdekaan Indonesia dan dibacakan pada 17 Agustus 1945.",
+      "en": "The Proclamation text declared Indonesia's independence and was read on 17 August 1945."
     }
   },
   {
@@ -6938,31 +6938,31 @@
     "category": "history",
     "difficulty": "medium",
     "question": {
-      "id": "Perang Dunia II berakhir pada tahun berapa?",
-      "en": "In what year did World War II end?"
+      "id": "Peristiwa sejarah yang menandai jatuhnya Konstantinopel ke tangan Ottoman terjadi pada tahun berapa?",
+      "en": "In what year did Constantinople fall to the Ottoman Empire?"
     },
     "options": {
       "A": {
-        "id": "1945",
-        "en": "1945"
+        "id": "1204",
+        "en": "1204"
       },
       "B": {
-        "id": "1939",
-        "en": "1939"
+        "id": "1453",
+        "en": "1453"
       },
       "C": {
-        "id": "1941",
-        "en": "1941"
+        "id": "1492",
+        "en": "1492"
       },
       "D": {
-        "id": "1950",
-        "en": "1950"
+        "id": "1517",
+        "en": "1517"
       }
     },
-    "answer": "A",
+    "answer": "B",
     "explanation": {
-      "id": "Perang Dunia II berakhir pada 1945 setelah penyerahan Jerman dan Jepang.",
-      "en": "World War II ended in 1945 following the surrender of Germany and Japan."
+      "id": "Konstantinopel ditaklukkan oleh pasukan Ottoman pada 1453 di bawah Sultan Mehmed II.",
+      "en": "Constantinople was captured by Ottoman forces in 1453 under Sultan Mehmed II."
     }
   },
   {
@@ -7482,31 +7482,31 @@
     "category": "trivia",
     "difficulty": "easy",
     "question": {
-      "id": "Apa nama alat untuk mengukur suhu?",
-      "en": "What instrument is used to measure temperature?"
+      "id": "Dalam notasi musik, simbol ♯ menunjukkan nada yang dinaikkan sebesar apa?",
+      "en": "In musical notation, what does the symbol ♯ indicate?"
     },
     "options": {
       "A": {
-        "id": "termometer",
-        "en": "thermometer"
+        "id": "Satu semiton",
+        "en": "One semitone"
       },
       "B": {
-        "id": "barometer",
-        "en": "barometer"
+        "id": "Satu oktaf",
+        "en": "One octave"
       },
       "C": {
-        "id": "higrometer",
-        "en": "hygrometer"
+        "id": "Dua semiton",
+        "en": "Two semitones"
       },
       "D": {
-        "id": "anemometer",
-        "en": "anemometer"
+        "id": "Nada dipendekkan",
+        "en": "A shortened note"
       }
     },
     "answer": "A",
     "explanation": {
-      "id": "Termometer mengukur suhu, sedangkan barometer mengukur tekanan atmosfer.",
-      "en": "A thermometer measures temperature, while a barometer measures atmospheric pressure."
+      "id": "Tanda kres (♯) menaikkan tinggi nada sebesar satu semiton dalam sistem nada ber-temperamen sama.",
+      "en": "A sharp sign (♯) raises a note by one semitone in equal temperament."
     }
   },
   {
@@ -7546,31 +7546,31 @@
     "category": "trivia",
     "difficulty": "easy",
     "question": {
-      "id": "Apa nama mata uang resmi Jepang?",
-      "en": "What is the official currency of Japan?"
+      "id": "Berapa banyak sisi yang dimiliki dadu standar berbentuk kubus?",
+      "en": "How many faces does a standard cube-shaped die have?"
     },
     "options": {
       "A": {
-        "id": "yen",
-        "en": "yen"
+        "id": "4",
+        "en": "4"
       },
       "B": {
-        "id": "won",
-        "en": "won"
+        "id": "6",
+        "en": "6"
       },
       "C": {
-        "id": "yuan",
-        "en": "yuan"
+        "id": "8",
+        "en": "8"
       },
       "D": {
-        "id": "baht",
-        "en": "baht"
+        "id": "12",
+        "en": "12"
       }
     },
-    "answer": "A",
+    "answer": "B",
     "explanation": {
-      "id": "Yen adalah mata uang Jepang dengan kode mata uang ISO 4217 JPY.",
-      "en": "The yen is Japan's currency, with the ISO 4217 currency code JPY."
+      "id": "Dadu standar berbentuk kubus memiliki enam sisi, biasanya diberi angka satu sampai enam.",
+      "en": "A standard die is a cube with six faces, usually numbered from one to six."
     }
   },
   {
@@ -8474,30 +8474,30 @@
     "category": "sports",
     "difficulty": "easy",
     "question": {
-      "id": "Dalam pertandingan sepak bola, berapa jumlah pemain dari satu tim yang berada di lapangan pada awal pertandingan?",
-      "en": "How many players from one football team are on the field at the start of a match?"
+      "id": "Dalam bulu tangkis, pukulan yang dilakukan tinggi ke belakang area lawan disebut apa?",
+      "en": "In badminton, what is a high shot played deep toward the opponent's back court called?"
     },
     "options": {
       "A": {
-        "id": "11",
-        "en": "11"
+        "id": "Lob atau clear",
+        "en": "A lob or clear"
       },
       "B": {
-        "id": "9",
-        "en": "9"
+        "id": "Netting",
+        "en": "A net shot"
       },
       "C": {
-        "id": "10",
-        "en": "10"
+        "id": "Drive pendek",
+        "en": "A short drive"
       },
       "D": {
-        "id": "12",
-        "en": "12"
+        "id": "Servis pendek",
+        "en": "A short serve"
       }
     },
     "explanation": {
-      "id": "Sepak bola dimainkan oleh dua tim; setiap tim memulai dengan sebelas pemain termasuk penjaga gawang.",
-      "en": "Football is played by two teams; each team starts with eleven players including a goalkeeper."
+      "id": "Pukulan clear mengirim kok tinggi dan jauh ke bagian belakang lapangan lawan untuk mengubah posisi reli.",
+      "en": "A clear sends the shuttle high and deep toward the opponent's back court to change the rally's positioning."
     },
     "answer": "A"
   },
@@ -8986,31 +8986,31 @@
     "category": "technology",
     "difficulty": "easy",
     "question": {
-      "id": "Apa fungsi utama sistem operasi pada komputer?",
-      "en": "What is the primary function of an operating system on a computer?"
+      "id": "Protokol apa yang mengenkripsi komunikasi antara browser dan situs web?",
+      "en": "Which protocol encrypts communication between a browser and a website?"
     },
     "options": {
       "A": {
-        "id": "Mengelola perangkat keras dan sumber daya perangkat lunak",
-        "en": "Manage hardware and software resources"
+        "id": "HTTPS menggunakan TLS",
+        "en": "HTTPS using TLS"
       },
       "B": {
-        "id": "Mencetak dokumen tanpa printer",
-        "en": "Print documents without a printer"
+        "id": "FTP biasa",
+        "en": "Plain FTP"
       },
       "C": {
-        "id": "Menggantikan seluruh aplikasi",
-        "en": "Replace all applications"
+        "id": "Telnet",
+        "en": "Telnet"
       },
       "D": {
-        "id": "Meningkatkan ukuran layar",
-        "en": "Increase screen size"
+        "id": "HTTP tanpa enkripsi",
+        "en": "Unencrypted HTTP"
       }
     },
     "answer": "A",
     "explanation": {
-      "id": "Sistem operasi mengatur proses, memori, berkas, perangkat, dan menyediakan layanan bagi aplikasi.",
-      "en": "An operating system manages processes, memory, files, devices, and provides services to applications."
+      "id": "HTTPS melindungi data saat transit dengan TLS, membantu menjaga kerahasiaan dan integritas komunikasi.",
+      "en": "HTTPS protects data in transit with TLS, helping preserve communication confidentiality and integrity."
     }
   },
   {
@@ -9242,31 +9242,31 @@
     "category": "geography",
     "difficulty": "easy",
     "question": {
-      "id": "Garis khatulistiwa membagi Bumi menjadi belahan apa?",
-      "en": "Into which hemispheres does the Equator divide Earth?"
+      "id": "Garis bujur 0° yang menjadi acuan pembagian bujur dunia melewati lokasi bernama apa?",
+      "en": "What is the name of the location associated with the 0° longitude reference line?"
     },
     "options": {
       "A": {
-        "id": "Utara dan Selatan",
-        "en": "Northern and Southern"
+        "id": "Greenwich",
+        "en": "Greenwich"
       },
       "B": {
-        "id": "Timur dan Barat",
-        "en": "Eastern and Western"
+        "id": "Khatulistiwa",
+        "en": "The Equator"
       },
       "C": {
-        "id": "Daratan dan lautan",
-        "en": "Land and ocean"
+        "id": "Kutub Selatan",
+        "en": "The South Pole"
       },
       "D": {
-        "id": "Tropis dan kutub",
-        "en": "Tropical and polar"
+        "id": "Titik Nemo",
+        "en": "Point Nemo"
       }
     },
     "answer": "A",
     "explanation": {
-      "id": "Khatulistiwa berada pada lintang 0° dan memisahkan belahan Bumi utara serta selatan.",
-      "en": "The Equator lies at 0° latitude and separates Earth's Northern and Southern Hemispheres."
+      "id": "Meridian utama 0° secara konvensional melewati Royal Observatory di Greenwich, London.",
+      "en": "The 0° Prime Meridian conventionally passes through the Royal Observatory in Greenwich, London."
     }
   },
   {
@@ -10298,31 +10298,31 @@
     "category": "math",
     "difficulty": "easy",
     "question": {
-      "id": "Berapakah hasil dari 1/2 × 28?",
-      "en": "What is the result of 1/2 × 28?"
+      "id": "Jika 3x + 5 = 20, berapakah nilai x?",
+      "en": "If 3x + 5 = 20, what is the value of x?"
     },
     "options": {
       "A": {
-        "id": "14",
-        "en": "14"
+        "id": "3",
+        "en": "3"
       },
       "B": {
-        "id": "12",
-        "en": "12"
+        "id": "5",
+        "en": "5"
       },
       "C": {
-        "id": "16",
-        "en": "16"
+        "id": "7",
+        "en": "7"
       },
       "D": {
-        "id": "56",
-        "en": "56"
+        "id": "15",
+        "en": "15"
       }
     },
-    "answer": "A",
+    "answer": "B",
     "explanation": {
-      "id": "Rumus: pecahan × bilangan = (pembilang × bilangan) ÷ penyebut. Di sini (1 × 28) ÷ 2 = 28 ÷ 2 = 14. Jadi setengah dari 28 adalah 14.",
-      "en": "Formula: fraction × number = (numerator × number) ÷ denominator. Here (1 × 28) ÷ 2 = 28 ÷ 2 = 14. Half of 28 is 14."
+      "id": "Kurangi kedua ruas dengan 5: 3x = 15. Bagi kedua ruas dengan 3: x = 5.",
+      "en": "Subtract 5 from both sides: 3x = 15. Divide both sides by 3: x = 5."
     }
   },
   {
@@ -10394,31 +10394,31 @@
     "category": "math",
     "difficulty": "medium",
     "question": {
-      "id": "Sebuah kendaraan menempuh 150 km dalam 3 jam. Berapa kecepatan rata-ratanya?",
-      "en": "A vehicle travels 150 km in 3 hours. What is its average speed?"
+      "id": "Sebuah persegi memiliki sisi 9 cm. Berapa luasnya?",
+      "en": "A square has side length 9 cm. What is its area?"
     },
     "options": {
       "A": {
-        "id": "50 km/jam",
-        "en": "50 km/h"
+        "id": "18 cm²",
+        "en": "18 cm²"
       },
       "B": {
-        "id": "45 km/jam",
-        "en": "45 km/h"
+        "id": "36 cm²",
+        "en": "36 cm²"
       },
       "C": {
-        "id": "60 km/jam",
-        "en": "60 km/h"
+        "id": "72 cm²",
+        "en": "72 cm²"
       },
       "D": {
-        "id": "75 km/jam",
-        "en": "75 km/h"
+        "id": "81 cm²",
+        "en": "81 cm²"
       }
     },
-    "answer": "A",
+    "answer": "D",
     "explanation": {
-      "id": "Rumus kecepatan rata-rata: v = s ÷ t, dengan v = kecepatan, s = jarak (km), dan t = waktu (jam). Substitusi: 150 km ÷ 3 jam = 50 km/jam.",
-      "en": "Average speed formula: v = s ÷ t, where v = speed, s = distance (km), and t = time (hours). Substitute: 150 km ÷ 3 h = 50 km/h."
+      "id": "Rumus luas persegi A = s × s, dengan s sebagai panjang sisi. Substitusi: 9 cm × 9 cm = 81 cm².",
+      "en": "Square area formula: A = s × s, where s is the side length. Substitute: 9 cm × 9 cm = 81 cm²."
     }
   },
   {
@@ -10778,31 +10778,31 @@
     "category": "science",
     "difficulty": "easy",
     "question": {
-      "id": "Apa satuan SI untuk gaya?",
-      "en": "What is the SI unit of force?"
+      "id": "Bagian sel yang mengatur aktivitas sel dan menyimpan sebagian besar DNA pada sel eukariotik disebut apa?",
+      "en": "Which cell structure controls cell activities and contains most of the DNA in eukaryotic cells?"
     },
     "options": {
       "A": {
-        "id": "Newton",
-        "en": "Newton"
+        "id": "Ribosom",
+        "en": "Ribosome"
       },
       "B": {
-        "id": "Joule",
-        "en": "Joule"
+        "id": "Membran sel",
+        "en": "Cell membrane"
       },
       "C": {
-        "id": "Watt",
-        "en": "Watt"
+        "id": "Nukleus",
+        "en": "Nucleus"
       },
       "D": {
-        "id": "Pascal",
-        "en": "Pascal"
+        "id": "Sitoplasma",
+        "en": "Cytoplasm"
       }
     },
-    "answer": "A",
+    "answer": "C",
     "explanation": {
-      "id": "Gaya diukur dalam newton (N), setara dengan kilogram meter per sekon kuadrat.",
-      "en": "Force is measured in newtons (N), equivalent to kilogram metre per second squared."
+      "id": "Nukleus menyimpan sebagian besar materi genetik sel eukariotik dan berperan dalam pengaturan ekspresi gen.",
+      "en": "The nucleus contains most of a eukaryotic cell's genetic material and helps regulate gene expression."
     }
   },
   {
