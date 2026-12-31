@@ -169,5 +169,5 @@ if (errors.length > 0) {
 }
 
 console.log(RELEASE_VALIDATION
-  ? "\\nVALIDASI RILIS LULUS: tepat 800 soal pada setiap kategori."
-  : "\\nVALIDASI PRODUKSI LULUS: struktur valid dan tidak ada kategori yang melampaui 800 soal.");
+  ? "\nVALIDASI RILIS LULUS: tepat 800 soal pada setiap kategori."
+  : "\nVALIDASI PRODUKSI LULUS: struktur valid dan tidak ada kategori yang melampaui 800 soal.");
