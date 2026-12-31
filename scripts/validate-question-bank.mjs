@@ -3,7 +3,7 @@ import process from "node:process";
 
 const FILE = new URL("../data/questions.json", import.meta.url);
 const TARGET_PER_CATEGORY = 800;
-const RELEASE_VALIDATION = process.env.TRIVION_RELEASE_VALIDATION === "true";
+const RELEASE_VALIDATION = process.env.TRIVION_RELEASE_VALIDATION === "true" || process.argv.includes("--release");
 const CATEGORIES = [
   "general", "science", "technology", "history", "geography",
   "math", "nature", "culture", "sports", "trivia", "economics"
