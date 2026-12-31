@@ -56,19 +56,23 @@ required.
 
 ### 5. Local storage and recovery
 
-The application already wraps localStorage reads/writes and JSON parsing in
-try/catch blocks, and validates basic leaderboard/statistics values.
+The application wraps localStorage reads/writes and JSON parsing in try/catch
+blocks, and validates basic leaderboard/statistics values.
 
 A robustness issue was identified in accessibility settings: malformed saved
 JSON values such as `null`, arrays, or unsupported text-size values could
 reach UI code without normalization.
 
-Change:
+Changes:
 - Accessibility settings are normalized to an allowlisted text size and
   strict boolean values before use.
+- Failed setting and JSON writes now announce a bilingual warning through the
+  app's accessible live region instead of failing silently. The warning tells
+  the player that the current change or game result may not have been saved.
 
-Status: source fix committed. Recovery after storage denial, quota exhaustion,
-and app process recreation still requires testing.
+Status: source-level improvements committed. Recovery after storage denial,
+quota exhaustion, corrupted values, and app process recreation still requires
+controlled tests. The warning does not make an unsuccessful write durable.
 
 ### 6. Small-screen layout and navigation
 
@@ -85,6 +89,8 @@ Status: not yet verified on device.
   app resumes; normalize accessibility settings.
 - `da8291b5be0aa8fe4c4debd5988b07fb2f49f7cf` — record questions when they
   are displayed rather than when a batch is selected.
+- `42d4efbfb2007a56f4c37e7da78a692b3468f8e0` — announce local storage write
+  failures in Indonesian and English.
 
 ## Verification still required
 
