@@ -1182,6 +1182,20 @@ function saveQuestionHistory(history) {
   saveJSON(CONFIG.storage.questionHistory, history);
 }
 
+function markQuestionAsPlayed(question) {
+  if (!question || !CONFIG.categories.includes(question.category)) return;
+
+  const history = getQuestionHistory();
+  if (!Array.isArray(history[question.category])) {
+    history[question.category] = [];
+  }
+
+  if (!history[question.category].includes(question.id)) {
+    history[question.category].push(question.id);
+    saveQuestionHistory(history);
+  }
+}
+
 function selectQuestionsWithoutRepeating(category) {
   const pool = getCategoryQuestions(category);
 
@@ -1207,20 +1221,10 @@ function selectQuestionsWithoutRepeating(category) {
     announceMessage(t("questionPoolExhausted"));
   }
 
-  const selected = shuffleArray(unseen).slice(
+  return shuffleArray(unseen).slice(
     0,
     Math.min(CONFIG.questionsPerGame, unseen.length)
   );
-
-  const selectedIds = selected.map((question) => question.id);
-
-  history[category] = [
-    ...new Set([...history[category], ...selectedIds])
-  ];
-
-  saveQuestionHistory(history);
-
-  return selected;
 }
 
 /* =========================================================
@@ -1616,6 +1620,7 @@ function renderQuestion() {
   }
 
   state.currentQuestion = question;
+  markQuestionAsPlayed(question);
   state.answered = false;
   state.nextQuestionReady = false;
   state.lastAnswer = null;
