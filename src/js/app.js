@@ -472,6 +472,7 @@ const state = {
   wrongCount: 0,
 
   timeLeft: 0,
+  timerDeadline: null,
   timerInterval: null,
   answerTimeout: null,
 
@@ -1715,22 +1716,24 @@ function startTimer(difficulty) {
   }
 
   state.timeLeft = duration;
+  state.timerDeadline = Date.now() + duration * 1000;
   updateTimerDisplay();
 
+  // Use an absolute deadline so background-tab throttling does not extend a turn.
   state.timerInterval = window.setInterval(() => {
     if (!state.gameActive || state.answered) {
       stopTimer();
       return;
     }
 
-    state.timeLeft = Math.max(0, state.timeLeft - 1);
-
+    const remainingMs = state.timerDeadline - Date.now();
+    state.timeLeft = Math.max(0, Math.ceil(remainingMs / 1000));
     updateTimerDisplay();
 
-    if (state.timeLeft <= 0) {
+    if (remainingMs <= 0) {
       handleTimeout();
     }
-  }, 1000);
+  }, 250);
 }
 
 function stopTimer() {
@@ -1738,6 +1741,8 @@ function stopTimer() {
     window.clearInterval(state.timerInterval);
     state.timerInterval = null;
   }
+
+  state.timerDeadline = null;
 }
 
 function updateTimerDisplay() {
