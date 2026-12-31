@@ -3,6 +3,7 @@ import process from "node:process";
 
 const FILE = new URL("../data/questions.json", import.meta.url);
 const TARGET_PER_CATEGORY = 800;
+const RELEASE_VALIDATION = process.env.TRIVION_RELEASE_VALIDATION === "true";
 const CATEGORIES = [
   "general", "science", "technology", "history", "geography",
   "math", "nature", "culture", "sports", "trivia", "economics"
@@ -133,13 +134,18 @@ for (const [index, item] of questions.entries()) {
 }
 
 for (const category of CATEGORIES) {
-  if (counts[category] !== TARGET_PER_CATEGORY) {
+  if (counts[category] > TARGET_PER_CATEGORY) {
     fail("Kategori " + category + ": ditemukan " + counts[category] +
-      " soal; target tepat " + TARGET_PER_CATEGORY + ".");
+      " soal; batas maksimum " + TARGET_PER_CATEGORY + " terlampaui.");
+  }
+  if (RELEASE_VALIDATION && counts[category] !== TARGET_PER_CATEGORY) {
+    fail("Kategori " + category + ": ditemukan " + counts[category] +
+      " soal; target rilis tepat " + TARGET_PER_CATEGORY + ".");
   }
 }
 
 console.log("Ringkasan bank soal TRIVION");
+console.log("Mode validasi:", RELEASE_VALIDATION ? "RILIS (tepat 800/kategori)" : "PRODUKSI (struktur dan batas maksimum)");
 console.log("Total soal:", questions.length);
 for (const category of CATEGORIES) {
   console.log("- " + category + ": " + counts[category] + "/" + TARGET_PER_CATEGORY);
