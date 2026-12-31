@@ -138,6 +138,7 @@ const TEXT = {
     enabled: "Aktif",
     disabled: "Nonaktif",
     questionPoolExhausted: "Semua soal dalam kategori ini sudah dimainkan. Siklus soal baru dimulai.",
+    storageSaveFailed: "Penyimpanan perangkat gagal. Ruang mungkin penuh; perubahan atau hasil permainan ini mungkin tidak tersimpan.",
     nextQuestion: "Lanjut ke Soal Berikutnya",
     liveTime: "WAKTU LANGSUNG",
     liveLocation: "LOKASI LANGSUNG",
@@ -233,6 +234,7 @@ const TEXT = {
     enabled: "Enabled",
     disabled: "Disabled",
     questionPoolExhausted: "All questions in this category have been played. A new question cycle has started.",
+    storageSaveFailed: "Device storage failed. It may be full; this change or game result may not have been saved.",
     nextQuestion: "Continue to Next Question",
     liveTime: "LIVE TIME",
     liveLocation: "LIVE LOCATION",
@@ -346,6 +348,7 @@ function saveSetting(key, value) {
     return true;
   } catch (error) {
     console.warn("Could not save setting:", error);
+    announceMessage(t("storageSaveFailed"));
     return false;
   }
 }
@@ -366,6 +369,7 @@ function saveJSON(key, value) {
     return true;
   } catch (error) {
     console.warn("Could not save data:", error);
+    announceMessage(t("storageSaveFailed"));
     return false;
   }
 }
