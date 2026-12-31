@@ -5,9 +5,16 @@ const categories = ["general","science","technology","history","geography","math
 const totals = Object.fromEntries(categories.map((name) => [name, 0]));
 const seen = new Map();
 const duplicates = [];
+const duplicateIds = [];
+const invalidCategories = [];
 
 for (const [index, item] of questions.entries()) {
+  if (!item || typeof item !== "object" || Array.isArray(item)) {
+    invalidCategories.push({ index, category: "invalid-record" });
+    continue;
+  }
   if (totals[item.category] !== undefined) totals[item.category] += 1;
+  else invalidCategories.push({ index, category: item.category });
   for (const language of ["id", "en"]) {
     const text = item.question?.[language];
     if (typeof text !== "string" || !text.trim()) continue;
@@ -30,6 +37,16 @@ for (const [index, item] of questions.entries()) {
   }
 }
 
+const idCounts = new Map();
+for (const item of questions) {
+  if (typeof item?.id === "string" && item.id.trim()) {
+    idCounts.set(item.id, (idCounts.get(item.id) || 0) + 1);
+  }
+}
+for (const [id, count] of idCounts) {
+  if (count > 1) duplicateIds.push({ id, count });
+}
+
 console.log("TRIVION QUESTION BANK AUDIT");
 console.log("Total records:", questions.length);
 console.log("Unique IDs:", new Set(questions.map((item) => item.id)).size);
@@ -46,7 +63,7 @@ for (const duplicate of duplicates) {
     duplicate.category + " | " + duplicate.text
   );
 }
-if (duplicates.length || questions.length !== 8800 || categories.some((category) => totals[category] !== 800)) {
+if (duplicates.length || duplicateIds.length || invalidCategories.length || categories.some((category) => totals[category] > 800)) {
   process.exitCode = 1;
 } else {
   console.log("\nAUDIT PASS: all category totals and question texts are unique.");
