@@ -5,7 +5,7 @@
   "description": "TRIVION — The Ultimate Quiz Experience by Alpha Omega Store",
   "scripts": {
     "validate:bank": "node scripts/validate-question-bank.mjs",
-    "validate:release": "TRIVION_RELEASE_VALIDATION=true node scripts/validate-question-bank.mjs",
+    "validate:release": "node scripts/validate-question-bank.mjs --release",
     "android:prepare": "node scripts/prepare-capacitor-web.mjs",
     "android:add": "cap add android",
     "android:sync": "npm run android:prepare && cap sync android"
