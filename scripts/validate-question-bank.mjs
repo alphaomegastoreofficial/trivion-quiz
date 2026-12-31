@@ -4,10 +4,12 @@ import process from "node:process";
 const FILE = new URL("../data/questions.json", import.meta.url);
 const TARGET_PER_CATEGORY = 800;
 const RELEASE_VALIDATION = process.env.TRIVION_RELEASE_VALIDATION === "true" || process.argv.includes("--release");
-const CATEGORIES = [
-  "general", "science", "technology", "history", "geography",
-  "math", "nature", "culture", "sports", "trivia", "economics"
-];
+const CATEGORY_PREFIXES = {
+  general: "GEN", science: "SCI", technology: "TEC", history: "HIS",
+  geography: "GEO", math: "MAT", nature: "NAT", culture: "CUL",
+  sports: "SPO", trivia: "TRI", economics: "ECO"
+};
+const CATEGORIES = Object.keys(CATEGORY_PREFIXES);
 const REQUIRED_LANGUAGES = ["id", "en"];
 const OPTION_KEYS = ["A", "B", "C", "D"];
 const errors = [];
@@ -41,9 +43,16 @@ for (const [index, item] of questions.entries()) {
     continue;
   }
 
-  if (!hasText(item.id)) fail(label + ": id wajib diisi.");
-  else if (ids.has(item.id)) fail(label + ": ID duplikat " + item.id + ".");
-  else ids.add(item.id);
+  if (!hasText(item.id)) {
+    fail(label + ": id wajib diisi.");
+  } else {
+    if (ids.has(item.id)) fail(label + ": ID duplikat " + item.id + ".");
+    else ids.add(item.id);
+    const expectedPrefix = CATEGORY_PREFIXES[item.category];
+    if (expectedPrefix && !item.id.startsWith(expectedPrefix + "-")) {
+      fail(label + ": prefix ID harus " + expectedPrefix + "- untuk kategori " + item.category + ".");
+    }
+  }
 
   if (!CATEGORIES.includes(item.category)) {
     fail(label + ": kategori tidak dikenal (" + item.category + ").");
@@ -159,4 +168,6 @@ if (errors.length > 0) {
   process.exit(1);
 }
 
-console.log("\nVALIDASI LULUS: 8.800 soal memenuhi struktur dan jumlah kategori.");
+console.log(RELEASE_VALIDATION
+  ? "\\nVALIDASI RILIS LULUS: tepat 800 soal pada setiap kategori."
+  : "\\nVALIDASI PRODUKSI LULUS: struktur valid dan tidak ada kategori yang melampaui 800 soal.");
