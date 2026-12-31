@@ -19,7 +19,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: write
+  contents: read
 
 concurrency:
   group: trivion-android-aab-${{ github.ref }}
@@ -50,17 +50,6 @@ jobs:
         uses: android-actions/setup-android@9fc6c4e9069bf8d3d10b2204b1fb8f6ef7065407
         with:
           packages: "platform-tools platforms;android-36"
-
-      - name: Generate and commit npm lockfile if missing or stale
-        run: |
-          npm install --package-lock-only --ignore-scripts --no-audit --no-fund
-          git add package-lock.json
-          if ! git diff --cached --quiet; then
-            git config user.name "github-actions[bot]"
-            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git commit -m "build: lock Android build dependencies"
-            git push
-          fi
 
       - name: Install locked dependencies
         run: npm ci --no-audit --no-fund
