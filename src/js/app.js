@@ -386,6 +386,23 @@ function getDefaultStatistics() {
   };
 }
 
+function getAccessibilitySettings() {
+  const saved = loadJSON(CONFIG.storage.accessibility, {});
+  const settings = saved && typeof saved === "object" && !Array.isArray(saved)
+    ? saved
+    : {};
+
+  const allowedTextSizes = ["normal", "large", "extra-large"];
+
+  return {
+    textSize: allowedTextSizes.includes(settings.textSize)
+      ? settings.textSize
+      : "normal",
+    highContrast: settings.highContrast === true,
+    reducedMotion: settings.reducedMotion === true
+  };
+}
+
 function getStatistics() {
   const saved = loadJSON(
     CONFIG.storage.statistics,
@@ -455,11 +472,7 @@ const state = {
     )
   ),
 
-  accessibility: loadJSON(CONFIG.storage.accessibility, {
-    textSize: "normal",
-    highContrast: false,
-    reducedMotion: false
-  }),
+  accessibility: getAccessibilitySettings(),
 
   questions: [],
   selectedQuestions: [],
@@ -1720,20 +1733,24 @@ function startTimer(difficulty) {
   updateTimerDisplay();
 
   // Use an absolute deadline so background-tab throttling does not extend a turn.
-  state.timerInterval = window.setInterval(() => {
-    if (!state.gameActive || state.answered) {
-      stopTimer();
-      return;
-    }
+  state.timerInterval = window.setInterval(syncTimerWithDeadline, 250);
+}
 
-    const remainingMs = state.timerDeadline - Date.now();
-    state.timeLeft = Math.max(0, Math.ceil(remainingMs / 1000));
-    updateTimerDisplay();
+function syncTimerWithDeadline() {
+  if (!state.gameActive || state.answered) {
+    stopTimer();
+    return;
+  }
 
-    if (remainingMs <= 0) {
-      handleTimeout();
-    }
-  }, 250);
+  if (state.timerDeadline === null) return;
+
+  const remainingMs = state.timerDeadline - Date.now();
+  state.timeLeft = Math.max(0, Math.ceil(remainingMs / 1000));
+  updateTimerDisplay();
+
+  if (remainingMs <= 0) {
+    handleTimeout();
+  }
 }
 
 function stopTimer() {
@@ -1798,6 +1815,16 @@ function handleAnswer(selectedAnswer) {
   }
 
   if (!["A", "B", "C", "D"].includes(selectedAnswer)) return;
+
+  // A throttled background timer may not have fired yet when the app resumes.
+  // Enforce the deadline in the answer path too, so a late tap cannot score.
+  if (
+    state.timerDeadline !== null &&
+    Date.now() >= state.timerDeadline
+  ) {
+    handleTimeout();
+    return;
+  }
 
   state.answered = true;
   state.nextQuestionReady = true;
@@ -2304,6 +2331,12 @@ function toggleLiveLocation() {
   );
   if (elements.locationToggle) elements.locationToggle.textContent = t("disableLocation");
 }
+
+document.addEventListener("visibilitychange", () => {
+  if (document.visibilityState === "visible") {
+    syncTimerWithDeadline();
+  }
+});
 
 window.addEventListener("pagehide", () => {
   if (state.locationWatchId !== null && "geolocation" in navigator) {
