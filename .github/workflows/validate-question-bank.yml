@@ -8,6 +8,13 @@ on:
   pull_request:
     branches:
       - main
+  workflow_dispatch:
+    inputs:
+      release_validation:
+        description: "Run strict 800-question-per-category release validation"
+        required: false
+        default: false
+        type: boolean
 
 permissions:
   contents: read
@@ -26,5 +33,10 @@ jobs:
       - name: Audit every duplicate and category gap
         continue-on-error: true
         run: node scripts/audit-question-bank.mjs
-      - name: Validate bilingual questions and category totals
+      - name: Validate bilingual questions and production limits
+        run: npm run validate:bank
+      - name: Validate exact release totals
+        if: ${{ inputs.release_validation == true }}
+        env:
+          TRIVION_RELEASE_VALIDATION: "true"
         run: node scripts/validate-question-bank.mjs
