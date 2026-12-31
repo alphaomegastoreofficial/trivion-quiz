@@ -14,10 +14,32 @@ Verified in `capacitor.config.json`:
 - Android URL scheme: `https`.
 - Splash screen auto-hide is enabled.
 
-The Android project is generated during CI and is ignored by Git. Therefore the
-final merged Android manifest, Gradle-resolved SDK values, and generated plugin
-permissions must be inspected from the actual CI artifact before release. They
-cannot be confirmed from the tracked source alone.
+The Android project is generated during CI and is ignored by Git. The generated
+project and merged release manifest were subsequently inspected from the CI
+artifact for run 52881518342 (source commit
+`da8291b5be0aa8fe4c4debd5988b07fb2f49f7cf`). The evidence below applies to
+that exact build, not automatically to later source changes.
+
+Verified from the generated release manifest:
+
+- Application ID: `com.alphaomegastore.trivion`.
+- Version code/name: `1` / `1.0`.
+- Minimum SDK: 24.
+- Target SDK: 36.
+- The manifest declares `INTERNET` plus the AndroidX signature-protected
+  dynamic receiver permission; no location, camera, microphone, contacts, or
+  storage permission appears in the merged manifest.
+- `android:allowBackup` is currently `true`.
+- No fixed `screenOrientation` is declared, so the activity is not locked to
+  portrait by this manifest.
+- The AAB passed the Gradle bundle build, but `jarsigner -verify` reports that
+  the AAB is unsigned.
+
+The current backup setting needs an explicit product/privacy decision. App
+storage includes local preferences, statistics, leaderboard, and question
+history. Decide whether Android backup/restore of this local data is intended
+before release; do not silently change it because disabling backup can also
+remove expected user-data restoration behavior.
 
 ## 2. Permissions and location behavior
 
@@ -33,10 +55,11 @@ The web app includes an optional location feature:
   the reviewed code, and no location upload endpoint is present in this app code.
 
 Release checks still required:
-- Inspect the generated Android manifest and confirm only necessary permissions
-  are present.
 - Verify the Android runtime permission prompt and denial/revocation behavior
-  on physical devices.
+  on physical devices. The merged manifest currently contains no location
+  permission, so the web geolocation feature may not function as expected in
+  the packaged Android app until its native permission path is deliberately
+  designed and tested.
 - Decide whether continuous high-accuracy location watching is justified. It is
   not required for core quiz gameplay and can increase battery use.
 - Ensure the Play Store Data safety form accurately reflects actual behavior and
@@ -64,9 +87,16 @@ Verified in `service-worker.js`:
 - Old TRIVION cache versions are removed on activation.
 - Question data is fetched network-first with cached offline fallback.
 
+Artifact checks completed:
+- The CI artifact contains the generated 192 px and 512 px PNG icon files and
+  the packaged question bank.
+- The generated merged manifest was inspected; see Section 1 for its
+  permissions, SDK levels, backup setting, and orientation behavior.
+- The unsigned AAB was extracted and its unsigned state independently confirmed
+  with `jarsigner -verify`.
+
 Remaining checks:
-- Confirm the generated icon files are present and visually correct in the
-  actual AAB.
+- Visually inspect launcher icons and splash screen on physical devices.
 - Test first launch with network, then airplane mode, app relaunch, and upgrade
   from an older installed version.
 - Verify that a failed first-time precache produces a recoverable user
@@ -90,7 +120,13 @@ navigation, rotation policy, and low-memory process recreation on real devices.
 
 ## 5. Release status and blockers
 
-- The CI workflow builds a release AAB but the current artifact is unsigned.
+- The CI workflow builds a release AAB but the inspected artifact is unsigned.
+- Inspected artifact: workflow run `52881518342`, artifact
+  `trivion-android-release-unsigned-da8291b5be0aa8fe4c4debd5988b07fb2f49f7cf`.
+- Extracted AAB SHA-256:
+  `7aabfc1b91e5a1489d7cc16fd466ffeeee930320f5aaa8fe5f197e9e360d2013`.
+- Generated manifest currently enables Android backup (`allowBackup=true`);
+  this is a release decision, not a verified privacy defect.
 - The signing procedure is documented separately in
   [ANDROID_RELEASE_SIGNING.md](./ANDROID_RELEASE_SIGNING.md).
 - No signing secrets or keystore are configured by this audit.
@@ -100,12 +136,15 @@ navigation, rotation policy, and low-memory process recreation on real devices.
 
 ## 6. Required evidence before release
 
-1. Inspect the generated `AndroidManifest.xml` and resolved target/min SDK
-   values from the exact release artifact.
-2. Confirm app ID, app label, launcher icons, splash screen, and orientation.
+1. Decide and document whether Android backup/restore of local game data is
+   intended; update `allowBackup` only after that decision.
+2. Confirm app ID, app label, launcher icons, splash screen, and orientation on
+   physical devices.
 3. Test install, update, offline launch, and uninstall/reinstall on supported
    Android versions and at least one physical device.
-4. Test optional location permission grant, denial, revocation, and stop.
+4. Decide whether the optional location feature is shipped in Android. If yes,
+   implement and test a supported native permission flow; if no, clearly disable
+   or explain the unavailable feature in the Android experience.
 5. Test gameplay timing, scoring, answer progression, persistence, and recovery
    after process interruption.
 6. Produce a signed AAB through a protected release workflow and verify its
