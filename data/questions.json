@@ -38657,5 +38657,1605 @@
       "id": "Kipas aluvial terbentuk saat aliran keluar dari lembah curam ke dataran, melambat, lalu mengendapkan sedimen berbentuk kipas.",
       "en": "An alluvial fan forms when flow leaves a steep valley for a plain, slows, and deposits fan-shaped sediment."
     }
+  },
+  {
+    "id": "NAT-074",
+    "category": "nature",
+    "difficulty": "easy",
+    "question": {
+      "id": "Tubuh serangga umumnya terbagi menjadi tiga bagian utama, yaitu apa?",
+      "en": "An insect's body is generally divided into which three main regions?"
+    },
+    "options": {
+      "A": {
+        "id": "Kepala, toraks, dan abdomen",
+        "en": "Head, thorax, and abdomen"
+      },
+      "B": {
+        "id": "Kepala, dada, dan ekor",
+        "en": "Head, chest, and tail"
+      },
+      "C": {
+        "id": "Leher, sayap, dan kaki",
+        "en": "Neck, wings, and legs"
+      },
+      "D": {
+        "id": "Toraks, perut, dan sirip",
+        "en": "Thorax, abdomen, and fins"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Bentuk tubuh dasar serangga terdiri atas kepala, toraks, dan abdomen.",
+      "en": "The basic insect body plan consists of a head, thorax, and abdomen."
+    }
+  },
+  {
+    "id": "NAT-075",
+    "category": "nature",
+    "difficulty": "easy",
+    "question": {
+      "id": "Apa ciri umum kulit banyak amfibi?",
+      "en": "What is a common characteristic of the skin of many amphibians?"
+    },
+    "options": {
+      "A": {
+        "id": "Tertutup bulu tebal",
+        "en": "Covered with thick fur"
+      },
+      "B": {
+        "id": "Lembap dan dapat membantu pertukaran gas",
+        "en": "Moist and able to assist gas exchange"
+      },
+      "C": {
+        "id": "Memiliki sisik kering seperti reptil",
+        "en": "Has dry scales like reptiles"
+      },
+      "D": {
+        "id": "Selalu dilapisi cangkang keras",
+        "en": "Always covered by a hard shell"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Kulit amfibi umumnya tipis dan lembap serta dapat berperan dalam pertukaran gas dan air.",
+      "en": "Amphibian skin is generally thin and moist and can play a role in gas and water exchange."
+    }
+  },
+  {
+    "id": "NAT-076",
+    "category": "nature",
+    "difficulty": "easy",
+    "question": {
+      "id": "Hewan ektoterm terutama memperoleh panas tubuh dari mana?",
+      "en": "Where do ectothermic animals mainly obtain body heat?"
+    },
+    "options": {
+      "A": {
+        "id": "Pembakaran makanan untuk mempertahankan suhu konstan",
+        "en": "Food metabolism to maintain a constant temperature"
+      },
+      "B": {
+        "id": "Lingkungan luar",
+        "en": "The external environment"
+      },
+      "C": {
+        "id": "Bulu yang menghasilkan panas",
+        "en": "Fur that generates heat"
+      },
+      "D": {
+        "id": "Cahaya dari organ tubuh",
+        "en": "Light from internal organs"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Ektoterm bergantung pada sumber panas eksternal untuk mengatur suhu tubuhnya.",
+      "en": "Ectotherms rely on external heat sources to regulate their body temperature."
+    }
+  },
+  {
+    "id": "NAT-077",
+    "category": "nature",
+    "difficulty": "easy",
+    "question": {
+      "id": "Apa ciri utama hewan endoterm?",
+      "en": "What is a key characteristic of endothermic animals?"
+    },
+    "options": {
+      "A": {
+        "id": "Menghasilkan panas metabolik untuk membantu mengatur suhu tubuh",
+        "en": "Generate metabolic heat to help regulate body temperature"
+      },
+      "B": {
+        "id": "Suhu tubuh selalu sama dengan suhu air",
+        "en": "Body temperature always matches water temperature"
+      },
+      "C": {
+        "id": "Tidak membutuhkan energi makanan",
+        "en": "They need no food energy"
+      },
+      "D": {
+        "id": "Tidak memiliki sistem peredaran darah",
+        "en": "They have no circulatory system"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Endoterm menggunakan panas metabolik untuk membantu mempertahankan suhu internal.",
+      "en": "Endotherms use metabolic heat to help maintain their internal temperature."
+    }
+  },
+  {
+    "id": "NAT-078",
+    "category": "nature",
+    "difficulty": "easy",
+    "question": {
+      "id": "Tahap awal penting dalam perkecambahan biji adalah proses apa?",
+      "en": "What is an important early step in seed germination?"
+    },
+    "options": {
+      "A": {
+        "id": "Pembentukan bunga dewasa",
+        "en": "Formation of an adult flower"
+      },
+      "B": {
+        "id": "Pelepasan serbuk sari",
+        "en": "Release of pollen"
+      },
+      "C": {
+        "id": "Penyerapan air oleh biji",
+        "en": "Water uptake by the seed"
+      },
+      "D": {
+        "id": "Pembentukan buah matang",
+        "en": "Formation of a ripe fruit"
+      }
+    },
+    "answer": "C",
+    "explanation": {
+      "id": "Penyerapan air atau imbibisi mengaktifkan proses metabolik yang memulai perkecambahan.",
+      "en": "Water uptake, or imbibition, activates metabolic processes that begin germination."
+    }
+  },
+  {
+    "id": "NAT-079",
+    "category": "nature",
+    "difficulty": "easy",
+    "question": {
+      "id": "Apa yang dimaksud dengan fototropisme pada tumbuhan?",
+      "en": "What is phototropism in plants?"
+    },
+    "options": {
+      "A": {
+        "id": "Gerak tumbuhan akibat sentuhan",
+        "en": "Plant movement caused by touch"
+      },
+      "B": {
+        "id": "Pembentukan akar karena gravitasi",
+        "en": "Root formation due to gravity"
+      },
+      "C": {
+        "id": "Pembukaan bunga pada malam hari",
+        "en": "Flower opening at night"
+      },
+      "D": {
+        "id": "Pertumbuhan atau pembengkokan bagian tumbuhan sebagai respons terhadap cahaya",
+        "en": "Plant growth or bending in response to light"
+      }
+    },
+    "answer": "D",
+    "explanation": {
+      "id": "Fototropisme adalah respons pertumbuhan tumbuhan terhadap arah datangnya cahaya.",
+      "en": "Phototropism is a plant growth response to the direction of light."
+    }
+  },
+  {
+    "id": "NAT-080",
+    "category": "nature",
+    "difficulty": "easy",
+    "question": {
+      "id": "Akar yang tumbuh searah tarikan gravitasi menunjukkan respons apa?",
+      "en": "What response is shown when roots grow in the direction of gravity?"
+    },
+    "options": {
+      "A": {
+        "id": "Fototropisme negatif",
+        "en": "Negative phototropism"
+      },
+      "B": {
+        "id": "Termotropisme",
+        "en": "Thermotropism"
+      },
+      "C": {
+        "id": "Gravitropisme positif",
+        "en": "Positive gravitropism"
+      },
+      "D": {
+        "id": "Hidrotropisme negatif",
+        "en": "Negative hydrotropism"
+      }
+    },
+    "answer": "C",
+    "explanation": {
+      "id": "Akar umumnya menunjukkan gravitropisme positif dengan tumbuh ke arah gravitasi.",
+      "en": "Roots generally show positive gravitropism by growing in the direction of gravity."
+    }
+  },
+  {
+    "id": "NAT-081",
+    "category": "nature",
+    "difficulty": "easy",
+    "question": {
+      "id": "Lumut kerak atau lichen terbentuk dari hubungan antara organisme apa?",
+      "en": "Lichens are formed through an association between which organisms?"
+    },
+    "options": {
+      "A": {
+        "id": "Jamur dan alga atau sianobakteri",
+        "en": "A fungus and an alga or cyanobacterium"
+      },
+      "B": {
+        "id": "Dua jenis mamalia",
+        "en": "Two types of mammals"
+      },
+      "C": {
+        "id": "Bakteri dan serangga",
+        "en": "Bacteria and insects"
+      },
+      "D": {
+        "id": "Dua jenis tumbuhan berbunga",
+        "en": "Two flowering plants"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Lichen merupakan asosiasi simbiosis yang melibatkan jamur dan organisme fotosintetik seperti alga atau sianobakteri.",
+      "en": "A lichen is a symbiotic association involving a fungus and a photosynthetic partner such as an alga or cyanobacterium."
+    }
+  },
+  {
+    "id": "NAT-082",
+    "category": "nature",
+    "difficulty": "easy",
+    "question": {
+      "id": "Jaringan benang halus yang membentuk tubuh vegetatif jamur disebut apa?",
+      "en": "What is the network of fine threads forming a fungus's vegetative body called?"
+    },
+    "options": {
+      "A": {
+        "id": "Miselium",
+        "en": "Mycelium"
+      },
+      "B": {
+        "id": "Klorofil",
+        "en": "Chlorophyll"
+      },
+      "C": {
+        "id": "Stomata",
+        "en": "Stomata"
+      },
+      "D": {
+        "id": "Xilem",
+        "en": "Xylem"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Miselium merupakan jaringan hifa yang menyerap nutrisi dari lingkungan.",
+      "en": "Mycelium is a network of hyphae that absorbs nutrients from the environment."
+    }
+  },
+  {
+    "id": "NAT-083",
+    "category": "nature",
+    "difficulty": "easy",
+    "question": {
+      "id": "Lahan basah atau wetland umumnya ditandai oleh kondisi apa?",
+      "en": "What generally characterises a wetland?"
+    },
+    "options": {
+      "A": {
+        "id": "Tanah yang selalu kering dan berpasir",
+        "en": "Soil that is always dry and sandy"
+      },
+      "B": {
+        "id": "Permukaan batuan tanpa air",
+        "en": "Bare rock surfaces without water"
+      },
+      "C": {
+        "id": "Lapisan es abadi sepanjang tahun",
+        "en": "Perennial ice throughout the year"
+      },
+      "D": {
+        "id": "Tanah jenuh atau tergenang air secara permanen atau musiman",
+        "en": "Soil that is permanently or seasonally saturated or flooded"
+      }
+    },
+    "answer": "D",
+    "explanation": {
+      "id": "Lahan basah memiliki kondisi tanah tergenang atau jenuh air yang mendukung organisme khas.",
+      "en": "Wetlands have flooded or water-saturated soils that support characteristic organisms."
+    }
+  },
+  {
+    "id": "NAT-084",
+    "category": "nature",
+    "difficulty": "easy",
+    "question": {
+      "id": "Bioma tundra umumnya memiliki kondisi seperti apa?",
+      "en": "What conditions generally characterise the tundra biome?"
+    },
+    "options": {
+      "A": {
+        "id": "Hutan tropis lebat sepanjang tahun",
+        "en": "Dense tropical forest year-round"
+      },
+      "B": {
+        "id": "Iklim dingin, musim tumbuh singkat, dan vegetasi rendah",
+        "en": "Cold climate, short growing season, and low-growing vegetation"
+      },
+      "C": {
+        "id": "Suhu panas dan pohon tinggi berdaun lebar",
+        "en": "Hot conditions and tall broadleaf trees"
+      },
+      "D": {
+        "id": "Padang pasir panas dengan kaktus raksasa",
+        "en": "Hot desert with giant cacti"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Tundra memiliki suhu rendah dan musim tumbuh singkat sehingga pohon besar jarang tumbuh.",
+      "en": "Tundra has low temperatures and a short growing season, so large trees are uncommon."
+    }
+  },
+  {
+    "id": "NAT-085",
+    "category": "nature",
+    "difficulty": "easy",
+    "question": {
+      "id": "Taiga atau hutan boreal didominasi oleh jenis pohon apa?",
+      "en": "Which type of trees dominate the taiga, or boreal forest?"
+    },
+    "options": {
+      "A": {
+        "id": "Pohon palem tropis",
+        "en": "Tropical palms"
+      },
+      "B": {
+        "id": "Kaktus gurun",
+        "en": "Desert cacti"
+      },
+      "C": {
+        "id": "Mangrove pesisir",
+        "en": "Coastal mangroves"
+      },
+      "D": {
+        "id": "Konifer seperti pinus dan spruce",
+        "en": "Conifers such as pine and spruce"
+      }
+    },
+    "answer": "D",
+    "explanation": {
+      "id": "Taiga merupakan hutan lintang tinggi yang didominasi pohon konifer berdaun jarum.",
+      "en": "The taiga is a high-latitude forest dominated by needle-leaved conifers."
+    }
+  },
+  {
+    "id": "NAT-086",
+    "category": "nature",
+    "difficulty": "easy",
+    "question": {
+      "id": "Hutan gugur beriklim sedang umumnya kehilangan banyak daunnya pada musim apa?",
+      "en": "In which season do temperate deciduous forests generally lose many of their leaves?"
+    },
+    "options": {
+      "A": {
+        "id": "Musim semi",
+        "en": "Spring"
+      },
+      "B": {
+        "id": "Musim gugur",
+        "en": "Autumn"
+      },
+      "C": {
+        "id": "Musim panas",
+        "en": "Summer"
+      },
+      "D": {
+        "id": "Musim hujan tropis",
+        "en": "Tropical rainy season"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Pohon gugur di wilayah beriklim sedang sering menggugurkan daun pada musim gugur sebelum musim dingin.",
+      "en": "Deciduous trees in temperate regions often shed their leaves in autumn before winter."
+    }
+  },
+  {
+    "id": "NAT-087",
+    "category": "nature",
+    "difficulty": "easy",
+    "question": {
+      "id": "Lapisan atas kanopi hutan hujan tropis terutama menerima apa?",
+      "en": "What does the upper canopy of a tropical rainforest receive most directly?"
+    },
+    "options": {
+      "A": {
+        "id": "Air laut pasang",
+        "en": "Tidal seawater"
+      },
+      "B": {
+        "id": "Salju sepanjang tahun",
+        "en": "Snow throughout the year"
+      },
+      "C": {
+        "id": "Cahaya dari dasar hutan",
+        "en": "Light from the forest floor"
+      },
+      "D": {
+        "id": "Sebagian besar cahaya matahari yang menembus tajuk",
+        "en": "Much of the sunlight reaching the forest canopy"
+      }
+    },
+    "answer": "D",
+    "explanation": {
+      "id": "Kanopi merupakan lapisan tajuk atas yang menerima banyak cahaya dan menjadi habitat beragam organisme.",
+      "en": "The canopy is the upper layer of forest crowns that receives abundant light and hosts diverse organisms."
+    }
+  },
+  {
+    "id": "NAT-088",
+    "category": "nature",
+    "difficulty": "easy",
+    "question": {
+      "id": "Lamun atau seagrass merupakan jenis organisme apa?",
+      "en": "What kind of organism is seagrass?"
+    },
+    "options": {
+      "A": {
+        "id": "Alga raksasa yang tidak memiliki akar",
+        "en": "A giant alga with no roots"
+      },
+      "B": {
+        "id": "Terumbu karang berbentuk daun",
+        "en": "A leaf-shaped coral reef"
+      },
+      "C": {
+        "id": "Tumbuhan berbunga yang hidup di laut dangkal",
+        "en": "A flowering plant that lives in shallow marine waters"
+      },
+      "D": {
+        "id": "Hewan laut yang menyerupai rumput",
+        "en": "A marine animal resembling grass"
+      }
+    },
+    "answer": "C",
+    "explanation": {
+      "id": "Lamun adalah tumbuhan berbunga yang hidup terendam di perairan laut dangkal.",
+      "en": "Seagrasses are flowering plants that live submerged in shallow marine waters."
+    }
+  },
+  {
+    "id": "NAT-089",
+    "category": "nature",
+    "difficulty": "easy",
+    "question": {
+      "id": "Apa yang dimaksud dengan jaring-jaring makanan?",
+      "en": "What is a food web?"
+    },
+    "options": {
+      "A": {
+        "id": "Satu urutan makan yang selalu lurus",
+        "en": "A single, always-linear feeding sequence"
+      },
+      "B": {
+        "id": "Daftar semua spesies tanpa hubungan",
+        "en": "A list of all species without relationships"
+      },
+      "C": {
+        "id": "Kumpulan rantai makanan yang saling terhubung dalam ekosistem",
+        "en": "A set of interconnected food chains in an ecosystem"
+      },
+      "D": {
+        "id": "Peta persebaran air tanah",
+        "en": "A map of groundwater distribution"
+      }
+    },
+    "answer": "C",
+    "explanation": {
+      "id": "Jaring-jaring makanan menggambarkan banyak hubungan makan-dimakan yang saling terhubung.",
+      "en": "A food web represents many interconnected feeding relationships."
+    }
+  },
+  {
+    "id": "NAT-090",
+    "category": "nature",
+    "difficulty": "easy",
+    "question": {
+      "id": "Dalam ekologi, apa yang dimaksud dengan relung atau niche suatu spesies?",
+      "en": "In ecology, what does a species' niche mean?"
+    },
+    "options": {
+      "A": {
+        "id": "Peran dan cara spesies menggunakan sumber daya dalam ekosistem",
+        "en": "The role of a species and how it uses resources in an ecosystem"
+      },
+      "B": {
+        "id": "Tempat persembunyian sementara saja",
+        "en": "Only its temporary hiding place"
+      },
+      "C": {
+        "id": "Jumlah individu spesies di dunia",
+        "en": "The number of individuals of the species worldwide"
+      },
+      "D": {
+        "id": "Warna tubuh spesies",
+        "en": "The species' body colour"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Relung ekologi mencakup peran, kebutuhan, dan interaksi suatu spesies dalam lingkungannya.",
+      "en": "An ecological niche includes a species' role, needs, and interactions within its environment."
+    }
+  },
+  {
+    "id": "NAT-091",
+    "category": "nature",
+    "difficulty": "easy",
+    "question": {
+      "id": "Apa yang dimaksud dengan spesies invasif?",
+      "en": "What is an invasive species?"
+    },
+    "options": {
+      "A": {
+        "id": "Spesies pendatang yang menyebar dan menimbulkan dampak merugikan",
+        "en": "A non-native species that spreads and causes harmful impacts"
+      },
+      "B": {
+        "id": "Spesies yang hanya hidup di satu pulau",
+        "en": "A species living on only one island"
+      },
+      "C": {
+        "id": "Spesies yang selalu terancam punah",
+        "en": "A species that is always endangered"
+      },
+      "D": {
+        "id": "Spesies yang tidak dapat berkembang biak",
+        "en": "A species that cannot reproduce"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Spesies invasif adalah spesies non-asli yang menyebar dan dapat mengganggu ekosistem atau kegiatan manusia.",
+      "en": "An invasive species is a non-native species that spreads and can disrupt ecosystems or human activities."
+    }
+  },
+  {
+    "id": "NAT-092",
+    "category": "nature",
+    "difficulty": "easy",
+    "question": {
+      "id": "Apa yang dimaksud dengan spesies indikator dalam pemantauan lingkungan?",
+      "en": "What is an indicator species in environmental monitoring?"
+    },
+    "options": {
+      "A": {
+        "id": "Spesies yang selalu menjadi predator puncak",
+        "en": "A species that is always an apex predator"
+      },
+      "B": {
+        "id": "Spesies yang keberadaan atau kondisinya memberi petunjuk tentang kualitas lingkungan",
+        "en": "A species whose presence or condition provides clues about environmental quality"
+      },
+      "C": {
+        "id": "Spesies yang hidup tanpa air",
+        "en": "A species that lives without water"
+      },
+      "D": {
+        "id": "Spesies yang hanya ditemukan di kebun",
+        "en": "A species found only in gardens"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Spesies indikator dapat menunjukkan perubahan kondisi lingkungan karena sensitif terhadap faktor tertentu.",
+      "en": "Indicator species can signal environmental changes because they are sensitive to particular conditions."
+    }
+  },
+  {
+    "id": "NAT-093",
+    "category": "nature",
+    "difficulty": "easy",
+    "question": {
+      "id": "Apa yang dimaksud dengan suksesi ekologi?",
+      "en": "What is ecological succession?"
+    },
+    "options": {
+      "A": {
+        "id": "Perpindahan satu hewan setiap hari",
+        "en": "The daily movement of one animal"
+      },
+      "B": {
+        "id": "Perubahan cuaca dalam satu sore",
+        "en": "A weather change during one afternoon"
+      },
+      "C": {
+        "id": "Pertumbuhan satu daun",
+        "en": "The growth of one leaf"
+      },
+      "D": {
+        "id": "Perubahan bertahap komunitas organisme di suatu tempat dari waktu ke waktu",
+        "en": "The gradual change in an area's biological community over time"
+      }
+    },
+    "answer": "D",
+    "explanation": {
+      "id": "Suksesi ekologi adalah perubahan bertahap komposisi komunitas setelah suatu area terbentuk atau terganggu.",
+      "en": "Ecological succession is the gradual change in community composition as an area develops or recovers from disturbance."
+    }
+  },
+  {
+    "id": "NAT-094",
+    "category": "nature",
+    "difficulty": "medium",
+    "question": {
+      "id": "Apa perbedaan utama suksesi primer dan suksesi sekunder?",
+      "en": "What is the main difference between primary and secondary succession?"
+    },
+    "options": {
+      "A": {
+        "id": "Suksesi primer hanya terjadi di laut",
+        "en": "Primary succession occurs only in the ocean"
+      },
+      "B": {
+        "id": "Suksesi sekunder selalu dimulai dari batuan cair",
+        "en": "Secondary succession always begins with molten rock"
+      },
+      "C": {
+        "id": "Keduanya hanya terjadi di hutan tropis",
+        "en": "Both occur only in tropical forests"
+      },
+      "D": {
+        "id": "Suksesi primer dimulai tanpa tanah yang berkembang, sedangkan suksesi sekunder terjadi ketika tanah masih tersisa",
+        "en": "Primary succession begins without developed soil, while secondary succession occurs where soil remains"
+      }
+    },
+    "answer": "D",
+    "explanation": {
+      "id": "Suksesi primer dimulai pada permukaan baru tanpa tanah, sedangkan suksesi sekunder memanfaatkan tanah yang tersisa setelah gangguan.",
+      "en": "Primary succession begins on a new surface without soil, while secondary succession uses soil remaining after a disturbance."
+    }
+  },
+  {
+    "id": "NAT-095",
+    "category": "nature",
+    "difficulty": "medium",
+    "question": {
+      "id": "Organisme pertama yang mengkolonisasi lingkungan baru dalam suksesi ekologi disebut apa?",
+      "en": "What are the first organisms to colonise a new environment during ecological succession called?"
+    },
+    "options": {
+      "A": {
+        "id": "Predator puncak",
+        "en": "Apex predators"
+      },
+      "B": {
+        "id": "Konsumen tersier",
+        "en": "Tertiary consumers"
+      },
+      "C": {
+        "id": "Spesies pionir",
+        "en": "Pioneer species"
+      },
+      "D": {
+        "id": "Spesies invasif wajib",
+        "en": "Obligate invasive species"
+      }
+    },
+    "answer": "C",
+    "explanation": {
+      "id": "Spesies pionir mampu menetap pada kondisi awal yang keras dan membantu membentuk lingkungan bagi organisme berikutnya.",
+      "en": "Pioneer species can establish in harsh early conditions and help create conditions for later organisms."
+    }
+  },
+  {
+    "id": "NAT-096",
+    "category": "nature",
+    "difficulty": "medium",
+    "question": {
+      "id": "Dalam siklus nitrogen, apa yang dilakukan bakteri pengikat nitrogen?",
+      "en": "In the nitrogen cycle, what do nitrogen-fixing bacteria do?"
+    },
+    "options": {
+      "A": {
+        "id": "Mengubah nitrogen atmosfer menjadi senyawa nitrogen yang dapat digunakan organisme",
+        "en": "Convert atmospheric nitrogen into nitrogen compounds organisms can use"
+      },
+      "B": {
+        "id": "Mengubah oksigen menjadi karbon dioksida",
+        "en": "Convert oxygen into carbon dioxide"
+      },
+      "C": {
+        "id": "Mengubah nitrat menjadi oksigen murni",
+        "en": "Convert nitrate into pure oxygen"
+      },
+      "D": {
+        "id": "Mengubah protein menjadi sinar matahari",
+        "en": "Convert protein into sunlight"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Fiksasi nitrogen mengubah gas nitrogen atmosfer menjadi amonia atau bentuk terkait yang dapat masuk ke siklus biologis.",
+      "en": "Nitrogen fixation converts atmospheric nitrogen gas into ammonia or related forms that can enter biological cycles."
+    }
+  },
+  {
+    "id": "NAT-097",
+    "category": "nature",
+    "difficulty": "medium",
+    "question": {
+      "id": "Dalam siklus nitrogen, nitrifikasi terutama mengubah amonia atau amonium menjadi senyawa apa?",
+      "en": "In the nitrogen cycle, nitrification mainly converts ammonia or ammonium into which compounds?"
+    },
+    "options": {
+      "A": {
+        "id": "Gas oksigen dan hidrogen",
+        "en": "Oxygen and hydrogen gases"
+      },
+      "B": {
+        "id": "Nitrit dan nitrat",
+        "en": "Nitrite and nitrate"
+      },
+      "C": {
+        "id": "Karbon monoksida",
+        "en": "Carbon monoxide"
+      },
+      "D": {
+        "id": "Protein dan lemak",
+        "en": "Proteins and fats"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Nitrifikasi berlangsung melalui mikroorganisme yang mengoksidasi amonia menjadi nitrit lalu nitrat.",
+      "en": "Nitrification occurs through microbes that oxidise ammonia to nitrite and then nitrate."
+    }
+  },
+  {
+    "id": "NAT-098",
+    "category": "nature",
+    "difficulty": "medium",
+    "question": {
+      "id": "Dalam siklus nitrogen, denitrifikasi mengubah nitrat terutama menjadi apa?",
+      "en": "In the nitrogen cycle, denitrification mainly converts nitrate into what?"
+    },
+    "options": {
+      "A": {
+        "id": "Gula sederhana",
+        "en": "Simple sugars"
+      },
+      "B": {
+        "id": "Oksigen cair",
+        "en": "Liquid oxygen"
+      },
+      "C": {
+        "id": "Kalsium karbonat",
+        "en": "Calcium carbonate"
+      },
+      "D": {
+        "id": "Gas nitrogen yang kembali ke atmosfer",
+        "en": "Nitrogen gas that returns to the atmosphere"
+      }
+    },
+    "answer": "D",
+    "explanation": {
+      "id": "Denitrifikasi oleh mikroorganisme mengembalikan nitrogen dari nitrat ke atmosfer sebagai gas nitrogen atau bentuk gas terkait.",
+      "en": "Microbial denitrification returns nitrogen from nitrate to the atmosphere as nitrogen gas or related gases."
+    }
+  },
+  {
+    "id": "NAT-099",
+    "category": "nature",
+    "difficulty": "medium",
+    "question": {
+      "id": "Apa yang dapat terjadi ketika perairan menerima terlalu banyak nutrien seperti nitrogen dan fosfor?",
+      "en": "What can happen when a body of water receives excessive nutrients such as nitrogen and phosphorus?"
+    },
+    "options": {
+      "A": {
+        "id": "Air langsung berubah menjadi air murni",
+        "en": "The water immediately becomes pure water"
+      },
+      "B": {
+        "id": "Eutrofikasi yang dapat memicu ledakan alga dan penurunan oksigen",
+        "en": "Eutrophication that can trigger algal blooms and oxygen depletion"
+      },
+      "C": {
+        "id": "Semua organisme air bertambah tanpa batas",
+        "en": "All aquatic organisms increase without limit"
+      },
+      "D": {
+        "id": "Salinitas selalu menjadi nol",
+        "en": "Salinity always becomes zero"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Kelebihan nutrien dapat memicu pertumbuhan alga; penguraian biomassa kemudian dapat mengurangi oksigen terlarut.",
+      "en": "Excess nutrients can trigger algal growth; decomposition of the biomass can then reduce dissolved oxygen."
+    }
+  },
+  {
+    "id": "NAT-100",
+    "category": "nature",
+    "difficulty": "medium",
+    "question": {
+      "id": "Hujan asam terutama berkaitan dengan emisi gas apa ke atmosfer?",
+      "en": "Acid rain is mainly associated with emissions of which gases into the atmosphere?"
+    },
+    "options": {
+      "A": {
+        "id": "Oksigen dan argon",
+        "en": "Oxygen and argon"
+      },
+      "B": {
+        "id": "Sulfur dioksida dan nitrogen oksida",
+        "en": "Sulfur dioxide and nitrogen oxides"
+      },
+      "C": {
+        "id": "Helium dan neon",
+        "en": "Helium and neon"
+      },
+      "D": {
+        "id": "Hidrogen dan metana saja",
+        "en": "Hydrogen and methane only"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Sulfur dioksida dan nitrogen oksida dapat bereaksi di atmosfer membentuk senyawa asam yang turun bersama presipitasi.",
+      "en": "Sulfur dioxide and nitrogen oxides can react in the atmosphere to form acids that fall with precipitation."
+    }
+  },
+  {
+    "id": "NAT-101",
+    "category": "nature",
+    "difficulty": "medium",
+    "question": {
+      "id": "Apa yang dimaksud dengan bioakumulasi?",
+      "en": "What is bioaccumulation?"
+    },
+    "options": {
+      "A": {
+        "id": "Peningkatan jumlah spesies di hutan",
+        "en": "An increase in the number of species in a forest"
+      },
+      "B": {
+        "id": "Perpindahan hewan ke wilayah baru",
+        "en": "Animal movement to a new region"
+      },
+      "C": {
+        "id": "Penguraian batuan menjadi tanah",
+        "en": "The breakdown of rock into soil"
+      },
+      "D": {
+        "id": "Penumpukan suatu zat dalam tubuh organisme dari waktu ke waktu",
+        "en": "The buildup of a substance within an organism over time"
+      }
+    },
+    "answer": "D",
+    "explanation": {
+      "id": "Bioakumulasi terjadi ketika suatu zat masuk dan tertahan dalam organisme lebih cepat daripada dikeluarkan.",
+      "en": "Bioaccumulation occurs when a substance enters and remains in an organism faster than it is eliminated."
+    }
+  },
+  {
+    "id": "NAT-102",
+    "category": "nature",
+    "difficulty": "medium",
+    "question": {
+      "id": "Apa yang dimaksud dengan biomagnifikasi dalam rantai makanan?",
+      "en": "What is biomagnification in a food chain?"
+    },
+    "options": {
+      "A": {
+        "id": "Zat berbahaya selalu menghilang di setiap tingkat",
+        "en": "Harmful substances always disappear at each level"
+      },
+      "B": {
+        "id": "Energi meningkat saat berpindah ke predator",
+        "en": "Energy increases as it moves to predators"
+      },
+      "C": {
+        "id": "Konsentrasi zat tertentu meningkat pada tingkat trofik yang lebih tinggi",
+        "en": "The concentration of a substance increases at higher trophic levels"
+      },
+      "D": {
+        "id": "Semua organisme memiliki konsentrasi sama",
+        "en": "All organisms have the same concentration"
+      }
+    },
+    "answer": "C",
+    "explanation": {
+      "id": "Biomagnifikasi membuat konsentrasi polutan tertentu lebih tinggi pada konsumen tingkat atas.",
+      "en": "Biomagnification causes concentrations of certain pollutants to become higher in top-level consumers."
+    }
+  },
+  {
+    "id": "NAT-103",
+    "category": "nature",
+    "difficulty": "medium",
+    "question": {
+      "id": "Apa yang dimaksud dengan penyerap karbon atau carbon sink?",
+      "en": "What is a carbon sink?"
+    },
+    "options": {
+      "A": {
+        "id": "Sumber yang selalu melepaskan karbon tanpa menyerapnya",
+        "en": "A source that always releases carbon without absorbing it"
+      },
+      "B": {
+        "id": "Sistem yang menyerap lebih banyak karbon daripada yang dilepaskannya dalam periode tertentu",
+        "en": "A system that absorbs more carbon than it releases over a given period"
+      },
+      "C": {
+        "id": "Alat untuk mengukur kecepatan angin",
+        "en": "An instrument for measuring wind speed"
+      },
+      "D": {
+        "id": "Lapisan batuan yang tidak berinteraksi dengan karbon",
+        "en": "A rock layer that does not interact with carbon"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Hutan dan lahan gambut dapat bertindak sebagai penyerap karbon ketika menyimpan lebih banyak karbon daripada yang dilepaskan.",
+      "en": "Forests and peatlands can act as carbon sinks when they store more carbon than they release."
+    }
+  },
+  {
+    "id": "NAT-104",
+    "category": "nature",
+    "difficulty": "medium",
+    "question": {
+      "id": "Apa yang diukur oleh konsep ecological footprint atau jejak ekologis?",
+      "en": "What does the ecological footprint concept measure?"
+    },
+    "options": {
+      "A": {
+        "id": "Jumlah spesies serangga di satu hutan",
+        "en": "The number of insect species in one forest"
+      },
+      "B": {
+        "id": "Ketinggian gunung dari permukaan laut",
+        "en": "A mountain's height above sea level"
+      },
+      "C": {
+        "id": "Kecepatan rotasi Bumi",
+        "en": "Earth's rotation speed"
+      },
+      "D": {
+        "id": "Permintaan manusia terhadap sumber daya dan kapasitas alam untuk menyediakannya",
+        "en": "Human demand for resources and nature's capacity to provide them"
+      }
+    },
+    "answer": "D",
+    "explanation": {
+      "id": "Jejak ekologis memperkirakan luas biologis yang dibutuhkan untuk menyediakan sumber daya dan menyerap limbah suatu populasi.",
+      "en": "An ecological footprint estimates the biologically productive area needed to provide resources and absorb a population's waste."
+    }
+  },
+  {
+    "id": "NAT-105",
+    "category": "nature",
+    "difficulty": "medium",
+    "question": {
+      "id": "Dalam ekologi, tingkat trofik menunjukkan apa?",
+      "en": "In ecology, what does a trophic level indicate?"
+    },
+    "options": {
+      "A": {
+        "id": "Posisi organisme dalam aliran energi atau hubungan makan-dimakan",
+        "en": "An organism's position in energy flow or feeding relationships"
+      },
+      "B": {
+        "id": "Ukuran tubuh organisme",
+        "en": "An organism's body size"
+      },
+      "C": {
+        "id": "Umur maksimum suatu spesies",
+        "en": "The maximum age of a species"
+      },
+      "D": {
+        "id": "Kadar garam dalam darah",
+        "en": "The salt concentration in blood"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Tingkat trofik menggambarkan posisi organisme sebagai produsen atau konsumen pada aliran energi.",
+      "en": "A trophic level describes an organism's position as a producer or consumer in energy flow."
+    }
+  },
+  {
+    "id": "NAT-106",
+    "category": "nature",
+    "difficulty": "medium",
+    "question": {
+      "id": "Mengapa energi yang tersedia biasanya berkurang pada tingkat trofik yang lebih tinggi?",
+      "en": "Why does available energy generally decrease at higher trophic levels?"
+    },
+    "options": {
+      "A": {
+        "id": "Energi diciptakan kembali oleh predator",
+        "en": "Energy is recreated by predators"
+      },
+      "B": {
+        "id": "Semua energi berubah menjadi mineral",
+        "en": "All energy turns into minerals"
+      },
+      "C": {
+        "id": "Sebagian besar energi digunakan untuk proses hidup dan hilang sebagai panas",
+        "en": "Most energy is used for life processes and lost as heat"
+      },
+      "D": {
+        "id": "Tumbuhan menyerap energi dari predator",
+        "en": "Plants absorb energy from predators"
+      }
+    },
+    "answer": "C",
+    "explanation": {
+      "id": "Energi tidak berpindah seluruhnya ke tingkat berikutnya karena organisme menggunakan banyak energi untuk metabolisme dan aktivitas.",
+      "en": "Energy is not transferred completely to the next level because organisms use much of it for metabolism and activity."
+    }
+  },
+  {
+    "id": "NAT-107",
+    "category": "nature",
+    "difficulty": "medium",
+    "question": {
+      "id": "Berang-berang sering disebut ecosystem engineer karena dapat melakukan apa?",
+      "en": "Why are beavers often called ecosystem engineers?"
+    },
+    "options": {
+      "A": {
+        "id": "Menghasilkan seluruh oksigen hutan",
+        "en": "Produce all the oxygen in a forest"
+      },
+      "B": {
+        "id": "Mengubah batuan menjadi magma",
+        "en": "Turn rocks into magma"
+      },
+      "C": {
+        "id": "Membangun bendungan yang mengubah aliran air dan habitat",
+        "en": "Build dams that alter water flow and habitat"
+      },
+      "D": {
+        "id": "Memindahkan benua",
+        "en": "Move continents"
+      }
+    },
+    "answer": "C",
+    "explanation": {
+      "id": "Bendungan berang-berang dapat membentuk kolam dan lahan basah yang mengubah kondisi habitat bagi banyak spesies.",
+      "en": "Beaver dams can create ponds and wetlands that change habitat conditions for many species."
+    }
+  },
+  {
+    "id": "NAT-108",
+    "category": "nature",
+    "difficulty": "medium",
+    "question": {
+      "id": "Bagaimana banyak tumbuhan menyebarkan bijinya melalui bantuan hewan?",
+      "en": "How do many plants disperse their seeds with the help of animals?"
+    },
+    "options": {
+      "A": {
+        "id": "Biji menempel pada tubuh hewan atau keluar bersama kotorannya",
+        "en": "Seeds attach to animals or pass out in their droppings"
+      },
+      "B": {
+        "id": "Hewan mengubah biji menjadi serbuk sari",
+        "en": "Animals turn seeds into pollen"
+      },
+      "C": {
+        "id": "Biji berubah menjadi batu",
+        "en": "Seeds turn into rocks"
+      },
+      "D": {
+        "id": "Hewan selalu menanam biji dengan alat",
+        "en": "Animals always plant seeds using tools"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Hewan dapat membawa biji ke tempat lain melalui bulu atau setelah memakan buah dan mengeluarkan bijinya.",
+      "en": "Animals can carry seeds elsewhere on their fur or after eating fruit and excreting the seeds."
+    }
+  },
+  {
+    "id": "NAT-109",
+    "category": "nature",
+    "difficulty": "medium",
+    "question": {
+      "id": "Apa yang dimaksud dengan bank benih tanah (soil seed bank)?",
+      "en": "What is a soil seed bank?"
+    },
+    "options": {
+      "A": {
+        "id": "Tempat penyimpanan benih buatan di pabrik",
+        "en": "A factory-made seed storage facility"
+      },
+      "B": {
+        "id": "Akar yang menyimpan air",
+        "en": "Roots that store water"
+      },
+      "C": {
+        "id": "Lapisan mineral tanpa organisme",
+        "en": "A mineral layer without organisms"
+      },
+      "D": {
+        "id": "Kumpulan biji hidup yang tersimpan di dalam atau di permukaan tanah",
+        "en": "A collection of viable seeds stored in or on the soil"
+      }
+    },
+    "answer": "D",
+    "explanation": {
+      "id": "Bank benih tanah dapat menyimpan biji dorman yang berkecambah ketika kondisi lingkungan sesuai.",
+      "en": "A soil seed bank can hold dormant seeds that germinate when environmental conditions become suitable."
+    }
+  },
+  {
+    "id": "NAT-110",
+    "category": "nature",
+    "difficulty": "medium",
+    "question": {
+      "id": "Tumbuhan CAM umumnya membuka stomatanya pada waktu kapan untuk mengurangi kehilangan air?",
+      "en": "When do CAM plants generally open their stomata to reduce water loss?"
+    },
+    "options": {
+      "A": {
+        "id": "Malam hari",
+        "en": "At night"
+      },
+      "B": {
+        "id": "Tengah hari saat terpanas",
+        "en": "At midday when it is hottest"
+      },
+      "C": {
+        "id": "Hanya saat hujan deras",
+        "en": "Only during heavy rain"
+      },
+      "D": {
+        "id": "Tidak pernah membuka stomata",
+        "en": "They never open stomata"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Tumbuhan CAM mengambil karbon dioksida terutama pada malam hari ketika suhu lebih rendah dan kehilangan air dapat dikurangi.",
+      "en": "CAM plants take in carbon dioxide mainly at night when temperatures are lower and water loss can be reduced."
+    }
+  },
+  {
+    "id": "NAT-111",
+    "category": "nature",
+    "difficulty": "medium",
+    "question": {
+      "id": "Bakteri pengikat nitrogen pada akar tanaman legum sering hidup di struktur apa?",
+      "en": "Nitrogen-fixing bacteria associated with legume roots often live in which structures?"
+    },
+    "options": {
+      "A": {
+        "id": "Stomata daun",
+        "en": "Leaf stomata"
+      },
+      "B": {
+        "id": "Bintil akar",
+        "en": "Root nodules"
+      },
+      "C": {
+        "id": "Bunga jantan",
+        "en": "Male flowers"
+      },
+      "D": {
+        "id": "Rongga batang kosong",
+        "en": "Empty stem cavities"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Bakteri seperti Rhizobium hidup dalam bintil akar legum dan membantu mengikat nitrogen atmosfer.",
+      "en": "Bacteria such as Rhizobium live in legume root nodules and help fix atmospheric nitrogen."
+    }
+  },
+  {
+    "id": "NAT-112",
+    "category": "nature",
+    "difficulty": "medium",
+    "question": {
+      "id": "Alga simbion yang hidup di jaringan banyak karang membantu karang terutama melalui proses apa?",
+      "en": "How do symbiotic algae living in many coral tissues mainly help corals?"
+    },
+    "options": {
+      "A": {
+        "id": "Fotosintesis yang menyediakan senyawa organik",
+        "en": "Photosynthesis that supplies organic compounds"
+      },
+      "B": {
+        "id": "Menghasilkan pasir untuk rangka karang",
+        "en": "Producing sand for coral skeletons"
+      },
+      "C": {
+        "id": "Mengubah air laut menjadi air tawar",
+        "en": "Turning seawater into freshwater"
+      },
+      "D": {
+        "id": "Menghasilkan oksigen tanpa cahaya",
+        "en": "Producing oxygen without light"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Alga simbion melakukan fotosintesis dan memasok sebagian hasil organiknya kepada karang.",
+      "en": "Symbiotic algae photosynthesise and provide some of their organic products to corals."
+    }
+  },
+  {
+    "id": "NAT-113",
+    "category": "nature",
+    "difficulty": "medium",
+    "question": {
+      "id": "Mengapa lahan gambut dapat menyimpan karbon dalam jumlah besar?",
+      "en": "Why can peatlands store large amounts of carbon?"
+    },
+    "options": {
+      "A": {
+        "id": "Tanah gambut tidak mengandung tumbuhan",
+        "en": "Peat soils contain no plants"
+      },
+      "B": {
+        "id": "Kondisi tergenang dan rendah oksigen memperlambat penguraian bahan organik",
+        "en": "Waterlogged, low-oxygen conditions slow the decomposition of organic matter"
+      },
+      "C": {
+        "id": "Karbon berubah menjadi logam",
+        "en": "Carbon turns into metal"
+      },
+      "D": {
+        "id": "Semua bahan organik langsung terbakar",
+        "en": "All organic matter burns immediately"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Kondisi jenuh air menghambat penguraian sehingga sisa tumbuhan dapat menumpuk menjadi gambut kaya karbon.",
+      "en": "Waterlogged conditions slow decomposition, allowing plant remains to accumulate as carbon-rich peat."
+    }
+  },
+  {
+    "id": "NAT-114",
+    "category": "nature",
+    "difficulty": "medium",
+    "question": {
+      "id": "Apa fungsi koridor ekologis yang menghubungkan habitat terpisah?",
+      "en": "What is the function of an ecological corridor connecting separated habitats?"
+    },
+    "options": {
+      "A": {
+        "id": "Menghalangi semua perpindahan satwa",
+        "en": "Prevent all wildlife movement"
+      },
+      "B": {
+        "id": "Mengubah habitat menjadi lahan pertanian",
+        "en": "Convert habitat into farmland"
+      },
+      "C": {
+        "id": "Menghentikan seluruh proses suksesi",
+        "en": "Stop all succession"
+      },
+      "D": {
+        "id": "Memungkinkan organisme berpindah dan membantu aliran gen antarpopulasi",
+        "en": "Allow organisms to move and help gene flow between populations"
+      }
+    },
+    "answer": "D",
+    "explanation": {
+      "id": "Koridor ekologis menghubungkan habitat yang terfragmentasi dan dapat membantu pergerakan serta pertukaran gen.",
+      "en": "Ecological corridors connect fragmented habitats and can support movement and gene exchange."
+    }
+  },
+  {
+    "id": "NAT-115",
+    "category": "nature",
+    "difficulty": "medium",
+    "question": {
+      "id": "Apa yang dimaksud dengan ekosistem terumbu karang sebagai ekosistem laut?",
+      "en": "What characterises a coral reef as a marine ecosystem?"
+    },
+    "options": {
+      "A": {
+        "id": "Struktur kompleks yang dibangun organisme karang dan mendukung banyak spesies",
+        "en": "A complex structure built by coral organisms that supports many species"
+      },
+      "B": {
+        "id": "Padang rumput air tawar di pegunungan",
+        "en": "A freshwater grassland in mountains"
+      },
+      "C": {
+        "id": "Lapisan es terapung di kutub",
+        "en": "A floating ice layer at the poles"
+      },
+      "D": {
+        "id": "Gundukan pasir tanpa organisme",
+        "en": "A sand mound without organisms"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Terumbu karang menyediakan habitat kompleks dan sumber daya bagi keanekaragaman hayati laut.",
+      "en": "Coral reefs provide complex habitat and resources for marine biodiversity."
+    }
+  },
+  {
+    "id": "NAT-116",
+    "category": "nature",
+    "difficulty": "medium",
+    "question": {
+      "id": "Apa yang dimaksud dengan suksesi primer setelah permukaan batuan baru terbentuk?",
+      "en": "What happens during primary succession after a new bare rock surface forms?"
+    },
+    "options": {
+      "A": {
+        "id": "Hutan dewasa langsung muncul dalam satu hari",
+        "en": "A mature forest appears immediately in one day"
+      },
+      "B": {
+        "id": "Tanah subur selalu sudah tersedia",
+        "en": "Fertile soil is always already present"
+      },
+      "C": {
+        "id": "Tidak ada organisme yang dapat hidup",
+        "en": "No organisms can live there"
+      },
+      "D": {
+        "id": "Organisme pionir mulai mengkolonisasi permukaan dan membantu pembentukan tanah",
+        "en": "Pioneer organisms colonise the surface and help soil develop"
+      }
+    },
+    "answer": "D",
+    "explanation": {
+      "id": "Pada suksesi primer, organisme pionir seperti lumut kerak dapat membantu memecah batuan dan membentuk tanah awal.",
+      "en": "In primary succession, pioneer organisms such as lichens can help break down rock and form early soil."
+    }
+  },
+  {
+    "id": "NAT-117",
+    "category": "nature",
+    "difficulty": "hard",
+    "question": {
+      "id": "Apa yang dimaksud dengan kaskade trofik (trophic cascade)?",
+      "en": "What is a trophic cascade?"
+    },
+    "options": {
+      "A": {
+        "id": "Perpindahan air dari tanah ke atmosfer",
+        "en": "Water movement from soil to atmosphere"
+      },
+      "B": {
+        "id": "Perubahan warna hewan saat musim dingin",
+        "en": "An animal's colour change in winter"
+      },
+      "C": {
+        "id": "Perubahan pada satu tingkat trofik yang memengaruhi tingkat lain melalui hubungan makan-dimakan",
+        "en": "A change at one trophic level that affects others through feeding relationships"
+      },
+      "D": {
+        "id": "Pembentukan batuan dari lava",
+        "en": "Rock formation from lava"
+      }
+    },
+    "answer": "C",
+    "explanation": {
+      "id": "Kaskade trofik terjadi ketika perubahan predator atau konsumen memicu dampak berantai pada organisme di tingkat trofik lain.",
+      "en": "A trophic cascade occurs when changes in predators or consumers trigger cascading effects on organisms at other trophic levels."
+    }
+  },
+  {
+    "id": "NAT-118",
+    "category": "nature",
+    "difficulty": "hard",
+    "question": {
+      "id": "Mengapa piramida energi dalam ekosistem selalu tegak dan tidak terbalik?",
+      "en": "Why is an ecosystem's energy pyramid always upright rather than inverted?"
+    },
+    "options": {
+      "A": {
+        "id": "Jumlah organisme selalu meningkat pada tingkat tertinggi",
+        "en": "Organism numbers always increase at the highest level"
+      },
+      "B": {
+        "id": "Produsen tidak membutuhkan energi",
+        "en": "Producers need no energy"
+      },
+      "C": {
+        "id": "Energi yang tersedia berkurang pada setiap perpindahan ke tingkat trofik berikutnya",
+        "en": "Available energy decreases with each transfer to the next trophic level"
+      },
+      "D": {
+        "id": "Energi bertambah ketika konsumen memakannya",
+        "en": "Energy increases when consumers eat"
+      }
+    },
+    "answer": "C",
+    "explanation": {
+      "id": "Sebagian energi hilang sebagai panas dan digunakan untuk metabolisme pada setiap tingkat, sehingga energi berkurang ke arah puncak.",
+      "en": "Some energy is lost as heat and used in metabolism at each level, so energy decreases toward the top."
+    }
+  },
+  {
+    "id": "NAT-119",
+    "category": "nature",
+    "difficulty": "hard",
+    "question": {
+      "id": "Apa yang dimaksud dengan alelopati pada tumbuhan?",
+      "en": "What is allelopathy in plants?"
+    },
+    "options": {
+      "A": {
+        "id": "Pertumbuhan akar menuju cahaya",
+        "en": "Root growth toward light"
+      },
+      "B": {
+        "id": "Pelepasan senyawa kimia yang memengaruhi perkecambahan atau pertumbuhan organisme lain",
+        "en": "The release of chemical compounds that affect the germination or growth of other organisms"
+      },
+      "C": {
+        "id": "Penyerbukan oleh angin",
+        "en": "Pollination by wind"
+      },
+      "D": {
+        "id": "Penguapan air dari daun",
+        "en": "Water evaporation from leaves"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Alelopati terjadi ketika organisme, sering kali tumbuhan, melepaskan senyawa yang memengaruhi organisme di sekitarnya.",
+      "en": "Allelopathy occurs when an organism, often a plant, releases compounds that affect nearby organisms."
+    }
+  },
+  {
+    "id": "NAT-120",
+    "category": "nature",
+    "difficulty": "hard",
+    "question": {
+      "id": "Apa yang dimaksud dengan metapopulasi?",
+      "en": "What is a metapopulation?"
+    },
+    "options": {
+      "A": {
+        "id": "Satu populasi yang tidak pernah berpindah",
+        "en": "A single population that never moves"
+      },
+      "B": {
+        "id": "Kumpulan populasi lokal yang terpisah tetapi terhubung melalui perpindahan individu",
+        "en": "A set of separated local populations connected by the movement of individuals"
+      },
+      "C": {
+        "id": "Semua spesies dalam satu rantai makanan",
+        "en": "All species in one food chain"
+      },
+      "D": {
+        "id": "Kumpulan organisme dari satu kerajaan biologis",
+        "en": "A collection of organisms from one biological kingdom"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Metapopulasi terdiri dari populasi lokal yang dapat mengalami kepunahan dan kolonisasi kembali melalui dispersal.",
+      "en": "A metapopulation consists of local populations that may go extinct and be recolonised through dispersal."
+    }
+  },
+  {
+    "id": "NAT-121",
+    "category": "nature",
+    "difficulty": "hard",
+    "question": {
+      "id": "Pada fotosintesis C4, apa keunggulan fisiologis utama dibanding jalur C3 pada kondisi panas dan cahaya kuat?",
+      "en": "In C4 photosynthesis, what is a key physiological advantage over the C3 pathway under hot, bright conditions?"
+    },
+    "options": {
+      "A": {
+        "id": "Mengurangi fotorespirasi dengan memusatkan karbon dioksida di sekitar enzim Rubisco",
+        "en": "Reduce photorespiration by concentrating carbon dioxide around the Rubisco enzyme"
+      },
+      "B": {
+        "id": "Menghilangkan kebutuhan air sepenuhnya",
+        "en": "Eliminate the need for water entirely"
+      },
+      "C": {
+        "id": "Mengubah oksigen menjadi nitrogen",
+        "en": "Convert oxygen into nitrogen"
+      },
+      "D": {
+        "id": "Melakukan fotosintesis hanya pada malam hari",
+        "en": "Carry out photosynthesis only at night"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Tumbuhan C4 menggunakan mekanisme pemekatan CO2 yang dapat menekan fotorespirasi pada kondisi panas.",
+      "en": "C4 plants use a CO2-concentrating mechanism that can suppress photorespiration in hot conditions."
+    }
+  },
+  {
+    "id": "NAT-122",
+    "category": "nature",
+    "difficulty": "hard",
+    "question": {
+      "id": "Apa yang dimaksud dengan kemacetan populasi (population bottleneck) dalam genetika konservasi?",
+      "en": "What is a population bottleneck in conservation genetics?"
+    },
+    "options": {
+      "A": {
+        "id": "Peningkatan jumlah habitat secara tiba-tiba",
+        "en": "A sudden increase in the number of habitats"
+      },
+      "B": {
+        "id": "Perpindahan seluruh spesies ke ekosistem baru",
+        "en": "Movement of an entire species to a new ecosystem"
+      },
+      "C": {
+        "id": "Penurunan jumlah individu yang drastis sehingga keragaman genetik populasi dapat berkurang",
+        "en": "A sharp decline in population size that can reduce genetic diversity"
+      },
+      "D": {
+        "id": "Peningkatan mutasi yang selalu menguntungkan",
+        "en": "An increase in mutations that are always beneficial"
+      }
+    },
+    "answer": "C",
+    "explanation": {
+      "id": "Bottleneck mengurangi ukuran populasi secara tajam dan dapat menghilangkan variasi genetik secara acak.",
+      "en": "A bottleneck sharply reduces population size and can randomly eliminate genetic variation."
+    }
+  },
+  {
+    "id": "NAT-123",
+    "category": "nature",
+    "difficulty": "medium",
+    "question": {
+      "id": "Apa yang dimaksud dengan jasa ekosistem?",
+      "en": "What are ecosystem services?"
+    },
+    "options": {
+      "A": {
+        "id": "Kegiatan yang hanya dilakukan di laboratorium",
+        "en": "Activities carried out only in laboratories"
+      },
+      "B": {
+        "id": "Perubahan suhu dalam satu hari",
+        "en": "Temperature changes within one day"
+      },
+      "C": {
+        "id": "Manfaat yang diperoleh manusia dari ekosistem",
+        "en": "Benefits people obtain from ecosystems"
+      },
+      "D": {
+        "id": "Jumlah batuan di kerak Bumi",
+        "en": "The number of rocks in Earth's crust"
+      }
+    },
+    "answer": "C",
+    "explanation": {
+      "id": "Jasa ekosistem mencakup manfaat seperti penyediaan pangan, pengaturan iklim, penyerbukan, dan rekreasi.",
+      "en": "Ecosystem services include benefits such as food provision, climate regulation, pollination, and recreation."
+    }
   }
 ]
