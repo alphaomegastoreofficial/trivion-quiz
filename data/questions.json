@@ -18282,31 +18282,31 @@
     "category": "sports",
     "difficulty": "easy",
     "question": {
-      "id": "Berapa jumlah pemain bola basket satu tim di lapangan?",
-      "en": "How many basketball players per team are on court?"
+      "id": "Dalam bola basket FIBA, berapa detik tim umumnya memiliki untuk melakukan percobaan tembakan setelah menguasai bola?",
+      "en": "In FIBA basketball, how many seconds does a team generally have to attempt a shot after gaining control?"
     },
     "options": {
       "A": {
-        "id": "5",
-        "en": "5"
+        "id": "14 detik",
+        "en": "14 seconds"
       },
       "B": {
-        "id": "Bulu tangkis",
-        "en": "Badminton"
+        "id": "24 detik",
+        "en": "24 seconds"
       },
       "C": {
-        "id": "3 poin",
-        "en": "3 points"
+        "id": "30 detik",
+        "en": "30 seconds"
       },
       "D": {
-        "id": "Lari lintas alam",
-        "en": "Cross-country running"
+        "id": "35 detik",
+        "en": "35 seconds"
       }
     },
-    "answer": "A",
+    "answer": "B",
     "explanation": {
-      "id": "Jawaban yang tepat adalah 5. Konsep ini penting untuk memahami berapa jumlah pemain bola basket satu tim di lapangan.",
-      "en": "The correct answer is 5. This concept is important for understanding how many basketball players per team are on court."
+      "id": "Aturan shot clock FIBA umumnya memberi tim 24 detik untuk melakukan percobaan tembakan yang memenuhi ketentuan.",
+      "en": "FIBA's shot-clock rule generally gives a team 24 seconds to attempt a qualifying shot."
     }
   },
   {
@@ -18314,447 +18314,447 @@
     "category": "sports",
     "difficulty": "medium",
     "question": {
-      "id": "Berapa set kemenangan standar pertandingan voli indoor putra/putri?",
-      "en": "How many sets are needed to win a standard indoor volleyball match?"
+      "id": "Dalam bola tangan indoor, berapa pemain dari satu tim berada di lapangan termasuk penjaga gawang?",
+      "en": "In indoor handball, how many players from one team are on court, including the goalkeeper?"
     },
     "options": {
       "A": {
-        "id": "5",
-        "en": "5"
+        "id": "5 pemain",
+        "en": "5 players"
       },
       "B": {
-        "id": "Kiper",
-        "en": "Goalkeeper"
+        "id": "6 pemain",
+        "en": "6 players"
       },
       "C": {
-        "id": "Pedang anggar",
-        "en": "Fencing weapon"
+        "id": "7 pemain",
+        "en": "7 players"
       },
       "D": {
-        "id": "3 set",
-        "en": "3 sets"
+        "id": "8 pemain",
+        "en": "8 players"
       }
     },
-    "answer": "D",
+    "answer": "C",
     "explanation": {
-      "id": "Jawaban yang tepat adalah 3 set. Konsep ini penting untuk memahami berapa set kemenangan standar pertandingan voli indoor putra/putri.",
-      "en": "The correct answer is 3 sets. This concept is important for understanding how many sets are needed to win a standard indoor volleyball match."
+      "id": "Satu tim bola tangan indoor memainkan pertandingan dengan tujuh pemain di lapangan, termasuk penjaga gawang.",
+      "en": "An indoor handball team plays with seven players on court, including the goalkeeper."
     }
   },
   {
     "id": "SPO-027",
     "category": "sports",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "question": {
-      "id": "Apa nama perlombaan renang 100 meter gaya bebas?",
-      "en": "What is a 100-metre freestyle swimming event?"
+      "id": "Dalam bisbol standar, berapa inning reguler yang dimainkan jika tidak ada hasil seri?",
+      "en": "How many regulation innings are played in a standard baseball game if it does not end in a tie?"
     },
     "options": {
       "A": {
-        "id": "Bisbol",
-        "en": "Baseball"
+        "id": "7 inning",
+        "en": "7 innings"
       },
       "B": {
-        "id": "2",
-        "en": "2"
+        "id": "8 inning",
+        "en": "8 innings"
       },
       "C": {
-        "id": "100 meter gaya bebas",
-        "en": "100-metre freestyle"
+        "id": "9 inning",
+        "en": "9 innings"
       },
       "D": {
-        "id": "Hat-trick",
-        "en": "Hat-trick"
+        "id": "10 inning",
+        "en": "10 innings"
       }
     },
     "answer": "C",
     "explanation": {
-      "id": "Jawaban yang tepat adalah 100 meter gaya bebas. Konsep ini penting untuk memahami apa nama perlombaan renang 100 meter gaya bebas.",
-      "en": "The correct answer is 100-metre freestyle. This concept is important for understanding what is a 100-metre freestyle swimming event."
+      "id": "Pertandingan bisbol profesional standar dijadwalkan berlangsung selama sembilan inning, kecuali format kompetisi menetapkan aturan berbeda.",
+      "en": "A standard professional baseball game is scheduled for nine innings unless a competition format specifies otherwise."
     }
   },
   {
     "id": "SPO-028",
     "category": "sports",
-    "difficulty": "easy",
+    "difficulty": "medium",
     "question": {
-      "id": "Apa alat pelindung tangan petinju?",
-      "en": "What hand protection do boxers wear?"
+      "id": "Dalam kriket, berapa pemain lawan yang harus dieliminasi untuk menuntaskan satu innings tim batting dalam format biasa?",
+      "en": "In cricket, how many opposing batters must be dismissed to complete a batting team's innings in the usual format?"
     },
     "options": {
       "A": {
-        "id": "5",
-        "en": "5"
+        "id": "8 pemain",
+        "en": "8 players"
       },
       "B": {
-        "id": "Sarung tinju",
-        "en": "Boxing gloves"
+        "id": "9 pemain",
+        "en": "9 players"
       },
       "C": {
-        "id": "Skateboarding",
-        "en": "Skateboarding"
+        "id": "10 pemain",
+        "en": "10 players"
       },
       "D": {
-        "id": "11",
-        "en": "11"
+        "id": "11 pemain",
+        "en": "11 players"
       }
     },
-    "answer": "B",
+    "answer": "C",
     "explanation": {
-      "id": "Jawaban yang tepat adalah Sarung tinju. Konsep ini penting untuk memahami apa alat pelindung tangan petinju.",
-      "en": "The correct answer is Boxing gloves. This concept is important for understanding what hand protection do boxers wear."
+      "id": "Satu innings biasanya berakhir setelah sepuluh batter dinyatakan out atau jumlah over yang ditetapkan selesai.",
+      "en": "An innings usually ends after ten batters are out or the allotted number of overs has been completed."
     }
   },
   {
     "id": "SPO-029",
     "category": "sports",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "question": {
-      "id": "Berapa jumlah lubang pada satu putaran golf standar?",
-      "en": "How many holes are in a standard round of golf?"
+      "id": "Dalam rugby union, berapa nilai sebuah try?",
+      "en": "How many points is a try worth in rugby union?"
     },
     "options": {
       "A": {
-        "id": "18",
-        "en": "18"
+        "id": "3 poin",
+        "en": "3 points"
       },
       "B": {
-        "id": "FIFA",
-        "en": "FIFA"
+        "id": "5 poin",
+        "en": "5 points"
       },
       "C": {
-        "id": "Love game",
-        "en": "Love game"
+        "id": "6 poin",
+        "en": "6 points"
       },
       "D": {
-        "id": "3 set",
-        "en": "3 sets"
+        "id": "7 poin",
+        "en": "7 points"
       }
     },
-    "answer": "A",
+    "answer": "B",
     "explanation": {
-      "id": "Jawaban yang tepat adalah 18. Konsep ini penting untuk memahami berapa jumlah lubang pada satu putaran golf standar.",
-      "en": "The correct answer is 18. This concept is important for understanding how many holes are in a standard round of golf."
+      "id": "Dalam rugby union, try bernilai lima poin sebelum peluang konversi.",
+      "en": "In rugby union, a try is worth five points before the conversion attempt."
     }
   },
   {
     "id": "SPO-030",
     "category": "sports",
-    "difficulty": "hard",
+    "difficulty": "easy",
     "question": {
-      "id": "Apa istilah awal pertandingan dalam sepak bola?",
-      "en": "What is the start of a football match called?"
+      "id": "Apa peran utama libero dalam bola voli indoor?",
+      "en": "What is the primary role of a libero in indoor volleyball?"
     },
     "options": {
       "A": {
-        "id": "BWF",
-        "en": "BWF"
+        "id": "Melakukan semua servis tim",
+        "en": "Take every team serve"
       },
       "B": {
-        "id": "Lari lintas alam",
-        "en": "Cross-country running"
+        "id": "Mengatur keputusan wasit",
+        "en": "Make the referee's decisions"
       },
       "C": {
-        "id": "100 meter gaya bebas",
-        "en": "100-metre freestyle"
+        "id": "Memperkuat pertahanan dan penerimaan bola",
+        "en": "Strengthen defence and serve reception"
       },
       "D": {
-        "id": "Kick-off",
-        "en": "Kick-off"
+        "id": "Menjadi satu-satunya pemain yang boleh melakukan smash",
+        "en": "Be the only player allowed to spike"
       }
     },
-    "answer": "D",
+    "answer": "C",
     "explanation": {
-      "id": "Jawaban yang tepat adalah Kick-off. Konsep ini penting untuk memahami apa istilah awal pertandingan dalam sepak bola.",
-      "en": "The correct answer is Kick-off. This concept is important for understanding what is the start of a football match called."
+      "id": "Libero adalah spesialis pertahanan yang terutama membantu penerimaan servis dan pertahanan di barisan belakang.",
+      "en": "The libero is a defensive specialist who primarily helps with serve reception and back-row defence."
     }
   },
   {
     "id": "SPO-031",
     "category": "sports",
-    "difficulty": "easy",
+    "difficulty": "medium",
     "question": {
-      "id": "Olahraga yang menggunakan shuttlecock?",
-      "en": "Which sport uses a shuttlecock?"
+      "id": "Dalam renang gaya ganti perorangan, urutan gaya yang benar adalah apa?",
+      "en": "What is the correct stroke order in an individual medley swimming event?"
     },
     "options": {
       "A": {
-        "id": "Pedang anggar",
-        "en": "Fencing weapon"
+        "id": "Kupu-kupu, punggung, dada, bebas",
+        "en": "Butterfly, backstroke, breaststroke, freestyle"
       },
       "B": {
-        "id": "Sarung tinju",
-        "en": "Boxing gloves"
+        "id": "Punggung, dada, bebas, kupu-kupu",
+        "en": "Backstroke, breaststroke, freestyle, butterfly"
       },
       "C": {
-        "id": "Bulu tangkis",
-        "en": "Badminton"
+        "id": "Dada, kupu-kupu, punggung, bebas",
+        "en": "Breaststroke, butterfly, backstroke, freestyle"
       },
       "D": {
-        "id": "3 poin",
-        "en": "3 points"
+        "id": "Bebas, dada, punggung, kupu-kupu",
+        "en": "Freestyle, breaststroke, backstroke, butterfly"
       }
     },
-    "answer": "C",
+    "answer": "A",
     "explanation": {
-      "id": "Jawaban yang tepat adalah Bulu tangkis. Konsep ini penting untuk memahami olahraga yang menggunakan shuttlecock.",
-      "en": "The correct answer is Badminton. This concept is important for understanding which sport uses a shuttlecock."
+      "id": "Urutan gaya ganti perorangan adalah kupu-kupu, punggung, dada, lalu gaya bebas.",
+      "en": "The individual medley order is butterfly, backstroke, breaststroke, then freestyle."
     }
   },
   {
     "id": "SPO-032",
     "category": "sports",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "question": {
-      "id": "Berapa jumlah pemain satu tim futsal di lapangan?",
-      "en": "How many futsal players per team are on court?"
+      "id": "Dalam polo air, berapa pemain dari satu tim berada di kolam saat permainan berlangsung?",
+      "en": "In water polo, how many players from one team are in the pool during play?"
     },
     "options": {
       "A": {
-        "id": "18",
-        "en": "18"
+        "id": "5 pemain",
+        "en": "5 players"
       },
       "B": {
-        "id": "5",
-        "en": "5"
+        "id": "6 pemain",
+        "en": "6 players"
       },
       "C": {
-        "id": "Kiper",
-        "en": "Goalkeeper"
+        "id": "7 pemain",
+        "en": "7 players"
       },
       "D": {
-        "id": "2",
-        "en": "2"
+        "id": "8 pemain",
+        "en": "8 players"
       }
     },
-    "answer": "B",
+    "answer": "C",
     "explanation": {
-      "id": "Jawaban yang tepat adalah 5. Konsep ini penting untuk memahami berapa jumlah pemain satu tim futsal di lapangan.",
-      "en": "The correct answer is 5. This concept is important for understanding how many futsal players per team are on court."
+      "id": "Satu tim polo air memainkan pertandingan dengan tujuh pemain di air, termasuk penjaga gawang.",
+      "en": "A water-polo team plays with seven players in the water, including the goalkeeper."
     }
   },
   {
     "id": "SPO-033",
     "category": "sports",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "question": {
-      "id": "Apa istilah tiga kemenangan berturut-turut dalam balap?",
-      "en": "What is three consecutive wins often called?"
+      "id": "Dalam judo, apa yang biasanya terjadi ketika seorang atlet memperoleh ippon yang sah?",
+      "en": "In judo, what usually happens when an athlete scores a valid ippon?"
     },
     "options": {
       "A": {
-        "id": "Hat-trick",
-        "en": "Hat-trick"
+        "id": "Pertandingan langsung berakhir",
+        "en": "The contest ends immediately"
       },
       "B": {
-        "id": "Bisbol",
-        "en": "Baseball"
+        "id": "Atlet mendapat satu poin kecil dan lanjut",
+        "en": "The athlete receives a minor point and continues"
       },
       "C": {
-        "id": "5",
-        "en": "5"
+        "id": "Waktu pertandingan ditambah",
+        "en": "The contest time is extended"
       },
       "D": {
-        "id": "Kick-off",
-        "en": "Kick-off"
+        "id": "Kedua atlet bertukar posisi",
+        "en": "The athletes exchange positions"
       }
     },
     "answer": "A",
     "explanation": {
-      "id": "Jawaban yang tepat adalah Hat-trick. Konsep ini penting untuk memahami apa istilah tiga kemenangan berturut-turut dalam balap.",
-      "en": "The correct answer is Hat-trick. This concept is important for understanding what is three consecutive wins often called."
+      "id": "Ippon merupakan skor penuh yang mengakhiri pertandingan judo.",
+      "en": "Ippon is a full score that ends a judo contest."
     }
   },
   {
     "id": "SPO-034",
     "category": "sports",
-    "difficulty": "easy",
+    "difficulty": "medium",
     "question": {
-      "id": "Olahraga yang memakai papan seluncur dan arena ramp?",
-      "en": "Which sport uses a skateboard and ramps?"
+      "id": "Dalam estafet atletik, benda apa yang harus diserahkan antaranggota tim?",
+      "en": "In an athletics relay, what must teammates pass to one another?"
     },
     "options": {
       "A": {
-        "id": "11",
-        "en": "11"
+        "id": "Bendera",
+        "en": "A flag"
       },
       "B": {
-        "id": "3 set",
-        "en": "3 sets"
+        "id": "Tongkat estafet",
+        "en": "A relay baton"
       },
       "C": {
-        "id": "Bulu tangkis",
-        "en": "Badminton"
+        "id": "Bola kecil",
+        "en": "A small ball"
       },
       "D": {
-        "id": "Skateboarding",
-        "en": "Skateboarding"
+        "id": "Pita pengukur",
+        "en": "A measuring tape"
       }
     },
-    "answer": "D",
+    "answer": "B",
     "explanation": {
-      "id": "Jawaban yang tepat adalah Skateboarding. Konsep ini penting untuk memahami olahraga yang memakai papan seluncur dan arena ramp.",
-      "en": "The correct answer is Skateboarding. This concept is important for understanding which sport uses a skateboard and ramps."
+      "id": "Pelari estafet membawa dan menyerahkan tongkat kepada pelari berikutnya di zona pergantian yang ditentukan.",
+      "en": "Relay runners carry and pass a baton to the next runner within the designated exchange zone."
     }
   },
   {
     "id": "SPO-035",
     "category": "sports",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "question": {
-      "id": "Apa nama induk organisasi sepak bola dunia?",
-      "en": "What is the world football governing body?"
+      "id": "Apa nama alat yang digunakan pesenam untuk melakukan gerakan di atas permukaan sempit pada nomor balok keseimbangan?",
+      "en": "What apparatus do gymnasts perform on in the balance-beam event?"
     },
     "options": {
       "A": {
-        "id": "100 meter gaya bebas",
-        "en": "100-metre freestyle"
+        "id": "Kuda-kuda lompat",
+        "en": "Vaulting table"
       },
       "B": {
-        "id": "5",
-        "en": "5"
+        "id": "Palang sejajar",
+        "en": "Parallel bars"
       },
       "C": {
-        "id": "FIFA",
-        "en": "FIFA"
+        "id": "Balok keseimbangan",
+        "en": "Balance beam"
       },
       "D": {
-        "id": "Love game",
-        "en": "Love game"
+        "id": "Cincin",
+        "en": "Rings"
       }
     },
     "answer": "C",
     "explanation": {
-      "id": "Jawaban yang tepat adalah FIFA. Konsep ini penting untuk memahami apa nama induk organisasi sepak bola dunia.",
-      "en": "The correct answer is FIFA. This concept is important for understanding what is the world football governing body."
+      "id": "Nomor balok keseimbangan dilakukan di atas balok sempit yang dirancang untuk rangkaian gerak keseimbangan dan akrobatik.",
+      "en": "The balance-beam event is performed on a narrow beam designed for balance and acrobatic routines."
     }
   },
   {
     "id": "SPO-036",
     "category": "sports",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "question": {
-      "id": "Apa nama induk organisasi bulu tangkis dunia?",
-      "en": "What is the world badminton governing body?"
+      "id": "Dalam tenis, apa yang dimaksud tie-break?",
+      "en": "In tennis, what is a tie-break?"
     },
     "options": {
       "A": {
-        "id": "Hat-trick",
-        "en": "Hat-trick"
+        "id": "Gim khusus untuk menentukan pemenang set ketika skor mencapai kondisi tertentu",
+        "en": "A special game used to decide a set when the score reaches a specified situation"
       },
       "B": {
-        "id": "BWF",
-        "en": "BWF"
+        "id": "Servis yang tidak menyentuh lapangan",
+        "en": "A serve that does not touch the court"
       },
       "C": {
-        "id": "Lari lintas alam",
-        "en": "Cross-country running"
+        "id": "Pukulan yang mengenai net lalu keluar",
+        "en": "A shot that hits the net and goes out"
       },
       "D": {
-        "id": "Sarung tinju",
-        "en": "Boxing gloves"
+        "id": "Waktu istirahat setelah setiap poin",
+        "en": "A rest period after every point"
       }
     },
-    "answer": "B",
+    "answer": "A",
     "explanation": {
-      "id": "Jawaban yang tepat adalah BWF. Konsep ini penting untuk memahami apa nama induk organisasi bulu tangkis dunia.",
-      "en": "The correct answer is BWF. This concept is important for understanding what is the world badminton governing body."
+      "id": "Tie-break adalah gim penentuan set yang digunakan menurut format skor ketika set mencapai skor tertentu.",
+      "en": "A tie-break is a set-deciding game used under the scoring format when a set reaches a specified score."
     }
   },
   {
     "id": "SPO-037",
     "category": "sports",
-    "difficulty": "easy",
+    "difficulty": "medium",
     "question": {
-      "id": "Berapa poin untuk tembakan dari luar garis tiga angka basket?",
-      "en": "How many points is a basketball shot from beyond the arc worth?"
+      "id": "Dalam balap sepeda, apa tujuan utama perlombaan time trial?",
+      "en": "What is the main objective of a cycling time trial?"
     },
     "options": {
       "A": {
-        "id": "3 poin",
-        "en": "3 points"
+        "id": "Menyelesaikan lintasan dalam waktu tercepat",
+        "en": "Complete the course in the fastest time"
       },
       "B": {
-        "id": "Pedang anggar",
-        "en": "Fencing weapon"
+        "id": "Mengumpulkan poin dari gol",
+        "en": "Score points by goals"
       },
       "C": {
-        "id": "18",
-        "en": "18"
+        "id": "Bertahan di belakang peloton sepanjang lomba",
+        "en": "Stay behind the peloton throughout the race"
       },
       "D": {
-        "id": "Skateboarding",
-        "en": "Skateboarding"
+        "id": "Mencapai jarak terjauh dalam satu jam saja",
+        "en": "Cover the greatest distance in one hour only"
       }
     },
     "answer": "A",
     "explanation": {
-      "id": "Jawaban yang tepat adalah 3 poin. Konsep ini penting untuk memahami berapa poin untuk tembakan dari luar garis tiga angka basket.",
-      "en": "The correct answer is 3 points. This concept is important for understanding how many points is a basketball shot from beyond the arc worth."
+      "id": "Dalam time trial, pembalap umumnya berlomba melawan waktu untuk mencatat waktu penyelesaian tercepat.",
+      "en": "In a time trial, riders generally race against the clock to record the fastest completion time."
     }
   },
   {
     "id": "SPO-038",
     "category": "sports",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "question": {
-      "id": "Apa nama posisi penjaga gawang dalam sepak bola?",
-      "en": "What is the goalkeeper position called in football?"
+      "id": "Dalam panahan target, bagian tengah sasaran yang bernilai tertinggi disebut apa?",
+      "en": "In target archery, what is the highest-scoring central area of the target called?"
     },
     "options": {
       "A": {
-        "id": "2",
-        "en": "2"
+        "id": "Garis batas",
+        "en": "Boundary line"
       },
       "B": {
-        "id": "Kick-off",
-        "en": "Kick-off"
+        "id": "Bullseye",
+        "en": "Bullseye"
       },
       "C": {
-        "id": "FIFA",
-        "en": "FIFA"
+        "id": "Zona penalti",
+        "en": "Penalty zone"
       },
       "D": {
-        "id": "Kiper",
-        "en": "Goalkeeper"
+        "id": "Area servis",
+        "en": "Service area"
       }
     },
-    "answer": "D",
+    "answer": "B",
     "explanation": {
-      "id": "Jawaban yang tepat adalah Kiper. Konsep ini penting untuk memahami apa nama posisi penjaga gawang dalam sepak bola.",
-      "en": "The correct answer is Goalkeeper. This concept is important for understanding what is the goalkeeper position called in football."
+      "id": "Bullseye adalah area pusat sasaran yang memperoleh nilai tertinggi dalam format target yang umum.",
+      "en": "The bullseye is the central target area that receives the highest score in common target formats."
     }
   },
   {
     "id": "SPO-039",
     "category": "sports",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "question": {
-      "id": "Apa olahraga yang memakai istilah home run?",
-      "en": "Which sport uses the term home run?"
+      "id": "Dalam anggar, apa yang dimaksud dengan right of way pada nomor foil dan sabre?",
+      "en": "In fencing, what does right of way mean in foil and sabre?"
     },
     "options": {
       "A": {
-        "id": "Bulu tangkis",
-        "en": "Badminton"
+        "id": "Hak untuk mengganti senjata saat bertanding",
+        "en": "The right to change weapons during a bout"
       },
       "B": {
-        "id": "BWF",
-        "en": "BWF"
+        "id": "Prioritas serangan yang digunakan untuk menentukan siapa memperoleh poin dalam situasi bersamaan",
+        "en": "Priority of attack used to determine who scores in simultaneous-action situations"
       },
       "C": {
-        "id": "Bisbol",
-        "en": "Baseball"
+        "id": "Hak untuk meminta waktu tambahan",
+        "en": "The right to request extra time"
       },
       "D": {
-        "id": "5",
-        "en": "5"
+        "id": "Larangan bergerak mundur",
+        "en": "A ban on moving backward"
       }
     },
-    "answer": "C",
+    "answer": "B",
     "explanation": {
-      "id": "Jawaban yang tepat adalah Bisbol. Konsep ini penting untuk memahami apa olahraga yang memakai istilah home run.",
-      "en": "The correct answer is Baseball. This concept is important for understanding which sport uses the term home run."
+      "id": "Pada foil dan sabre, aturan prioritas serangan membantu wasit menentukan hak atas poin ketika aksi terjadi bersamaan.",
+      "en": "In foil and sabre, priority rules help the referee determine scoring rights when actions occur simultaneously."
     }
   },
   {
@@ -18762,31 +18762,31 @@
     "category": "sports",
     "difficulty": "easy",
     "question": {
-      "id": "Berapa pemain satu tim hoki lapangan di lapangan?",
-      "en": "How many field hockey players per team are on the field?"
+      "id": "Dalam hoki lapangan, berapa pemain dari satu tim berada di lapangan dalam pertandingan standar?",
+      "en": "How many players from one team are on the field in a standard field-hockey match?"
     },
     "options": {
       "A": {
-        "id": "3 poin",
-        "en": "3 points"
+        "id": "9 pemain",
+        "en": "9 players"
       },
       "B": {
-        "id": "11",
-        "en": "11"
+        "id": "10 pemain",
+        "en": "10 players"
       },
       "C": {
-        "id": "3 set",
-        "en": "3 sets"
+        "id": "11 pemain",
+        "en": "11 players"
       },
       "D": {
-        "id": "5",
-        "en": "5"
+        "id": "12 pemain",
+        "en": "12 players"
       }
     },
-    "answer": "B",
+    "answer": "C",
     "explanation": {
-      "id": "Jawaban yang tepat adalah 11. Konsep ini penting untuk memahami berapa pemain satu tim hoki lapangan di lapangan.",
-      "en": "The correct answer is 11. This concept is important for understanding how many field hockey players per team are on the field."
+      "id": "Hoki lapangan dimainkan oleh dua tim yang masing-masing menurunkan sebelas pemain, termasuk penjaga gawang sesuai aturan pertandingan.",
+      "en": "Field hockey is played by two teams of eleven players each, including a goalkeeper under the match rules."
     }
   },
   {
@@ -18794,95 +18794,95 @@
     "category": "sports",
     "difficulty": "medium",
     "question": {
-      "id": "Apa istilah saat pemain tenis memenangkan game tanpa kehilangan poin?",
-      "en": "What is a tennis game won without conceding a point called?"
+      "id": "Apa yang dimaksud dengan clean and jerk dalam angkat besi Olimpiade?",
+      "en": "What does clean and jerk mean in Olympic weightlifting?"
     },
     "options": {
       "A": {
-        "id": "Love game",
-        "en": "Love game"
+        "id": "Dua tahap gerakan mengangkat barbel dari lantai ke atas kepala",
+        "en": "A two-phase lift moving the barbell from the floor to overhead"
       },
       "B": {
-        "id": "100 meter gaya bebas",
-        "en": "100-metre freestyle"
+        "id": "Gerakan melempar barbel sejauh mungkin",
+        "en": "Throwing a barbell as far as possible"
       },
       "C": {
-        "id": "Hat-trick",
-        "en": "Hat-trick"
+        "id": "Mengangkat beban hanya dengan satu tangan",
+        "en": "Lifting a weight with one hand only"
       },
       "D": {
-        "id": "Kiper",
-        "en": "Goalkeeper"
+        "id": "Gerakan jongkok tanpa beban",
+        "en": "A squat movement without weights"
       }
     },
     "answer": "A",
     "explanation": {
-      "id": "Jawaban yang tepat adalah Love game. Konsep ini penting untuk memahami apa istilah saat pemain tenis memenangkan game tanpa kehilangan poin.",
-      "en": "The correct answer is Love game. This concept is important for understanding what is a tennis game won without conceding a point called."
+      "id": "Clean and jerk terdiri dari tahap clean untuk membawa barbel ke bahu dan jerk untuk mengangkatnya ke atas kepala.",
+      "en": "The clean and jerk consists of a clean that brings the barbell to the shoulders and a jerk that lifts it overhead."
     }
   },
   {
     "id": "SPO-042",
     "category": "sports",
-    "difficulty": "hard",
+    "difficulty": "easy",
     "question": {
-      "id": "Olahraga lari lintas alam disebut?",
-      "en": "What is cross-country running called?"
+      "id": "Dalam sepak takraw, bagian tubuh apa yang tidak boleh digunakan untuk memainkan bola?",
+      "en": "In sepak takraw, which body part may not be used to play the ball?"
     },
     "options": {
       "A": {
-        "id": "Sarung tinju",
-        "en": "Boxing gloves"
+        "id": "Kaki",
+        "en": "Feet"
       },
       "B": {
-        "id": "Skateboarding",
-        "en": "Skateboarding"
+        "id": "Kepala",
+        "en": "Head"
       },
       "C": {
-        "id": "Bisbol",
-        "en": "Baseball"
+        "id": "Dada",
+        "en": "Chest"
       },
       "D": {
-        "id": "Lari lintas alam",
-        "en": "Cross-country running"
+        "id": "Tangan dan lengan",
+        "en": "Hands and arms"
       }
     },
     "answer": "D",
     "explanation": {
-      "id": "Jawaban yang tepat adalah Lari lintas alam. Konsep ini penting untuk memahami olahraga lari lintas alam disebut.",
-      "en": "The correct answer is Cross-country running. This concept is important for understanding what is cross-country running called."
+      "id": "Sepak takraw dimainkan dengan kaki, kepala, dada, dan bagian tubuh lain yang diizinkan, tetapi bukan tangan atau lengan.",
+      "en": "Sepak takraw is played with the feet, head, chest, and other permitted body parts, but not the hands or arms."
     }
   },
   {
     "id": "SPO-043",
     "category": "sports",
-    "difficulty": "easy",
+    "difficulty": "medium",
     "question": {
-      "id": "Apa alat yang dipakai dalam olahraga anggar?",
-      "en": "What equipment is used in fencing?"
+      "id": "Dalam olahraga panjat tebing kompetitif nomor speed, apa yang terutama menentukan pemenang?",
+      "en": "In competitive speed climbing, what primarily determines the winner?"
     },
     "options": {
       "A": {
-        "id": "FIFA",
-        "en": "FIFA"
+        "id": "Jumlah pegangan yang digunakan",
+        "en": "The number of holds used"
       },
       "B": {
-        "id": "11",
-        "en": "11"
+        "id": "Waktu tercepat mencapai puncak rute",
+        "en": "The fastest time to reach the top of the route"
       },
       "C": {
-        "id": "Pedang anggar",
-        "en": "Fencing weapon"
+        "id": "Tinggi badan atlet",
+        "en": "The athlete's height"
       },
       "D": {
-        "id": "18",
-        "en": "18"
+        "id": "Jumlah jeda saat memanjat",
+        "en": "The number of pauses while climbing"
       }
     },
-    "answer": "C",
+    "answer": "B",
     "explanation": {
-      "id": "Jawaban yang tepat adalah Pedang anggar. Konsep ini penting untuk memahami apa alat yang dipakai dalam olahraga anggar.",
-      "en": "The correct answer is Fencing weapon. This concept is important for understanding what equipment is used in fencing."
+      "id": "Pada speed climbing, atlet berlomba mencapai puncak rute standar secepat mungkin.",
+      "en": "In speed climbing, athletes race to reach the top of a standard route as quickly as possible."
     }
   },
   {
@@ -18890,31 +18890,31 @@
     "category": "sports",
     "difficulty": "medium",
     "question": {
-      "id": "Berapa babak utama dalam pertandingan sepak bola reguler?",
-      "en": "How many main halves are in a regular football match?"
+      "id": "Dalam pertandingan catur, apa yang dimaksud skakmat?",
+      "en": "In chess, what is checkmate?"
     },
     "options": {
       "A": {
-        "id": "Love game",
-        "en": "Love game"
+        "id": "Raja berada dalam ancaman dan tidak memiliki langkah legal untuk menghindarinya",
+        "en": "The king is under attack and has no legal move to escape"
       },
       "B": {
-        "id": "2",
-        "en": "2"
+        "id": "Pemain kehilangan satu bidak",
+        "en": "A player loses one pawn"
       },
       "C": {
-        "id": "Kick-off",
-        "en": "Kick-off"
+        "id": "Kedua pemain menyetujui remis",
+        "en": "Both players agree to a draw"
       },
       "D": {
-        "id": "BWF",
-        "en": "BWF"
+        "id": "Raja berpindah dua petak",
+        "en": "The king moves two squares"
       }
     },
-    "answer": "B",
+    "answer": "A",
     "explanation": {
-      "id": "Jawaban yang tepat adalah 2. Konsep ini penting untuk memahami berapa babak utama dalam pertandingan sepak bola reguler.",
-      "en": "The correct answer is 2. This concept is important for understanding how many main halves are in a regular football match."
+      "id": "Skakmat terjadi ketika raja diserang dan tidak ada langkah legal untuk menghilangkan ancaman tersebut.",
+      "en": "Checkmate occurs when the king is under attack and no legal move can remove the threat."
     }
   },
   {
