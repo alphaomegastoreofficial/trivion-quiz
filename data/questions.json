@@ -23466,31 +23466,31 @@
     "category": "economics",
     "difficulty": "medium",
     "question": {
-      "id": "Apa yang dimaksud dengan deflasi?",
-      "en": "What is deflation?"
+      "id": "Apa perbedaan disinflasi dan deflasi?",
+      "en": "How do disinflation and deflation differ?"
     },
     "options": {
       "A": {
-        "id": "Penurunan tingkat harga umum secara berkelanjutan",
-        "en": "A sustained decline in the general price level"
+        "id": "Disinflasi adalah perlambatan inflasi, sedangkan deflasi adalah penurunan tingkat harga umum",
+        "en": "Disinflation is a slowdown in inflation, whereas deflation is a decline in the general price level"
       },
       "B": {
-        "id": "Kenaikan harga satu barang saja",
-        "en": "An increase in the price of only one good"
+        "id": "Keduanya selalu berarti harga naik lebih cepat",
+        "en": "Both always mean prices are rising faster"
       },
       "C": {
-        "id": "Pertumbuhan produksi nasional",
-        "en": "Growth in national production"
+        "id": "Deflasi hanya terjadi pada satu jenis barang",
+        "en": "Deflation occurs only for a single type of good"
       },
       "D": {
-        "id": "Kenaikan nilai ekspor",
-        "en": "An increase in export value"
+        "id": "Disinflasi berarti semua harga menjadi nol",
+        "en": "Disinflation means all prices become zero"
       }
     },
     "answer": "A",
     "explanation": {
-      "id": "Deflasi adalah penurunan tingkat harga umum secara luas dan berkelanjutan, bukan sekadar turunnya harga satu produk.",
-      "en": "Deflation is a broad and sustained decline in the general price level, not merely a price drop for one product."
+      "id": "Disinflasi berarti laju inflasi melambat tetapi harga umum masih dapat naik; deflasi berarti tingkat harga umum turun.",
+      "en": "Disinflation means the inflation rate slows while the general price level may still rise; deflation means the general price level falls."
     }
   },
   {
