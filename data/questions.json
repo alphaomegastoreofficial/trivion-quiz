@@ -28932,5 +28932,1730 @@
       "id": "Koreksi transparan dan riwayat revisi membantu penerima menggunakan informasi yang benar serta menjaga akuntabilitas.",
       "en": "A transparent correction and revision history help recipients use accurate information and preserve accountability."
     }
+  },
+  {
+    "id": "GEN-156",
+    "category": "general",
+    "difficulty": "easy",
+    "question": {
+      "id": "Apa fungsi legenda pada peta?",
+      "en": "What does a map legend do?"
+    },
+    "options": {
+      "A": {
+        "id": "Menjelaskan simbol peta",
+        "en": "Explain map symbols"
+      },
+      "B": {
+        "id": "Menentukan umur peta",
+        "en": "Date the map"
+      },
+      "C": {
+        "id": "Menghitung penduduk",
+        "en": "Count residents"
+      },
+      "D": {
+        "id": "Mengubah arah utara",
+        "en": "Change north"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Legenda menjelaskan simbol dan warna pada peta.",
+      "en": "A legend explains symbols and colors on a map."
+    }
+  },
+  {
+    "id": "GEN-157",
+    "category": "general",
+    "difficulty": "easy",
+    "question": {
+      "id": "Apa alat untuk mengukur suhu?",
+      "en": "Which tool measures temperature?"
+    },
+    "options": {
+      "A": {
+        "id": "Termometer",
+        "en": "Thermometer"
+      },
+      "B": {
+        "id": "Kompas",
+        "en": "Compass"
+      },
+      "C": {
+        "id": "Penggaris",
+        "en": "Ruler"
+      },
+      "D": {
+        "id": "Barometer",
+        "en": "Barometer"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Termometer digunakan untuk mengukur suhu benda atau lingkungan.",
+      "en": "A thermometer measures the temperature of an object or environment."
+    }
+  },
+  {
+    "id": "GEN-158",
+    "category": "general",
+    "difficulty": "easy",
+    "question": {
+      "id": "Apa tindakan aman saat menemukan kabel listrik terkelupas?",
+      "en": "What is safe when finding a frayed electrical cable?"
+    },
+    "options": {
+      "A": {
+        "id": "Jauhi dan laporkan",
+        "en": "Keep away and report it"
+      },
+      "B": {
+        "id": "Sentuh untuk memeriksa",
+        "en": "Touch it to inspect"
+      },
+      "C": {
+        "id": "Siram dengan air",
+        "en": "Pour water on it"
+      },
+      "D": {
+        "id": "Tarik dengan tangan",
+        "en": "Pull it by hand"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Kabel rusak berisiko menyebabkan sengatan atau kebakaran.",
+      "en": "A damaged cable may cause electric shock or fire."
+    }
+  },
+  {
+    "id": "GEN-159",
+    "category": "general",
+    "difficulty": "easy",
+    "question": {
+      "id": "Apa tujuan rambu evakuasi?",
+      "en": "What is the purpose of evacuation signs?"
+    },
+    "options": {
+      "A": {
+        "id": "Menunjukkan jalur ke tempat aman",
+        "en": "Show routes to safety"
+      },
+      "B": {
+        "id": "Menunjukkan ruang rapat",
+        "en": "Show meeting rooms"
+      },
+      "C": {
+        "id": "Menentukan harga tiket",
+        "en": "Set ticket prices"
+      },
+      "D": {
+        "id": "Menampilkan jadwal",
+        "en": "Display schedules"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Rambu evakuasi membantu orang menemukan jalur keluar dan area aman.",
+      "en": "Evacuation signs help people find exits and safe areas."
+    }
+  },
+  {
+    "id": "GEN-160",
+    "category": "general",
+    "difficulty": "easy",
+    "question": {
+      "id": "Mengapa air minum disimpan dalam wadah tertutup?",
+      "en": "Why store drinking water in a covered container?"
+    },
+    "options": {
+      "A": {
+        "id": "Mengurangi risiko kontaminasi",
+        "en": "Reduce contamination risk"
+      },
+      "B": {
+        "id": "Agar cepat menguap",
+        "en": "Make it evaporate"
+      },
+      "C": {
+        "id": "Agar selalu manis",
+        "en": "Make it sweet"
+      },
+      "D": {
+        "id": "Agar selalu panas",
+        "en": "Keep it hot"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Wadah tertutup membantu mencegah debu dan kotoran masuk.",
+      "en": "A covered container helps prevent dust and dirt from entering."
+    }
+  },
+  {
+    "id": "GEN-161",
+    "category": "general",
+    "difficulty": "easy",
+    "question": {
+      "id": "Apa yang perlu dilakukan sebelum membagikan berita mengejutkan?",
+      "en": "What should you do before sharing shocking news?"
+    },
+    "options": {
+      "A": {
+        "id": "Periksa dan verifikasi sumber",
+        "en": "Check and verify the source"
+      },
+      "B": {
+        "id": "Langsung sebarkan",
+        "en": "Share immediately"
+      },
+      "C": {
+        "id": "Buat judul dramatis",
+        "en": "Make a dramatic headline"
+      },
+      "D": {
+        "id": "Hapus nama sumber",
+        "en": "Remove the source name"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Verifikasi mengurangi penyebaran informasi keliru.",
+      "en": "Verification reduces the spread of misinformation."
+    }
+  },
+  {
+    "id": "GEN-162",
+    "category": "general",
+    "difficulty": "easy",
+    "question": {
+      "id": "Apa fungsi daftar isi?",
+      "en": "What is the purpose of a table of contents?"
+    },
+    "options": {
+      "A": {
+        "id": "Menunjukkan bagian dan halaman",
+        "en": "Show sections and page numbers"
+      },
+      "B": {
+        "id": "Menggantikan isi",
+        "en": "Replace the content"
+      },
+      "C": {
+        "id": "Mencantumkan harga",
+        "en": "List prices"
+      },
+      "D": {
+        "id": "Menjelaskan cara mencetak",
+        "en": "Explain printing"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Daftar isi memudahkan pembaca menemukan bagian dokumen.",
+      "en": "A table of contents helps readers locate document sections."
+    }
+  },
+  {
+    "id": "GEN-163",
+    "category": "general",
+    "difficulty": "easy",
+    "question": {
+      "id": "Apa tindakan awal yang dianjurkan saat gempa di dalam ruangan?",
+      "en": "What is recommended during an indoor earthquake?"
+    },
+    "options": {
+      "A": {
+        "id": "Merunduk, berlindung, dan berpegangan",
+        "en": "Drop, cover, and hold on"
+      },
+      "B": {
+        "id": "Gunakan lift",
+        "en": "Use the elevator"
+      },
+      "C": {
+        "id": "Berdiri dekat jendela",
+        "en": "Stand near a window"
+      },
+      "D": {
+        "id": "Berlari saat guncangan",
+        "en": "Run during shaking"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Tindakan ini membantu melindungi dari benda jatuh.",
+      "en": "This action helps protect against falling objects."
+    }
+  },
+  {
+    "id": "GEN-164",
+    "category": "general",
+    "difficulty": "easy",
+    "question": {
+      "id": "Apa arti simbol tiga panah berbentuk segitiga pada kemasan?",
+      "en": "What does the three-arrow triangle on packaging mean?"
+    },
+    "options": {
+      "A": {
+        "id": "Daur ulang atau material yang dapat didaur ulang",
+        "en": "Recycling or recyclable material"
+      },
+      "B": {
+        "id": "Bahan mudah terbakar",
+        "en": "Flammable material"
+      },
+      "C": {
+        "id": "Air minum",
+        "en": "Drinking water"
+      },
+      "D": {
+        "id": "Area tenang",
+        "en": "Quiet area"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Simbol berkaitan dengan daur ulang; kode material memberi detail lebih spesifik.",
+      "en": "The symbol relates to recycling; material codes provide more detail."
+    }
+  },
+  {
+    "id": "GEN-165",
+    "category": "general",
+    "difficulty": "easy",
+    "question": {
+      "id": "Mengapa mencuci tangan dengan sabun sebelum makan penting?",
+      "en": "Why wash hands with soap before eating?"
+    },
+    "options": {
+      "A": {
+        "id": "Mengurangi kotoran dan mikroorganisme",
+        "en": "Reduce dirt and microorganisms"
+      },
+      "B": {
+        "id": "Membuat makanan asin",
+        "en": "Make food salty"
+      },
+      "C": {
+        "id": "Menaikkan suhu tubuh",
+        "en": "Raise body temperature"
+      },
+      "D": {
+        "id": "Mengubah warna tangan",
+        "en": "Change hand color"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Sabun dan air membantu mengangkat kotoran serta mikroorganisme.",
+      "en": "Soap and water help remove dirt and microorganisms."
+    }
+  },
+  {
+    "id": "GEN-166",
+    "category": "general",
+    "difficulty": "easy",
+    "question": {
+      "id": "Apa yang dimaksud zona waktu?",
+      "en": "What is a time zone?"
+    },
+    "options": {
+      "A": {
+        "id": "Wilayah dengan waktu standar tertentu",
+        "en": "A region with a particular standard time"
+      },
+      "B": {
+        "id": "Daftar hari libur",
+        "en": "A list of holidays"
+      },
+      "C": {
+        "id": "Peta hujan",
+        "en": "A rainfall map"
+      },
+      "D": {
+        "id": "Tempat menyimpan jam",
+        "en": "A place to store clocks"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Zona waktu membagi wilayah berdasarkan waktu standar.",
+      "en": "Time zones divide regions according to standard time."
+    }
+  },
+  {
+    "id": "GEN-167",
+    "category": "general",
+    "difficulty": "easy",
+    "question": {
+      "id": "Apa tindakan tepat saat alarm kebakaran berbunyi?",
+      "en": "What should you do when a fire alarm sounds?"
+    },
+    "options": {
+      "A": {
+        "id": "Ikuti evakuasi dan arahan petugas",
+        "en": "Follow evacuation and staff instructions"
+      },
+      "B": {
+        "id": "Abaikan dahulu",
+        "en": "Ignore it"
+      },
+      "C": {
+        "id": "Gunakan lift",
+        "en": "Use the elevator"
+      },
+      "D": {
+        "id": "Kembali mengambil barang",
+        "en": "Return for belongings"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Alarm harus ditanggapi serius; evakuasi melalui jalur aman.",
+      "en": "Take the alarm seriously and evacuate by a safe route."
+    }
+  },
+  {
+    "id": "GEN-168",
+    "category": "general",
+    "difficulty": "easy",
+    "question": {
+      "id": "Apa manfaat sabuk pengaman di mobil?",
+      "en": "What is the benefit of a car seat belt?"
+    },
+    "options": {
+      "A": {
+        "id": "Mengurangi risiko cedera saat tabrakan",
+        "en": "Reduce injury risk in a crash"
+      },
+      "B": {
+        "id": "Membuat mobil cepat",
+        "en": "Make the car faster"
+      },
+      "C": {
+        "id": "Menggantikan rem",
+        "en": "Replace brakes"
+      },
+      "D": {
+        "id": "Memperpendek perjalanan",
+        "en": "Shorten the journey"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Sabuk pengaman menahan tubuh dan mengurangi risiko cedera.",
+      "en": "A seat belt restrains the body and reduces injury risk."
+    }
+  },
+  {
+    "id": "GEN-169",
+    "category": "general",
+    "difficulty": "easy",
+    "question": {
+      "id": "Apa yang sebaiknya dilakukan terhadap baterai bekas?",
+      "en": "What should be done with used batteries?"
+    },
+    "options": {
+      "A": {
+        "id": "Serahkan ke pengumpulan limbah baterai",
+        "en": "Take to a battery-waste collection point"
+      },
+      "B": {
+        "id": "Buang ke sungai",
+        "en": "Throw into a river"
+      },
+      "C": {
+        "id": "Bakar bersama sampah",
+        "en": "Burn with trash"
+      },
+      "D": {
+        "id": "Bongkar dengan benda tajam",
+        "en": "Open with a sharp object"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Baterai dapat mengandung bahan berbahaya sehingga perlu dikelola dengan tepat.",
+      "en": "Batteries may contain hazardous materials and need proper management."
+    }
+  },
+  {
+    "id": "GEN-170",
+    "category": "general",
+    "difficulty": "easy",
+    "question": {
+      "id": "Apa arti rambu segitiga bertepi merah pada umumnya?",
+      "en": "What does a red-bordered triangular road sign generally mean?"
+    },
+    "options": {
+      "A": {
+        "id": "Peringatan bahaya atau kondisi di depan",
+        "en": "Warning of a hazard or condition ahead"
+      },
+      "B": {
+        "id": "Parkir wajib",
+        "en": "Mandatory parking"
+      },
+      "C": {
+        "id": "Tempat pengisian daya",
+        "en": "Charging station"
+      },
+      "D": {
+        "id": "Batas kota saja",
+        "en": "City boundary only"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Rambu tersebut memperingatkan pengguna jalan agar waspada.",
+      "en": "Such signs warn road users to be alert."
+    }
+  },
+  {
+    "id": "GEN-171",
+    "category": "general",
+    "difficulty": "medium",
+    "question": {
+      "id": "Mengapa paragraf sebaiknya memiliki satu gagasan utama?",
+      "en": "Why should a paragraph have one main idea?"
+    },
+    "options": {
+      "A": {
+        "id": "Agar pesan mudah diikuti",
+        "en": "Make the message easy to follow"
+      },
+      "B": {
+        "id": "Kalimat harus sama panjang",
+        "en": "Sentences must be equal"
+      },
+      "C": {
+        "id": "Tanpa tanda baca",
+        "en": "No punctuation"
+      },
+      "D": {
+        "id": "Isinya rahasia",
+        "en": "Keep it secret"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Satu gagasan utama menjaga kesatuan dan keterpahaman paragraf.",
+      "en": "One main idea maintains paragraph unity and clarity."
+    }
+  },
+  {
+    "id": "GEN-172",
+    "category": "general",
+    "difficulty": "medium",
+    "question": {
+      "id": "Apa yang dimaksud literasi numerasi?",
+      "en": "What is numeracy literacy?"
+    },
+    "options": {
+      "A": {
+        "id": "Menggunakan angka dan penalaran matematika",
+        "en": "Use numbers and mathematical reasoning"
+      },
+      "B": {
+        "id": "Membaca cepat saja",
+        "en": "Read quickly only"
+      },
+      "C": {
+        "id": "Menghafal nama tempat",
+        "en": "Memorize place names"
+      },
+      "D": {
+        "id": "Menggambar bebas ukuran",
+        "en": "Draw without measurements"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Literasi numerasi menggunakan informasi kuantitatif untuk mengambil keputusan.",
+      "en": "Numeracy literacy uses quantitative information to make decisions."
+    }
+  },
+  {
+    "id": "GEN-173",
+    "category": "general",
+    "difficulty": "medium",
+    "question": {
+      "id": "Apa yang penting dicatat sebagai tindak lanjut rapat?",
+      "en": "What is important to record as a meeting follow-up?"
+    },
+    "options": {
+      "A": {
+        "id": "Penanggung jawab, tindakan, dan tenggat",
+        "en": "Owner, action, and deadline"
+      },
+      "B": {
+        "id": "Warna pakaian",
+        "en": "Clothing colors"
+      },
+      "C": {
+        "id": "Merek ponsel",
+        "en": "Phone brands"
+      },
+      "D": {
+        "id": "Susunan kursi",
+        "en": "Seat arrangement"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Tindakan, penanggung jawab, dan tenggat membuat keputusan dapat dipantau.",
+      "en": "Actions, owners, and deadlines make decisions trackable."
+    }
+  },
+  {
+    "id": "GEN-174",
+    "category": "general",
+    "difficulty": "medium",
+    "question": {
+      "id": "Apa arti skala 1:100 pada denah?",
+      "en": "What does a 1:100 scale mean on a plan?"
+    },
+    "options": {
+      "A": {
+        "id": "1 satuan gambar mewakili 100 satuan sebenarnya",
+        "en": "1 drawing unit represents 100 real units"
+      },
+      "B": {
+        "id": "100 satuan gambar mewakili 1 sebenarnya",
+        "en": "100 drawing units represent 1 real unit"
+      },
+      "C": {
+        "id": "Gambar diperbesar 100 kali",
+        "en": "Drawing is enlarged 100 times"
+      },
+      "D": {
+        "id": "Ukuran tidak berlaku",
+        "en": "Measurements do not apply"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Panjang pada gambar adalah seperseratus panjang sebenarnya.",
+      "en": "A drawing length is one-hundredth of the real length."
+    }
+  },
+  {
+    "id": "GEN-175",
+    "category": "general",
+    "difficulty": "medium",
+    "question": {
+      "id": "Perjalanan 120 km ditempuh dalam 2 jam. Berapa kecepatan rata-rata?",
+      "en": "A 120 km journey takes 2 hours. What is average speed?"
+    },
+    "options": {
+      "A": {
+        "id": "40 km/jam",
+        "en": "40 km/h"
+      },
+      "B": {
+        "id": "50 km/jam",
+        "en": "50 km/h"
+      },
+      "C": {
+        "id": "60 km/jam",
+        "en": "60 km/h"
+      },
+      "D": {
+        "id": "80 km/jam",
+        "en": "80 km/h"
+      }
+    },
+    "answer": "C",
+    "explanation": {
+      "id": "Kecepatan = jarak ÷ waktu = 120 ÷ 2 = 60 km/jam.",
+      "en": "Speed = distance ÷ time = 120 ÷ 2 = 60 km/h."
+    },
+    "requiresCalculation": true,
+    "workedSolution": {
+      "formula": {
+        "id": "v = s ÷ t = 120 km ÷ 2 h = 60 km/h",
+        "en": "v = s ÷ t = 120 km ÷ 2 h = 60 km/h"
+      },
+      "variables": {
+        "id": {
+          "keterangan": "v=kecepatan; s=120 km; t=2 jam"
+        },
+        "en": {
+          "description": "v=kecepatan; s=120 km; t=2 jam"
+        }
+      },
+      "steps": [
+        {
+          "id": "v = 120 ÷ 2 = 60 km/jam.",
+          "en": "v = 120 ÷ 2 = 60 km/h."
+        }
+      ],
+      "result": {
+        "id": "60 km/jam",
+        "en": "60 km/h"
+      }
+    }
+  },
+  {
+    "id": "GEN-176",
+    "category": "general",
+    "difficulty": "medium",
+    "question": {
+      "id": "Apa yang dimaksud sumber primer dalam penelitian sejarah?",
+      "en": "What is a primary source in historical research?"
+    },
+    "options": {
+      "A": {
+        "id": "Sumber langsung dari masa atau peristiwa yang diteliti",
+        "en": "A source directly from the period or event studied"
+      },
+      "B": {
+        "id": "Ringkasan tanpa rujukan",
+        "en": "A summary without references"
+      },
+      "C": {
+        "id": "Pendapat anonim",
+        "en": "An anonymous opinion"
+      },
+      "D": {
+        "id": "Cerita fiksi belakangan",
+        "en": "A later fictional story"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Sumber primer berasal dari pelaku, saksi, atau dokumen sezaman.",
+      "en": "A primary source comes from participants, witnesses, or contemporary documents."
+    }
+  },
+  {
+    "id": "GEN-177",
+    "category": "general",
+    "difficulty": "medium",
+    "question": {
+      "id": "Apa peran utama lembaga legislatif dalam demokrasi?",
+      "en": "What is the main role of a legislative body in a democracy?"
+    },
+    "options": {
+      "A": {
+        "id": "Membentuk undang-undang dan fungsi perwakilan",
+        "en": "Make laws and perform representative functions"
+      },
+      "B": {
+        "id": "Mengadili semua perkara",
+        "en": "Try every case"
+      },
+      "C": {
+        "id": "Mengatur cuaca",
+        "en": "Control weather"
+      },
+      "D": {
+        "id": "Menggantikan semua layanan",
+        "en": "Replace all services"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Lembaga legislatif menjalankan fungsi legislasi, anggaran, dan pengawasan sesuai konstitusi.",
+      "en": "Legislatures perform lawmaking, budgeting, and oversight under the constitution."
+    }
+  },
+  {
+    "id": "GEN-178",
+    "category": "general",
+    "difficulty": "medium",
+    "question": {
+      "id": "Mengapa ventilasi ruangan penting?",
+      "en": "Why is room ventilation important?"
+    },
+    "options": {
+      "A": {
+        "id": "Membantu pertukaran udara",
+        "en": "Help exchange air"
+      },
+      "B": {
+        "id": "Menjamin steril",
+        "en": "Guarantee sterility"
+      },
+      "C": {
+        "id": "Menghapus kebutuhan bersih-bersih",
+        "en": "Remove need to clean"
+      },
+      "D": {
+        "id": "Membuat oksigen tak perlu",
+        "en": "Make oxygen unnecessary"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Ventilasi membantu memasukkan udara luar dan mengeluarkan udara dalam ruangan.",
+      "en": "Ventilation helps bring outdoor air in and remove indoor air."
+    }
+  },
+  {
+    "id": "GEN-179",
+    "category": "general",
+    "difficulty": "medium",
+    "question": {
+      "id": "Apa arti komposisi dalam seni visual?",
+      "en": "What does composition mean in visual art?"
+    },
+    "options": {
+      "A": {
+        "id": "Penataan unsur visual dalam karya",
+        "en": "Arrangement of visual elements in art"
+      },
+      "B": {
+        "id": "Harga bahan",
+        "en": "Material price"
+      },
+      "C": {
+        "id": "Ukuran galeri",
+        "en": "Gallery size"
+      },
+      "D": {
+        "id": "Nama pembeli",
+        "en": "Buyer's name"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Komposisi mengatur posisi dan hubungan unsur visual.",
+      "en": "Composition organizes the placement and relationships of visual elements."
+    }
+  },
+  {
+    "id": "GEN-180",
+    "category": "general",
+    "difficulty": "medium",
+    "question": {
+      "id": "Mengapa sampah organik dapat diolah menjadi kompos?",
+      "en": "Why can organic waste be processed into compost?"
+    },
+    "options": {
+      "A": {
+        "id": "Dapat diuraikan mikroorganisme",
+        "en": "Can be decomposed by microorganisms"
+      },
+      "B": {
+        "id": "Semua sampah mengandung logam",
+        "en": "All waste contains metal"
+      },
+      "C": {
+        "id": "Plastik cepat jadi tanah",
+        "en": "Plastic quickly becomes soil"
+      },
+      "D": {
+        "id": "Dibuat dengan membekukan",
+        "en": "Made by freezing"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Mikroorganisme menguraikan bahan organik dalam kondisi sesuai.",
+      "en": "Microorganisms decompose organic matter under suitable conditions."
+    }
+  },
+  {
+    "id": "GEN-181",
+    "category": "general",
+    "difficulty": "medium",
+    "question": {
+      "id": "Apa tujuan label kandungan gizi pada makanan?",
+      "en": "What is the purpose of a food nutrition label?"
+    },
+    "options": {
+      "A": {
+        "id": "Memberi informasi energi dan zat gizi",
+        "en": "Provide energy and nutrient information"
+      },
+      "B": {
+        "id": "Menjamin cocok untuk semua",
+        "en": "Guarantee suitability for everyone"
+      },
+      "C": {
+        "id": "Menggantikan saran medis",
+        "en": "Replace medical advice"
+      },
+      "D": {
+        "id": "Menentukan rasa pasti",
+        "en": "Determine exact taste"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Label membantu konsumen memahami energi dan zat gizi dalam takaran yang dinyatakan.",
+      "en": "The label helps consumers understand energy and nutrients in the stated serving."
+    }
+  },
+  {
+    "id": "GEN-182",
+    "category": "general",
+    "difficulty": "medium",
+    "question": {
+      "id": "Apa fungsi utama bank sentral?",
+      "en": "What is the main function of a central bank?"
+    },
+    "options": {
+      "A": {
+        "id": "Menjaga stabilitas moneter sesuai mandat",
+        "en": "Maintain monetary stability within its mandate"
+      },
+      "B": {
+        "id": "Menjual kebutuhan rumah tangga",
+        "en": "Sell household goods"
+      },
+      "C": {
+        "id": "Menetapkan kurikulum",
+        "en": "Set curricula"
+      },
+      "D": {
+        "id": "Mengelola semua perusahaan",
+        "en": "Manage all companies"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Bank sentral menjalankan tugas menurut hukum, termasuk menjaga stabilitas moneter.",
+      "en": "A central bank performs duties under law, including maintaining monetary stability."
+    }
+  },
+  {
+    "id": "GEN-183",
+    "category": "general",
+    "difficulty": "medium",
+    "question": {
+      "id": "Apa yang dimaksud keanekaragaman budaya?",
+      "en": "What is cultural diversity?"
+    },
+    "options": {
+      "A": {
+        "id": "Variasi bahasa, tradisi, seni, dan kebiasaan",
+        "en": "Variety of languages, traditions, arts, and customs"
+      },
+      "B": {
+        "id": "Kebiasaan semua orang sama",
+        "en": "Everyone's customs are identical"
+      },
+      "C": {
+        "id": "Menghapus tradisi lokal",
+        "en": "Eliminate local traditions"
+      },
+      "D": {
+        "id": "Satu jenis seni saja",
+        "en": "Only one type of art"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Keanekaragaman budaya menggambarkan variasi ekspresi dan praktik masyarakat.",
+      "en": "Cultural diversity describes the variety of cultural expressions and practices."
+    }
+  },
+  {
+    "id": "GEN-184",
+    "category": "general",
+    "difficulty": "medium",
+    "question": {
+      "id": "Mengapa jalur pejalan kaki harus bebas hambatan?",
+      "en": "Why should pedestrian paths be kept clear?"
+    },
+    "options": {
+      "A": {
+        "id": "Agar aman dan mudah diakses",
+        "en": "Make them safe and accessible"
+      },
+      "B": {
+        "id": "Agar kendaraan parkir",
+        "en": "Let vehicles park"
+      },
+      "C": {
+        "id": "Agar jarak bertambah",
+        "en": "Increase distance"
+      },
+      "D": {
+        "id": "Agar rambu tertutup",
+        "en": "Cover signs"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Jalur bebas hambatan mengurangi risiko tersandung dan mendukung aksesibilitas.",
+      "en": "Clear paths reduce tripping risks and support accessibility."
+    }
+  },
+  {
+    "id": "GEN-185",
+    "category": "general",
+    "difficulty": "medium",
+    "question": {
+      "id": "Apa arti korelasi dalam analisis data?",
+      "en": "What does correlation mean in data analysis?"
+    },
+    "options": {
+      "A": {
+        "id": "Hubungan statistik antara dua variabel",
+        "en": "Statistical relationship between two variables"
+      },
+      "B": {
+        "id": "Bukti pasti sebab-akibat",
+        "en": "Definitive proof of causation"
+      },
+      "C": {
+        "id": "Kesamaan nama dokumen",
+        "en": "Similarity in document names"
+      },
+      "D": {
+        "id": "Kesalahan penjumlahan",
+        "en": "Addition error"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Korelasi menunjukkan keterkaitan statistik, tetapi tidak otomatis membuktikan sebab-akibat.",
+      "en": "Correlation shows statistical association but does not automatically prove causation."
+    }
+  },
+  {
+    "id": "GEN-186",
+    "category": "general",
+    "difficulty": "medium",
+    "question": {
+      "id": "Harga barang Rp200.000 mendapat diskon 15%. Berapa harga akhirnya?",
+      "en": "An item costs IDR 200,000 and gets a 15% discount. What is the final price?"
+    },
+    "options": {
+      "A": {
+        "id": "Rp150.000",
+        "en": "IDR 150,000"
+      },
+      "B": {
+        "id": "Rp160.000",
+        "en": "IDR 160,000"
+      },
+      "C": {
+        "id": "Rp170.000",
+        "en": "IDR 170,000"
+      },
+      "D": {
+        "id": "Rp185.000",
+        "en": "IDR 185,000"
+      }
+    },
+    "answer": "C",
+    "explanation": {
+      "id": "Diskon 30.000; harga akhir Rp170.000.",
+      "en": "Discount is 30,000; final price is IDR 170,000."
+    },
+    "requiresCalculation": true,
+    "workedSolution": {
+      "formula": {
+        "id": "Harga akhir = 200.000 × (1 − 0,15) = 170.000",
+        "en": "Harga akhir = 200.000 × (1 − 0,15) = 170.000"
+      },
+      "variables": {
+        "id": {
+          "keterangan": "Harga awal Rp200.000; diskon 15%"
+        },
+        "en": {
+          "description": "Harga awal Rp200.000; diskon 15%"
+        }
+      },
+      "steps": [
+        {
+          "id": "200.000 × 0,15 = 30.000; 200.000 − 30.000 = 170.000.",
+          "en": "200,000 × 0.15 = 30,000; 200,000 − 30,000 = 170,000."
+        }
+      ],
+      "result": {
+        "id": "Rp170.000",
+        "en": "IDR 170,000"
+      }
+    }
+  },
+  {
+    "id": "GEN-187",
+    "category": "general",
+    "difficulty": "medium",
+    "question": {
+      "id": "Apa yang dimaksud energi terbarukan?",
+      "en": "What is renewable energy?"
+    },
+    "options": {
+      "A": {
+        "id": "Energi dari sumber yang pulih alami",
+        "en": "Energy from naturally replenished sources"
+      },
+      "B": {
+        "id": "Energi hanya dari batu bara",
+        "en": "Energy only from coal"
+      },
+      "C": {
+        "id": "Energi tak dapat digunakan",
+        "en": "Energy that cannot be used"
+      },
+      "D": {
+        "id": "Energi tanpa dampak",
+        "en": "Energy with no impact"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Matahari, angin, dan aliran air diperbarui secara alami; pemanfaatannya tetap perlu dikelola.",
+      "en": "Sunlight, wind, and flowing water are naturally replenished; their use still needs management."
+    }
+  },
+  {
+    "id": "GEN-188",
+    "category": "general",
+    "difficulty": "medium",
+    "question": {
+      "id": "Apa langkah tepat untuk luka kecil yang berdarah?",
+      "en": "What is appropriate for a small bleeding wound?"
+    },
+    "options": {
+      "A": {
+        "id": "Tekan dengan kasa atau kain bersih",
+        "en": "Apply pressure with clean gauze or cloth"
+      },
+      "B": {
+        "id": "Oleskan tanah",
+        "en": "Apply soil"
+      },
+      "C": {
+        "id": "Gosok dengan benda kasar",
+        "en": "Rub with a rough object"
+      },
+      "D": {
+        "id": "Biarkan terkena debu",
+        "en": "Leave exposed to dust"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Tekanan langsung membantu perdarahan kecil; cari bantuan medis bila serius atau tak berhenti.",
+      "en": "Direct pressure helps minor bleeding; seek medical help if serious or persistent."
+    }
+  },
+  {
+    "id": "GEN-189",
+    "category": "general",
+    "difficulty": "medium",
+    "question": {
+      "id": "Apa yang dilindungi hak cipta?",
+      "en": "What does copyright protect?"
+    },
+    "options": {
+      "A": {
+        "id": "Karya cipta sesuai hukum",
+        "en": "Creative works under the law"
+      },
+      "B": {
+        "id": "Hak mengambil semua karya",
+        "en": "Right to take all works"
+      },
+      "C": {
+        "id": "Penghapusan nama pencipta",
+        "en": "Removal of creator names"
+      },
+      "D": {
+        "id": "Popularitas karya",
+        "en": "Work popularity"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Hak cipta melindungi pencipta atau pemegang hak sesuai ketentuan hukum.",
+      "en": "Copyright protects creators or rights holders under applicable law."
+    }
+  },
+  {
+    "id": "GEN-190",
+    "category": "general",
+    "difficulty": "medium",
+    "question": {
+      "id": "Apa manfaat kata sandi unik untuk setiap akun?",
+      "en": "What is the benefit of a unique password for each account?"
+    },
+    "options": {
+      "A": {
+        "id": "Membatasi dampak jika satu bocor",
+        "en": "Limit damage if one is exposed"
+      },
+      "B": {
+        "id": "Menyamakan semua kata sandi",
+        "en": "Make all passwords identical"
+      },
+      "C": {
+        "id": "Menghapus keamanan lain",
+        "en": "Remove other security"
+      },
+      "D": {
+        "id": "Menjamin bebas malware",
+        "en": "Guarantee no malware"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Kata sandi unik mencegah kebocoran satu akun dipakai mengambil alih akun lain.",
+      "en": "Unique passwords help prevent one account breach from compromising others."
+    }
+  },
+  {
+    "id": "GEN-191",
+    "category": "general",
+    "difficulty": "medium",
+    "question": {
+      "id": "Apa yang dimaksud arus kas?",
+      "en": "What is cash flow?"
+    },
+    "options": {
+      "A": {
+        "id": "Pergerakan uang masuk dan keluar",
+        "en": "Movement of money in and out"
+      },
+      "B": {
+        "id": "Jumlah barang gudang",
+        "en": "Warehouse inventory"
+      },
+      "C": {
+        "id": "Warna laporan",
+        "en": "Report color"
+      },
+      "D": {
+        "id": "Daftar nama saja",
+        "en": "Names only"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Arus kas merangkum penerimaan dan pembayaran selama periode tertentu.",
+      "en": "Cash flow summarizes receipts and payments over a given period."
+    }
+  },
+  {
+    "id": "GEN-192",
+    "category": "general",
+    "difficulty": "medium",
+    "question": {
+      "id": "Tiga liter air dibagi rata ke enam botol. Isi tiap botol?",
+      "en": "Three liters of water are shared equally among six bottles. How much per bottle?"
+    },
+    "options": {
+      "A": {
+        "id": "0,25 liter",
+        "en": "0.25 liter"
+      },
+      "B": {
+        "id": "0,5 liter",
+        "en": "0.5 liter"
+      },
+      "C": {
+        "id": "1 liter",
+        "en": "1 liter"
+      },
+      "D": {
+        "id": "2 liter",
+        "en": "2 liters"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Isi per botol = 3 ÷ 6 = 0,5 liter.",
+      "en": "Amount per bottle = 3 ÷ 6 = 0.5 liter."
+    },
+    "requiresCalculation": true,
+    "workedSolution": {
+      "formula": {
+        "id": "Volume per botol = 3 L ÷ 6 = 0,5 L",
+        "en": "Volume per botol = 3 L ÷ 6 = 0,5 L"
+      },
+      "variables": {
+        "id": {
+          "keterangan": "Total 3 L; 6 botol"
+        },
+        "en": {
+          "description": "Total 3 L; 6 botol"
+        }
+      },
+      "steps": [
+        {
+          "id": "3 ÷ 6 = 0,5 liter.",
+          "en": "3 ÷ 6 = 0.5 liter."
+        }
+      ],
+      "result": {
+        "id": "0,5 liter",
+        "en": "0.5 liter"
+      }
+    }
+  },
+  {
+    "id": "GEN-193",
+    "category": "general",
+    "difficulty": "hard",
+    "question": {
+      "id": "Mengapa persentase survei perlu disertai jumlah sampel?",
+      "en": "Why should survey percentages include sample size?"
+    },
+    "options": {
+      "A": {
+        "id": "Sampel memberi konteks ketidakpastian",
+        "en": "Sample size gives context for uncertainty"
+      },
+      "B": {
+        "id": "Persentase tak berguna",
+        "en": "Percentages are useless"
+      },
+      "C": {
+        "id": "Sampel harus 100",
+        "en": "Samples must be 100"
+      },
+      "D": {
+        "id": "Persentase selalu salah",
+        "en": "Percentages are always wrong"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Persentase sama dapat berasal dari ukuran sampel berbeda; jumlah sampel membantu menafsirkan kestabilan.",
+      "en": "The same percentage can come from different sample sizes; sample size helps interpret stability."
+    }
+  },
+  {
+    "id": "GEN-194",
+    "category": "general",
+    "difficulty": "hard",
+    "question": {
+      "id": "Dua periode layanan memiliki komposisi kasus berbeda. Apa yang diperiksa sebelum membandingkan rata-rata waktu?",
+      "en": "Two service periods have different case mixes. What should be checked before comparing average times?"
+    },
+    "options": {
+      "A": {
+        "id": "Definisi, karakteristik kasus, dan metode",
+        "en": "Definitions, case characteristics, and methods"
+      },
+      "B": {
+        "id": "Warna grafik",
+        "en": "Chart color"
+      },
+      "C": {
+        "id": "Nama petugas saja",
+        "en": "Staff names only"
+      },
+      "D": {
+        "id": "Hapus data lama",
+        "en": "Delete old data"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Komposisi kasus dan metode dapat memengaruhi rata-rata sehingga perbandingan harus setara.",
+      "en": "Case mix and methods can affect averages, so comparisons should be equivalent."
+    }
+  },
+  {
+    "id": "GEN-195",
+    "category": "general",
+    "difficulty": "hard",
+    "question": {
+      "id": "Mengapa lokasi harus disebut spesifik saat meminta bantuan darurat?",
+      "en": "Why state a location specifically when requesting emergency help?"
+    },
+    "options": {
+      "A": {
+        "id": "Agar petugas mencapai tempat tepat",
+        "en": "So responders reach the correct place"
+      },
+      "B": {
+        "id": "Agar telepon lebih lama",
+        "en": "Prolong the call"
+      },
+      "C": {
+        "id": "Agar bantuan dikirim jauh",
+        "en": "Send help far away"
+      },
+      "D": {
+        "id": "Agar alamat disembunyikan",
+        "en": "Hide the address"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Alamat, patokan, dan akses masuk membantu petugas menemukan lokasi.",
+      "en": "An address, landmark, and access details help responders locate the place."
+    }
+  },
+  {
+    "id": "GEN-196",
+    "category": "general",
+    "difficulty": "hard",
+    "question": {
+      "id": "Apa kelemahan memakai satu indikator untuk menilai organisasi kompleks?",
+      "en": "What is the weakness of using one indicator to assess a complex organization?"
+    },
+    "options": {
+      "A": {
+        "id": "Tidak mewakili semua dimensi kinerja",
+        "en": "May not represent all performance dimensions"
+      },
+      "B": {
+        "id": "Indikator tak bisa dihitung",
+        "en": "Indicators cannot be calculated"
+      },
+      "C": {
+        "id": "Semua indikator harus uang",
+        "en": "All indicators must be monetary"
+      },
+      "D": {
+        "id": "Indikator tak boleh dibandingkan",
+        "en": "Indicators cannot be compared"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Satu ukuran dapat mengabaikan mutu, pemerataan, dampak, atau dimensi lain.",
+      "en": "One measure may overlook quality, equity, impact, or other dimensions."
+    }
+  },
+  {
+    "id": "GEN-197",
+    "category": "general",
+    "difficulty": "hard",
+    "question": {
+      "id": "Survei hanya dibagikan dalam satu grup daring. Risiko apa yang perlu diperhatikan?",
+      "en": "A survey is shared in only one online group. What risk should be considered?"
+    },
+    "options": {
+      "A": {
+        "id": "Bias seleksi dan sampel tidak mewakili",
+        "en": "Selection bias and an unrepresentative sample"
+      },
+      "B": {
+        "id": "Hasil pasti mewakili semua",
+        "en": "Results represent everyone"
+      },
+      "C": {
+        "id": "Tidak mungkin bias",
+        "en": "Bias is impossible"
+      },
+      "D": {
+        "id": "Jumlah pertanyaan nol",
+        "en": "Zero questions"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Saluran terbatas dapat membuat kelompok tertentu lebih banyak terwakili.",
+      "en": "A limited channel may overrepresent some groups."
+    }
+  },
+  {
+    "id": "GEN-198",
+    "category": "general",
+    "difficulty": "hard",
+    "question": {
+      "id": "Dua sumber tepercaya berbeda kesimpulan. Apa pendekatan terbaik?",
+      "en": "Two reliable sources reach different conclusions. What is the best approach?"
+    },
+    "options": {
+      "A": {
+        "id": "Periksa tanggal, metode, bukti, dan batasan",
+        "en": "Check dates, methods, evidence, and limitations"
+      },
+      "B": {
+        "id": "Pilih yang paling singkat",
+        "en": "Choose the shortest"
+      },
+      "C": {
+        "id": "Anggap keduanya bohong",
+        "en": "Assume both lie"
+      },
+      "D": {
+        "id": "Gabungkan tanpa analisis",
+        "en": "Combine without analysis"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Perbedaan dianalisis menurut mutu bukti, metode, konteks, dan cakupan.",
+      "en": "Differences should be analyzed by evidence quality, methods, context, and scope."
+    }
+  },
+  {
+    "id": "GEN-199",
+    "category": "general",
+    "difficulty": "hard",
+    "question": {
+      "id": "Skala peta 1:50.000. Jarak pada peta 4 cm. Berapa jarak sebenarnya?",
+      "en": "A map scale is 1:50,000. A map distance is 4 cm. What is the real distance?"
+    },
+    "options": {
+      "A": {
+        "id": "500 m",
+        "en": "500 m"
+      },
+      "B": {
+        "id": "1 km",
+        "en": "1 km"
+      },
+      "C": {
+        "id": "2 km",
+        "en": "2 km"
+      },
+      "D": {
+        "id": "4 km",
+        "en": "4 km"
+      }
+    },
+    "answer": "C",
+    "explanation": {
+      "id": "4 × 50.000 = 200.000 cm = 2 km.",
+      "en": "4 × 50,000 = 200,000 cm = 2 km."
+    },
+    "requiresCalculation": true,
+    "workedSolution": {
+      "formula": {
+        "id": "Jarak = 4 cm × 50.000 = 200.000 cm = 2 km",
+        "en": "Jarak = 4 cm × 50.000 = 200.000 cm = 2 km"
+      },
+      "variables": {
+        "id": {
+          "keterangan": "4 cm; skala 1:50.000"
+        },
+        "en": {
+          "description": "4 cm; skala 1:50.000"
+        }
+      },
+      "steps": [
+        {
+          "id": "4 × 50.000 = 200.000 cm; 200.000 ÷ 100.000 = 2 km.",
+          "en": "4 × 50,000 = 200,000 cm; 200,000 ÷ 100,000 = 2 km."
+        }
+      ],
+      "result": {
+        "id": "2 km",
+        "en": "2 km"
+      }
+    }
+  },
+  {
+    "id": "GEN-200",
+    "category": "general",
+    "difficulty": "hard",
+    "question": {
+      "id": "Mengapa peningkatan hasil setelah intervensi belum membuktikan sebab-akibat?",
+      "en": "Why does improvement after an intervention not prove causation?"
+    },
+    "options": {
+      "A": {
+        "id": "Faktor lain mungkin memengaruhi hasil",
+        "en": "Other factors may affect the outcome"
+      },
+      "B": {
+        "id": "Hasil tak boleh diukur",
+        "en": "Outcomes cannot be measured"
+      },
+      "C": {
+        "id": "Semua intervensi gagal",
+        "en": "All interventions fail"
+      },
+      "D": {
+        "id": "Waktu tak berpengaruh",
+        "en": "Time has no effect"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Perubahan bersamaan tidak cukup membuktikan sebab-akibat; faktor perancu perlu dipertimbangkan.",
+      "en": "A simultaneous change does not prove causation; confounders must be considered."
+    }
+  },
+  {
+    "id": "GEN-201",
+    "category": "general",
+    "difficulty": "hard",
+    "question": {
+      "id": "Bagaimana menyimpan dokumen dengan beberapa versi revisi?",
+      "en": "How should a document with several revisions be stored?"
+    },
+    "options": {
+      "A": {
+        "id": "Gunakan penamaan versi konsisten dan akses terbatas",
+        "en": "Use consistent version naming and restricted access"
+      },
+      "B": {
+        "id": "Timpa tanpa catatan",
+        "en": "Overwrite without records"
+      },
+      "C": {
+        "id": "Nama file identik",
+        "en": "Identical filenames"
+      },
+      "D": {
+        "id": "Tautan publik tanpa batas",
+        "en": "Unrestricted public link"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Penamaan versi dan pengaturan akses meningkatkan keterlacakan serta mengurangi kebingungan.",
+      "en": "Version naming and access controls improve traceability and reduce confusion."
+    }
+  },
+  {
+    "id": "GEN-202",
+    "category": "general",
+    "difficulty": "hard",
+    "question": {
+      "id": "Lima pekerja menyelesaikan tugas dalam 12 hari. Berapa hari untuk 10 pekerja dengan laju sama?",
+      "en": "Five workers complete a job in 12 days. How many days would 10 workers need at the same rate?"
+    },
+    "options": {
+      "A": {
+        "id": "4 hari",
+        "en": "4 days"
+      },
+      "B": {
+        "id": "5 hari",
+        "en": "5 days"
+      },
+      "C": {
+        "id": "6 hari",
+        "en": "6 days"
+      },
+      "D": {
+        "id": "10 hari",
+        "en": "10 days"
+      }
+    },
+    "answer": "C",
+    "explanation": {
+      "id": "Beban kerja = 5 × 12 = 60 hari-orang; waktu = 60 ÷ 10 = 6 hari.",
+      "en": "Workload = 5 × 12 = 60 person-days; time = 60 ÷ 10 = 6 days."
+    },
+    "requiresCalculation": true,
+    "workedSolution": {
+      "formula": {
+        "id": "Hari = (5 × 12) ÷ 10 = 6",
+        "en": "Hari = (5 × 12) ÷ 10 = 6"
+      },
+      "variables": {
+        "id": {
+          "keterangan": "5 pekerja; 12 hari; 10 pekerja"
+        },
+        "en": {
+          "description": "5 pekerja; 12 hari; 10 pekerja"
+        }
+      },
+      "steps": [
+        {
+          "id": "5 × 12 = 60 hari-orang; 60 ÷ 10 = 6 hari.",
+          "en": "5 × 12 = 60 person-days; 60 ÷ 10 = 6 days."
+        }
+      ],
+      "result": {
+        "id": "6 hari",
+        "en": "6 days"
+      }
+    }
+  },
+  {
+    "id": "GEN-203",
+    "category": "general",
+    "difficulty": "hard",
+    "question": {
+      "id": "Mengapa data pribadi perlu dikumpulkan seminimal mungkin?",
+      "en": "Why should personal data be collected only to the minimum extent?"
+    },
+    "options": {
+      "A": {
+        "id": "Mengurangi risiko dan membatasi data pada kebutuhan",
+        "en": "Reduce risk and limit data to what is needed"
+      },
+      "B": {
+        "id": "Layanan tanpa tujuan",
+        "en": "Service without purpose"
+      },
+      "C": {
+        "id": "Agar mudah dijual",
+        "en": "Make it easy to sell"
+      },
+      "D": {
+        "id": "Semua orang beri data sama",
+        "en": "Everyone gives the same data"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Minimisasi data membatasi pengumpulan pada informasi relevan dan diperlukan.",
+      "en": "Data minimization limits collection to relevant and necessary information."
+    }
+  },
+  {
+    "id": "GEN-204",
+    "category": "general",
+    "difficulty": "hard",
+    "question": {
+      "id": "Selain rata-rata, ukuran apa membantu menggambarkan waktu tunggu sangat lama?",
+      "en": "Besides the mean, what measure helps describe very long waiting times?"
+    },
+    "options": {
+      "A": {
+        "id": "Median dan persentil",
+        "en": "Median and percentiles"
+      },
+      "B": {
+        "id": "Warna logo",
+        "en": "Logo color"
+      },
+      "C": {
+        "id": "Jumlah halaman",
+        "en": "Page count"
+      },
+      "D": {
+        "id": "Nama komputer",
+        "en": "Computer names"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Median dan persentil menggambarkan distribusi termasuk bagian ekor.",
+      "en": "Median and percentiles describe the distribution, including its tail."
+    }
+  },
+  {
+    "id": "GEN-205",
+    "category": "general",
+    "difficulty": "hard",
+    "question": {
+      "id": "Apa yang sebaiknya dilakukan saat menemukan barang orang lain di fasilitas umum?",
+      "en": "What should you do when finding someone else's property in a public facility?"
+    },
+    "options": {
+      "A": {
+        "id": "Serahkan kepada petugas atau layanan barang hilang",
+        "en": "Hand it to staff or lost-and-found"
+      },
+      "B": {
+        "id": "Ambil sebagai milik sendiri",
+        "en": "Keep it"
+      },
+      "C": {
+        "id": "Sebarkan isi barang",
+        "en": "Share its contents"
+      },
+      "D": {
+        "id": "Tinggalkan di tempat berbahaya",
+        "en": "Leave it in danger"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Menyerahkan kepada petugas membantu barang kembali kepada pemiliknya.",
+      "en": "Handing it to staff helps return the item to its owner."
+    }
   }
 ]
