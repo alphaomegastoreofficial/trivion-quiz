@@ -27332,5 +27332,1605 @@
       "id": "Isotop memiliki nomor atom sama karena jumlah protonnya sama, tetapi nomor massanya dapat berbeda akibat jumlah neutron yang berbeda.",
       "en": "Isotopes have the same atomic number because they contain the same number of protons, but their mass numbers can differ because of different neutron counts."
     }
+  },
+  {
+    "id": "GEN-106",
+    "category": "general",
+    "difficulty": "easy",
+    "question": {
+      "id": "Apa fungsi utama daftar isi dalam sebuah buku?",
+      "en": "What is the main purpose of a table of contents in a book?"
+    },
+    "options": {
+      "A": {
+        "id": "Menampilkan daftar bab dan letak halamannya",
+        "en": "To list chapters and their page locations"
+      },
+      "B": {
+        "id": "Menjelaskan semua istilah sulit",
+        "en": "To explain every difficult term"
+      },
+      "C": {
+        "id": "Menampilkan daftar pustaka saja",
+        "en": "To show only the bibliography"
+      },
+      "D": {
+        "id": "Menggantikan seluruh isi buku",
+        "en": "To replace the entire book"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Daftar isi membantu pembaca menemukan bab atau bagian tertentu beserta nomor halamannya.",
+      "en": "A table of contents helps readers locate specific chapters or sections and their page numbers."
+    }
+  },
+  {
+    "id": "GEN-107",
+    "category": "general",
+    "difficulty": "easy",
+    "question": {
+      "id": "Apa nama dokumen yang berisi daftar barang beserta jumlahnya dalam persediaan?",
+      "en": "What is a document listing inventory items and their quantities called?"
+    },
+    "options": {
+      "A": {
+        "id": "Jadwal perjalanan",
+        "en": "Travel itinerary"
+      },
+      "B": {
+        "id": "Daftar inventaris",
+        "en": "Inventory list"
+      },
+      "C": {
+        "id": "Surat undangan",
+        "en": "Invitation letter"
+      },
+      "D": {
+        "id": "Notulen rapat",
+        "en": "Meeting minutes"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Daftar inventaris mencatat barang yang dimiliki atau dikelola beserta informasi seperti jumlah dan kondisinya.",
+      "en": "An inventory list records owned or managed items and details such as quantity and condition."
+    }
+  },
+  {
+    "id": "GEN-108",
+    "category": "general",
+    "difficulty": "easy",
+    "question": {
+      "id": "Apa tujuan utama tanda tangan pada dokumen resmi?",
+      "en": "What is the main purpose of a signature on an official document?"
+    },
+    "options": {
+      "A": {
+        "id": "Menambah panjang dokumen",
+        "en": "To make the document longer"
+      },
+      "B": {
+        "id": "Menghias halaman",
+        "en": "To decorate the page"
+      },
+      "C": {
+        "id": "Menunjukkan persetujuan atau pengesahan oleh pihak terkait",
+        "en": "To indicate approval or authorization by the relevant party"
+      },
+      "D": {
+        "id": "Menggantikan tanggal dokumen",
+        "en": "To replace the document date"
+      }
+    },
+    "answer": "C",
+    "explanation": {
+      "id": "Tanda tangan dapat menunjukkan persetujuan, pengesahan, atau tanggung jawab penandatangan sesuai konteks dokumen.",
+      "en": "A signature can indicate approval, authorization, or the signer's responsibility depending on the document context."
+    }
+  },
+  {
+    "id": "GEN-109",
+    "category": "general",
+    "difficulty": "easy",
+    "question": {
+      "id": "Apa istilah untuk informasi yang disampaikan secara lisan dari satu orang kepada orang lain?",
+      "en": "What is the term for information communicated verbally from one person to another?"
+    },
+    "options": {
+      "A": {
+        "id": "Komunikasi lisan",
+        "en": "Verbal communication"
+      },
+      "B": {
+        "id": "Komunikasi visual",
+        "en": "Visual communication"
+      },
+      "C": {
+        "id": "Arsip digital",
+        "en": "Digital archive"
+      },
+      "D": {
+        "id": "Publikasi cetak",
+        "en": "Printed publication"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Komunikasi lisan menggunakan ucapan atau percakapan sebagai saluran penyampaian pesan.",
+      "en": "Verbal communication uses speech or conversation to convey a message."
+    }
+  },
+  {
+    "id": "GEN-110",
+    "category": "general",
+    "difficulty": "easy",
+    "question": {
+      "id": "Apa yang sebaiknya dilakukan sebelum membagikan berita yang mengejutkan di media sosial?",
+      "en": "What should you do before sharing surprising news on social media?"
+    },
+    "options": {
+      "A": {
+        "id": "Langsung membagikannya",
+        "en": "Share it immediately"
+      },
+      "B": {
+        "id": "Memeriksa sumber dan kebenaran informasinya",
+        "en": "Check the source and verify the information"
+      },
+      "C": {
+        "id": "Mengubah judul agar lebih menarik",
+        "en": "Change the headline to make it more attractive"
+      },
+      "D": {
+        "id": "Menghapus nama sumber",
+        "en": "Remove the source's name"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Memeriksa sumber dan membandingkan dengan rujukan tepercaya membantu mencegah penyebaran informasi keliru.",
+      "en": "Checking the source and comparing it with reliable references helps prevent the spread of misinformation."
+    }
+  },
+  {
+    "id": "GEN-111",
+    "category": "general",
+    "difficulty": "easy",
+    "question": {
+      "id": "Apa kegunaan utama kalender?",
+      "en": "What is the main use of a calendar?"
+    },
+    "options": {
+      "A": {
+        "id": "Mengukur suhu udara",
+        "en": "To measure air temperature"
+      },
+      "B": {
+        "id": "Menghitung jarak",
+        "en": "To calculate distance"
+      },
+      "C": {
+        "id": "Menampilkan tanggal dan membantu mengatur jadwal",
+        "en": "To show dates and help organize schedules"
+      },
+      "D": {
+        "id": "Menyimpan kata sandi",
+        "en": "To store passwords"
+      }
+    },
+    "answer": "C",
+    "explanation": {
+      "id": "Kalender menunjukkan susunan hari, minggu, bulan, dan tahun sehingga kegiatan dapat dijadwalkan.",
+      "en": "A calendar shows the arrangement of days, weeks, months, and years so activities can be scheduled."
+    }
+  },
+  {
+    "id": "GEN-112",
+    "category": "general",
+    "difficulty": "easy",
+    "question": {
+      "id": "Apa sebutan bagi orang yang menerima surat atau paket?",
+      "en": "What is the term for a person who receives a letter or parcel?"
+    },
+    "options": {
+      "A": {
+        "id": "Pengirim",
+        "en": "Sender"
+      },
+      "B": {
+        "id": "Kurir",
+        "en": "Courier"
+      },
+      "C": {
+        "id": "Penerima",
+        "en": "Recipient"
+      },
+      "D": {
+        "id": "Penerbit",
+        "en": "Publisher"
+      }
+    },
+    "answer": "C",
+    "explanation": {
+      "id": "Penerima adalah pihak yang dituju atau menerima surat maupun paket.",
+      "en": "The recipient is the person or party to whom a letter or parcel is addressed."
+    }
+  },
+  {
+    "id": "GEN-113",
+    "category": "general",
+    "difficulty": "easy",
+    "question": {
+      "id": "Apa fungsi utama peta dalam kehidupan sehari-hari?",
+      "en": "What is the main everyday use of a map?"
+    },
+    "options": {
+      "A": {
+        "id": "Menunjukkan lokasi dan hubungan posisi antarwilayah",
+        "en": "To show locations and spatial relationships between places"
+      },
+      "B": {
+        "id": "Mencatat transaksi keuangan",
+        "en": "To record financial transactions"
+      },
+      "C": {
+        "id": "Mengukur berat benda",
+        "en": "To measure the weight of objects"
+      },
+      "D": {
+        "id": "Menyimpan dokumen teks",
+        "en": "To store text documents"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Peta menggambarkan lokasi dan hubungan keruangan sehingga membantu orang memahami wilayah atau menentukan arah.",
+      "en": "A map represents locations and spatial relationships, helping people understand areas or find directions."
+    }
+  },
+  {
+    "id": "GEN-114",
+    "category": "general",
+    "difficulty": "easy",
+    "question": {
+      "id": "Apa istilah untuk kegiatan memilih barang atau jasa dengan membayar sejumlah uang?",
+      "en": "What is the term for obtaining goods or services by paying money?"
+    },
+    "options": {
+      "A": {
+        "id": "Peminjaman",
+        "en": "Borrowing"
+      },
+      "B": {
+        "id": "Pembelian",
+        "en": "Purchasing"
+      },
+      "C": {
+        "id": "Penyimpanan",
+        "en": "Storage"
+      },
+      "D": {
+        "id": "Pengiriman",
+        "en": "Shipping"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Pembelian adalah transaksi memperoleh barang atau jasa dengan imbalan pembayaran.",
+      "en": "A purchase is a transaction in which goods or services are obtained in exchange for payment."
+    }
+  },
+  {
+    "id": "GEN-115",
+    "category": "general",
+    "difficulty": "easy",
+    "question": {
+      "id": "Apa yang dimaksud dengan antrean?",
+      "en": "What is meant by a queue?"
+    },
+    "options": {
+      "A": {
+        "id": "Kumpulan orang yang menunggu giliran secara berurutan",
+        "en": "A line of people waiting for their turn"
+      },
+      "B": {
+        "id": "Daftar barang yang sudah terjual",
+        "en": "A list of items already sold"
+      },
+      "C": {
+        "id": "Tempat menyimpan dokumen",
+        "en": "A place to store documents"
+      },
+      "D": {
+        "id": "Jadwal kegiatan tahunan",
+        "en": "An annual activity schedule"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Antrean mengatur urutan pelayanan agar setiap orang memperoleh giliran dengan tertib.",
+      "en": "A queue organizes service order so each person receives a turn in an orderly way."
+    }
+  },
+  {
+    "id": "GEN-116",
+    "category": "general",
+    "difficulty": "easy",
+    "question": {
+      "id": "Apa tujuan utama rambu keselamatan di tempat kerja?",
+      "en": "What is the main purpose of safety signs in a workplace?"
+    },
+    "options": {
+      "A": {
+        "id": "Mempercantik ruangan",
+        "en": "To decorate the room"
+      },
+      "B": {
+        "id": "Memberi petunjuk atau peringatan untuk mengurangi risiko",
+        "en": "To provide instructions or warnings that reduce risks"
+      },
+      "C": {
+        "id": "Mengiklankan produk",
+        "en": "To advertise products"
+      },
+      "D": {
+        "id": "Menggantikan pelatihan",
+        "en": "To replace training"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Rambu keselamatan menyampaikan bahaya, kewajiban, atau petunjuk agar orang dapat bertindak lebih aman.",
+      "en": "Safety signs communicate hazards, requirements, or instructions so people can act more safely."
+    }
+  },
+  {
+    "id": "GEN-117",
+    "category": "general",
+    "difficulty": "easy",
+    "question": {
+      "id": "Apa arti singkatan FAQ pada halaman bantuan situs web?",
+      "en": "What does FAQ mean on a website help page?"
+    },
+    "options": {
+      "A": {
+        "id": "Fast Access Quality",
+        "en": "Fast Access Quality"
+      },
+      "B": {
+        "id": "Frequently Asked Questions",
+        "en": "Frequently Asked Questions"
+      },
+      "C": {
+        "id": "File And Queue",
+        "en": "File And Queue"
+      },
+      "D": {
+        "id": "Final Answer Query",
+        "en": "Final Answer Query"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "FAQ adalah kumpulan pertanyaan yang sering diajukan beserta jawabannya.",
+      "en": "FAQ stands for Frequently Asked Questions, a collection of common questions and their answers."
+    }
+  },
+  {
+    "id": "GEN-118",
+    "category": "general",
+    "difficulty": "easy",
+    "question": {
+      "id": "Apa kegunaan utama daftar periksa atau checklist?",
+      "en": "What is the main use of a checklist?"
+    },
+    "options": {
+      "A": {
+        "id": "Mencatat langkah atau hal yang perlu diperiksa",
+        "en": "To record steps or items that need checking"
+      },
+      "B": {
+        "id": "Menggantikan semua laporan",
+        "en": "To replace all reports"
+      },
+      "C": {
+        "id": "Menyembunyikan kesalahan",
+        "en": "To hide mistakes"
+      },
+      "D": {
+        "id": "Menghapus jadwal",
+        "en": "To delete schedules"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Daftar periksa membantu memastikan langkah penting tidak terlewat saat menyelesaikan tugas.",
+      "en": "A checklist helps ensure important steps are not missed while completing a task."
+    }
+  },
+  {
+    "id": "GEN-119",
+    "category": "general",
+    "difficulty": "easy",
+    "question": {
+      "id": "Apa yang dimaksud dengan layanan pelanggan?",
+      "en": "What is meant by customer service?"
+    },
+    "options": {
+      "A": {
+        "id": "Kegiatan memproduksi bahan mentah",
+        "en": "The activity of producing raw materials"
+      },
+      "B": {
+        "id": "Bantuan dan dukungan yang diberikan kepada pelanggan",
+        "en": "Assistance and support provided to customers"
+      },
+      "C": {
+        "id": "Penyimpanan barang di gudang",
+        "en": "Storing goods in a warehouse"
+      },
+      "D": {
+        "id": "Penghitungan pajak negara",
+        "en": "Calculating national taxes"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Layanan pelanggan membantu menjawab pertanyaan, menangani kendala, dan mendukung pengalaman pelanggan.",
+      "en": "Customer service helps answer questions, address problems, and support the customer experience."
+    }
+  },
+  {
+    "id": "GEN-120",
+    "category": "general",
+    "difficulty": "easy",
+    "question": {
+      "id": "Apa fungsi utama nomor darurat?",
+      "en": "What is the main function of an emergency number?"
+    },
+    "options": {
+      "A": {
+        "id": "Memesan makanan",
+        "en": "To order food"
+      },
+      "B": {
+        "id": "Menghubungi bantuan saat terjadi keadaan darurat",
+        "en": "To contact assistance during an emergency"
+      },
+      "C": {
+        "id": "Mendaftar buletin",
+        "en": "To subscribe to a newsletter"
+      },
+      "D": {
+        "id": "Memeriksa jadwal hiburan",
+        "en": "To check entertainment schedules"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Nomor darurat digunakan untuk menghubungi layanan bantuan yang relevan ketika terjadi keadaan mendesak.",
+      "en": "Emergency numbers are used to contact relevant assistance services during urgent situations."
+    }
+  },
+  {
+    "id": "GEN-121",
+    "category": "general",
+    "difficulty": "medium",
+    "question": {
+      "id": "Dalam komunikasi, apa yang dimaksud dengan umpan balik?",
+      "en": "In communication, what is meant by feedback?"
+    },
+    "options": {
+      "A": {
+        "id": "Pesan balasan atau tanggapan terhadap komunikasi",
+        "en": "A response to a communication"
+      },
+      "B": {
+        "id": "Gangguan pada jaringan listrik",
+        "en": "A disruption in the power grid"
+      },
+      "C": {
+        "id": "Daftar alamat penerima",
+        "en": "A list of recipient addresses"
+      },
+      "D": {
+        "id": "Salinan dokumen asli",
+        "en": "A copy of an original document"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Umpan balik menunjukkan bagaimana penerima memahami atau menanggapi pesan yang disampaikan.",
+      "en": "Feedback indicates how a recipient understands or responds to a communicated message."
+    }
+  },
+  {
+    "id": "GEN-122",
+    "category": "general",
+    "difficulty": "medium",
+    "question": {
+      "id": "Apa perbedaan utama fakta dan opini?",
+      "en": "What is the main difference between a fact and an opinion?"
+    },
+    "options": {
+      "A": {
+        "id": "Fakta selalu berupa angka",
+        "en": "A fact is always a number"
+      },
+      "B": {
+        "id": "Fakta dapat diperiksa kebenarannya, sedangkan opini menyatakan pandangan",
+        "en": "A fact can be verified, while an opinion expresses a viewpoint"
+      },
+      "C": {
+        "id": "Opini selalu salah",
+        "en": "An opinion is always false"
+      },
+      "D": {
+        "id": "Fakta tidak memerlukan bukti",
+        "en": "A fact requires no evidence"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Fakta merupakan pernyataan yang dapat diuji dengan bukti, sedangkan opini mencerminkan penilaian atau sudut pandang.",
+      "en": "A fact is a statement that can be tested with evidence, whereas an opinion reflects a judgment or viewpoint."
+    }
+  },
+  {
+    "id": "GEN-123",
+    "category": "general",
+    "difficulty": "medium",
+    "question": {
+      "id": "Mengapa dokumen penting perlu memiliki tanggal dan versi yang jelas?",
+      "en": "Why should important documents have clear dates and version numbers?"
+    },
+    "options": {
+      "A": {
+        "id": "Agar ukuran berkas bertambah",
+        "en": "To increase file size"
+      },
+      "B": {
+        "id": "Agar perubahan dan versi yang berlaku dapat ditelusuri",
+        "en": "To make changes and the current version traceable"
+      },
+      "C": {
+        "id": "Agar dokumen tidak bisa dibaca",
+        "en": "To make the document unreadable"
+      },
+      "D": {
+        "id": "Agar semua salinan otomatis sama",
+        "en": "To make all copies automatically identical"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Tanggal dan versi membantu pengguna mengenali dokumen terbaru serta menelusuri perubahan yang pernah dilakukan.",
+      "en": "Dates and version numbers help users identify the latest document and trace previous changes."
+    }
+  },
+  {
+    "id": "GEN-124",
+    "category": "general",
+    "difficulty": "medium",
+    "question": {
+      "id": "Apa tindakan paling tepat jika menerima pesan yang meminta kata sandi akun?",
+      "en": "What is the most appropriate action when receiving a message asking for your account password?"
+    },
+    "options": {
+      "A": {
+        "id": "Mengirim kata sandi agar proses cepat",
+        "en": "Send the password to speed things up"
+      },
+      "B": {
+        "id": "Membagikannya hanya kepada pengirim yang mengaku petugas",
+        "en": "Share it only with a sender claiming to be an official"
+      },
+      "C": {
+        "id": "Tidak membagikan kata sandi dan memverifikasi melalui kanal resmi",
+        "en": "Do not share the password and verify through an official channel"
+      },
+      "D": {
+        "id": "Mengunggahnya ke media sosial",
+        "en": "Upload it to social media"
+      }
+    },
+    "answer": "C",
+    "explanation": {
+      "id": "Kata sandi bersifat rahasia. Permintaan harus dicurigai dan diverifikasi melalui kanal resmi, bukan melalui tautan pesan tersebut.",
+      "en": "Passwords are confidential. Such requests should be treated with suspicion and verified through official channels, not through the message link."
+    }
+  },
+  {
+    "id": "GEN-125",
+    "category": "general",
+    "difficulty": "medium",
+    "question": {
+      "id": "Apa tujuan utama membuat anggaran sederhana sebelum berbelanja?",
+      "en": "What is the main purpose of making a simple budget before shopping?"
+    },
+    "options": {
+      "A": {
+        "id": "Menghabiskan seluruh uang",
+        "en": "To spend all available money"
+      },
+      "B": {
+        "id": "Mengatur pengeluaran sesuai kebutuhan dan kemampuan",
+        "en": "To manage spending according to needs and means"
+      },
+      "C": {
+        "id": "Menghindari pencatatan transaksi",
+        "en": "To avoid recording transactions"
+      },
+      "D": {
+        "id": "Menjamin semua harga turun",
+        "en": "To guarantee that all prices fall"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Anggaran membantu menetapkan batas pengeluaran dan memprioritaskan kebutuhan berdasarkan dana yang tersedia.",
+      "en": "A budget helps set spending limits and prioritize needs based on available funds."
+    }
+  },
+  {
+    "id": "GEN-126",
+    "category": "general",
+    "difficulty": "medium",
+    "question": {
+      "id": "Apa arti istilah 'konsisten' dalam menjalankan suatu kebiasaan?",
+      "en": "What does 'consistent' mean when maintaining a habit?"
+    },
+    "options": {
+      "A": {
+        "id": "Melakukannya secara teratur dengan pola yang relatif tetap",
+        "en": "Doing it regularly with a relatively steady pattern"
+      },
+      "B": {
+        "id": "Melakukannya hanya ketika diingat",
+        "en": "Doing it only when remembered"
+      },
+      "C": {
+        "id": "Selalu mengganti tujuan",
+        "en": "Always changing the goal"
+      },
+      "D": {
+        "id": "Menghindari evaluasi",
+        "en": "Avoiding evaluation"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Konsistensi berarti mempertahankan tindakan atau standar secara teratur dari waktu ke waktu.",
+      "en": "Consistency means maintaining an action or standard regularly over time."
+    }
+  },
+  {
+    "id": "GEN-127",
+    "category": "general",
+    "difficulty": "medium",
+    "question": {
+      "id": "Mengapa rapat sebaiknya memiliki agenda?",
+      "en": "Why should a meeting have an agenda?"
+    },
+    "options": {
+      "A": {
+        "id": "Agar rapat berlangsung tanpa tujuan",
+        "en": "So the meeting has no purpose"
+      },
+      "B": {
+        "id": "Agar peserta mengetahui topik dan tujuan pembahasan",
+        "en": "So participants know the topics and purpose"
+      },
+      "C": {
+        "id": "Agar peserta tidak boleh bertanya",
+        "en": "So participants cannot ask questions"
+      },
+      "D": {
+        "id": "Agar rapat selalu lebih lama",
+        "en": "So the meeting always lasts longer"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Agenda memberi arah pembahasan, membantu persiapan peserta, dan menjaga rapat tetap fokus.",
+      "en": "An agenda guides discussion, helps participants prepare, and keeps the meeting focused."
+    }
+  },
+  {
+    "id": "GEN-128",
+    "category": "general",
+    "difficulty": "medium",
+    "question": {
+      "id": "Apa yang dimaksud dengan konflik kepentingan?",
+      "en": "What is meant by a conflict of interest?"
+    },
+    "options": {
+      "A": {
+        "id": "Keadaan ketika kepentingan pribadi dapat memengaruhi pelaksanaan tugas",
+        "en": "A situation where personal interests may influence the performance of duties"
+      },
+      "B": {
+        "id": "Perbedaan warna pada dokumen",
+        "en": "A difference in document colors"
+      },
+      "C": {
+        "id": "Perselisihan tentang jadwal libur saja",
+        "en": "A disagreement only about holiday schedules"
+      },
+      "D": {
+        "id": "Kesalahan pengetikan dalam laporan",
+        "en": "A typing error in a report"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Konflik kepentingan muncul ketika kepentingan pribadi berpotensi memengaruhi objektivitas keputusan atau tindakan profesional.",
+      "en": "A conflict of interest arises when personal interests may compromise the objectivity of professional decisions or actions."
+    }
+  },
+  {
+    "id": "GEN-129",
+    "category": "general",
+    "difficulty": "medium",
+    "question": {
+      "id": "Apa manfaat utama menyimpan salinan cadangan atau backup data?",
+      "en": "What is the main benefit of keeping a data backup?"
+    },
+    "options": {
+      "A": {
+        "id": "Membuat data asli otomatis benar",
+        "en": "To automatically make original data correct"
+      },
+      "B": {
+        "id": "Membantu memulihkan data jika data utama hilang atau rusak",
+        "en": "To help restore data if the primary data is lost or damaged"
+      },
+      "C": {
+        "id": "Menghilangkan kebutuhan keamanan",
+        "en": "To eliminate the need for security"
+      },
+      "D": {
+        "id": "Menjamin perangkat tidak rusak",
+        "en": "To guarantee that a device will not break"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Cadangan data menyediakan salinan yang dapat digunakan untuk pemulihan setelah kehilangan, kerusakan, atau insiden tertentu.",
+      "en": "A data backup provides a copy that can be used for recovery after loss, damage, or certain incidents."
+    }
+  },
+  {
+    "id": "GEN-130",
+    "category": "general",
+    "difficulty": "medium",
+    "question": {
+      "id": "Apa yang sebaiknya dilakukan ketika instruksi pekerjaan belum jelas?",
+      "en": "What should you do when work instructions are unclear?"
+    },
+    "options": {
+      "A": {
+        "id": "Menebak tanpa bertanya",
+        "en": "Guess without asking"
+      },
+      "B": {
+        "id": "Mengabaikan tugas",
+        "en": "Ignore the task"
+      },
+      "C": {
+        "id": "Meminta klarifikasi kepada pihak yang berwenang",
+        "en": "Ask the responsible person for clarification"
+      },
+      "D": {
+        "id": "Mengubah instruksi sendiri",
+        "en": "Change the instructions yourself"
+      }
+    },
+    "answer": "C",
+    "explanation": {
+      "id": "Klarifikasi membantu memastikan pemahaman yang sama dan mengurangi risiko kesalahan pelaksanaan.",
+      "en": "Clarification helps establish shared understanding and reduces the risk of execution errors."
+    }
+  },
+  {
+    "id": "GEN-131",
+    "category": "general",
+    "difficulty": "medium",
+    "question": {
+      "id": "Apa tujuan utama kode etik dalam suatu organisasi?",
+      "en": "What is the main purpose of a code of ethics in an organization?"
+    },
+    "options": {
+      "A": {
+        "id": "Memberi pedoman perilaku dan standar profesional",
+        "en": "To provide behavioral guidance and professional standards"
+      },
+      "B": {
+        "id": "Menentukan warna seragam saja",
+        "en": "To determine uniform colors only"
+      },
+      "C": {
+        "id": "Menggantikan seluruh peraturan hukum",
+        "en": "To replace all laws"
+      },
+      "D": {
+        "id": "Membatasi komunikasi antarkaryawan",
+        "en": "To restrict communication between employees"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Kode etik menetapkan prinsip dan perilaku yang diharapkan dalam menjalankan peran di organisasi.",
+      "en": "A code of ethics sets out the principles and conduct expected when performing roles in an organization."
+    }
+  },
+  {
+    "id": "GEN-132",
+    "category": "general",
+    "difficulty": "medium",
+    "question": {
+      "id": "Mengapa informasi pribadi orang lain tidak boleh dibagikan sembarangan?",
+      "en": "Why should another person's personal information not be shared carelessly?"
+    },
+    "options": {
+      "A": {
+        "id": "Karena selalu tidak berguna",
+        "en": "Because it is always useless"
+      },
+      "B": {
+        "id": "Karena dapat melanggar privasi dan menimbulkan risiko penyalahgunaan",
+        "en": "Because it can violate privacy and create misuse risks"
+      },
+      "C": {
+        "id": "Karena membuat internet lambat",
+        "en": "Because it slows down the internet"
+      },
+      "D": {
+        "id": "Karena semua informasi harus dirahasiakan selamanya",
+        "en": "Because all information must be secret forever"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Informasi pribadi perlu dilindungi dan dibagikan hanya dengan dasar serta tujuan yang sah dan sesuai.",
+      "en": "Personal information should be protected and shared only on an appropriate lawful basis and for a proper purpose."
+    }
+  },
+  {
+    "id": "GEN-133",
+    "category": "general",
+    "difficulty": "medium",
+    "question": {
+      "id": "Apa arti prioritas dalam pengelolaan waktu?",
+      "en": "What does priority mean in time management?"
+    },
+    "options": {
+      "A": {
+        "id": "Urutan kepentingan tugas untuk menentukan mana yang didahulukan",
+        "en": "The order of task importance used to decide what comes first"
+      },
+      "B": {
+        "id": "Daftar semua tugas tanpa urutan",
+        "en": "A list of all tasks without order"
+      },
+      "C": {
+        "id": "Waktu istirahat yang tidak terbatas",
+        "en": "Unlimited rest time"
+      },
+      "D": {
+        "id": "Jumlah orang dalam kelompok",
+        "en": "The number of people in a group"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Prioritas membantu seseorang mengerjakan tugas yang paling penting atau mendesak terlebih dahulu.",
+      "en": "Priorities help a person complete the most important or urgent tasks first."
+    }
+  },
+  {
+    "id": "GEN-134",
+    "category": "general",
+    "difficulty": "medium",
+    "question": {
+      "id": "Apa yang dimaksud dengan transparansi dalam pelayanan?",
+      "en": "What is meant by transparency in service delivery?"
+    },
+    "options": {
+      "A": {
+        "id": "Menyembunyikan syarat layanan",
+        "en": "Hiding service requirements"
+      },
+      "B": {
+        "id": "Menyampaikan informasi proses, syarat, dan biaya secara jelas",
+        "en": "Clearly communicating procedures, requirements, and fees"
+      },
+      "C": {
+        "id": "Mengubah aturan tanpa pemberitahuan",
+        "en": "Changing rules without notice"
+      },
+      "D": {
+        "id": "Memberi informasi berbeda kepada setiap orang",
+        "en": "Giving different information to each person"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Transparansi membuat pengguna layanan memahami proses, persyaratan, biaya, dan keputusan yang relevan.",
+      "en": "Transparency helps service users understand relevant procedures, requirements, fees, and decisions."
+    }
+  },
+  {
+    "id": "GEN-135",
+    "category": "general",
+    "difficulty": "medium",
+    "question": {
+      "id": "Apa kegunaan notulen rapat?",
+      "en": "What is the purpose of meeting minutes?"
+    },
+    "options": {
+      "A": {
+        "id": "Mencatat pokok pembahasan, keputusan, dan tindak lanjut",
+        "en": "To record key discussions, decisions, and follow-up actions"
+      },
+      "B": {
+        "id": "Menggantikan kehadiran peserta",
+        "en": "To replace participant attendance"
+      },
+      "C": {
+        "id": "Menentukan dekorasi ruangan",
+        "en": "To determine room decorations"
+      },
+      "D": {
+        "id": "Menyimpan kata sandi peserta",
+        "en": "To store participants' passwords"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Notulen menjadi catatan resmi atau rujukan mengenai hal penting yang dibahas dan disepakati dalam rapat.",
+      "en": "Meeting minutes serve as a record or reference of important matters discussed and agreed upon."
+    }
+  },
+  {
+    "id": "GEN-136",
+    "category": "general",
+    "difficulty": "medium",
+    "question": {
+      "id": "Mengapa sumber informasi perlu dicantumkan dalam sebuah laporan?",
+      "en": "Why should information sources be cited in a report?"
+    },
+    "options": {
+      "A": {
+        "id": "Agar laporan terlihat lebih panjang",
+        "en": "To make the report look longer"
+      },
+      "B": {
+        "id": "Agar pembaca dapat menelusuri dasar informasi dan memeriksa rujukannya",
+        "en": "So readers can trace the information and check its references"
+      },
+      "C": {
+        "id": "Agar penulis tidak perlu memeriksa fakta",
+        "en": "So the writer does not need to verify facts"
+      },
+      "D": {
+        "id": "Agar semua pendapat dianggap fakta",
+        "en": "So all opinions are treated as facts"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Pencantuman sumber meningkatkan keterlacakan, memungkinkan verifikasi, dan membantu menghargai karya pihak lain.",
+      "en": "Citing sources improves traceability, enables verification, and helps acknowledge others' work."
+    }
+  },
+  {
+    "id": "GEN-137",
+    "category": "general",
+    "difficulty": "medium",
+    "question": {
+      "id": "Apa yang dimaksud dengan aksesibilitas dalam layanan publik?",
+      "en": "What is meant by accessibility in public services?"
+    },
+    "options": {
+      "A": {
+        "id": "Kemudahan berbagai orang, termasuk penyandang disabilitas, untuk menggunakan layanan",
+        "en": "The ease with which different people, including persons with disabilities, can use a service"
+      },
+      "B": {
+        "id": "Pembatasan layanan hanya untuk kelompok tertentu",
+        "en": "Restricting services to a particular group"
+      },
+      "C": {
+        "id": "Penggunaan istilah teknis sebanyak mungkin",
+        "en": "Using as much technical jargon as possible"
+      },
+      "D": {
+        "id": "Penghapusan seluruh layanan tatap muka",
+        "en": "Eliminating all in-person services"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Aksesibilitas bertujuan mengurangi hambatan agar layanan dapat digunakan secara setara oleh berbagai kelompok masyarakat.",
+      "en": "Accessibility aims to reduce barriers so services can be used equitably by different groups in society."
+    }
+  },
+  {
+    "id": "GEN-138",
+    "category": "general",
+    "difficulty": "medium",
+    "question": {
+      "id": "Apa manfaat evaluasi setelah suatu kegiatan selesai?",
+      "en": "What is the benefit of evaluating an activity after it ends?"
+    },
+    "options": {
+      "A": {
+        "id": "Menentukan siapa yang harus disalahkan",
+        "en": "To decide who should be blamed"
+      },
+      "B": {
+        "id": "Menilai hasil dan menemukan perbaikan untuk kegiatan berikutnya",
+        "en": "To assess outcomes and identify improvements for future activities"
+      },
+      "C": {
+        "id": "Menghapus semua catatan kegiatan",
+        "en": "To delete all activity records"
+      },
+      "D": {
+        "id": "Menghindari pembelajaran dari pengalaman",
+        "en": "To avoid learning from experience"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Evaluasi membandingkan hasil dengan tujuan dan mengidentifikasi hal yang perlu dipertahankan atau diperbaiki.",
+      "en": "Evaluation compares results with objectives and identifies what should be maintained or improved."
+    }
+  },
+  {
+    "id": "GEN-139",
+    "category": "general",
+    "difficulty": "medium",
+    "question": {
+      "id": "Apa arti 'berpikir kritis' ketika menerima suatu klaim?",
+      "en": "What does 'critical thinking' mean when encountering a claim?"
+    },
+    "options": {
+      "A": {
+        "id": "Menerima semua klaim tanpa pemeriksaan",
+        "en": "Accepting every claim without checking"
+      },
+      "B": {
+        "id": "Menilai klaim dengan mempertimbangkan bukti dan alasan",
+        "en": "Assessing a claim by considering evidence and reasoning"
+      },
+      "C": {
+        "id": "Menolak semua informasi baru",
+        "en": "Rejecting all new information"
+      },
+      "D": {
+        "id": "Memilih klaim yang paling populer",
+        "en": "Choosing the most popular claim"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Berpikir kritis menilai kualitas bukti, logika, konteks, dan kemungkinan bias sebelum mengambil kesimpulan.",
+      "en": "Critical thinking assesses evidence quality, logic, context, and possible bias before reaching a conclusion."
+    }
+  },
+  {
+    "id": "GEN-140",
+    "category": "general",
+    "difficulty": "medium",
+    "question": {
+      "id": "Apa fungsi utama kuitansi dalam transaksi?",
+      "en": "What is the main function of a receipt in a transaction?"
+    },
+    "options": {
+      "A": {
+        "id": "Bukti bahwa pembayaran telah diterima",
+        "en": "Proof that payment has been received"
+      },
+      "B": {
+        "id": "Jaminan bahwa barang tidak akan rusak",
+        "en": "A guarantee that goods will not be damaged"
+      },
+      "C": {
+        "id": "Pengganti identitas pembeli",
+        "en": "A replacement for the buyer's identity"
+      },
+      "D": {
+        "id": "Daftar rencana belanja masa depan",
+        "en": "A list of future shopping plans"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Kuitansi mencatat penerimaan sejumlah uang dan dapat menjadi bukti pembayaran.",
+      "en": "A receipt records the acceptance of money and can serve as proof of payment."
+    }
+  },
+  {
+    "id": "GEN-141",
+    "category": "general",
+    "difficulty": "hard",
+    "question": {
+      "id": "Sebuah pengumuman menyebutkan kegiatan dimulai pukul 09.00 dan peserta diminta hadir 15 menit lebih awal. Pukul berapa peserta sebaiknya tiba?",
+      "en": "An announcement says an event starts at 9:00 and participants should arrive 15 minutes early. When should they arrive?"
+    },
+    "options": {
+      "A": {
+        "id": "08.30",
+        "en": "8:30"
+      },
+      "B": {
+        "id": "08.45",
+        "en": "8:45"
+      },
+      "C": {
+        "id": "09.00",
+        "en": "9:00"
+      },
+      "D": {
+        "id": "09.15",
+        "en": "9:15"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Lima belas menit sebelum pukul 09.00 adalah pukul 08.45.",
+      "en": "Fifteen minutes before 9:00 is 8:45."
+    }
+  },
+  {
+    "id": "GEN-142",
+    "category": "general",
+    "difficulty": "hard",
+    "question": {
+      "id": "Sebuah tim memiliki 24 tugas. Jika 6 tugas sudah selesai, berapa tugas yang masih harus dikerjakan?",
+      "en": "A team has 24 tasks. If 6 tasks are complete, how many remain?"
+    },
+    "options": {
+      "A": {
+        "id": "16",
+        "en": "16"
+      },
+      "B": {
+        "id": "17",
+        "en": "17"
+      },
+      "C": {
+        "id": "18",
+        "en": "18"
+      },
+      "D": {
+        "id": "19",
+        "en": "19"
+      }
+    },
+    "answer": "C",
+    "explanation": {
+      "id": "Jumlah tersisa adalah 24 dikurangi 6, yaitu 18 tugas.",
+      "en": "The remaining number is 24 minus 6, which equals 18 tasks."
+    }
+  },
+  {
+    "id": "GEN-143",
+    "category": "general",
+    "difficulty": "hard",
+    "question": {
+      "id": "Dalam sebuah formulir, kolom bertanda 'wajib diisi' tidak boleh dikosongkan. Apa tindakan yang tepat jika informasinya belum diketahui?",
+      "en": "On a form, a field marked 'required' cannot be left blank. What should you do if the information is unknown?"
+    },
+    "options": {
+      "A": {
+        "id": "Mengisi data perkiraan tanpa dasar",
+        "en": "Enter an unsupported guess"
+      },
+      "B": {
+        "id": "Memasukkan data palsu agar formulir terkirim",
+        "en": "Enter false data so the form can be submitted"
+      },
+      "C": {
+        "id": "Mencari informasi yang benar atau meminta petunjuk petugas",
+        "en": "Find the correct information or ask the responsible staff member"
+      },
+      "D": {
+        "id": "Mengisi dengan kata sandi",
+        "en": "Fill it with a password"
+      }
+    },
+    "answer": "C",
+    "explanation": {
+      "id": "Data formulir harus akurat. Jika belum diketahui, cari sumber yang benar atau tanyakan prosedur pengisiannya.",
+      "en": "Form data must be accurate. If the information is unknown, find a reliable source or ask how to complete the field."
+    }
+  },
+  {
+    "id": "GEN-144",
+    "category": "general",
+    "difficulty": "hard",
+    "question": {
+      "id": "Dua laporan memberikan angka berbeda untuk indikator yang sama. Apa langkah awal paling tepat sebelum menyimpulkan?",
+      "en": "Two reports give different figures for the same indicator. What is the best first step before drawing a conclusion?"
+    },
+    "options": {
+      "A": {
+        "id": "Memilih angka yang lebih besar",
+        "en": "Choose the larger figure"
+      },
+      "B": {
+        "id": "Memeriksa definisi indikator, periode, metode, dan sumber kedua laporan",
+        "en": "Check the indicator definition, period, methods, and sources of both reports"
+      },
+      "C": {
+        "id": "Menggabungkan kedua angka tanpa penjelasan",
+        "en": "Combine both figures without explanation"
+      },
+      "D": {
+        "id": "Mengabaikan kedua laporan",
+        "en": "Ignore both reports"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Perbedaan dapat berasal dari definisi, cakupan, periode, metode, atau sumber data yang berbeda; hal-hal itu perlu diperiksa terlebih dahulu.",
+      "en": "Differences may arise from definitions, coverage, periods, methods, or data sources; these should be checked first."
+    }
+  },
+  {
+    "id": "GEN-145",
+    "category": "general",
+    "difficulty": "hard",
+    "question": {
+      "id": "Sebuah tim harus menyelesaikan tugas penting hari ini, sementara tugas lain tidak mendesak. Prinsip pengelolaan waktu apa yang paling tepat?",
+      "en": "A team must complete an important task today while other tasks are not urgent. Which time-management principle is most appropriate?"
+    },
+    "options": {
+      "A": {
+        "id": "Mengerjakan tugas yang paling mudah saja",
+        "en": "Do only the easiest task"
+      },
+      "B": {
+        "id": "Mendahulukan tugas penting dan mendesak",
+        "en": "Prioritize the important and urgent task"
+      },
+      "C": {
+        "id": "Membagi waktu sama rata tanpa mempertimbangkan kebutuhan",
+        "en": "Divide time equally without considering needs"
+      },
+      "D": {
+        "id": "Menunda semua tugas sampai besok",
+        "en": "Postpone all tasks until tomorrow"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Tugas yang penting dan mendesak perlu diprioritaskan agar tenggat dan dampak utamanya tertangani.",
+      "en": "An important and urgent task should be prioritized so its deadline and major impact are addressed."
+    }
+  },
+  {
+    "id": "GEN-146",
+    "category": "general",
+    "difficulty": "hard",
+    "question": {
+      "id": "Jika sebuah pesan meminta tindakan segera dan mengancam akun akan ditutup, tetapi alamat pengirim tidak resmi, apa respons paling aman?",
+      "en": "If a message demands immediate action and threatens account closure, but the sender address is unofficial, what is the safest response?"
+    },
+    "options": {
+      "A": {
+        "id": "Mengklik tautan agar akun tidak ditutup",
+        "en": "Click the link to prevent account closure"
+      },
+      "B": {
+        "id": "Membalas dengan data pribadi",
+        "en": "Reply with personal information"
+      },
+      "C": {
+        "id": "Mengabaikan tautan dan memeriksa akun melalui aplikasi atau situs resmi",
+        "en": "Avoid the link and check the account through the official app or website"
+      },
+      "D": {
+        "id": "Meneruskan pesan ke semua kontak",
+        "en": "Forward the message to all contacts"
+      }
+    },
+    "answer": "C",
+    "explanation": {
+      "id": "Tekanan waktu dan alamat pengirim yang tidak resmi merupakan tanda bahaya. Verifikasi langsung melalui kanal resmi.",
+      "en": "Time pressure and an unofficial sender address are warning signs. Verify directly through official channels."
+    }
+  },
+  {
+    "id": "GEN-147",
+    "category": "general",
+    "difficulty": "hard",
+    "question": {
+      "id": "Dalam kerja kelompok, satu anggota tidak memahami tugasnya. Apa pendekatan yang paling mendukung hasil tim?",
+      "en": "In a group project, one member does not understand their task. Which approach best supports the team's outcome?"
+    },
+    "options": {
+      "A": {
+        "id": "Membiarkannya tanpa penjelasan",
+        "en": "Leave them without an explanation"
+      },
+      "B": {
+        "id": "Memberi penjelasan, memastikan pemahaman, dan menyepakati hasil yang diharapkan",
+        "en": "Explain it, confirm understanding, and agree on the expected outcome"
+      },
+      "C": {
+        "id": "Mengambil alih semua tugas tanpa komunikasi",
+        "en": "Take over all tasks without communicating"
+      },
+      "D": {
+        "id": "Menyalahkannya di depan kelompok",
+        "en": "Blame them in front of the group"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Komunikasi yang jelas dan pemeriksaan pemahaman membantu pembagian tugas berjalan efektif serta mengurangi kesalahan.",
+      "en": "Clear communication and checking understanding help task allocation work effectively and reduce errors."
+    }
+  },
+  {
+    "id": "GEN-148",
+    "category": "general",
+    "difficulty": "hard",
+    "question": {
+      "id": "Sebuah dokumen memiliki dua versi dengan isi yang hampir sama. Bagaimana cara paling aman menentukan versi yang berlaku?",
+      "en": "A document has two versions with nearly identical content. What is the safest way to determine which version is authoritative?"
+    },
+    "options": {
+      "A": {
+        "id": "Memilih file dengan ukuran terbesar",
+        "en": "Choose the file with the largest size"
+      },
+      "B": {
+        "id": "Memilih file yang terakhir dibuka",
+        "en": "Choose the file opened most recently"
+      },
+      "C": {
+        "id": "Memeriksa nomor versi, tanggal persetujuan, dan sumber penerbitannya",
+        "en": "Check the version number, approval date, and issuing source"
+      },
+      "D": {
+        "id": "Menggabungkan keduanya tanpa pemeriksaan",
+        "en": "Merge them without checking"
+      }
+    },
+    "answer": "C",
+    "explanation": {
+      "id": "Versi yang berlaku perlu ditentukan melalui metadata dan otorisasi resmi, bukan ukuran file atau waktu terakhir dibuka.",
+      "en": "The authoritative version should be identified through metadata and official authorization, not file size or last-opened time."
+    }
+  },
+  {
+    "id": "GEN-149",
+    "category": "general",
+    "difficulty": "hard",
+    "question": {
+      "id": "Apa alasan utama memisahkan fakta, asumsi, dan rekomendasi dalam laporan analisis?",
+      "en": "What is the main reason for separating facts, assumptions, and recommendations in an analytical report?"
+    },
+    "options": {
+      "A": {
+        "id": "Agar pembaca dapat membedakan bukti, hal yang belum pasti, dan usulan tindakan",
+        "en": "So readers can distinguish evidence, uncertainties, and proposed actions"
+      },
+      "B": {
+        "id": "Agar laporan menjadi lebih sulit dibaca",
+        "en": "To make the report harder to read"
+      },
+      "C": {
+        "id": "Agar asumsi terlihat seperti fakta",
+        "en": "To make assumptions look like facts"
+      },
+      "D": {
+        "id": "Agar rekomendasi tidak perlu alasan",
+        "en": "So recommendations need no rationale"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Pemisahan tersebut meningkatkan kejelasan dan mencegah asumsi atau pendapat disalahartikan sebagai fakta terverifikasi.",
+      "en": "This separation improves clarity and prevents assumptions or opinions from being mistaken for verified facts."
+    }
+  },
+  {
+    "id": "GEN-150",
+    "category": "general",
+    "difficulty": "hard",
+    "question": {
+      "id": "Seseorang menerima file dari pengirim tidak dikenal yang meminta fitur makro diaktifkan. Apa tindakan paling aman?",
+      "en": "Someone receives a file from an unknown sender asking them to enable macros. What is the safest action?"
+    },
+    "options": {
+      "A": {
+        "id": "Mengaktifkan makro agar file terbuka sempurna",
+        "en": "Enable macros so the file opens fully"
+      },
+      "B": {
+        "id": "Memeriksa sumber file dan tidak mengaktifkan makro tanpa alasan tepercaya",
+        "en": "Verify the file's source and do not enable macros without a trusted reason"
+      },
+      "C": {
+        "id": "Mengirim file ke semua rekan",
+        "en": "Send the file to all colleagues"
+      },
+      "D": {
+        "id": "Menonaktifkan antivirus",
+        "en": "Disable antivirus"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Makro dapat menjalankan kode. File dari sumber tidak dikenal harus diperlakukan hati-hati dan tidak diaktifkan tanpa verifikasi.",
+      "en": "Macros can execute code. Files from unknown sources should be treated cautiously and macros should not be enabled without verification."
+    }
+  },
+  {
+    "id": "GEN-151",
+    "category": "general",
+    "difficulty": "hard",
+    "question": {
+      "id": "Ketika menyampaikan kritik kepada rekan kerja, cara mana yang paling konstruktif?",
+      "en": "When giving a colleague criticism, which approach is most constructive?"
+    },
+    "options": {
+      "A": {
+        "id": "Menyerang kepribadiannya",
+        "en": "Attack their personality"
+      },
+      "B": {
+        "id": "Menyampaikan contoh perilaku spesifik, dampaknya, dan saran perbaikan dengan hormat",
+        "en": "Describe specific behavior, its impact, and suggestions respectfully"
+      },
+      "C": {
+        "id": "Menyebarkan kritik kepada orang lain",
+        "en": "Spread the criticism to others"
+      },
+      "D": {
+        "id": "Menggunakan sindiran tanpa penjelasan",
+        "en": "Use sarcasm without explanation"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Kritik yang spesifik, berfokus pada tindakan, dan disampaikan dengan hormat lebih mudah dipahami serta ditindaklanjuti.",
+      "en": "Specific, behavior-focused criticism delivered respectfully is easier to understand and act upon."
+    }
+  },
+  {
+    "id": "GEN-152",
+    "category": "general",
+    "difficulty": "hard",
+    "question": {
+      "id": "Sebuah keputusan dibuat berdasarkan data lama yang sudah tidak mewakili keadaan sekarang. Apa risiko utamanya?",
+      "en": "A decision is based on old data that no longer represents current conditions. What is the main risk?"
+    },
+    "options": {
+      "A": {
+        "id": "Keputusan mungkin tidak sesuai dengan kondisi terkini",
+        "en": "The decision may not fit current conditions"
+      },
+      "B": {
+        "id": "Data lama selalu lebih akurat",
+        "en": "Old data is always more accurate"
+      },
+      "C": {
+        "id": "Keputusan otomatis bebas bias",
+        "en": "The decision is automatically unbiased"
+      },
+      "D": {
+        "id": "Tidak ada risiko jika datanya banyak",
+        "en": "There is no risk if there is a lot of data"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Data yang tidak mutakhir dapat menghasilkan gambaran keliru dan menyebabkan keputusan tidak relevan.",
+      "en": "Outdated data can create a misleading picture and lead to irrelevant decisions."
+    }
+  },
+  {
+    "id": "GEN-153",
+    "category": "general",
+    "difficulty": "hard",
+    "question": {
+      "id": "Dalam pelayanan, dua pemohon memiliki kebutuhan akses yang berbeda. Prinsip apa yang sebaiknya diterapkan?",
+      "en": "In service delivery, two applicants have different accessibility needs. Which principle should be applied?"
+    },
+    "options": {
+      "A": {
+        "id": "Memberikan bantuan yang sesuai agar keduanya dapat mengakses layanan secara adil",
+        "en": "Provide appropriate assistance so both can access the service fairly"
+      },
+      "B": {
+        "id": "Memaksa keduanya menggunakan cara yang sama",
+        "en": "Force both to use the same method"
+      },
+      "C": {
+        "id": "Mendahulukan pemohon yang paling mudah dilayani",
+        "en": "Prioritize the applicant who is easiest to serve"
+      },
+      "D": {
+        "id": "Menolak permintaan penyesuaian",
+        "en": "Reject requests for adjustments"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Perlakuan adil dapat memerlukan penyesuaian yang wajar agar setiap orang memiliki akses yang setara.",
+      "en": "Fair treatment may require reasonable adjustments so everyone has equitable access."
+    }
+  },
+  {
+    "id": "GEN-154",
+    "category": "general",
+    "difficulty": "hard",
+    "question": {
+      "id": "Sebelum mengirim laporan yang memuat data sensitif, pemeriksaan apa yang paling penting?",
+      "en": "Before sending a report containing sensitive data, what is the most important check?"
+    },
+    "options": {
+      "A": {
+        "id": "Memastikan penerima berwenang, tujuan pengiriman sah, dan saluran aman",
+        "en": "Ensure the recipient is authorized, the purpose is legitimate, and the channel is secure"
+      },
+      "B": {
+        "id": "Memastikan judul email menarik",
+        "en": "Ensure the email subject is catchy"
+      },
+      "C": {
+        "id": "Mengirim salinan ke sebanyak mungkin orang",
+        "en": "Send copies to as many people as possible"
+      },
+      "D": {
+        "id": "Menghapus tanggal laporan",
+        "en": "Remove the report date"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Data sensitif hanya boleh dikirim kepada penerima yang tepat untuk tujuan yang sah melalui saluran yang sesuai keamanannya.",
+      "en": "Sensitive data should only be sent to appropriate recipients for legitimate purposes through suitably secure channels."
+    }
+  },
+  {
+    "id": "GEN-155",
+    "category": "general",
+    "difficulty": "hard",
+    "question": {
+      "id": "Apa tindakan terbaik jika menemukan kesalahan pada laporan yang sudah terlanjur dibagikan?",
+      "en": "What is the best action if you find an error in a report that has already been shared?"
+    },
+    "options": {
+      "A": {
+        "id": "Menyembunyikan kesalahan agar tidak diketahui",
+        "en": "Hide the error so nobody notices"
+      },
+      "B": {
+        "id": "Membuat koreksi yang jelas, memberi tahu penerima, dan menyimpan jejak revisi",
+        "en": "Make a clear correction, notify recipients, and keep a revision trail"
+      },
+      "C": {
+        "id": "Menghapus semua bukti laporan",
+        "en": "Delete all evidence of the report"
+      },
+      "D": {
+        "id": "Menyalahkan pembaca",
+        "en": "Blame the readers"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Koreksi transparan dan riwayat revisi membantu penerima menggunakan informasi yang benar serta menjaga akuntabilitas.",
+      "en": "A transparent correction and revision history help recipients use accurate information and preserve accountability."
+    }
   }
 ]
