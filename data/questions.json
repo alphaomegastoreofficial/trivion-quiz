@@ -22858,31 +22858,31 @@
     "category": "sports",
     "difficulty": "easy",
     "question": {
-      "id": "Dalam tenis, istilah love menunjukkan skor berapa?",
-      "en": "In tennis scoring, what numerical score does the term love represent?"
+      "id": "Dalam tenis, apa yang disebut ace?",
+      "en": "In tennis, what is an ace?"
     },
     "options": {
       "A": {
-        "id": "Nol",
-        "en": "Zero"
+        "id": "Servis yang tidak dapat dikembalikan lawan sehingga menghasilkan poin langsung",
+        "en": "A serve the opponent cannot return, resulting in an immediate point"
       },
       "B": {
-        "id": "Lima belas",
-        "en": "Fifteen"
+        "id": "Pukulan yang menyentuh net dua kali",
+        "en": "A shot that touches the net twice"
       },
       "C": {
-        "id": "Tiga puluh",
-        "en": "Thirty"
+        "id": "Kesalahan saat bola keluar lapangan",
+        "en": "A fault when the ball goes out"
       },
       "D": {
-        "id": "Empat puluh",
-        "en": "Forty"
+        "id": "Skor imbang pada 40-40",
+        "en": "A tied score at 40-40"
       }
     },
     "answer": "A",
     "explanation": {
-      "id": "Dalam sistem skor tenis, love berarti nol poin untuk pemain atau pasangan yang bersangkutan.",
-      "en": "In tennis scoring, love means zero points for the player or pair concerned."
+      "id": "Ace adalah servis sah yang tidak berhasil dikembalikan lawan dan langsung menghasilkan poin bagi pelaku servis.",
+      "en": "An ace is a valid serve that the opponent fails to return, immediately awarding a point to the server."
     }
   },
   {
@@ -23056,19 +23056,19 @@
     "options": {
       "A": {
         "id": "Promosi",
-        "en": "Promosi"
+        "en": "Promotion"
       },
       "B": {
         "id": "Skak otomatis",
-        "en": "Skak otomatis"
+        "en": "Automatic check"
       },
       "C": {
         "id": "Kehilangan giliran",
-        "en": "Kehilangan giliran"
+        "en": "Losing a turn"
       },
       "D": {
         "id": "Kembali ke posisi awal",
-        "en": "Kembali ke posisi awal"
+        "en": "Returning to the starting square"
       }
     },
     "answer": "A",
@@ -23120,19 +23120,19 @@
     "options": {
       "A": {
         "id": "Gaya dada",
-        "en": "Gaya dada"
+        "en": "Breaststroke"
       },
       "B": {
-        "id": "Gaya bebas/front crawl",
-        "en": "Gaya bebas/front crawl"
+        "id": "Gaya bebas atau front crawl",
+        "en": "Freestyle or front crawl"
       },
       "C": {
         "id": "Gaya punggung",
-        "en": "Gaya punggung"
+        "en": "Backstroke"
       },
       "D": {
         "id": "Gaya kupu-kupu",
-        "en": "Gaya kupu-kupu"
+        "en": "Butterfly"
       }
     },
     "answer": "B",
