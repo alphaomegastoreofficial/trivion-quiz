@@ -23466,31 +23466,31 @@
     "category": "economics",
     "difficulty": "medium",
     "question": {
-      "id": "Apa yang dimaksud dengan inflasi?",
-      "en": "What is inflation?"
+      "id": "Apa yang dimaksud dengan deflasi?",
+      "en": "What is deflation?"
     },
     "options": {
       "A": {
-        "id": "Penurunan umum tingkat harga",
-        "en": "Penurunan umum tingkat harga"
+        "id": "Penurunan tingkat harga umum secara berkelanjutan",
+        "en": "A sustained decline in the general price level"
       },
       "B": {
-        "id": "Kenaikan umum tingkat harga secara berkelanjutan",
-        "en": "Kenaikan umum tingkat harga secara berkelanjutan"
+        "id": "Kenaikan harga satu barang saja",
+        "en": "An increase in the price of only one good"
       },
       "C": {
-        "id": "Kenaikan produksi satu perusahaan",
-        "en": "Kenaikan produksi satu perusahaan"
+        "id": "Pertumbuhan produksi nasional",
+        "en": "Growth in national production"
       },
       "D": {
-        "id": "Penurunan nilai ekspor saja",
-        "en": "Penurunan nilai ekspor saja"
+        "id": "Kenaikan nilai ekspor",
+        "en": "An increase in export value"
       }
     },
-    "answer": "B",
+    "answer": "A",
     "explanation": {
-      "id": "Inflasi adalah kenaikan tingkat harga barang dan jasa secara umum dan berkelanjutan dalam suatu perekonomian.",
-      "en": "Inflation is a sustained increase in the general price level of goods and services in an economy."
+      "id": "Deflasi adalah penurunan tingkat harga umum secara luas dan berkelanjutan, bukan sekadar turunnya harga satu produk.",
+      "en": "Deflation is a broad and sustained decline in the general price level, not merely a price drop for one product."
     }
   },
   {
@@ -23530,31 +23530,31 @@
     "category": "economics",
     "difficulty": "easy",
     "question": {
-      "id": "Jika bank sentral menaikkan suku bunga kebijakan, tujuan yang lazim adalah?",
-      "en": "If a central bank raises its policy rate, a common objective is to?"
+      "id": "Apa yang dimaksud dengan pengangguran friksional?",
+      "en": "What is frictional unemployment?"
     },
     "options": {
       "A": {
-        "id": "Mendorong pinjaman tanpa batas",
-        "en": "Mendorong pinjaman tanpa batas"
+        "id": "Pengangguran akibat perubahan teknologi jangka panjang",
+        "en": "Unemployment caused by long-term technological change"
       },
       "B": {
-        "id": "Meredam tekanan inflasi dan permintaan",
-        "en": "Meredam tekanan inflasi dan permintaan"
+        "id": "Pengangguran sementara saat seseorang berpindah atau mencari pekerjaan",
+        "en": "Temporary unemployment while a person changes or searches for a job"
       },
       "C": {
-        "id": "Menetapkan harga semua saham",
-        "en": "Menetapkan harga semua saham"
+        "id": "Pengangguran akibat penurunan siklus ekonomi",
+        "en": "Unemployment caused by an economic downturn"
       },
       "D": {
-        "id": "Menghapus pajak penghasilan",
-        "en": "Menghapus pajak penghasilan"
+        "id": "Pengangguran karena upah selalu meningkat",
+        "en": "Unemployment because wages always rise"
       }
     },
     "answer": "B",
     "explanation": {
-      "id": "Kenaikan suku bunga dapat memperketat kondisi keuangan dan menahan permintaan, meski dampaknya bergantung pada kondisi ekonomi.",
-      "en": "Higher rates can tighten financial conditions and restrain demand, though effects depend on economic conditions."
+      "id": "Pengangguran friksional muncul selama proses pencarian atau perpindahan pekerjaan, bahkan ketika pasar tenaga kerja tetap berjalan.",
+      "en": "Frictional unemployment occurs during job search or job transitions, even while the labour market is functioning."
     }
   },
   {
@@ -23562,31 +23562,31 @@
     "category": "economics",
     "difficulty": "medium",
     "question": {
-      "id": "Apa arti diversifikasi dalam pengelolaan portofolio?",
-      "en": "What does diversification mean in portfolio management?"
+      "id": "Apa yang dimaksud dengan kebijakan fiskal ekspansif?",
+      "en": "What is expansionary fiscal policy?"
     },
     "options": {
       "A": {
-        "id": "Menempatkan seluruh dana pada satu aset",
-        "en": "Menempatkan seluruh dana pada satu aset"
+        "id": "Mengurangi belanja pemerintah dan menaikkan pajak",
+        "en": "Reducing government spending and raising taxes"
       },
       "B": {
-        "id": "Menyebar investasi ke berbagai aset untuk mengurangi risiko spesifik",
-        "en": "Menyebar investasi ke berbagai aset untuk mengurangi risiko spesifik"
+        "id": "Menetapkan seluruh harga barang",
+        "en": "Setting all goods prices"
       },
       "C": {
-        "id": "Meminjam dana sebanyak mungkin",
-        "en": "Meminjam dana sebanyak mungkin"
+        "id": "Meningkatkan belanja pemerintah atau mengurangi pajak untuk mendorong permintaan",
+        "en": "Increasing government spending or reducing taxes to support demand"
       },
       "D": {
-        "id": "Membeli aset hanya saat harga naik",
-        "en": "Membeli aset hanya saat harga naik"
+        "id": "Menghapus seluruh kewajiban publik",
+        "en": "Eliminating all public liabilities"
       }
     },
-    "answer": "B",
+    "answer": "C",
     "explanation": {
-      "id": "Diversifikasi menyebarkan eksposur ke aset berbeda agar risiko yang spesifik pada satu aset atau penerbit dapat dikurangi; risiko pasar tetap ada.",
-      "en": "Diversification spreads exposure across assets to reduce asset- or issuer-specific risk; market risk remains."
+      "id": "Kebijakan fiskal ekspansif menggunakan peningkatan belanja atau pengurangan pajak untuk mendukung permintaan agregat.",
+      "en": "Expansionary fiscal policy uses higher spending or lower taxes to support aggregate demand."
     }
   },
   {
@@ -23632,19 +23632,19 @@
     "options": {
       "A": {
         "id": "Sumber daya ekonomi yang dikendalikan entitas akibat peristiwa masa lalu",
-        "en": "Sumber daya ekonomi yang dikendalikan entitas akibat peristiwa masa lalu"
+        "en": "An economic resource controlled by an entity as a result of past events"
       },
       "B": {
         "id": "Seluruh biaya yang sudah dibayar",
-        "en": "Seluruh biaya yang sudah dibayar"
+        "en": "All expenses that have been paid"
       },
       "C": {
         "id": "Kewajiban kepada pemasok",
-        "en": "Kewajiban kepada pemasok"
+        "en": "An obligation owed to suppliers"
       },
       "D": {
         "id": "Modal yang selalu berbentuk uang tunai",
-        "en": "Modal yang selalu berbentuk uang tunai"
+        "en": "Capital that is always held as cash"
       }
     },
     "answer": "A",
@@ -23664,19 +23664,19 @@
     "options": {
       "A": {
         "id": "Mempertemukan pihak yang membutuhkan dan menyediakan dana jangka menengah/panjang",
-        "en": "Mempertemukan pihak yang membutuhkan dan menyediakan dana jangka menengah/panjang"
+        "en": "Connecting parties that need and provide medium- or long-term funding"
       },
       "B": {
         "id": "Menentukan harga kebutuhan pokok harian",
-        "en": "Menentukan harga kebutuhan pokok harian"
+        "en": "Setting the prices of daily necessities"
       },
       "C": {
         "id": "Menggantikan seluruh fungsi bank sentral",
-        "en": "Menggantikan seluruh fungsi bank sentral"
+        "en": "Replacing all functions of the central bank"
       },
       "D": {
         "id": "Menjamin keuntungan investor",
-        "en": "Menjamin keuntungan investor"
+        "en": "Guaranteeing investor profits"
       }
     },
     "answer": "A",
@@ -23696,19 +23696,19 @@
     "options": {
       "A": {
         "id": "Basis data terdistribusi yang menyimpan catatan dalam blok yang saling terhubung",
-        "en": "Basis data terdistribusi yang menyimpan catatan dalam blok yang saling terhubung"
+        "en": "A distributed database that stores records in linked blocks"
       },
       "B": {
         "id": "Satu komputer pusat tanpa salinan",
-        "en": "Satu komputer pusat tanpa salinan"
+        "en": "A single central computer with no copies"
       },
       "C": {
         "id": "Jenis mata uang kertas",
-        "en": "Jenis mata uang kertas"
+        "en": "A type of paper currency"
       },
       "D": {
         "id": "Metode menghapus transaksi lama tanpa jejak",
-        "en": "Metode menghapus transaksi lama tanpa jejak"
+        "en": "A method for erasing old transactions without a trace"
       }
     },
     "answer": "A",
@@ -23728,19 +23728,19 @@
     "options": {
       "A": {
         "id": "Membeli tanpa memahami bisnis",
-        "en": "Membeli tanpa memahami bisnis"
+        "en": "Buying without understanding the business"
       },
       "B": {
         "id": "Berfokus pada bisnis yang dipahami dan nilai jangka panjang",
-        "en": "Berfokus pada bisnis yang dipahami dan nilai jangka panjang"
+        "en": "Focusing on understandable businesses and long-term value"
       },
       "C": {
         "id": "Menghindari analisis laporan keuangan",
-        "en": "Menghindari analisis laporan keuangan"
+        "en": "Avoiding financial-statement analysis"
       },
       "D": {
         "id": "Menganggap harga selalu sama dengan nilai intrinsik",
-        "en": "Menganggap harga selalu sama dengan nilai intrinsik"
+        "en": "Assuming price is always equal to intrinsic value"
       }
     },
     "answer": "B",
@@ -23760,19 +23760,19 @@
     "options": {
       "A": {
         "id": "Saham umumnya mewakili kepemilikan, sedangkan obligasi merupakan surat utang",
-        "en": "Saham umumnya mewakili kepemilikan, sedangkan obligasi merupakan surat utang"
+        "en": "Stocks generally represent ownership, whereas bonds are debt securities"
       },
       "B": {
         "id": "Keduanya selalu memberi hak suara yang sama",
-        "en": "Keduanya selalu memberi hak suara yang sama"
+        "en": "Both always provide the same voting rights"
       },
       "C": {
         "id": "Obligasi selalu bebas risiko",
-        "en": "Obligasi selalu bebas risiko"
+        "en": "Bonds are always risk-free"
       },
       "D": {
         "id": "Saham memiliki tanggal jatuh tempo tetap",
-        "en": "Saham memiliki tanggal jatuh tempo tetap"
+        "en": "Stocks have a fixed maturity date"
       }
     },
     "answer": "A",
@@ -26474,31 +26474,31 @@
     "category": "economics",
     "difficulty": "medium",
     "question": {
-      "id": "Jika bank sentral menaikkan suku bunga kebijakan, dampak yang umumnya diharapkan adalah?",
-      "en": "If a central bank raises its policy rate, what is the usual intended effect?"
+      "id": "Apa yang dimaksud dengan surplus anggaran pemerintah?",
+      "en": "What is a government budget surplus?"
     },
     "options": {
       "A": {
-        "id": "Mendorong kredit tumbuh tanpa batas",
-        "en": "Make credit grow without limit"
+        "id": "Belanja pemerintah lebih besar daripada pendapatan",
+        "en": "Government spending exceeds revenue"
       },
       "B": {
-        "id": "Mendinginkan permintaan dan tekanan inflasi",
-        "en": "Cool demand and inflationary pressure"
+        "id": "Pendapatan pemerintah lebih besar daripada belanja",
+        "en": "Government revenue exceeds spending"
       },
       "C": {
-        "id": "Menghapus risiko investasi",
-        "en": "Eliminate investment risk"
+        "id": "Pemerintah tidak memiliki penerimaan",
+        "en": "The government has no revenue"
       },
       "D": {
-        "id": "Menjamin nilai saham naik",
-        "en": "Guarantee stock prices rise"
+        "id": "Semua utang pemerintah telah lunas",
+        "en": "All government debt has been repaid"
       }
     },
     "answer": "B",
     "explanation": {
-      "id": "Kenaikan suku bunga dapat meningkatkan biaya pinjaman dan menahan permintaan agregat, sehingga membantu meredakan tekanan inflasi; dampaknya bergantung kondisi ekonomi.",
-      "en": "Higher rates can raise borrowing costs and restrain aggregate demand, helping ease inflationary pressure; effects depend on economic conditions."
+      "id": "Surplus anggaran terjadi ketika penerimaan pemerintah melebihi pengeluaran dalam periode anggaran tertentu.",
+      "en": "A budget surplus occurs when government revenue exceeds expenditure over a given budget period."
     }
   },
   {
@@ -26506,31 +26506,31 @@
     "category": "economics",
     "difficulty": "medium",
     "question": {
-      "id": "Diversifikasi portofolio terutama bertujuan untuk?",
-      "en": "What is the primary purpose of portfolio diversification?"
+      "id": "Apa yang dimaksud dengan barang publik murni?",
+      "en": "What is a pure public good?"
     },
     "options": {
       "A": {
-        "id": "Menghilangkan seluruh risiko",
-        "en": "Eliminate all risk"
+        "id": "Barang yang hanya dapat digunakan satu orang",
+        "en": "A good that can be used by only one person"
       },
       "B": {
-        "id": "Mengurangi konsentrasi risiko pada satu aset",
-        "en": "Reduce concentration in a single asset"
+        "id": "Barang yang selalu dijual oleh pemerintah",
+        "en": "A good that is always sold by the government"
       },
       "C": {
-        "id": "Menjamin keuntungan tetap",
-        "en": "Guarantee fixed profits"
+        "id": "Barang yang persediaannya selalu terbatas",
+        "en": "A good whose supply is always limited"
       },
       "D": {
-        "id": "Memastikan harga selalu naik",
-        "en": "Ensure prices always rise"
+        "id": "Barang yang non-rival dan sulit mengecualikan pengguna",
+        "en": "A good that is non-rival and difficult to exclude people from using"
       }
     },
-    "answer": "B",
+    "answer": "D",
     "explanation": {
-      "id": "Diversifikasi menyebarkan eksposur ke beberapa aset sehingga risiko spesifik satu aset dapat berkurang, tetapi risiko pasar tetap ada.",
-      "en": "Diversification spreads exposure across assets, reducing asset-specific concentration risk, though market risk remains."
+      "id": "Barang publik murni bersifat non-rival dalam konsumsi dan non-excludable, sehingga penggunaan oleh satu orang tidak mengurangi kesempatan orang lain.",
+      "en": "A pure public good is non-rival in consumption and non-excludable, so one person's use does not reduce others' ability to use it."
     }
   },
   {
