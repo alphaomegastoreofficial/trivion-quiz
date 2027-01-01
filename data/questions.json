@@ -33904,19 +33904,19 @@
         "en": "1 point"
       },
       "B": {
-        "id": "3 poin",
-        "en": "3 points"
-      },
-      "C": {
         "id": "2 poin",
         "en": "2 points"
+      },
+      "C": {
+        "id": "3 poin",
+        "en": "3 points"
       },
       "D": {
         "id": "4 poin",
         "en": "4 points"
       }
     },
-    "answer": "B",
+    "answer": "C",
     "explanation": {
       "id": "Tembakan sah dari luar garis tiga angka bernilai tiga poin.",
       "en": "A successful shot from beyond the three-point line is worth three points."
@@ -33972,15 +33972,15 @@
         "en": "Dojo"
       },
       "C": {
-        "id": "Matras",
-        "en": "Wrestling mat"
-      },
-      "D": {
         "id": "Ring",
         "en": "Ring"
+      },
+      "D": {
+        "id": "Matras",
+        "en": "Wrestling mat"
       }
     },
-    "answer": "D",
+    "answer": "C",
     "explanation": {
       "id": "Pertandingan tinju berlangsung di area berpagar tali yang disebut ring.",
       "en": "A boxing contest takes place in a roped-off area called a ring."
@@ -33996,12 +33996,12 @@
     },
     "options": {
       "A": {
-        "id": "Jumlah pukulan acuan untuk menyelesaikan satu lubang",
-        "en": "The benchmark number of strokes for a hole"
-      },
-      "B": {
         "id": "Pukulan pertama dari tee",
         "en": "The first shot from the tee"
+      },
+      "B": {
+        "id": "Jumlah pukulan acuan untuk menyelesaikan satu lubang",
+        "en": "The benchmark number of strokes for a hole"
       },
       "C": {
         "id": "Dua pukulan di bawah acuan",
@@ -34012,7 +34012,7 @@
         "en": "A ball out of bounds"
       }
     },
-    "answer": "A",
+    "answer": "B",
     "explanation": {
       "id": "Par adalah jumlah pukulan standar yang ditetapkan untuk menyelesaikan suatu lubang.",
       "en": "Par is the standard number of strokes assigned to complete a hole."
@@ -34060,23 +34060,23 @@
     },
     "options": {
       "A": {
+        "id": "Servis",
+        "en": "Serve"
+      },
+      "B": {
         "id": "Blok",
         "en": "Block"
       },
-      "B": {
+      "C": {
         "id": "Set",
         "en": "Set"
-      },
-      "C": {
-        "id": "Servis",
-        "en": "Serve"
       },
       "D": {
         "id": "Smash",
         "en": "Spike"
       }
     },
-    "answer": "C",
+    "answer": "A",
     "explanation": {
       "id": "Servis memulai reli dengan mengirim bola melewati net ke area lawan.",
       "en": "A serve starts the rally by sending the ball over the net."
@@ -34100,15 +34100,15 @@
         "en": "Puck"
       },
       "C": {
-        "id": "Cakram",
-        "en": "Disc"
-      },
-      "D": {
         "id": "Kok atau shuttlecock",
         "en": "Shuttlecock"
+      },
+      "D": {
+        "id": "Cakram",
+        "en": "Disc"
       }
     },
-    "answer": "D",
+    "answer": "C",
     "explanation": {
       "id": "Permainan bulu tangkis menggunakan kok atau shuttlecock, bukan bola padat.",
       "en": "Badminton uses a shuttlecock rather than a solid ball."
@@ -34160,19 +34160,19 @@
         "en": "To measure distance"
       },
       "B": {
-        "id": "Dilepaskan dari busur menuju sasaran",
-        "en": "To be released from a bow toward a target"
-      },
-      "C": {
         "id": "Menahan tali busur",
         "en": "To hold the bowstring"
+      },
+      "C": {
+        "id": "Dilepaskan dari busur menuju sasaran",
+        "en": "To be released from a bow toward a target"
       },
       "D": {
         "id": "Melindungi lengan",
         "en": "To protect the arm"
       }
     },
-    "answer": "B",
+    "answer": "C",
     "explanation": {
       "id": "Anak panah ditempatkan pada busur lalu dilepaskan menuju sasaran.",
       "en": "An arrow is placed on the bow and released toward the target."
@@ -34192,19 +34192,19 @@
         "en": "Centre circle"
       },
       "B": {
-        "id": "Area teknis",
-        "en": "Technical area"
-      },
-      "C": {
         "id": "Daerah penalti",
         "en": "Penalty area"
+      },
+      "C": {
+        "id": "Area teknis",
+        "en": "Technical area"
       },
       "D": {
         "id": "Garis tengah",
         "en": "Halfway line"
       }
     },
-    "answer": "C",
+    "answer": "B",
     "explanation": {
       "id": "Penjaga gawang dapat menggunakan tangan di daerah penalti timnya, sesuai batasan aturan.",
       "en": "The goalkeeper may handle the ball inside their own penalty area, subject to the rules."
@@ -34288,19 +34288,19 @@
         "en": "Stick"
       },
       "B": {
-        "id": "Bat",
-        "en": "Bat"
-      },
-      "C": {
         "id": "Club",
         "en": "Club"
+      },
+      "C": {
+        "id": "Bat",
+        "en": "Bat"
       },
       "D": {
         "id": "Racket",
         "en": "Racket"
       }
     },
-    "answer": "B",
+    "answer": "C",
     "explanation": {
       "id": "Pemukul kriket menggunakan bat yang bentuknya berbeda dari raket.",
       "en": "A cricket batter uses a bat, which differs in shape from a racket."
@@ -34324,15 +34324,15 @@
         "en": "Swimsuit"
       },
       "C": {
-        "id": "Judogi",
-        "en": "Judogi"
-      },
-      "D": {
         "id": "Bib",
         "en": "Bib"
+      },
+      "D": {
+        "id": "Judogi",
+        "en": "Judogi"
       }
     },
-    "answer": "C",
+    "answer": "D",
     "explanation": {
       "id": "Pakaian judo dikenal sebagai judogi, yang terdiri dari jaket, celana, dan sabuk.",
       "en": "The judo uniform is called a judogi and consists of a jacket, trousers, and belt."
@@ -34356,15 +34356,15 @@
         "en": "Glass"
       },
       "C": {
-        "id": "Kulit berisi pasir",
-        "en": "Leather filled with sand"
-      },
-      "D": {
         "id": "Bahan sintetis anyaman",
         "en": "Woven synthetic material"
+      },
+      "D": {
+        "id": "Kulit berisi pasir",
+        "en": "Leather filled with sand"
       }
     },
-    "answer": "D",
+    "answer": "C",
     "explanation": {
       "id": "Bola sepak takraw modern umumnya dibuat dari bahan sintetis yang dianyam.",
       "en": "Modern sepak takraw balls are commonly made from woven synthetic material."
@@ -34380,23 +34380,23 @@
     },
     "options": {
       "A": {
-        "id": "Tali dan sistem belay",
-        "en": "A rope and belay system"
-      },
-      "B": {
         "id": "Tongkat estafet",
         "en": "A relay baton"
       },
-      "C": {
+      "B": {
         "id": "Pelampung",
         "en": "A flotation device"
       },
-      "D": {
+      "C": {
         "id": "Tongkat ski",
         "en": "A ski pole"
+      },
+      "D": {
+        "id": "Tali dan sistem belay",
+        "en": "A rope and belay system"
       }
     },
-    "answer": "A",
+    "answer": "D",
     "explanation": {
       "id": "Pada lead climbing, atlet terhubung dengan tali yang dikelola belayer melalui sistem pengaman.",
       "en": "In lead climbing, the athlete is connected to a rope managed by a belayer."
@@ -34416,19 +34416,19 @@
         "en": "Paddle"
       },
       "B": {
-        "id": "Bat",
-        "en": "Bat"
-      },
-      "C": {
         "id": "Cue",
         "en": "Cue"
       },
-      "D": {
+      "C": {
         "id": "Tongkat golf",
         "en": "Golf club"
+      },
+      "D": {
+        "id": "Bat",
+        "en": "Bat"
       }
     },
-    "answer": "B",
+    "answer": "D",
     "explanation": {
       "id": "Pemain softball menggunakan bat untuk memukul bola yang dilempar pitcher.",
       "en": "Softball players use a bat to hit the ball delivered by the pitcher."
@@ -34444,23 +34444,23 @@
     },
     "options": {
       "A": {
+        "id": "Berat badan atlet",
+        "en": "The athlete's body weight"
+      },
+      "B": {
         "id": "Tinggi penonton",
         "en": "The spectators' height"
       },
-      "B": {
+      "C": {
         "id": "Panjang barbel",
         "en": "The barbell's length"
-      },
-      "C": {
-        "id": "Berat badan atlet",
-        "en": "The athlete's body weight"
       },
       "D": {
         "id": "Usia pelatih",
         "en": "The coach's age"
       }
     },
-    "answer": "C",
+    "answer": "A",
     "explanation": {
       "id": "Atlet angkat besi bertanding dalam kelas berat badan agar kompetisi lebih sebanding.",
       "en": "Weightlifters compete in bodyweight categories to make competition more comparable."
@@ -34480,19 +34480,19 @@
         "en": "Passing to a teammate"
       },
       "B": {
+        "id": "Menggerakkan kaki secara ilegal saat menguasai bola tanpa dribble sah",
+        "en": "Illegally moving the feet while holding the ball without a legal dribble"
+      },
+      "C": {
         "id": "Melompat untuk menembak",
         "en": "Jumping to shoot"
       },
-      "C": {
+      "D": {
         "id": "Menangkap rebound",
         "en": "Catching a rebound"
-      },
-      "D": {
-        "id": "Menggerakkan kaki secara ilegal saat menguasai bola tanpa dribble sah",
-        "en": "Illegally moving the feet while holding the ball without a legal dribble"
       }
     },
-    "answer": "D",
+    "answer": "B",
     "explanation": {
       "id": "Travelling berkaitan dengan gerakan kaki yang tidak sesuai aturan ketika pemain menguasai bola.",
       "en": "Travelling concerns illegal foot movements while a player controls the ball."
@@ -34572,23 +34572,23 @@
     },
     "options": {
       "A": {
+        "id": "Tangan",
+        "en": "The hand"
+      },
+      "B": {
         "id": "Kaki",
         "en": "The foot"
       },
-      "B": {
+      "C": {
         "id": "Kepala",
         "en": "The head"
-      },
-      "C": {
-        "id": "Tangan",
-        "en": "The hand"
       },
       "D": {
         "id": "Siku saja",
         "en": "The elbow only"
       }
     },
-    "answer": "C",
+    "answer": "A",
     "explanation": {
       "id": "Peluru didorong dengan satu tangan dari dekat leher atau dagu, bukan dilempar seperti bola.",
       "en": "The shot is put with one hand from near the neck or chin, not thrown like a ball."
@@ -34636,12 +34636,12 @@
     },
     "options": {
       "A": {
-        "id": "Gaya kupu-kupu",
-        "en": "Butterfly"
-      },
-      "B": {
         "id": "Gaya bebas",
         "en": "Freestyle"
+      },
+      "B": {
+        "id": "Gaya kupu-kupu",
+        "en": "Butterfly"
       },
       "C": {
         "id": "Gaya punggung",
@@ -34652,7 +34652,7 @@
         "en": "Breaststroke"
       }
     },
-    "answer": "A",
+    "answer": "B",
     "explanation": {
       "id": "Urutan gaya ganti perorangan adalah kupu-kupu, punggung, dada, lalu bebas.",
       "en": "The individual medley order is butterfly, backstroke, breaststroke, then freestyle."
@@ -34672,19 +34672,19 @@
         "en": "On the floor"
       },
       "B": {
-        "id": "Di sisi penerima",
-        "en": "On the receiver's side"
-      },
-      "C": {
         "id": "Di sisi server lagi",
         "en": "On the server's side again"
       },
-      "D": {
+      "C": {
         "id": "Di bawah meja",
         "en": "Under the table"
+      },
+      "D": {
+        "id": "Di sisi penerima",
+        "en": "On the receiver's side"
       }
     },
-    "answer": "B",
+    "answer": "D",
     "explanation": {
       "id": "Dalam servis tunggal, bola harus memantul di sisi server lalu sisi penerima setelah melewati net.",
       "en": "In a singles serve, the ball must bounce on the server's side and then the receiver's side after passing the net."
@@ -34708,15 +34708,15 @@
         "en": "3 points"
       },
       "C": {
-        "id": "2 poin",
-        "en": "2 points"
-      },
-      "D": {
         "id": "5 poin",
         "en": "5 points"
+      },
+      "D": {
+        "id": "2 poin",
+        "en": "2 points"
       }
     },
-    "answer": "C",
+    "answer": "D",
     "explanation": {
       "id": "Tendangan konversi yang berhasil setelah try bernilai dua poin.",
       "en": "A successful conversion kick after a try is worth two points."
@@ -34800,19 +34800,19 @@
         "en": "A running track"
       },
       "B": {
-        "id": "Lantai pegas khusus",
-        "en": "A specialised sprung floor"
-      },
-      "C": {
         "id": "Meja lompat",
         "en": "A vaulting table"
+      },
+      "C": {
+        "id": "Lantai pegas khusus",
+        "en": "A specialised sprung floor"
       },
       "D": {
         "id": "Balok keseimbangan",
         "en": "A balance beam"
       }
     },
-    "answer": "B",
+    "answer": "C",
     "explanation": {
       "id": "Floor exercise dilakukan di area lantai khusus dengan karakteristik pegas.",
       "en": "The floor exercise is performed on a specialised sprung surface."
@@ -34828,23 +34828,23 @@
     },
     "options": {
       "A": {
+        "id": "Bersepeda di belakang atlet lain untuk mengurangi hambatan udara",
+        "en": "Riding behind another cyclist to reduce air resistance"
+      },
+      "B": {
         "id": "Mengganti ban saat lomba",
         "en": "Changing a tyre during a race"
       },
-      "B": {
+      "C": {
         "id": "Mengayuh hanya sambil berdiri",
         "en": "Pedalling only while standing"
-      },
-      "C": {
-        "id": "Bersepeda di belakang atlet lain untuk mengurangi hambatan udara",
-        "en": "Riding behind another cyclist to reduce air resistance"
       },
       "D": {
         "id": "Mengukur waktu",
         "en": "Measuring time"
       }
     },
-    "answer": "C",
+    "answer": "A",
     "explanation": {
       "id": "Drafting memanfaatkan perlindungan aerodinamis dari pesepeda di depan untuk mengurangi hambatan udara.",
       "en": "Drafting uses the aerodynamic shelter of a cyclist ahead to reduce air resistance."
@@ -34864,19 +34864,19 @@
         "en": "9 metres"
       },
       "B": {
+        "id": "11 meter",
+        "en": "11 metres"
+      },
+      "C": {
         "id": "10 meter",
         "en": "10 metres"
       },
-      "C": {
+      "D": {
         "id": "12 meter",
         "en": "12 metres"
-      },
-      "D": {
-        "id": "11 meter",
-        "en": "11 metres"
       }
     },
-    "answer": "D",
+    "answer": "B",
     "explanation": {
       "id": "Titik penalti berada 11 meter atau 12 yard dari garis gawang.",
       "en": "The penalty mark is 11 metres, or 12 yards, from the goal line."
@@ -34892,12 +34892,12 @@
     },
     "options": {
       "A": {
-        "id": "Semakin tinggi",
-        "en": "They increase"
-      },
-      "B": {
         "id": "Semakin rendah",
         "en": "They decrease"
+      },
+      "B": {
+        "id": "Semakin tinggi",
+        "en": "They increase"
       },
       "C": {
         "id": "Tetap sama",
@@ -34908,7 +34908,7 @@
         "en": "They have no score"
       }
     },
-    "answer": "A",
+    "answer": "B",
     "explanation": {
       "id": "Pada target standar, nilai poin meningkat ketika anak panah mengenai zona yang lebih dekat ke pusat.",
       "en": "On a standard target, the score increases as an arrow lands closer to the centre."
@@ -34928,19 +34928,19 @@
         "en": "Ap chagi"
       },
       "B": {
-        "id": "Dwi chagi",
-        "en": "Dwi chagi"
-      },
-      "C": {
         "id": "Dollyo chagi",
         "en": "Dollyo chagi"
+      },
+      "C": {
+        "id": "Dwi chagi",
+        "en": "Dwi chagi"
       },
       "D": {
         "id": "Neryo chagi",
         "en": "Neryo chagi"
       }
     },
-    "answer": "B",
+    "answer": "C",
     "explanation": {
       "id": "Dwi chagi adalah tendangan belakang dengan putaran tubuh dan dorongan tumit ke sasaran.",
       "en": "Dwi chagi is a back kick using body rotation and a heel strike toward the target."
@@ -34960,19 +34960,19 @@
         "en": "A double paddle"
       },
       "B": {
-        "id": "Roda gigi",
-        "en": "A gear wheel"
-      },
-      "C": {
         "id": "Layar pada tiang",
         "en": "A sail on a mast"
+      },
+      "C": {
+        "id": "Roda gigi",
+        "en": "A gear wheel"
       },
       "D": {
         "id": "Tali estafet",
         "en": "A relay cord"
       }
     },
-    "answer": "C",
+    "answer": "B",
     "explanation": {
       "id": "Windsurfing menggunakan layar yang dipasang pada tiang dan terhubung ke papan.",
       "en": "Windsurfing uses a sail mounted on a mast and connected to the board."
@@ -35020,23 +35020,23 @@
     },
     "options": {
       "A": {
-        "id": "Pemukul out setelah memperoleh tiga strike sesuai aturan",
-        "en": "A batter is out after three strikes under the rules"
-      },
-      "B": {
         "id": "Pelari mencapai home plate",
         "en": "A runner reaches home plate"
       },
-      "C": {
+      "B": {
         "id": "Pitcher melempar keluar lapangan",
         "en": "The pitcher throws out of the field"
+      },
+      "C": {
+        "id": "Pemukul out setelah memperoleh tiga strike sesuai aturan",
+        "en": "A batter is out after three strikes under the rules"
       },
       "D": {
         "id": "Tim mencetak empat run",
         "en": "A team scores four runs"
       }
     },
-    "answer": "A",
+    "answer": "C",
     "explanation": {
       "id": "Strikeout terjadi ketika pemukul dinyatakan out setelah tiga strike, sesuai ketentuan permainan.",
       "en": "A strikeout occurs when a batter is out after three strikes, subject to game rules."
@@ -35056,19 +35056,19 @@
         "en": "Crease"
       },
       "B": {
-        "id": "Pitch",
-        "en": "Pitch"
-      },
-      "C": {
         "id": "Boundary",
         "en": "Boundary"
+      },
+      "C": {
+        "id": "Pitch",
+        "en": "Pitch"
       },
       "D": {
         "id": "Dugout",
         "en": "Dugout"
       }
     },
-    "answer": "B",
+    "answer": "C",
     "explanation": {
       "id": "Pitch adalah area tengah tempat berlangsungnya sebagian besar aksi bowler dan batter.",
       "en": "The pitch is the central area where most bowler-and-batter action takes place."
@@ -35116,23 +35116,23 @@
     },
     "options": {
       "A": {
+        "id": "Menandakan sesi atau balapan berakhir",
+        "en": "To signal the session or race has finished"
+      },
+      "B": {
         "id": "Meminta pembalap masuk pit",
         "en": "To tell a rider to enter the pits"
       },
-      "B": {
+      "C": {
         "id": "Menandakan lintasan licin",
         "en": "To indicate a slippery track"
       },
-      "C": {
+      "D": {
         "id": "Memulai pemanasan",
         "en": "To begin the warm-up lap"
-      },
-      "D": {
-        "id": "Menandakan sesi atau balapan berakhir",
-        "en": "To signal the session or race has finished"
       }
     },
-    "answer": "D",
+    "answer": "A",
     "explanation": {
       "id": "Bendera kotak-kotak menandai akhir sesi atau balapan.",
       "en": "The chequered flag signals the end of a session or race."
@@ -35148,12 +35148,12 @@
     },
     "options": {
       "A": {
-        "id": "Berlutut dan memakai dayung satu bilah",
-        "en": "Kneeling and using a single-bladed paddle"
-      },
-      "B": {
         "id": "Duduk dan memakai dayung dua bilah",
         "en": "Sitting and using a double-bladed paddle"
+      },
+      "B": {
+        "id": "Berlutut dan memakai dayung satu bilah",
+        "en": "Kneeling and using a single-bladed paddle"
       },
       "C": {
         "id": "Berdiri dengan layar",
@@ -35164,7 +35164,7 @@
         "en": "Lying on the boat"
       }
     },
-    "answer": "A",
+    "answer": "B",
     "explanation": {
       "id": "Dalam kano sprint, atlet berlutut dan menggunakan dayung satu bilah; kayak menggunakan posisi duduk dan dayung dua bilah.",
       "en": "In sprint canoe, athletes kneel and use a single-bladed paddle; kayak uses a seated position and double-bladed paddle."
@@ -35180,12 +35180,12 @@
     },
     "options": {
       "A": {
-        "id": "Pada setiap lemparan awal",
-        "en": "At every throw-off"
-      },
-      "B": {
         "id": "Ketika peluang jelas mencetak gol digagalkan secara tidak sah",
         "en": "When a clear scoring chance is illegally prevented"
+      },
+      "B": {
+        "id": "Pada setiap lemparan awal",
+        "en": "At every throw-off"
       },
       "C": {
         "id": "Untuk lemparan ke dalam",
@@ -35196,7 +35196,7 @@
         "en": "When the ball leaves at the sideline"
       }
     },
-    "answer": "B",
+    "answer": "A",
     "explanation": {
       "id": "Lemparan tujuh meter diberikan ketika peluang jelas untuk mencetak gol digagalkan secara tidak sah.",
       "en": "A seven-metre throw is awarded when a clear chance to score is illegally prevented."
@@ -35212,23 +35212,23 @@
     },
     "options": {
       "A": {
+        "id": "Komponen program seperti keterampilan meluncur dan presentasi",
+        "en": "Program components such as skating skills and presentation"
+      },
+      "B": {
         "id": "Jumlah penonton saja",
         "en": "Audience size only"
       },
-      "B": {
+      "C": {
         "id": "Harga sepatu",
         "en": "Skate cost"
-      },
-      "C": {
-        "id": "Komponen program seperti keterampilan meluncur dan presentasi",
-        "en": "Program components such as skating skills and presentation"
       },
       "D": {
         "id": "Warna kostum saja",
         "en": "Costume colour only"
       }
     },
-    "answer": "C",
+    "answer": "A",
     "explanation": {
       "id": "Penilaian mencakup elemen teknis dan komponen program, termasuk keterampilan meluncur serta presentasi.",
       "en": "Scoring includes technical elements and program components, including skating skills and presentation."
@@ -35244,23 +35244,23 @@
     },
     "options": {
       "A": {
+        "id": "Renang, sepeda, lari",
+        "en": "Swim, cycle, run"
+      },
+      "B": {
         "id": "Lari, renang, sepeda",
         "en": "Run, swim, cycle"
       },
-      "B": {
+      "C": {
         "id": "Sepeda, lari, renang",
         "en": "Cycle, run, swim"
       },
-      "C": {
+      "D": {
         "id": "Renang, lari, sepeda",
         "en": "Swim, run, cycle"
-      },
-      "D": {
-        "id": "Renang, sepeda, lari",
-        "en": "Swim, cycle, run"
       }
     },
-    "answer": "D",
+    "answer": "A",
     "explanation": {
       "id": "Triatlon dimulai dengan renang, dilanjutkan bersepeda, dan diakhiri lari.",
       "en": "A triathlon begins with swimming, continues with cycling, and finishes with running."
@@ -35276,12 +35276,12 @@
     },
     "options": {
       "A": {
-        "id": "Dinding depan",
-        "en": "The front wall"
-      },
-      "B": {
         "id": "Dinding belakang saja",
         "en": "The back wall only"
+      },
+      "B": {
+        "id": "Dinding depan",
+        "en": "The front wall"
       },
       "C": {
         "id": "Langit-langit",
@@ -35292,7 +35292,7 @@
         "en": "A side wall only"
       }
     },
-    "answer": "A",
+    "answer": "B",
     "explanation": {
       "id": "Pukulan sah harus mengenai dinding depan di atas tin dan di bawah garis out.",
       "en": "A valid shot must hit the front wall above the tin and below the out line."
@@ -35348,15 +35348,15 @@
         "en": "High jump"
       },
       "C": {
-        "id": "Lompat jauh",
-        "en": "Long jump"
-      },
-      "D": {
         "id": "Lari 400 meter",
         "en": "400 metres"
+      },
+      "D": {
+        "id": "Lompat jauh",
+        "en": "Long jump"
       }
     },
-    "answer": "C",
+    "answer": "D",
     "explanation": {
       "id": "Urutan hari pertama adalah 100 m, lompat jauh, tolak peluru, lompat tinggi, lalu 400 m.",
       "en": "The first day is 100 m, long jump, shot put, high jump, then 400 m."
@@ -35376,19 +35376,19 @@
         "en": "Lift to shoulders and pause"
       },
       "B": {
+        "id": "Mengangkat barbel dari lantai ke atas kepala dalam satu gerakan",
+        "en": "Lift the barbell from floor to overhead in one movement"
+      },
+      "C": {
         "id": "Mengangkat hanya sampai pinggang",
         "en": "Lift only to waist"
       },
-      "C": {
+      "D": {
         "id": "Mendorong dari posisi duduk",
         "en": "Push from a seated position"
-      },
-      "D": {
-        "id": "Mengangkat barbel dari lantai ke atas kepala dalam satu gerakan",
-        "en": "Lift the barbell from floor to overhead in one movement"
       }
     },
-    "answer": "D",
+    "answer": "B",
     "explanation": {
       "id": "Snatch adalah angkatan satu gerakan dari lantai ke posisi overhead, berbeda dari clean and jerk yang memiliki dua fase.",
       "en": "The snatch is a one-motion lift from the floor to overhead, unlike the two-phase clean and jerk."
@@ -35404,23 +35404,23 @@
     },
     "options": {
       "A": {
-        "id": "Rute pendek pada dinding rendah tanpa tali, dengan matras pelindung",
-        "en": "Short problems on low walls without ropes, with protective mats"
-      },
-      "B": {
         "id": "Tebing tinggi dengan tali lead",
         "en": "A high wall with a lead rope"
       },
-      "C": {
+      "B": {
         "id": "Pendakian gunung jarak jauh",
         "en": "A long mountain hike"
       },
-      "D": {
+      "C": {
         "id": "Memanjat tangga mekanis",
         "en": "Climbing a mechanical ladder"
+      },
+      "D": {
+        "id": "Rute pendek pada dinding rendah tanpa tali, dengan matras pelindung",
+        "en": "Short problems on low walls without ropes, with protective mats"
       }
     },
-    "answer": "A",
+    "answer": "D",
     "explanation": {
       "id": "Boulder terdiri dari problem pendek pada dinding rendah tanpa tali, dengan matras untuk mengurangi risiko jatuh.",
       "en": "Bouldering consists of short problems on low walls without ropes, with mats to reduce fall risk."
@@ -35440,19 +35440,19 @@
         "en": "5 metres"
       },
       "B": {
-        "id": "10 meter",
-        "en": "10 metres"
-      },
-      "C": {
         "id": "15 meter",
         "en": "15 metres"
       },
-      "D": {
+      "C": {
         "id": "25 meter",
         "en": "25 metres"
+      },
+      "D": {
+        "id": "10 meter",
+        "en": "10 metres"
       }
     },
-    "answer": "B",
+    "answer": "D",
     "explanation": {
       "id": "Nomor rifle 10 meter menggunakan jarak tembak resmi 10 meter.",
       "en": "The 10-metre rifle event uses an official shooting distance of 10 metres."
