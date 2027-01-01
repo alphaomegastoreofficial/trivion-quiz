@@ -30657,5 +30657,1605 @@
       "id": "Menyerahkan kepada petugas membantu barang kembali kepada pemiliknya.",
       "en": "Handing it to staff helps return the item to its owner."
     }
+  },
+  {
+    "id": "CUL-064",
+    "category": "culture",
+    "difficulty": "easy",
+    "question": {
+      "id": "Apa itu soneta dalam puisi Eropa?",
+      "en": "What is a sonnet in European poetry?"
+    },
+    "options": {
+      "A": {
+        "id": "Puisi yang umumnya memiliki 14 baris",
+        "en": "A poem that generally has 14 lines"
+      },
+      "B": {
+        "id": "Puisi bebas tanpa batas baris",
+        "en": "Free verse with no line limit"
+      },
+      "C": {
+        "id": "Drama yang seluruh dialognya dinyanyikan",
+        "en": "A play with all dialogue sung"
+      },
+      "D": {
+        "id": "Cerita prosa tiga bab",
+        "en": "A three-chapter prose story"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Soneta secara tradisional memiliki 14 baris.",
+      "en": "A sonnet traditionally has 14 lines."
+    }
+  },
+  {
+    "id": "CUL-065",
+    "category": "culture",
+    "difficulty": "easy",
+    "question": {
+      "id": "Pada teknik fresco, pigmen diterapkan pada permukaan apa?",
+      "en": "In fresco painting, what surface receives the pigment?"
+    },
+    "options": {
+      "A": {
+        "id": "Kaca cair",
+        "en": "Molten glass"
+      },
+      "B": {
+        "id": "Plester dinding yang masih basah",
+        "en": "Wet wall plaster"
+      },
+      "C": {
+        "id": "Kain sutra",
+        "en": "Silk fabric"
+      },
+      "D": {
+        "id": "Lembaran logam",
+        "en": "Metal sheets"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Fresco memakai pigmen pada plester basah.",
+      "en": "Fresco applies pigment to wet plaster."
+    }
+  },
+  {
+    "id": "CUL-066",
+    "category": "culture",
+    "difficulty": "medium",
+    "question": {
+      "id": "Apa arti chiaroscuro dalam seni rupa?",
+      "en": "What does chiaroscuro mean in visual art?"
+    },
+    "options": {
+      "A": {
+        "id": "Urutan warna pelangi",
+        "en": "Rainbow colour order"
+      },
+      "B": {
+        "id": "Pola simetris berulang",
+        "en": "Repeating symmetrical patterns"
+      },
+      "C": {
+        "id": "Kontras kuat antara terang dan gelap",
+        "en": "Strong contrast between light and dark"
+      },
+      "D": {
+        "id": "Sudut pandang jamak",
+        "en": "Multiple viewpoints"
+      }
+    },
+    "answer": "C",
+    "explanation": {
+      "id": "Chiaroscuro memakai kontras terang-gelap untuk membentuk volume.",
+      "en": "Chiaroscuro uses light-dark contrast to model volume."
+    }
+  },
+  {
+    "id": "CUL-067",
+    "category": "culture",
+    "difficulty": "easy",
+    "question": {
+      "id": "Karya seni triptych biasanya memiliki berapa panel?",
+      "en": "How many panels does a triptych usually have?"
+    },
+    "options": {
+      "A": {
+        "id": "Dua panel",
+        "en": "Two panels"
+      },
+      "B": {
+        "id": "Empat panel",
+        "en": "Four panels"
+      },
+      "C": {
+        "id": "Lima panel",
+        "en": "Five panels"
+      },
+      "D": {
+        "id": "Tiga panel",
+        "en": "Three panels"
+      }
+    },
+    "answer": "D",
+    "explanation": {
+      "id": "Triptych adalah karya seni dengan tiga panel.",
+      "en": "A triptych is an artwork with three panels."
+    }
+  },
+  {
+    "id": "CUL-068",
+    "category": "culture",
+    "difficulty": "easy",
+    "question": {
+      "id": "Apa arti diptych dalam seni visual?",
+      "en": "What does diptych mean in visual art?"
+    },
+    "options": {
+      "A": {
+        "id": "Karya yang terdiri atas dua panel",
+        "en": "An artwork consisting of two panels"
+      },
+      "B": {
+        "id": "Karya tiga panel",
+        "en": "A three-panel artwork"
+      },
+      "C": {
+        "id": "Patung dua bahan",
+        "en": "A two-material sculpture"
+      },
+      "D": {
+        "id": "Lukisan dua warna",
+        "en": "A two-colour painting"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Diptych merupakan karya seni dengan dua bagian terkait.",
+      "en": "A diptych is an artwork with two related sections."
+    }
+  },
+  {
+    "id": "CUL-069",
+    "category": "culture",
+    "difficulty": "medium",
+    "question": {
+      "id": "Litografi tradisional memanfaatkan prinsip apa?",
+      "en": "What principle does traditional lithography use?"
+    },
+    "options": {
+      "A": {
+        "id": "Logam menyerap semua tinta",
+        "en": "Metal absorbs all ink"
+      },
+      "B": {
+        "id": "Minyak dan air tidak saling bercampur",
+        "en": "Oil and water do not mix"
+      },
+      "C": {
+        "id": "Kertas dipotong menjadi stensil",
+        "en": "Paper is cut into a stencil"
+      },
+      "D": {
+        "id": "Batu dibakar",
+        "en": "Stone is burned"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Litografi memanfaatkan sifat minyak dan air yang tidak bercampur.",
+      "en": "Lithography relies on the incompatibility of oil and water."
+    }
+  },
+  {
+    "id": "CUL-070",
+    "category": "culture",
+    "difficulty": "hard",
+    "question": {
+      "id": "Dalam teknik etsa logam, apa yang mengikis bagian pelat terbuka?",
+      "en": "In metal etching, what bites into exposed parts of a plate?"
+    },
+    "options": {
+      "A": {
+        "id": "Uap air",
+        "en": "Water vapour"
+      },
+      "B": {
+        "id": "Serbuk kapur",
+        "en": "Chalk powder"
+      },
+      "C": {
+        "id": "Larutan asam atau bahan pengikis",
+        "en": "An acid solution or mordant"
+      },
+      "D": {
+        "id": "Cahaya biasa",
+        "en": "Ordinary light"
+      }
+    },
+    "answer": "C",
+    "explanation": {
+      "id": "Etsa memakai asam atau bahan pengikis untuk membentuk garis.",
+      "en": "Etching uses an acid or mordant to form lines."
+    }
+  },
+  {
+    "id": "CUL-071",
+    "category": "culture",
+    "difficulty": "medium",
+    "question": {
+      "id": "Cukil kayu termasuk teknik cetak jenis apa?",
+      "en": "Which printmaking category does woodcut belong to?"
+    },
+    "options": {
+      "A": {
+        "id": "Cetak dalam",
+        "en": "Intaglio printing"
+      },
+      "B": {
+        "id": "Cetak datar",
+        "en": "Planographic printing"
+      },
+      "C": {
+        "id": "Cetak saring",
+        "en": "Screen printing"
+      },
+      "D": {
+        "id": "Cetak tinggi",
+        "en": "Relief printing"
+      }
+    },
+    "answer": "D",
+    "explanation": {
+      "id": "Pada woodcut, permukaan kayu yang ditinggikan menerima tinta.",
+      "en": "In woodcut, the raised wood surface receives ink."
+    }
+  },
+  {
+    "id": "CUL-072",
+    "category": "culture",
+    "difficulty": "medium",
+    "question": {
+      "id": "Pointilisme membangun citra terutama melalui apa?",
+      "en": "How does Pointillism primarily build an image?"
+    },
+    "options": {
+      "A": {
+        "id": "Titik-titik warna kecil yang berdekatan",
+        "en": "Small dots of colour placed close together"
+      },
+      "B": {
+        "id": "Sapuan tebal pisau palet",
+        "en": "Thick palette-knife strokes"
+      },
+      "C": {
+        "id": "Kolase kertas berlapis",
+        "en": "Layered paper collage"
+      },
+      "D": {
+        "id": "Garis perspektif",
+        "en": "Perspective lines"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Pointilisme menyusun gambar dari titik-titik warna.",
+      "en": "Pointillism builds images from dots of colour."
+    }
+  },
+  {
+    "id": "CUL-073",
+    "category": "culture",
+    "difficulty": "medium",
+    "question": {
+      "id": "Apa ciri penting kubisme?",
+      "en": "What is a key feature of Cubism?"
+    },
+    "options": {
+      "A": {
+        "id": "Semua objek satu warna",
+        "en": "All subjects use one colour"
+      },
+      "B": {
+        "id": "Objek dipecah menjadi bentuk geometris dan beberapa sudut pandang",
+        "en": "Subjects are broken into geometric forms and multiple viewpoints"
+      },
+      "C": {
+        "id": "Lanskap realistis wajib",
+        "en": "Realistic landscapes are required"
+      },
+      "D": {
+        "id": "Hanya titik kecil",
+        "en": "Only tiny dots"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Kubisme memakai bidang geometris dan sudut pandang gabungan.",
+      "en": "Cubism uses geometric planes and combined viewpoints."
+    }
+  },
+  {
+    "id": "CUL-074",
+    "category": "culture",
+    "difficulty": "medium",
+    "question": {
+      "id": "Surealisme banyak mengeksplorasi tema apa?",
+      "en": "What themes did Surrealism often explore?"
+    },
+    "options": {
+      "A": {
+        "id": "Teknik mesin",
+        "en": "Mechanical engineering"
+      },
+      "B": {
+        "id": "Kartografi kota",
+        "en": "Urban cartography"
+      },
+      "C": {
+        "id": "Mimpi dan alam bawah sadar",
+        "en": "Dreams and the unconscious"
+      },
+      "D": {
+        "id": "Proporsi klasik saja",
+        "en": "Classical proportions only"
+      }
+    },
+    "answer": "C",
+    "explanation": {
+      "id": "Surealisme mengeksplorasi imaji mimpi dan alam bawah sadar.",
+      "en": "Surrealism explores dream imagery and the unconscious."
+    }
+  },
+  {
+    "id": "CUL-075",
+    "category": "culture",
+    "difficulty": "medium",
+    "question": {
+      "id": "Seni Barok Eropa sering dikenali melalui ciri apa?",
+      "en": "Which feature is associated with European Baroque art?"
+    },
+    "options": {
+      "A": {
+        "id": "Geometri sederhana tanpa dekorasi",
+        "en": "Simple geometry without decoration"
+      },
+      "B": {
+        "id": "Fotografi digital",
+        "en": "Digital photography"
+      },
+      "C": {
+        "id": "Penolakan gerak",
+        "en": "Rejection of movement"
+      },
+      "D": {
+        "id": "Komposisi dramatis dan ornamen kaya",
+        "en": "Dramatic compositions and rich ornamentation"
+      }
+    },
+    "answer": "D",
+    "explanation": {
+      "id": "Seni Barok menonjolkan gerak, emosi, kontras, dan dekorasi.",
+      "en": "Baroque art emphasises movement, emotion, contrast, and ornament."
+    }
+  },
+  {
+    "id": "CUL-076",
+    "category": "culture",
+    "difficulty": "medium",
+    "question": {
+      "id": "Bauhaus memadukan seni dengan bidang apa?",
+      "en": "The Bauhaus brought art together with which fields?"
+    },
+    "options": {
+      "A": {
+        "id": "Kerajinan dan desain industri",
+        "en": "Crafts and industrial design"
+      },
+      "B": {
+        "id": "Pertanian dan peternakan",
+        "en": "Agriculture and animal husbandry"
+      },
+      "C": {
+        "id": "Kedokteran dan farmasi",
+        "en": "Medicine and pharmacy"
+      },
+      "D": {
+        "id": "Pertambangan saja",
+        "en": "Mining only"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Bauhaus menghubungkan seni, kerajinan, arsitektur, dan desain.",
+      "en": "The Bauhaus connected art, crafts, architecture, and design."
+    }
+  },
+  {
+    "id": "CUL-077",
+    "category": "culture",
+    "difficulty": "medium",
+    "question": {
+      "id": "Lengkungan runcing merupakan ciri arsitektur gaya apa?",
+      "en": "The pointed arch is a feature of which architectural style?"
+    },
+    "options": {
+      "A": {
+        "id": "Romanesque",
+        "en": "Romanesque"
+      },
+      "B": {
+        "id": "Gotik",
+        "en": "Gothic"
+      },
+      "C": {
+        "id": "Klasisisme",
+        "en": "Classicism"
+      },
+      "D": {
+        "id": "Rokoko",
+        "en": "Rococo"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Arsitektur Gotik dikenal dengan lengkungan runcing.",
+      "en": "Gothic architecture is known for pointed arches."
+    }
+  },
+  {
+    "id": "CUL-078",
+    "category": "culture",
+    "difficulty": "easy",
+    "question": {
+      "id": "Kepala kolom Dorik umumnya memiliki bentuk seperti apa?",
+      "en": "What is a Doric column capital generally like?"
+    },
+    "options": {
+      "A": {
+        "id": "Berdaun akantus",
+        "en": "Decorated with acanthus leaves"
+      },
+      "B": {
+        "id": "Spiral ganda",
+        "en": "Double spirals"
+      },
+      "C": {
+        "id": "Sederhana dan relatif polos",
+        "en": "Simple and relatively plain"
+      },
+      "D": {
+        "id": "Kubah kaca",
+        "en": "A glass dome"
+      }
+    },
+    "answer": "C",
+    "explanation": {
+      "id": "Ordo Dorik memiliki kepala kolom yang sederhana.",
+      "en": "The Doric order has a simple capital."
+    }
+  },
+  {
+    "id": "CUL-079",
+    "category": "culture",
+    "difficulty": "easy",
+    "question": {
+      "id": "Apa fungsi tradisional minaret pada banyak kompleks masjid?",
+      "en": "What is a traditional function of a minaret in many mosque complexes?"
+    },
+    "options": {
+      "A": {
+        "id": "Penyimpanan kitab",
+        "en": "Storage for books"
+      },
+      "B": {
+        "id": "Ruang utama salat",
+        "en": "The main prayer hall"
+      },
+      "C": {
+        "id": "Menara pelabuhan",
+        "en": "A harbour tower"
+      },
+      "D": {
+        "id": "Tempat atau penanda untuk mengumandangkan azan",
+        "en": "A place or marker for the call to prayer"
+      }
+    },
+    "answer": "D",
+    "explanation": {
+      "id": "Minaret menjadi tempat azan dan penanda visual masjid.",
+      "en": "A minaret serves for the call to prayer and marks a mosque visually."
+    }
+  },
+  {
+    "id": "CUL-080",
+    "category": "culture",
+    "difficulty": "easy",
+    "question": {
+      "id": "Pagoda dalam tradisi Asia Timur umumnya berbentuk apa?",
+      "en": "What form does a pagoda generally take in East Asian traditions?"
+    },
+    "options": {
+      "A": {
+        "id": "Menara bertingkat terkait tradisi Buddha",
+        "en": "A multi-tiered tower associated with Buddhism"
+      },
+      "B": {
+        "id": "Benteng bawah tanah",
+        "en": "An underground fortress"
+      },
+      "C": {
+        "id": "Pasar bundar",
+        "en": "A circular market"
+      },
+      "D": {
+        "id": "Rumah panggung panen",
+        "en": "A stilt harvest house"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Pagoda berkembang sebagai bangunan keagamaan bertingkat.",
+      "en": "Pagodas developed as multi-tiered religious structures."
+    }
+  },
+  {
+    "id": "CUL-081",
+    "category": "culture",
+    "difficulty": "medium",
+    "question": {
+      "id": "Stupa dalam tradisi Buddhis pada awalnya berfungsi sebagai apa?",
+      "en": "What was the original function of a stupa in Buddhist tradition?"
+    },
+    "options": {
+      "A": {
+        "id": "Tempat latihan militer",
+        "en": "A military training ground"
+      },
+      "B": {
+        "id": "Monumen penyimpan relik dan objek penghormatan",
+        "en": "A relic monument and object of veneration"
+      },
+      "C": {
+        "id": "Panggung musik",
+        "en": "A music stage"
+      },
+      "D": {
+        "id": "Menara navigasi",
+        "en": "A navigation tower"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Stupa menjadi monumen relik dan fokus penghormatan Buddhis.",
+      "en": "Stupas became relic monuments and focal points of Buddhist veneration."
+    }
+  },
+  {
+    "id": "CUL-082",
+    "category": "culture",
+    "difficulty": "medium",
+    "question": {
+      "id": "Ziggurat Mesopotamia terutama terkait dengan fungsi apa?",
+      "en": "What was a Mesopotamian ziggurat primarily associated with?"
+    },
+    "options": {
+      "A": {
+        "id": "Arena pacuan kuda",
+        "en": "A horse-racing arena"
+      },
+      "B": {
+        "id": "Saluran air bawah tanah",
+        "en": "An underground water channel"
+      },
+      "C": {
+        "id": "Bangunan bertingkat yang berhubungan dengan kuil",
+        "en": "A stepped structure associated with a temple"
+      },
+      "D": {
+        "id": "Pasar terapung",
+        "en": "A floating market"
+      }
+    },
+    "answer": "C",
+    "explanation": {
+      "id": "Ziggurat adalah bangunan monumental yang berkaitan dengan kuil.",
+      "en": "A ziggurat was a monumental structure associated with temples."
+    }
+  },
+  {
+    "id": "CUL-083",
+    "category": "culture",
+    "difficulty": "easy",
+    "question": {
+      "id": "Amfiteater Romawi kuno terutama digunakan untuk apa?",
+      "en": "What were ancient Roman amphitheatres primarily used for?"
+    },
+    "options": {
+      "A": {
+        "id": "Penyimpanan air",
+        "en": "Water storage"
+      },
+      "B": {
+        "id": "Sidang keluarga",
+        "en": "Family meetings"
+      },
+      "C": {
+        "id": "Pembuatan naskah",
+        "en": "Manuscript production"
+      },
+      "D": {
+        "id": "Pertunjukan publik seperti pertarungan gladiator",
+        "en": "Public spectacles such as gladiatorial contests"
+      }
+    },
+    "answer": "D",
+    "explanation": {
+      "id": "Amfiteater menampung penonton dalam pertunjukan publik.",
+      "en": "Amphitheatres held spectators at public spectacles."
+    }
+  },
+  {
+    "id": "CUL-084",
+    "category": "culture",
+    "difficulty": "medium",
+    "question": {
+      "id": "Agora dalam kota Yunani kuno terutama berfungsi sebagai apa?",
+      "en": "What was the agora in an ancient Greek city primarily used for?"
+    },
+    "options": {
+      "A": {
+        "id": "Ruang publik untuk pertemuan dan pasar",
+        "en": "A public space for gatherings and markets"
+      },
+      "B": {
+        "id": "Kompleks makam",
+        "en": "A burial complex"
+      },
+      "C": {
+        "id": "Tempat latihan kavaleri",
+        "en": "A cavalry training ground"
+      },
+      "D": {
+        "id": "Kawasan galangan kapal",
+        "en": "A shipyard district"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Agora merupakan ruang publik penting untuk perdagangan dan pertemuan warga.",
+      "en": "The agora was an important public space for trade and civic gatherings."
+    }
+  },
+  {
+    "id": "CUL-085",
+    "category": "culture",
+    "difficulty": "medium",
+    "question": {
+      "id": "Forum Romawi kuno biasanya menjadi pusat kegiatan apa?",
+      "en": "What activities were centred on an ancient Roman forum?"
+    },
+    "options": {
+      "A": {
+        "id": "Pertanian luar kota",
+        "en": "Farming outside the city"
+      },
+      "B": {
+        "id": "Kehidupan publik, politik, hukum, dan perdagangan",
+        "en": "Public, political, legal, and commercial life"
+      },
+      "C": {
+        "id": "Pertunjukan istana pribadi",
+        "en": "Private palace performances"
+      },
+      "D": {
+        "id": "Penyimpanan senjata kapal",
+        "en": "Storage of ship weapons"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Forum menjadi pusat kegiatan politik, hukum, sosial, dan perdagangan.",
+      "en": "The forum was a centre for political, legal, social, and commercial activity."
+    }
+  },
+  {
+    "id": "CUL-086",
+    "category": "culture",
+    "difficulty": "easy",
+    "question": {
+      "id": "Apa yang dimaksud dengan kaligrafi?",
+      "en": "What is calligraphy?"
+    },
+    "options": {
+      "A": {
+        "id": "Seni menyusun batu",
+        "en": "The art of arranging stones"
+      },
+      "B": {
+        "id": "Mengukir es",
+        "en": "Carving ice"
+      },
+      "C": {
+        "id": "Seni menulis huruf dengan bentuk estetis",
+        "en": "The art of writing letters in aesthetic forms"
+      },
+      "D": {
+        "id": "Mencetak foto",
+        "en": "Printing photographs"
+      }
+    },
+    "answer": "C",
+    "explanation": {
+      "id": "Kaligrafi menekankan keindahan bentuk dan goresan tulisan.",
+      "en": "Calligraphy emphasises the beauty of written forms and strokes."
+    }
+  },
+  {
+    "id": "CUL-087",
+    "category": "culture",
+    "difficulty": "medium",
+    "question": {
+      "id": "Motif arabesque umumnya menggunakan pola apa?",
+      "en": "What patterns are commonly used in arabesque art?"
+    },
+    "options": {
+      "A": {
+        "id": "Potret politik",
+        "en": "Political portraits"
+      },
+      "B": {
+        "id": "Peta topografi",
+        "en": "Topographic maps"
+      },
+      "C": {
+        "id": "Adegan olahraga",
+        "en": "Sports scenes"
+      },
+      "D": {
+        "id": "Pola geometris dan sulur tumbuhan berulang",
+        "en": "Repeating geometric patterns and flowing vegetal forms"
+      }
+    },
+    "answer": "D",
+    "explanation": {
+      "id": "Arabesque memadukan pola geometris dan ornamen tumbuhan.",
+      "en": "Arabesque combines geometric patterns and vegetal ornament."
+    }
+  },
+  {
+    "id": "CUL-088",
+    "category": "culture",
+    "difficulty": "medium",
+    "question": {
+      "id": "Bagaimana tessellation terbentuk dalam seni visual?",
+      "en": "How is a tessellation formed in visual art?"
+    },
+    "options": {
+      "A": {
+        "id": "Bentuk menutupi bidang tanpa celah atau tumpang tindih",
+        "en": "Shapes cover a surface without gaps or overlaps"
+      },
+      "B": {
+        "id": "Lingkaran berjauhan",
+        "en": "Spaced circles"
+      },
+      "C": {
+        "id": "Garis vertikal saja",
+        "en": "Vertical lines only"
+      },
+      "D": {
+        "id": "Potongan acak",
+        "en": "Random pieces"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Tessellation menutupi bidang berulang tanpa celah atau tumpang tindih.",
+      "en": "A tessellation tiles a surface without gaps or overlaps."
+    }
+  },
+  {
+    "id": "CUL-089",
+    "category": "culture",
+    "difficulty": "easy",
+    "question": {
+      "id": "Mosaik biasanya dibuat dengan menyusun kepingan kecil yang disebut apa?",
+      "en": "A mosaic is made by arranging small pieces called what?"
+    },
+    "options": {
+      "A": {
+        "id": "Negatif fotografi",
+        "en": "Photographic negatives"
+      },
+      "B": {
+        "id": "Tesserae atau kepingan kecil",
+        "en": "Tesserae or small pieces"
+      },
+      "C": {
+        "id": "Pelat offset",
+        "en": "Offset plates"
+      },
+      "D": {
+        "id": "Benang lungsin",
+        "en": "Warp threads"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Mosaik memakai kepingan batu, kaca, atau keramik.",
+      "en": "Mosaics use small pieces of stone, glass, or ceramic."
+    }
+  },
+  {
+    "id": "CUL-090",
+    "category": "culture",
+    "difficulty": "hard",
+    "question": {
+      "id": "Marquetry pada furnitur menggunakan bahan apa untuk pola dekoratif?",
+      "en": "What material does furniture marquetry use for decorative patterns?"
+    },
+    "options": {
+      "A": {
+        "id": "Benang logam anyaman",
+        "en": "Woven metal threads"
+      },
+      "B": {
+        "id": "Pigmen pada plester",
+        "en": "Pigment on plaster"
+      },
+      "C": {
+        "id": "Potongan veneer kayu yang disusun",
+        "en": "Pieces of wood veneer arranged together"
+      },
+      "D": {
+        "id": "Kaca cair",
+        "en": "Molten glass"
+      }
+    },
+    "answer": "C",
+    "explanation": {
+      "id": "Marquetry menghias permukaan dengan potongan veneer berpola.",
+      "en": "Marquetry decorates surfaces with patterned veneer pieces."
+    }
+  },
+  {
+    "id": "CUL-091",
+    "category": "culture",
+    "difficulty": "medium",
+    "question": {
+      "id": "Dalam seni Jepang, kintsugi merujuk pada praktik apa?",
+      "en": "In Japanese art, what does kintsugi refer to?"
+    },
+    "options": {
+      "A": {
+        "id": "Melipat kertas",
+        "en": "Folding paper"
+      },
+      "B": {
+        "id": "Merangkai bunga",
+        "en": "Arranging flowers"
+      },
+      "C": {
+        "id": "Melukis kain dengan lilin",
+        "en": "Painting fabric with wax"
+      },
+      "D": {
+        "id": "Memperbaiki keramik dengan lak dan bubuk logam",
+        "en": "Repairing ceramics with lacquer and metallic powder"
+      }
+    },
+    "answer": "D",
+    "explanation": {
+      "id": "Kintsugi memperbaiki keramik sambil menonjolkan sambungan retak.",
+      "en": "Kintsugi repairs ceramics while highlighting the repaired cracks."
+    }
+  },
+  {
+    "id": "CUL-092",
+    "category": "culture",
+    "difficulty": "easy",
+    "question": {
+      "id": "Origami merupakan seni yang menggunakan teknik apa?",
+      "en": "What technique does origami use?"
+    },
+    "options": {
+      "A": {
+        "id": "Melipat kertas",
+        "en": "Folding paper"
+      },
+      "B": {
+        "id": "Mengukir batu",
+        "en": "Carving stone"
+      },
+      "C": {
+        "id": "Menenun daun",
+        "en": "Weaving leaves"
+      },
+      "D": {
+        "id": "Membentuk tanah liat",
+        "en": "Shaping clay"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Origami membentuk objek melalui lipatan kertas.",
+      "en": "Origami forms objects through paper folds."
+    }
+  },
+  {
+    "id": "CUL-093",
+    "category": "culture",
+    "difficulty": "medium",
+    "question": {
+      "id": "Ikebana adalah seni Jepang yang berfokus pada kegiatan apa?",
+      "en": "What activity is the Japanese art of ikebana focused on?"
+    },
+    "options": {
+      "A": {
+        "id": "Membuat topeng",
+        "en": "Making masks"
+      },
+      "B": {
+        "id": "Merangkai bunga dan unsur tumbuhan",
+        "en": "Arranging flowers and plant materials"
+      },
+      "C": {
+        "id": "Melukis lanskap",
+        "en": "Painting landscapes"
+      },
+      "D": {
+        "id": "Menyusun batu bata",
+        "en": "Arranging bricks"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Ikebana menata bunga dan unsur tumbuhan dalam komposisi.",
+      "en": "Ikebana arranges flowers and plant materials into a composition."
+    }
+  },
+  {
+    "id": "CUL-094",
+    "category": "culture",
+    "difficulty": "medium",
+    "question": {
+      "id": "Flamenco berkembang sebagai tradisi seni pertunjukan di wilayah mana?",
+      "en": "Flamenco developed as a performing-arts tradition in which region?"
+    },
+    "options": {
+      "A": {
+        "id": "Bavaria di Jerman",
+        "en": "Bavaria in Germany"
+      },
+      "B": {
+        "id": "Kyushu di Jepang",
+        "en": "Kyushu in Japan"
+      },
+      "C": {
+        "id": "Andalusia di Spanyol",
+        "en": "Andalusia in Spain"
+      },
+      "D": {
+        "id": "Quebec di Kanada",
+        "en": "Quebec in Canada"
+      }
+    },
+    "answer": "C",
+    "explanation": {
+      "id": "Flamenco berakar di Andalusia dan mencakup nyanyian, gitar, serta tari.",
+      "en": "Flamenco is rooted in Andalusia and includes singing, guitar, and dance."
+    }
+  },
+  {
+    "id": "CUL-095",
+    "category": "culture",
+    "difficulty": "medium",
+    "question": {
+      "id": "Tango berkembang sebagai tradisi musik dan tari di kawasan mana?",
+      "en": "Tango developed as a music and dance tradition in which region?"
+    },
+    "options": {
+      "A": {
+        "id": "Pegunungan Alpen",
+        "en": "The Alps"
+      },
+      "B": {
+        "id": "Kepulauan Hawaii",
+        "en": "The Hawaiian Islands"
+      },
+      "C": {
+        "id": "Lembah Nil",
+        "en": "The Nile Valley"
+      },
+      "D": {
+        "id": "Kawasan Río de la Plata",
+        "en": "The Río de la Plata region"
+      }
+    },
+    "answer": "D",
+    "explanation": {
+      "id": "Tango berkembang di sekitar Buenos Aires dan Montevideo.",
+      "en": "Tango developed around Buenos Aires and Montevideo."
+    }
+  },
+  {
+    "id": "CUL-096",
+    "category": "culture",
+    "difficulty": "easy",
+    "question": {
+      "id": "Samba dikenal sebagai genre musik dan tari yang berasal dari negara mana?",
+      "en": "Samba is known as a music and dance genre originating in which country?"
+    },
+    "options": {
+      "A": {
+        "id": "Brasil",
+        "en": "Brazil"
+      },
+      "B": {
+        "id": "Portugal",
+        "en": "Portugal"
+      },
+      "C": {
+        "id": "Meksiko",
+        "en": "Mexico"
+      },
+      "D": {
+        "id": "Kolombia",
+        "en": "Colombia"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Samba berkembang sebagai tradisi musik dan tari penting di Brasil.",
+      "en": "Samba developed as an important Brazilian music and dance tradition."
+    }
+  },
+  {
+    "id": "CUL-097",
+    "category": "culture",
+    "difficulty": "easy",
+    "question": {
+      "id": "Reggae sebagai genre musik modern berasal dari negara mana?",
+      "en": "Reggae as a modern music genre originated in which country?"
+    },
+    "options": {
+      "A": {
+        "id": "Kuba",
+        "en": "Cuba"
+      },
+      "B": {
+        "id": "Jamaika",
+        "en": "Jamaica"
+      },
+      "C": {
+        "id": "Ghana",
+        "en": "Ghana"
+      },
+      "D": {
+        "id": "India",
+        "en": "India"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Reggae berkembang di Jamaika pada akhir 1960-an.",
+      "en": "Reggae developed in Jamaica in the late 1960s."
+    }
+  },
+  {
+    "id": "CUL-098",
+    "category": "culture",
+    "difficulty": "medium",
+    "question": {
+      "id": "Jazz berkembang kuat pada awal abad ke-20 di kota AS mana?",
+      "en": "In which US city did jazz develop strongly in the early twentieth century?"
+    },
+    "options": {
+      "A": {
+        "id": "Seattle",
+        "en": "Seattle"
+      },
+      "B": {
+        "id": "Boston",
+        "en": "Boston"
+      },
+      "C": {
+        "id": "New Orleans",
+        "en": "New Orleans"
+      },
+      "D": {
+        "id": "Denver",
+        "en": "Denver"
+      }
+    },
+    "answer": "C",
+    "explanation": {
+      "id": "New Orleans merupakan salah satu tempat utama berkembangnya jazz.",
+      "en": "New Orleans was a key place in the development of jazz."
+    }
+  },
+  {
+    "id": "CUL-099",
+    "category": "culture",
+    "difficulty": "medium",
+    "question": {
+      "id": "Blues berakar kuat pada komunitas Afrika-Amerika di wilayah mana?",
+      "en": "The blues has deep roots in African American communities in which region?"
+    },
+    "options": {
+      "A": {
+        "id": "Pegunungan Rocky",
+        "en": "The Rocky Mountains"
+      },
+      "B": {
+        "id": "New England",
+        "en": "New England"
+      },
+      "C": {
+        "id": "Great Plains utara",
+        "en": "The northern Great Plains"
+      },
+      "D": {
+        "id": "Delta Mississippi",
+        "en": "The Mississippi Delta"
+      }
+    },
+    "answer": "D",
+    "explanation": {
+      "id": "Blues berkembang dari tradisi musik Afrika-Amerika di wilayah Selatan AS.",
+      "en": "The blues grew from African American musical traditions in the American South."
+    }
+  },
+  {
+    "id": "CUL-100",
+    "category": "culture",
+    "difficulty": "easy",
+    "question": {
+      "id": "Opera menggabungkan drama dengan unsur utama apa?",
+      "en": "Opera combines drama with which central element?"
+    },
+    "options": {
+      "A": {
+        "id": "Musik dan nyanyian",
+        "en": "Music and singing"
+      },
+      "B": {
+        "id": "Pertandingan atletik",
+        "en": "Athletic competition"
+      },
+      "C": {
+        "id": "Pidato tanpa iringan",
+        "en": "Unaccompanied speeches"
+      },
+      "D": {
+        "id": "Sulap saja",
+        "en": "Magic alone"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Opera menyampaikan drama melalui musik dan nyanyian.",
+      "en": "Opera presents drama through music and singing."
+    }
+  },
+  {
+    "id": "CUL-101",
+    "category": "culture",
+    "difficulty": "easy",
+    "question": {
+      "id": "Balet klasik terutama mengandalkan apa?",
+      "en": "Classical ballet primarily relies on what?"
+    },
+    "options": {
+      "A": {
+        "id": "Dialog improvisasi",
+        "en": "Improvised dialogue"
+      },
+      "B": {
+        "id": "Teknik tari terstruktur dan gerak tubuh",
+        "en": "Structured dance technique and body movement"
+      },
+      "C": {
+        "id": "Lukisan panggung",
+        "en": "Stage painting"
+      },
+      "D": {
+        "id": "Perkusi saja",
+        "en": "Percussion alone"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Balet klasik memakai teknik tari formal dan gerak terlatih.",
+      "en": "Classical ballet uses formal dance technique and trained movements."
+    }
+  },
+  {
+    "id": "CUL-102",
+    "category": "culture",
+    "difficulty": "medium",
+    "question": {
+      "id": "Kathakali merupakan teater tari tradisional dari negara bagian India mana?",
+      "en": "Kathakali is a traditional dance-drama from which Indian state?"
+    },
+    "options": {
+      "A": {
+        "id": "Punjab",
+        "en": "Punjab"
+      },
+      "B": {
+        "id": "Gujarat",
+        "en": "Gujarat"
+      },
+      "C": {
+        "id": "Kerala",
+        "en": "Kerala"
+      },
+      "D": {
+        "id": "Assam",
+        "en": "Assam"
+      }
+    },
+    "answer": "C",
+    "explanation": {
+      "id": "Kathakali berkembang di Kerala dan dikenal melalui riasan serta gestur khas.",
+      "en": "Kathakali developed in Kerala and is known for distinctive makeup and gestures."
+    }
+  },
+  {
+    "id": "CUL-103",
+    "category": "culture",
+    "difficulty": "medium",
+    "question": {
+      "id": "Kabuki merupakan bentuk teater tradisional yang berasal dari negara mana?",
+      "en": "Kabuki is a traditional theatre form originating in which country?"
+    },
+    "options": {
+      "A": {
+        "id": "Tiongkok",
+        "en": "China"
+      },
+      "B": {
+        "id": "Korea Selatan",
+        "en": "South Korea"
+      },
+      "C": {
+        "id": "Thailand",
+        "en": "Thailand"
+      },
+      "D": {
+        "id": "Jepang",
+        "en": "Japan"
+      }
+    },
+    "answer": "D",
+    "explanation": {
+      "id": "Kabuki adalah teater tradisional Jepang dengan akting dan tata panggung khas.",
+      "en": "Kabuki is traditional Japanese theatre with distinctive acting and stagecraft."
+    }
+  },
+  {
+    "id": "CUL-104",
+    "category": "culture",
+    "difficulty": "hard",
+    "question": {
+      "id": "Teater Noh di Jepang secara tradisional dikenal menggunakan unsur visual apa?",
+      "en": "What visual element is traditionally associated with Japanese Noh theatre?"
+    },
+    "options": {
+      "A": {
+        "id": "Topeng untuk sejumlah peran",
+        "en": "Masks for certain roles"
+      },
+      "B": {
+        "id": "Boneka mekanis raksasa",
+        "en": "Giant mechanical puppets"
+      },
+      "C": {
+        "id": "Proyeksi digital",
+        "en": "Digital projections"
+      },
+      "D": {
+        "id": "Kostum logam berat",
+        "en": "Heavy metal costumes"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Noh menggunakan gerak terkendali dan topeng untuk karakter tertentu.",
+      "en": "Noh uses controlled movement and masks for certain characters."
+    }
+  },
+  {
+    "id": "CUL-105",
+    "category": "culture",
+    "difficulty": "medium",
+    "question": {
+      "id": "Dalam tradisi Afrika Barat, griot secara tradisional berperan sebagai siapa?",
+      "en": "In West African traditions, who is a griot traditionally?"
+    },
+    "options": {
+      "A": {
+        "id": "Pengawas bea cukai",
+        "en": "A customs inspector"
+      },
+      "B": {
+        "id": "Pencerita, pemusik, dan penjaga sejarah lisan",
+        "en": "A storyteller, musician, and keeper of oral history"
+      },
+      "C": {
+        "id": "Pembuat peta laut",
+        "en": "A nautical cartographer"
+      },
+      "D": {
+        "id": "Pelatih kavaleri",
+        "en": "A cavalry trainer"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Griot menyampaikan sejarah dan kisah komunitas melalui tutur serta musik.",
+      "en": "Griots transmit community histories and stories through speech and music."
+    }
+  },
+  {
+    "id": "CUL-106",
+    "category": "culture",
+    "difficulty": "medium",
+    "question": {
+      "id": "Haka dikenal sebagai bentuk pertunjukan tradisional masyarakat mana?",
+      "en": "Haka is a traditional performance of which people?"
+    },
+    "options": {
+      "A": {
+        "id": "Sámi di Skandinavia",
+        "en": "The Sámi people of Scandinavia"
+      },
+      "B": {
+        "id": "Quechua di Andes",
+        "en": "The Quechua people of the Andes"
+      },
+      "C": {
+        "id": "Māori di Aotearoa Selandia Baru",
+        "en": "The Māori people of Aotearoa New Zealand"
+      },
+      "D": {
+        "id": "Amazigh di Afrika Utara",
+        "en": "The Amazigh people of North Africa"
+      }
+    },
+    "answer": "C",
+    "explanation": {
+      "id": "Haka memadukan gerak, nyanyian, dan ekspresi kolektif Māori.",
+      "en": "Haka combines movement, chanting, and collective Māori expression."
+    }
+  },
+  {
+    "id": "CUL-107",
+    "category": "culture",
+    "difficulty": "easy",
+    "question": {
+      "id": "Día de los Muertos di Meksiko merupakan tradisi untuk melakukan apa?",
+      "en": "What is Día de los Muertos in Mexico a tradition for?"
+    },
+    "options": {
+      "A": {
+        "id": "Merayakan panen gandum",
+        "en": "Celebrating the wheat harvest"
+      },
+      "B": {
+        "id": "Memperingati angkatan laut",
+        "en": "Commemorating the navy"
+      },
+      "C": {
+        "id": "Menyambut musim hujan",
+        "en": "Welcoming the rainy season"
+      },
+      "D": {
+        "id": "Mengenang orang terkasih yang telah meninggal",
+        "en": "Remembering deceased loved ones"
+      }
+    },
+    "answer": "D",
+    "explanation": {
+      "id": "Tradisi ini mengenang orang yang meninggal melalui keluarga dan persembahan.",
+      "en": "The tradition remembers the deceased through family gatherings and offerings."
+    }
+  },
+  {
+    "id": "CUL-108",
+    "category": "culture",
+    "difficulty": "medium",
+    "question": {
+      "id": "Nowruz menandai perayaan apa?",
+      "en": "What does Nowruz celebrate?"
+    },
+    "options": {
+      "A": {
+        "id": "Tahun baru yang bertepatan dengan datangnya musim semi",
+        "en": "A new year coinciding with the arrival of spring"
+      },
+      "B": {
+        "id": "Akhir panen padi",
+        "en": "The end of the rice harvest"
+      },
+      "C": {
+        "id": "Awal musim dingin",
+        "en": "The start of winter"
+      },
+      "D": {
+        "id": "Berdirinya Roma",
+        "en": "The founding of Rome"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Nowruz adalah tahun baru yang berkaitan dengan ekuinoks musim semi.",
+      "en": "Nowruz is a new year associated with the spring equinox."
+    }
+  },
+  {
+    "id": "CUL-109",
+    "category": "culture",
+    "difficulty": "easy",
+    "question": {
+      "id": "Songkran merupakan perayaan tahun baru tradisional di negara mana?",
+      "en": "Songkran is a traditional New Year celebration in which country?"
+    },
+    "options": {
+      "A": {
+        "id": "Vietnam",
+        "en": "Vietnam"
+      },
+      "B": {
+        "id": "Thailand",
+        "en": "Thailand"
+      },
+      "C": {
+        "id": "Nepal",
+        "en": "Nepal"
+      },
+      "D": {
+        "id": "Bhutan",
+        "en": "Bhutan"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Songkran adalah tahun baru tradisional Thailand yang dikenal dengan kegiatan air.",
+      "en": "Songkran is Thailand's traditional New Year, known for water festivities."
+    }
+  },
+  {
+    "id": "CUL-110",
+    "category": "culture",
+    "difficulty": "easy",
+    "question": {
+      "id": "Oktoberfest secara historis diselenggarakan di kota mana?",
+      "en": "In which city is Oktoberfest historically held?"
+    },
+    "options": {
+      "A": {
+        "id": "Hamburg",
+        "en": "Hamburg"
+      },
+      "B": {
+        "id": "Vienna",
+        "en": "Vienna"
+      },
+      "C": {
+        "id": "Munich",
+        "en": "Munich"
+      },
+      "D": {
+        "id": "Zurich",
+        "en": "Zurich"
+      }
+    },
+    "answer": "C",
+    "explanation": {
+      "id": "Oktoberfest berasal dari Munich, Jerman.",
+      "en": "Oktoberfest originated in Munich, Germany."
+    }
+  },
+  {
+    "id": "CUL-111",
+    "category": "culture",
+    "difficulty": "medium",
+    "question": {
+      "id": "Karnaval Venesia dikenal dengan tradisi penggunaan apa?",
+      "en": "What tradition is associated with the Carnival of Venice?"
+    },
+    "options": {
+      "A": {
+        "id": "Lomba perahu naga",
+        "en": "Dragon boat races"
+      },
+      "B": {
+        "id": "Tarian api pantai",
+        "en": "Beach fire dancing"
+      },
+      "C": {
+        "id": "Pawai kereta salju",
+        "en": "Snow-sled parades"
+      },
+      "D": {
+        "id": "Topeng dan kostum karnaval",
+        "en": "Masks and carnival costumes"
+      }
+    },
+    "answer": "D",
+    "explanation": {
+      "id": "Karnaval Venesia terkenal dengan topeng dan kostum.",
+      "en": "The Venice Carnival is famous for masks and costumes."
+    }
+  },
+  {
+    "id": "CUL-112",
+    "category": "culture",
+    "difficulty": "easy",
+    "question": {
+      "id": "La Tomatina di Spanyol terkenal dengan kegiatan apa?",
+      "en": "What activity is La Tomatina in Spain known for?"
+    },
+    "options": {
+      "A": {
+        "id": "Saling melempar tomat dalam acara terorganisasi",
+        "en": "Throwing tomatoes in an organised event"
+      },
+      "B": {
+        "id": "Menerbangkan layang-layang",
+        "en": "Flying kites"
+      },
+      "C": {
+        "id": "Membuat patung salju",
+        "en": "Building snow sculptures"
+      },
+      "D": {
+        "id": "Melempar bunga",
+        "en": "Throwing flowers"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "La Tomatina adalah festival perang tomat di Buñol, Spanyol.",
+      "en": "La Tomatina is a tomato-throwing festival in Buñol, Spain."
+    }
+  },
+  {
+    "id": "CUL-113",
+    "category": "culture",
+    "difficulty": "easy",
+    "question": {
+      "id": "Holi dalam tradisi India dikenal sebagai festival apa?",
+      "en": "What is Holi known as in Indian traditions?"
+    },
+    "options": {
+      "A": {
+        "id": "Festival panen anggur",
+        "en": "The grape harvest festival"
+      },
+      "B": {
+        "id": "Festival warna yang menandai datangnya musim semi",
+        "en": "The festival of colours marking the arrival of spring"
+      },
+      "C": {
+        "id": "Peringatan pelayaran",
+        "en": "A maritime commemoration"
+      },
+      "D": {
+        "id": "Festival lentera musim dingin",
+        "en": "The winter lantern festival"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Holi dikenal dengan perayaan menggunakan bubuk dan air berwarna.",
+      "en": "Holi is known for celebrations using coloured powders and water."
+    }
   }
 ]
