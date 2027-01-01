@@ -12730,31 +12730,31 @@
     "category": "trivia",
     "difficulty": "easy",
     "question": {
-      "id": "Dalam notasi musik Barat, berapa garis pada paranada standar?",
-      "en": "How many lines are on a standard Western musical staff?"
+      "id": "Dalam notasi musik, apa arti simbol rest?",
+      "en": "In music notation, what does a rest symbol indicate?"
     },
     "options": {
+      "D": {
+        "id": "Nada harus dimainkan lebih keras",
+        "en": "A note should be played louder"
+      },
       "A": {
-        "id": "Empat",
-        "en": "Four"
+        "id": "Nada harus dimainkan lebih cepat",
+        "en": "A note should be played faster"
       },
       "B": {
-        "id": "Enam",
-        "en": "Six"
+        "id": "Nada harus diulang",
+        "en": "A note should be repeated"
       },
       "C": {
-        "id": "Tujuh",
-        "en": "Seven"
-      },
-      "D": {
-        "id": "Lima",
-        "en": "Five"
+        "id": "Diam atau jeda tanpa bunyi",
+        "en": "Silence or a pause with no sound"
       }
     },
     "answer": "D",
     "explanation": {
-      "id": "Paranada standar terdiri dari lima garis dan empat ruang di antaranya.",
-      "en": "A standard musical staff consists of five lines and four spaces between them."
+      "id": "Simbol rest menunjukkan jeda ketika pemain tidak membunyikan nada selama durasi tertentu.",
+      "en": "A rest symbol indicates a period when the performer does not sound a note for a specified duration."
     }
   },
   {
@@ -19210,31 +19210,31 @@
     "category": "trivia",
     "difficulty": "easy",
     "question": {
-      "id": "Apa nama benua tempat Gurun Sahara berada?",
-      "en": "On which continent is the Sahara Desert?"
+      "id": "Negara kecil manakah yang merupakan negara berdaulat terkecil di dunia berdasarkan luas wilayah?",
+      "en": "Which small country is the world's smallest sovereign state by area?"
     },
     "options": {
-      "A": {
-        "id": "Portugis",
-        "en": "Portuguese"
-      },
       "B": {
-        "id": "Afrika",
-        "en": "Africa"
+        "id": "Vatikan",
+        "en": "Vatican City"
+      },
+      "A": {
+        "id": "Monako",
+        "en": "Monaco"
       },
       "C": {
-        "id": "Samudra Hindia",
-        "en": "Indian Ocean"
+        "id": "Nauru",
+        "en": "Nauru"
       },
       "D": {
-        "id": "Ag",
-        "en": "Ag"
+        "id": "San Marino",
+        "en": "San Marino"
       }
     },
     "answer": "B",
     "explanation": {
-      "id": "Jawaban yang tepat adalah Afrika. Konsep ini penting untuk memahami apa nama benua tempat gurun sahara berada.",
-      "en": "The correct answer is Africa. This concept is important for understanding on which continent is the sahara desert."
+      "id": "Vatikan memiliki luas wilayah paling kecil di antara negara berdaulat di dunia.",
+      "en": "Vatican City has the smallest land area of any sovereign state in the world."
     }
   },
   {
@@ -19402,31 +19402,31 @@
     "category": "trivia",
     "difficulty": "easy",
     "question": {
-      "id": "Apa nama samudra di antara Afrika dan Australia?",
-      "en": "Which ocean lies between Africa and Australia?"
+      "id": "Apa mata uang resmi Jepang?",
+      "en": "What is the official currency of Japan?"
     },
     "options": {
+      "D": {
+        "id": "Yen Jepang",
+        "en": "Japanese yen"
+      },
       "A": {
-        "id": "Ag",
-        "en": "Ag"
+        "id": "Won Korea Selatan",
+        "en": "South Korean won"
       },
       "B": {
-        "id": "Jam",
-        "en": "Clock"
+        "id": "Yuan Tiongkok",
+        "en": "Chinese yuan"
       },
       "C": {
-        "id": "Kilogram",
-        "en": "Kilogram"
-      },
-      "D": {
-        "id": "Samudra Hindia",
-        "en": "Indian Ocean"
+        "id": "Baht Thailand",
+        "en": "Thai baht"
       }
     },
     "answer": "D",
     "explanation": {
-      "id": "Jawaban yang tepat adalah Samudra Hindia. Konsep ini penting untuk memahami apa nama samudra di antara afrika dan australia.",
-      "en": "The correct answer is Indian Ocean. This concept is important for understanding which ocean lies between africa and australia."
+      "id": "Mata uang resmi Jepang adalah yen, dengan kode mata uang internasional JPY.",
+      "en": "Japan's official currency is the yen, with the international currency code JPY."
     }
   },
   {
@@ -19498,31 +19498,31 @@
     "category": "trivia",
     "difficulty": "easy",
     "question": {
-      "id": "Berapa jumlah bulan dalam satu tahun?",
-      "en": "How many months are in a year?"
+      "id": "Apa nama cabang ilmu yang mempelajari gempa bumi?",
+      "en": "What is the scientific field that studies earthquakes called?"
     },
     "options": {
       "A": {
-        "id": "12",
-        "en": "12"
+        "id": "Seismologi",
+        "en": "Seismology"
       },
       "B": {
-        "id": "Franc Swiss",
-        "en": "Swiss franc"
+        "id": "Meteorologi",
+        "en": "Meteorology"
       },
       "C": {
-        "id": "Hemoglobin",
-        "en": "Hemoglobin"
+        "id": "Vulkanologi",
+        "en": "Volcanology"
       },
       "D": {
-        "id": "Samudra Hindia",
-        "en": "Indian Ocean"
+        "id": "Oceanografi",
+        "en": "Oceanography"
       }
     },
     "answer": "A",
     "explanation": {
-      "id": "Jawaban yang tepat adalah 12. Konsep ini penting untuk memahami berapa jumlah bulan dalam satu tahun.",
-      "en": "The correct answer is 12. This concept is important for understanding how many months are in a year."
+      "id": "Seismologi mempelajari gempa bumi, gelombang seismik, dan struktur bagian dalam Bumi melalui data seismik.",
+      "en": "Seismology studies earthquakes, seismic waves, and Earth's interior using seismic data."
     }
   },
   {
@@ -23210,31 +23210,31 @@
     "category": "trivia",
     "difficulty": "medium",
     "question": {
-      "id": "Planet yang terkenal dengan cincin paling mencolok adalah?",
-      "en": "Which planet is famous for its prominent rings?"
+      "id": "Planet manakah yang memiliki periode revolusi paling singkat mengelilingi Matahari?",
+      "en": "Which planet has the shortest orbital period around the Sun?"
     },
     "options": {
-      "A": {
-        "id": "Mars",
-        "en": "Mars"
+      "C": {
+        "id": "Merkurius",
+        "en": "Mercury"
       },
-      "B": {
+      "A": {
         "id": "Venus",
         "en": "Venus"
       },
-      "C": {
-        "id": "Saturnus",
-        "en": "Saturnus"
+      "B": {
+        "id": "Bumi",
+        "en": "Earth"
       },
       "D": {
-        "id": "Merkurius",
-        "en": "Merkurius"
+        "id": "Mars",
+        "en": "Mars"
       }
     },
     "answer": "C",
     "explanation": {
-      "id": "Saturnus memiliki sistem cincin luas yang sangat jelas terlihat melalui teleskop.",
-      "en": "Saturn has an extensive ring system that is readily visible through a telescope."
+      "id": "Merkurius adalah planet terdekat dari Matahari dan menyelesaikan satu orbit dalam waktu paling singkat.",
+      "en": "Mercury is the closest planet to the Sun and completes an orbit in the shortest time."
     }
   },
   {
@@ -23370,31 +23370,31 @@
     "category": "trivia",
     "difficulty": "easy",
     "question": {
-      "id": "Apa nama garis khayal yang menghubungkan Kutub Utara dan Kutub Selatan pada peta?",
-      "en": "What are the imaginary lines connecting the North and South Poles called on maps?"
+      "id": "Alat sederhana apa yang menggunakan medan magnet Bumi untuk menunjukkan arah?",
+      "en": "Which simple instrument uses Earth's magnetic field to indicate direction?"
     },
     "options": {
-      "A": {
-        "id": "Garis lintang",
-        "en": "Lines of latitude"
-      },
       "B": {
-        "id": "Garis bujur",
-        "en": "Lines of longitude"
+        "id": "Kompas",
+        "en": "Compass"
+      },
+      "A": {
+        "id": "Barometer",
+        "en": "Barometer"
       },
       "C": {
-        "id": "Garis kontur",
-        "en": "Contour lines"
+        "id": "Termometer",
+        "en": "Thermometer"
       },
       "D": {
-        "id": "Isobar",
-        "en": "Isobars"
+        "id": "Higrometer",
+        "en": "Hygrometer"
       }
     },
     "answer": "B",
     "explanation": {
-      "id": "Garis bujur atau meridian membentang dari Kutub Utara ke Kutub Selatan dan digunakan untuk menyatakan posisi timur-barat.",
-      "en": "Lines of longitude, or meridians, run from the North Pole to the South Pole and describe east-west position."
+      "id": "Jarum kompas yang termagnetisasi sejajar dengan medan magnet Bumi sehingga membantu menunjukkan arah.",
+      "en": "A magnetised compass needle aligns with Earth's magnetic field and helps indicate direction."
     }
   },
   {
@@ -23434,31 +23434,31 @@
     "category": "trivia",
     "difficulty": "easy",
     "question": {
-      "id": "Apa nama lapisan terluar pada struktur bumi?",
-      "en": "What is the outermost layer of Earth's structure called?"
+      "id": "Apa nama galaksi tempat Tata Surya berada?",
+      "en": "What is the name of the galaxy that contains the Solar System?"
     },
     "options": {
+      "D": {
+        "id": "Bima Sakti",
+        "en": "Milky Way"
+      },
       "A": {
-        "id": "Inti dalam",
-        "en": "Inti dalam"
+        "id": "Andromeda",
+        "en": "Andromeda"
       },
       "B": {
-        "id": "Inti luar",
-        "en": "Inti luar"
+        "id": "Triangulum",
+        "en": "Triangulum"
       },
       "C": {
-        "id": "Mantel",
-        "en": "Mantel"
-      },
-      "D": {
-        "id": "Kerak",
-        "en": "Kerak"
+        "id": "Awan Magellan Besar",
+        "en": "Large Magellanic Cloud"
       }
     },
     "answer": "D",
     "explanation": {
-      "id": "Kerak bumi merupakan lapisan terluar yang padat di atas mantel.",
-      "en": "Earth's crust is the outermost solid layer above the mantle."
+      "id": "Tata Surya berada di Galaksi Bima Sakti, sebuah galaksi spiral berbatang.",
+      "en": "The Solar System is located in the Milky Way, a barred spiral galaxy."
     }
   },
   {
@@ -26346,31 +26346,31 @@
     "category": "trivia",
     "difficulty": "medium",
     "question": {
-      "id": "Bahan utama kaca soda-kapur biasa adalah?",
-      "en": "What is the main glass-forming ingredient in ordinary soda-lime glass?"
+      "id": "Apa satuan SI untuk hambatan listrik?",
+      "en": "What is the SI unit of electrical resistance?"
     },
     "options": {
       "A": {
-        "id": "Silika",
-        "en": "Silica"
+        "id": "Ohm",
+        "en": "Ohm"
       },
       "B": {
-        "id": "Tembaga",
-        "en": "Copper"
+        "id": "Volt",
+        "en": "Volt"
       },
       "C": {
-        "id": "Karbon murni",
-        "en": "Pure carbon"
+        "id": "Ampere",
+        "en": "Ampere"
       },
       "D": {
-        "id": "Timah",
-        "en": "Tin"
+        "id": "Watt",
+        "en": "Watt"
       }
     },
     "answer": "A",
     "explanation": {
-      "id": "Silika dari pasir merupakan pembentuk jaringan utama pada kaca soda-kapur; soda dan kapur membantu proses dan sifat kaca.",
-      "en": "Silica from sand is the main network former in soda-lime glass; soda and lime modify processing and properties."
+      "id": "Hambatan listrik diukur dalam ohm, yang dilambangkan dengan huruf Yunani omega.",
+      "en": "Electrical resistance is measured in ohms, represented by the Greek letter omega."
     }
   },
   {
@@ -26378,31 +26378,31 @@
     "category": "trivia",
     "difficulty": "easy",
     "question": {
-      "id": "Berapa jumlah bulan dalam satu tahun kalender Gregorian biasa?",
-      "en": "How many months are in a standard Gregorian calendar year?"
+      "id": "Apa nama satelit alami terbesar yang mengorbit planet Jupiter?",
+      "en": "What is the name of the largest natural satellite orbiting Jupiter?"
     },
     "options": {
+      "C": {
+        "id": "Ganymede",
+        "en": "Ganymede"
+      },
       "A": {
-        "id": "10",
-        "en": "10"
+        "id": "Europa",
+        "en": "Europa"
       },
       "B": {
-        "id": "11",
-        "en": "11"
-      },
-      "C": {
-        "id": "12",
-        "en": "12"
+        "id": "Io",
+        "en": "Io"
       },
       "D": {
-        "id": "13",
-        "en": "13"
+        "id": "Callisto",
+        "en": "Callisto"
       }
     },
     "answer": "C",
     "explanation": {
-      "id": "Kalender Gregorian terdiri dari 12 bulan dalam satu tahun.",
-      "en": "The Gregorian calendar has 12 months in a year."
+      "id": "Ganymede adalah satelit alami terbesar Jupiter dan juga bulan terbesar di Tata Surya.",
+      "en": "Ganymede is Jupiter's largest natural satellite and the largest moon in the Solar System."
     }
   },
   {
