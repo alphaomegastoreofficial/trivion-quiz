@@ -33,7 +33,7 @@ Culture was selected for this production batch because it was tied for the lowes
 - Category: Culture (`culture`)
 - Added: exactly 50 new questions
 - IDs: `CUL-064` through `CUL-113`
-- Difficulty distribution within the new batch: 20 easy, 22 medium, 8 hard.
+- Difficulty distribution within the new batch: 20 easy, 27 medium, 3 hard.
 - Question-bank commit: `cb558452b5a0a3c3c4e6e2fe8a870134bfa11f79`
 - The batch uses bilingual question text, four bilingual options, one answer key, and bilingual explanations.
 - Answer-key distribution is balanced: A=13, B=13, C=12, D=12.
