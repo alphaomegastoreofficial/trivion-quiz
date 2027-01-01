@@ -32257,5 +32257,1605 @@
       "id": "Holi dikenal dengan perayaan menggunakan bubuk dan air berwarna.",
       "en": "Holi is known for celebrations using coloured powders and water."
     }
+  },
+  {
+    "id": "ECO-064",
+    "category": "economics",
+    "difficulty": "easy",
+    "question": {
+      "id": "Apa yang diukur oleh elastisitas harga permintaan?",
+      "en": "What does price elasticity of demand measure?"
+    },
+    "options": {
+      "A": {
+        "id": "Respons jumlah diminta terhadap perubahan harga",
+        "en": "How quantity demanded responds to a price change"
+      },
+      "B": {
+        "id": "Perubahan biaya produksi",
+        "en": "Changes in production costs"
+      },
+      "C": {
+        "id": "Jumlah uang beredar",
+        "en": "The amount of money in circulation"
+      },
+      "D": {
+        "id": "Tingkat pajak perusahaan",
+        "en": "The corporate tax rate"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Elastisitas harga permintaan mengukur seberapa besar jumlah yang diminta berubah ketika harga berubah.",
+      "en": "Price elasticity of demand measures how much quantity demanded changes when price changes."
+    }
+  },
+  {
+    "id": "ECO-065",
+    "category": "economics",
+    "difficulty": "medium",
+    "question": {
+      "id": "Jika permintaan suatu barang elastis, kenaikan harga cenderung menyebabkan apa pada total penerimaan?",
+      "en": "If demand for a good is elastic, what does a price increase tend to do to total revenue?"
+    },
+    "options": {
+      "A": {
+        "id": "Menaikkannya",
+        "en": "Increase it"
+      },
+      "B": {
+        "id": "Menurunkannya",
+        "en": "Decrease it"
+      },
+      "C": {
+        "id": "Selalu membuatnya nol",
+        "en": "Always make it zero"
+      },
+      "D": {
+        "id": "Tidak pernah mengubahnya",
+        "en": "Never change it"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Pada permintaan elastis, persentase penurunan jumlah diminta lebih besar daripada persentase kenaikan harga sehingga penerimaan cenderung turun.",
+      "en": "With elastic demand, the percentage fall in quantity demanded exceeds the percentage rise in price, so revenue tends to fall."
+    }
+  },
+  {
+    "id": "ECO-066",
+    "category": "economics",
+    "difficulty": "easy",
+    "question": {
+      "id": "Dua barang disebut substitusi jika bagaimana hubungannya?",
+      "en": "How are two goods related when they are substitutes?"
+    },
+    "options": {
+      "A": {
+        "id": "Harus dikonsumsi bersamaan",
+        "en": "They must be consumed together"
+      },
+      "B": {
+        "id": "Tidak memiliki harga",
+        "en": "They have no price"
+      },
+      "C": {
+        "id": "Salah satunya dapat menggantikan penggunaan yang lain",
+        "en": "One can replace the use of the other"
+      },
+      "D": {
+        "id": "Keduanya selalu diproduksi pemerintah",
+        "en": "Both are always produced by the government"
+      }
+    },
+    "answer": "C",
+    "explanation": {
+      "id": "Barang substitusi dapat saling menggantikan untuk memenuhi kebutuhan serupa, seperti teh dan kopi bagi sebagian konsumen.",
+      "en": "Substitute goods can replace one another in meeting similar needs, such as tea and coffee for some consumers."
+    }
+  },
+  {
+    "id": "ECO-067",
+    "category": "economics",
+    "difficulty": "easy",
+    "question": {
+      "id": "Dua barang disebut komplementer jika bagaimana hubungannya?",
+      "en": "How are two goods related when they are complements?"
+    },
+    "options": {
+      "A": {
+        "id": "Keduanya selalu gratis",
+        "en": "Both are always free"
+      },
+      "B": {
+        "id": "Keduanya diproduksi perusahaan yang sama",
+        "en": "Both are made by the same company"
+      },
+      "C": {
+        "id": "Salah satunya tidak berguna",
+        "en": "One has no use"
+      },
+      "D": {
+        "id": "Keduanya cenderung digunakan bersama",
+        "en": "They tend to be used together"
+      }
+    },
+    "answer": "D",
+    "explanation": {
+      "id": "Barang komplementer saling melengkapi dalam penggunaan, misalnya printer dan tinta yang sesuai.",
+      "en": "Complementary goods are used together, such as a printer and compatible ink."
+    }
+  },
+  {
+    "id": "ECO-068",
+    "category": "economics",
+    "difficulty": "medium",
+    "question": {
+      "id": "Indeks Harga Konsumen terutama digunakan untuk mengukur apa?",
+      "en": "What is the Consumer Price Index primarily used to measure?"
+    },
+    "options": {
+      "A": {
+        "id": "Perubahan harga keranjang barang dan jasa konsumsi rumah tangga",
+        "en": "Price changes in a basket of household consumer goods and services"
+      },
+      "B": {
+        "id": "Jumlah perusahaan baru",
+        "en": "The number of new businesses"
+      },
+      "C": {
+        "id": "Total ekspor suatu negara",
+        "en": "A country's total exports"
+      },
+      "D": {
+        "id": "Produktivitas setiap pekerja",
+        "en": "Each worker's productivity"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "IHK melacak perubahan harga keranjang barang dan jasa yang mewakili pola konsumsi rumah tangga.",
+      "en": "The CPI tracks price changes in a basket of goods and services representative of household consumption."
+    }
+  },
+  {
+    "id": "ECO-069",
+    "category": "economics",
+    "difficulty": "medium",
+    "question": {
+      "id": "PDB riil disesuaikan terhadap perubahan apa?",
+      "en": "Real GDP is adjusted for changes in what?"
+    },
+    "options": {
+      "A": {
+        "id": "Jumlah penduduk saja",
+        "en": "Population only"
+      },
+      "B": {
+        "id": "Tingkat harga",
+        "en": "The price level"
+      },
+      "C": {
+        "id": "Jumlah perusahaan",
+        "en": "The number of firms"
+      },
+      "D": {
+        "id": "Nilai tukar harian saja",
+        "en": "Daily exchange rates only"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "PDB riil menggunakan harga konstan atau penyesuaian harga untuk memisahkan perubahan volume produksi dari inflasi.",
+      "en": "Real GDP uses constant prices or price adjustments to separate output-volume changes from inflation."
+    }
+  },
+  {
+    "id": "ECO-070",
+    "category": "economics",
+    "difficulty": "easy",
+    "question": {
+      "id": "PDB nominal menghitung nilai produksi menggunakan harga apa?",
+      "en": "Which prices are used to calculate nominal GDP?"
+    },
+    "options": {
+      "A": {
+        "id": "Harga tahun dasar saja",
+        "en": "Base-year prices only"
+      },
+      "B": {
+        "id": "Harga masa depan",
+        "en": "Future prices"
+      },
+      "C": {
+        "id": "Harga berlaku pada periode pengukuran",
+        "en": "Current prices in the measured period"
+      },
+      "D": {
+        "id": "Harga internasional seragam",
+        "en": "Uniform international prices"
+      }
+    },
+    "answer": "C",
+    "explanation": {
+      "id": "PDB nominal menilai produksi menggunakan harga yang berlaku pada periode tersebut.",
+      "en": "Nominal GDP values output at prices prevailing in that period."
+    }
+  },
+  {
+    "id": "ECO-071",
+    "category": "economics",
+    "difficulty": "medium",
+    "question": {
+      "id": "Tingkat pengangguran membandingkan jumlah penganggur dengan kelompok apa?",
+      "en": "The unemployment rate compares the number of unemployed people with which group?"
+    },
+    "options": {
+      "A": {
+        "id": "Seluruh penduduk tanpa pengecualian",
+        "en": "The entire population without exception"
+      },
+      "B": {
+        "id": "Anak usia sekolah",
+        "en": "School-age children"
+      },
+      "C": {
+        "id": "Pemilik usaha saja",
+        "en": "Business owners only"
+      },
+      "D": {
+        "id": "Angkatan kerja",
+        "en": "The labour force"
+      }
+    },
+    "answer": "D",
+    "explanation": {
+      "id": "Tingkat pengangguran dihitung sebagai jumlah penganggur dibagi angkatan kerja, lalu dikalikan 100 persen.",
+      "en": "The unemployment rate is the number of unemployed people divided by the labour force, multiplied by 100 percent."
+    }
+  },
+  {
+    "id": "ECO-072",
+    "category": "economics",
+    "difficulty": "medium",
+    "question": {
+      "id": "Apa ciri utama pengangguran struktural?",
+      "en": "What is a key feature of structural unemployment?"
+    },
+    "options": {
+      "A": {
+        "id": "Ketidaksesuaian keterampilan atau lokasi pekerja dengan kebutuhan pekerjaan",
+        "en": "A mismatch between workers' skills or locations and job requirements"
+      },
+      "B": {
+        "id": "Jeda singkat saat berpindah pekerjaan",
+        "en": "A short interval between jobs"
+      },
+      "C": {
+        "id": "Penurunan permintaan musiman",
+        "en": "A seasonal decline in demand"
+      },
+      "D": {
+        "id": "Kenaikan upah seragam",
+        "en": "A uniform increase in wages"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Pengangguran struktural terjadi ketika perubahan ekonomi membuat keterampilan atau lokasi pencari kerja tidak sesuai dengan lowongan.",
+      "en": "Structural unemployment occurs when economic changes make job seekers' skills or locations mismatched with vacancies."
+    }
+  },
+  {
+    "id": "ECO-073",
+    "category": "economics",
+    "difficulty": "medium",
+    "question": {
+      "id": "Pengangguran siklis biasanya meningkat ketika apa terjadi?",
+      "en": "When does cyclical unemployment usually rise?"
+    },
+    "options": {
+      "A": {
+        "id": "Produktivitas meningkat",
+        "en": "Productivity increases"
+      },
+      "B": {
+        "id": "Ekonomi mengalami resesi atau permintaan agregat melemah",
+        "en": "The economy enters recession or aggregate demand weakens"
+      },
+      "C": {
+        "id": "Semua harga tetap",
+        "en": "All prices remain unchanged"
+      },
+      "D": {
+        "id": "Hari libur bertambah",
+        "en": "The number of holidays increases"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Pengangguran siklis berkaitan dengan pelemahan kegiatan ekonomi dan berkurangnya kebutuhan tenaga kerja.",
+      "en": "Cyclical unemployment is associated with weaker economic activity and reduced demand for labour."
+    }
+  },
+  {
+    "id": "ECO-074",
+    "category": "economics",
+    "difficulty": "easy",
+    "question": {
+      "id": "Kebijakan fiskal dijalankan terutama melalui instrumen apa?",
+      "en": "Fiscal policy is conducted primarily through which instruments?"
+    },
+    "options": {
+      "A": {
+        "id": "Suku bunga antarbank saja",
+        "en": "Interbank interest rates only"
+      },
+      "B": {
+        "id": "Cadangan devisa rumah tangga",
+        "en": "Household foreign-exchange reserves"
+      },
+      "C": {
+        "id": "Pajak dan belanja pemerintah",
+        "en": "Taxes and government spending"
+      },
+      "D": {
+        "id": "Harga saham swasta",
+        "en": "Private-company share prices"
+      }
+    },
+    "answer": "C",
+    "explanation": {
+      "id": "Kebijakan fiskal menggunakan keputusan pajak dan pengeluaran pemerintah untuk memengaruhi perekonomian.",
+      "en": "Fiscal policy uses tax and government spending decisions to influence the economy."
+    }
+  },
+  {
+    "id": "ECO-075",
+    "category": "economics",
+    "difficulty": "medium",
+    "question": {
+      "id": "Apa tujuan umum kebijakan moneter kontraktif?",
+      "en": "What is the general aim of contractionary monetary policy?"
+    },
+    "options": {
+      "A": {
+        "id": "Meningkatkan tekanan permintaan",
+        "en": "Increase demand pressures"
+      },
+      "B": {
+        "id": "Membuat kredit tanpa batas",
+        "en": "Make credit unlimited"
+      },
+      "C": {
+        "id": "Menghapus semua suku bunga",
+        "en": "Eliminate all interest rates"
+      },
+      "D": {
+        "id": "Menahan pertumbuhan permintaan dan tekanan inflasi",
+        "en": "Restrain demand growth and inflationary pressure"
+      }
+    },
+    "answer": "D",
+    "explanation": {
+      "id": "Kebijakan moneter kontraktif memperketat kondisi moneter untuk meredam permintaan dan tekanan inflasi.",
+      "en": "Contractionary monetary policy tightens monetary conditions to moderate demand and inflationary pressure."
+    }
+  },
+  {
+    "id": "ECO-076",
+    "category": "economics",
+    "difficulty": "hard",
+    "question": {
+      "id": "Pembelian surat berharga oleh bank sentral dalam operasi pasar terbuka umumnya bertujuan untuk apa?",
+      "en": "What is a central bank generally trying to do when it buys securities in open-market operations?"
+    },
+    "options": {
+      "A": {
+        "id": "Menambah likuiditas sistem perbankan",
+        "en": "Add liquidity to the banking system"
+      },
+      "B": {
+        "id": "Mengurangi uang beredar secara langsung",
+        "en": "Directly reduce the money supply"
+      },
+      "C": {
+        "id": "Menetapkan laba semua bank",
+        "en": "Set every bank's profit"
+      },
+      "D": {
+        "id": "Menghapus kebutuhan transaksi",
+        "en": "Eliminate the need for transactions"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Pembelian surat berharga biasanya menyuntikkan cadangan ke sistem perbankan dan meningkatkan likuiditas.",
+      "en": "Purchasing securities typically injects reserves into the banking system and increases liquidity."
+    }
+  },
+  {
+    "id": "ECO-077",
+    "category": "economics",
+    "difficulty": "hard",
+    "question": {
+      "id": "Jika bank sentral menaikkan rasio cadangan wajib, dampak yang mungkin terjadi adalah apa?",
+      "en": "If a central bank raises the reserve requirement, what is a possible effect?"
+    },
+    "options": {
+      "A": {
+        "id": "Bank dapat memberi kredit tanpa batas",
+        "en": "Banks can lend without limit"
+      },
+      "B": {
+        "id": "Dana yang tersedia untuk kredit menjadi lebih terbatas",
+        "en": "Funds available for lending become more limited"
+      },
+      "C": {
+        "id": "Semua simpanan menjadi modal",
+        "en": "All deposits become capital"
+      },
+      "D": {
+        "id": "Nilai tukar pasti menguat",
+        "en": "The exchange rate must appreciate"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Rasio cadangan wajib yang lebih tinggi mengharuskan bank menahan porsi dana lebih besar sebagai cadangan.",
+      "en": "A higher reserve requirement makes banks hold a larger share of funds as reserves."
+    }
+  },
+  {
+    "id": "ECO-078",
+    "category": "economics",
+    "difficulty": "medium",
+    "question": {
+      "id": "Depresiasi mata uang domestik berarti apa?",
+      "en": "What does depreciation of the domestic currency mean?"
+    },
+    "options": {
+      "A": {
+        "id": "Mata uang domestik menguat",
+        "en": "The domestic currency strengthens"
+      },
+      "B": {
+        "id": "Harga semua barang menjadi nol",
+        "en": "All goods become free"
+      },
+      "C": {
+        "id": "Mata uang kehilangan nilai relatif terhadap mata uang lain",
+        "en": "The currency loses value relative to another currency"
+      },
+      "D": {
+        "id": "Bank sentral menghentikan transaksi",
+        "en": "The central bank stops transactions"
+      }
+    },
+    "answer": "C",
+    "explanation": {
+      "id": "Depresiasi berarti nilai mata uang domestik turun relatif terhadap mata uang lain.",
+      "en": "Depreciation means the domestic currency falls in value relative to another currency."
+    }
+  },
+  {
+    "id": "ECO-079",
+    "category": "economics",
+    "difficulty": "medium",
+    "question": {
+      "id": "Apresiasi mata uang domestik biasanya berarti apa?",
+      "en": "What does appreciation of the domestic currency usually mean?"
+    },
+    "options": {
+      "A": {
+        "id": "Daya tukarnya terhadap mata uang lain meningkat",
+        "en": "Its exchange value against another currency increases"
+      },
+      "B": {
+        "id": "Inflasi pasti nol",
+        "en": "Inflation is certainly zero"
+      },
+      "C": {
+        "id": "Semua ekspor berhenti",
+        "en": "All exports stop"
+      },
+      "D": {
+        "id": "Pajak otomatis dihapus",
+        "en": "Taxes are automatically removed"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Apresiasi menunjukkan penguatan nilai mata uang domestik relatif terhadap mata uang lain.",
+      "en": "Appreciation indicates that the domestic currency has strengthened relative to another currency."
+    }
+  },
+  {
+    "id": "ECO-080",
+    "category": "economics",
+    "difficulty": "hard",
+    "question": {
+      "id": "Neraca pembayaran suatu negara secara luas mencatat apa?",
+      "en": "What does a country's balance of payments broadly record?"
+    },
+    "options": {
+      "A": {
+        "id": "Transaksi tunai rumah tangga saja",
+        "en": "Household cash transactions only"
+      },
+      "B": {
+        "id": "Belanja pemerintah daerah saja",
+        "en": "Local-government spending only"
+      },
+      "C": {
+        "id": "Produksi pertanian saja",
+        "en": "Agricultural production only"
+      },
+      "D": {
+        "id": "Transaksi ekonomi penduduk dengan pihak luar negeri",
+        "en": "Economic transactions between residents and the rest of the world"
+      }
+    },
+    "answer": "D",
+    "explanation": {
+      "id": "Neraca pembayaran merangkum transaksi ekonomi antara penduduk suatu negara dan nonpenduduk selama periode tertentu.",
+      "en": "The balance of payments summarizes economic transactions between a country's residents and nonresidents over a period."
+    }
+  },
+  {
+    "id": "ECO-081",
+    "category": "economics",
+    "difficulty": "medium",
+    "question": {
+      "id": "Apa yang terutama dicatat dalam transaksi berjalan neraca pembayaran?",
+      "en": "What is primarily recorded in the current account of the balance of payments?"
+    },
+    "options": {
+      "A": {
+        "id": "Perdagangan barang dan jasa, pendapatan primer, serta transfer berjalan",
+        "en": "Trade in goods and services, primary income, and current transfers"
+      },
+      "B": {
+        "id": "Pembelian gedung pemerintah saja",
+        "en": "Government building purchases only"
+      },
+      "C": {
+        "id": "Seluruh transaksi saham domestik",
+        "en": "All domestic stock transactions"
+      },
+      "D": {
+        "id": "Jumlah uang kertas yang dicetak",
+        "en": "The amount of banknotes printed"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Transaksi berjalan mencakup perdagangan barang dan jasa, pendapatan primer, serta transfer berjalan.",
+      "en": "The current account includes trade in goods and services, primary income, and current transfers."
+    }
+  },
+  {
+    "id": "ECO-082",
+    "category": "economics",
+    "difficulty": "easy",
+    "question": {
+      "id": "Surplus perdagangan barang terjadi ketika apa?",
+      "en": "When does a merchandise trade surplus occur?"
+    },
+    "options": {
+      "A": {
+        "id": "Impor melebihi ekspor",
+        "en": "Imports exceed exports"
+      },
+      "B": {
+        "id": "Ekspor barang melebihi impor",
+        "en": "Goods exports exceed imports"
+      },
+      "C": {
+        "id": "Ekspor dan impor nol",
+        "en": "Exports and imports are zero"
+      },
+      "D": {
+        "id": "Tidak ada produksi",
+        "en": "There is no production"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Surplus perdagangan barang terjadi ketika nilai ekspor barang melebihi nilai impor barang.",
+      "en": "A merchandise trade surplus occurs when the value of goods exports exceeds the value of goods imports."
+    }
+  },
+  {
+    "id": "ECO-083",
+    "category": "economics",
+    "difficulty": "hard",
+    "question": {
+      "id": "Keunggulan komparatif suatu negara ditentukan oleh apa?",
+      "en": "What determines a country's comparative advantage?"
+    },
+    "options": {
+      "A": {
+        "id": "Jumlah penduduk terbesar",
+        "en": "Having the largest population"
+      },
+      "B": {
+        "id": "Harga jual tertinggi untuk semua produk",
+        "en": "The highest selling price for every product"
+      },
+      "C": {
+        "id": "Biaya peluang relatif yang lebih rendah",
+        "en": "A lower relative opportunity cost"
+      },
+      "D": {
+        "id": "Kepemilikan seluruh sumber daya dunia",
+        "en": "Owning all the world's resources"
+      }
+    },
+    "answer": "C",
+    "explanation": {
+      "id": "Keunggulan komparatif muncul ketika suatu pihak memproduksi barang dengan biaya peluang lebih rendah.",
+      "en": "Comparative advantage exists when a party produces a good at a lower opportunity cost."
+    }
+  },
+  {
+    "id": "ECO-084",
+    "category": "economics",
+    "difficulty": "medium",
+    "question": {
+      "id": "Tarif impor adalah apa?",
+      "en": "What is an import tariff?"
+    },
+    "options": {
+      "A": {
+        "id": "Batas jumlah barang yang boleh masuk",
+        "en": "A limit on the quantity of goods allowed in"
+      },
+      "B": {
+        "id": "Subsidi untuk semua konsumen",
+        "en": "A subsidy for all consumers"
+      },
+      "C": {
+        "id": "Larangan permanen terhadap ekspor",
+        "en": "A permanent export ban"
+      },
+      "D": {
+        "id": "Pajak atas barang impor",
+        "en": "A tax imposed on imported goods"
+      }
+    },
+    "answer": "D",
+    "explanation": {
+      "id": "Tarif impor merupakan pajak atas barang yang masuk dari luar negeri.",
+      "en": "An import tariff is a tax on goods entering from abroad."
+    }
+  },
+  {
+    "id": "ECO-085",
+    "category": "economics",
+    "difficulty": "medium",
+    "question": {
+      "id": "Kuota impor membatasi apa?",
+      "en": "What does an import quota restrict?"
+    },
+    "options": {
+      "A": {
+        "id": "Jumlah atau volume barang yang boleh diimpor",
+        "en": "The quantity or volume of goods that may be imported"
+      },
+      "B": {
+        "id": "Pendidikan pekerja",
+        "en": "Workers' education"
+      },
+      "C": {
+        "id": "Uang yang dicetak bank sentral",
+        "en": "Money printed by the central bank"
+      },
+      "D": {
+        "id": "Harga jasa domestik",
+        "en": "Domestic service prices"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Kuota impor menetapkan batas kuantitatif terhadap jumlah barang tertentu yang dapat masuk.",
+      "en": "An import quota sets a quantitative limit on how much of a particular good may enter."
+    }
+  },
+  {
+    "id": "ECO-086",
+    "category": "economics",
+    "difficulty": "easy",
+    "question": {
+      "id": "Apa contoh barang publik yang umum?",
+      "en": "Which is a common example of a public good?"
+    },
+    "options": {
+      "A": {
+        "id": "Pakaian pribadi",
+        "en": "Personal clothing"
+      },
+      "B": {
+        "id": "Lampu penerangan jalan umum",
+        "en": "Public street lighting"
+      },
+      "C": {
+        "id": "Makanan restoran",
+        "en": "A restaurant meal"
+      },
+      "D": {
+        "id": "Telepon genggam pribadi",
+        "en": "A personal mobile phone"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Penerangan jalan umum dapat dinikmati banyak orang dan sulit membatasi manfaatnya hanya bagi pembayar tertentu.",
+      "en": "Public street lighting can be enjoyed by many people, and its benefits are difficult to restrict to specific payers."
+    }
+  },
+  {
+    "id": "ECO-087",
+    "category": "economics",
+    "difficulty": "medium",
+    "question": {
+      "id": "Apa yang dimaksud eksternalitas dalam ekonomi?",
+      "en": "What is an externality in economics?"
+    },
+    "options": {
+      "A": {
+        "id": "Biaya administrasi internal",
+        "en": "Internal administrative costs"
+      },
+      "B": {
+        "id": "Perubahan harga akibat diskon",
+        "en": "A price change caused by a discount"
+      },
+      "C": {
+        "id": "Dampak aktivitas ekonomi pada pihak ketiga yang tidak sepenuhnya tercermin dalam harga",
+        "en": "An effect of economic activity on third parties not fully reflected in prices"
+      },
+      "D": {
+        "id": "Keuntungan yang selalu diterima produsen",
+        "en": "A profit always received by producers"
+      }
+    },
+    "answer": "C",
+    "explanation": {
+      "id": "Eksternalitas adalah dampak terhadap pihak ketiga yang tidak terlibat langsung dalam transaksi.",
+      "en": "An externality is an effect on third parties not directly involved in a transaction."
+    }
+  },
+  {
+    "id": "ECO-088",
+    "category": "economics",
+    "difficulty": "medium",
+    "question": {
+      "id": "Polusi pabrik yang merugikan warga sekitar merupakan contoh apa?",
+      "en": "Factory pollution that harms nearby residents is an example of what?"
+    },
+    "options": {
+      "A": {
+        "id": "Eksternalitas negatif",
+        "en": "A negative externality"
+      },
+      "B": {
+        "id": "Barang komplementer",
+        "en": "A complementary good"
+      },
+      "C": {
+        "id": "Surplus konsumen",
+        "en": "Consumer surplus"
+      },
+      "D": {
+        "id": "Keunggulan komparatif",
+        "en": "Comparative advantage"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Polusi menimbulkan biaya bagi pihak ketiga sehingga merupakan eksternalitas negatif.",
+      "en": "Pollution imposes costs on third parties, making it a negative externality."
+    }
+  },
+  {
+    "id": "ECO-089",
+    "category": "economics",
+    "difficulty": "medium",
+    "question": {
+      "id": "Vaksinasi yang mengurangi penularan penyakit dapat menghasilkan apa?",
+      "en": "Vaccination that reduces disease transmission can generate what?"
+    },
+    "options": {
+      "A": {
+        "id": "Biaya tetap",
+        "en": "A fixed cost"
+      },
+      "B": {
+        "id": "Eksternalitas positif",
+        "en": "A positive externality"
+      },
+      "C": {
+        "id": "Defisit perdagangan",
+        "en": "A trade deficit"
+      },
+      "D": {
+        "id": "Monopoli alamiah",
+        "en": "A natural monopoly"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Manfaat vaksinasi dapat meluas kepada orang lain melalui penurunan penularan.",
+      "en": "Vaccination benefits can extend to others through reduced transmission."
+    }
+  },
+  {
+    "id": "ECO-090",
+    "category": "economics",
+    "difficulty": "medium",
+    "question": {
+      "id": "Batas harga maksimum di bawah harga keseimbangan disebut apa?",
+      "en": "What is a maximum price set below the equilibrium price called?"
+    },
+    "options": {
+      "A": {
+        "id": "Harga dasar",
+        "en": "A price floor"
+      },
+      "B": {
+        "id": "Tarif impor",
+        "en": "An import tariff"
+      },
+      "C": {
+        "id": "Harga plafon atau price ceiling",
+        "en": "A price ceiling"
+      },
+      "D": {
+        "id": "Harga pasar bebas",
+        "en": "A free-market price"
+      }
+    },
+    "answer": "C",
+    "explanation": {
+      "id": "Price ceiling adalah batas harga tertinggi dan dapat menimbulkan kekurangan pasokan jika berada di bawah keseimbangan.",
+      "en": "A price ceiling is a maximum price and can create a shortage if set below equilibrium."
+    }
+  },
+  {
+    "id": "ECO-091",
+    "category": "economics",
+    "difficulty": "medium",
+    "question": {
+      "id": "Harga minimum di atas harga keseimbangan disebut apa?",
+      "en": "What is a minimum price set above equilibrium called?"
+    },
+    "options": {
+      "A": {
+        "id": "Harga plafon",
+        "en": "A price ceiling"
+      },
+      "B": {
+        "id": "Harga dasar atau price floor",
+        "en": "A price floor"
+      },
+      "C": {
+        "id": "Harga promosi",
+        "en": "A promotional price"
+      },
+      "D": {
+        "id": "Harga transfer",
+        "en": "A transfer price"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Price floor menetapkan harga minimum dan dapat menciptakan surplus jika berada di atas keseimbangan.",
+      "en": "A price floor sets a minimum price and can create a surplus if set above equilibrium."
+    }
+  },
+  {
+    "id": "ECO-092",
+    "category": "economics",
+    "difficulty": "medium",
+    "question": {
+      "id": "Surplus konsumen adalah selisih antara apa?",
+      "en": "Consumer surplus is the difference between what?"
+    },
+    "options": {
+      "A": {
+        "id": "Kesediaan membayar konsumen dan harga yang benar-benar dibayar",
+        "en": "Consumers' willingness to pay and the price actually paid"
+      },
+      "B": {
+        "id": "Biaya produksi dan pajak",
+        "en": "Production costs and taxes"
+      },
+      "C": {
+        "id": "Ekspor dan impor",
+        "en": "Exports and imports"
+      },
+      "D": {
+        "id": "Pendapatan dan belanja pemerintah",
+        "en": "Government revenue and spending"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Surplus konsumen adalah manfaat ketika konsumen membayar lebih rendah daripada kesediaan membayar mereka.",
+      "en": "Consumer surplus is the benefit consumers receive when they pay less than their willingness to pay."
+    }
+  },
+  {
+    "id": "ECO-093",
+    "category": "economics",
+    "difficulty": "medium",
+    "question": {
+      "id": "Surplus produsen secara sederhana adalah selisih antara apa?",
+      "en": "Producer surplus is, in simple terms, the difference between what?"
+    },
+    "options": {
+      "A": {
+        "id": "Pajak dan subsidi",
+        "en": "Taxes and subsidies"
+      },
+      "B": {
+        "id": "Harga yang diterima penjual dan harga minimum yang bersedia diterima",
+        "en": "The price sellers receive and the minimum price they are willing to accept"
+      },
+      "C": {
+        "id": "Pendapatan nasional dan PDB",
+        "en": "National income and GDP"
+      },
+      "D": {
+        "id": "Jumlah pekerja dan perusahaan",
+        "en": "The number of workers and firms"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Surplus produsen mengukur selisih antara harga pasar yang diterima dan harga minimum yang bersedia diterima.",
+      "en": "Producer surplus measures the difference between the market price received and the minimum price producers are willing to accept."
+    }
+  },
+  {
+    "id": "ECO-094",
+    "category": "economics",
+    "difficulty": "easy",
+    "question": {
+      "id": "Utilitas marginal mengacu pada apa?",
+      "en": "What does marginal utility refer to?"
+    },
+    "options": {
+      "A": {
+        "id": "Total pengeluaran rumah tangga",
+        "en": "Total household spending"
+      },
+      "B": {
+        "id": "Biaya tetap perusahaan",
+        "en": "A firm's fixed cost"
+      },
+      "C": {
+        "id": "Tambahan kepuasan dari satu unit konsumsi tambahan",
+        "en": "Additional satisfaction from one more unit consumed"
+      },
+      "D": {
+        "id": "Jumlah barang di pasar",
+        "en": "The quantity of goods in the market"
+      }
+    },
+    "answer": "C",
+    "explanation": {
+      "id": "Utilitas marginal adalah tambahan kepuasan dari konsumsi satu unit barang atau jasa tambahan.",
+      "en": "Marginal utility is the additional satisfaction from consuming one more unit of a good or service."
+    }
+  },
+  {
+    "id": "ECO-095",
+    "category": "economics",
+    "difficulty": "medium",
+    "question": {
+      "id": "Hukum utilitas marginal yang semakin menurun menyatakan apa?",
+      "en": "What does the law of diminishing marginal utility state?"
+    },
+    "options": {
+      "A": {
+        "id": "Tambahan kepuasan cenderung menurun saat konsumsi bertambah",
+        "en": "Additional satisfaction tends to decline as consumption increases"
+      },
+      "B": {
+        "id": "Harga semua barang selalu turun",
+        "en": "All goods' prices always fall"
+      },
+      "C": {
+        "id": "Kepuasan total selalu negatif",
+        "en": "Total satisfaction is always negative"
+      },
+      "D": {
+        "id": "Setiap unit memberi kepuasan sama tanpa batas",
+        "en": "Every unit gives equal satisfaction indefinitely"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Dengan faktor lain tetap, tambahan kepuasan dari setiap unit berikutnya cenderung semakin kecil.",
+      "en": "Other things equal, the additional satisfaction from each successive unit tends to become smaller."
+    }
+  },
+  {
+    "id": "ECO-096",
+    "category": "economics",
+    "difficulty": "medium",
+    "question": {
+      "id": "Biaya marginal adalah apa?",
+      "en": "What is marginal cost?"
+    },
+    "options": {
+      "A": {
+        "id": "Total biaya dibagi jumlah perusahaan",
+        "en": "Total cost divided by the number of firms"
+      },
+      "B": {
+        "id": "Tambahan biaya untuk menghasilkan satu unit output tambahan",
+        "en": "The additional cost of producing one more unit of output"
+      },
+      "C": {
+        "id": "Harga jual rata-rata",
+        "en": "The average selling price"
+      },
+      "D": {
+        "id": "Biaya yang tidak pernah berubah",
+        "en": "A cost that never changes"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Biaya marginal mengukur perubahan total biaya ketika output bertambah satu unit.",
+      "en": "Marginal cost measures the change in total cost when output increases by one unit."
+    }
+  },
+  {
+    "id": "ECO-097",
+    "category": "economics",
+    "difficulty": "medium",
+    "question": {
+      "id": "Biaya rata-rata dihitung dengan cara apa?",
+      "en": "How is average cost calculated?"
+    },
+    "options": {
+      "A": {
+        "id": "Pendapatan dikurangi pajak",
+        "en": "Revenue minus tax"
+      },
+      "B": {
+        "id": "Harga dikalikan jumlah pekerja",
+        "en": "Price multiplied by the number of workers"
+      },
+      "C": {
+        "id": "Biaya tetap ditambah laba",
+        "en": "Fixed cost plus profit"
+      },
+      "D": {
+        "id": "Total biaya dibagi jumlah output",
+        "en": "Total cost divided by output quantity"
+      }
+    },
+    "answer": "D",
+    "explanation": {
+      "id": "Biaya rata-rata diperoleh dengan membagi total biaya produksi dengan jumlah unit yang dihasilkan.",
+      "en": "Average cost is calculated by dividing total production cost by the number of units produced."
+    }
+  },
+  {
+    "id": "ECO-098",
+    "category": "economics",
+    "difficulty": "hard",
+    "question": {
+      "id": "Skala ekonomi terjadi ketika apa?",
+      "en": "When do economies of scale occur?"
+    },
+    "options": {
+      "A": {
+        "id": "Biaya rata-rata jangka panjang turun saat skala produksi meningkat",
+        "en": "Long-run average cost falls as production scale increases"
+      },
+      "B": {
+        "id": "Semua biaya menjadi nol",
+        "en": "All costs become zero"
+      },
+      "C": {
+        "id": "Harga jual selalu naik",
+        "en": "Selling prices always rise"
+      },
+      "D": {
+        "id": "Jumlah pesaing otomatis bertambah",
+        "en": "The number of competitors automatically increases"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Skala ekonomi terjadi ketika peningkatan skala produksi menurunkan biaya rata-rata jangka panjang.",
+      "en": "Economies of scale occur when increasing production scale lowers long-run average cost."
+    }
+  },
+  {
+    "id": "ECO-099",
+    "category": "economics",
+    "difficulty": "medium",
+    "question": {
+      "id": "Titik impas tercapai ketika apa?",
+      "en": "When is the break-even point reached?"
+    },
+    "options": {
+      "A": {
+        "id": "Pendapatan lebih kecil dari biaya variabel",
+        "en": "Revenue is below variable cost"
+      },
+      "B": {
+        "id": "Total pendapatan sama dengan total biaya",
+        "en": "Total revenue equals total cost"
+      },
+      "C": {
+        "id": "Laba bersih maksimum",
+        "en": "Net profit is at its maximum"
+      },
+      "D": {
+        "id": "Perusahaan tidak memiliki penjualan",
+        "en": "The company has no sales"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Pada titik impas, total pendapatan sama dengan total biaya sehingga laba dalam perhitungan tersebut nol.",
+      "en": "At break-even, total revenue equals total cost, so profit in that calculation is zero."
+    }
+  },
+  {
+    "id": "ECO-100",
+    "category": "economics",
+    "difficulty": "easy",
+    "question": {
+      "id": "Laba kotor perusahaan umumnya dihitung dari apa?",
+      "en": "How is a company's gross profit generally calculated?"
+    },
+    "options": {
+      "A": {
+        "id": "Penjualan dikurangi harga pokok penjualan",
+        "en": "Sales minus cost of goods sold"
+      },
+      "B": {
+        "id": "Aset dikurangi seluruh utang",
+        "en": "Assets minus all debt"
+      },
+      "C": {
+        "id": "Kas ditambah modal",
+        "en": "Cash plus equity"
+      },
+      "D": {
+        "id": "Pajak dikurangi pendapatan",
+        "en": "Taxes minus revenue"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Laba kotor adalah pendapatan penjualan dikurangi harga pokok penjualan sebelum beban operasi lainnya.",
+      "en": "Gross profit is sales revenue minus cost of goods sold, before other operating expenses."
+    }
+  },
+  {
+    "id": "ECO-101",
+    "category": "economics",
+    "difficulty": "medium",
+    "question": {
+      "id": "Dalam akuntansi, apa tujuan penyusutan aset tetap?",
+      "en": "In accounting, what is the purpose of fixed-asset depreciation?"
+    },
+    "options": {
+      "A": {
+        "id": "Menaikkan harga pasar aset otomatis",
+        "en": "Automatically increase the asset's market price"
+      },
+      "B": {
+        "id": "Menghapus seluruh kewajiban",
+        "en": "Eliminate all liabilities"
+      },
+      "C": {
+        "id": "Mengalokasikan biaya aset selama masa manfaatnya",
+        "en": "Allocate the asset's cost over its useful life"
+      },
+      "D": {
+        "id": "Mengubah aset menjadi persediaan",
+        "en": "Convert the asset into inventory"
+      }
+    },
+    "answer": "C",
+    "explanation": {
+      "id": "Penyusutan mengalokasikan jumlah yang dapat disusutkan selama estimasi masa manfaat aset.",
+      "en": "Depreciation allocates an asset's depreciable amount over its estimated useful life."
+    }
+  },
+  {
+    "id": "ECO-102",
+    "category": "economics",
+    "difficulty": "medium",
+    "question": {
+      "id": "Modal kerja bersih secara umum dihitung sebagai apa?",
+      "en": "How is net working capital generally calculated?"
+    },
+    "options": {
+      "A": {
+        "id": "Pendapatan dikurangi laba",
+        "en": "Revenue minus profit"
+      },
+      "B": {
+        "id": "Aset lancar dikurangi liabilitas lancar",
+        "en": "Current assets minus current liabilities"
+      },
+      "C": {
+        "id": "Aset tetap ditambah ekuitas",
+        "en": "Fixed assets plus equity"
+      },
+      "D": {
+        "id": "Kas dikurangi penjualan",
+        "en": "Cash minus sales"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Modal kerja bersih adalah selisih aset lancar dan liabilitas lancar.",
+      "en": "Net working capital is the difference between current assets and current liabilities."
+    }
+  },
+  {
+    "id": "ECO-103",
+    "category": "economics",
+    "difficulty": "medium",
+    "question": {
+      "id": "Laba ditahan adalah apa?",
+      "en": "What are retained earnings?"
+    },
+    "options": {
+      "A": {
+        "id": "Seluruh kas di brankas",
+        "en": "All cash in a safe"
+      },
+      "B": {
+        "id": "Pinjaman jangka pendek bank",
+        "en": "Short-term bank loans"
+      },
+      "C": {
+        "id": "Pajak yang belum dibayar",
+        "en": "Unpaid taxes"
+      },
+      "D": {
+        "id": "Akumulasi laba yang tidak dibagikan sebagai dividen",
+        "en": "Accumulated profits not distributed as dividends"
+      }
+    },
+    "answer": "D",
+    "explanation": {
+      "id": "Laba ditahan merupakan akumulasi laba perusahaan yang tetap berada dalam perusahaan setelah distribusi seperti dividen.",
+      "en": "Retained earnings are accumulated company profits kept in the business after distributions such as dividends."
+    }
+  },
+  {
+    "id": "ECO-104",
+    "category": "economics",
+    "difficulty": "medium",
+    "question": {
+      "id": "Rasio lancar membandingkan apa?",
+      "en": "What does the current ratio compare?"
+    },
+    "options": {
+      "A": {
+        "id": "Aset lancar dengan liabilitas lancar",
+        "en": "Current assets with current liabilities"
+      },
+      "B": {
+        "id": "Penjualan dengan jumlah karyawan",
+        "en": "Sales with the number of employees"
+      },
+      "C": {
+        "id": "Laba bersih dengan pajak",
+        "en": "Net income with taxes"
+      },
+      "D": {
+        "id": "Utang jangka panjang dengan persediaan saja",
+        "en": "Long-term debt with inventory only"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Rasio lancar dihitung dari aset lancar dibagi liabilitas lancar untuk menilai kemampuan memenuhi kewajiban jangka pendek.",
+      "en": "The current ratio is current assets divided by current liabilities to assess the ability to meet short-term obligations."
+    }
+  },
+  {
+    "id": "ECO-105",
+    "category": "economics",
+    "difficulty": "hard",
+    "question": {
+      "id": "Rasio utang terhadap ekuitas terutama memberi gambaran tentang apa?",
+      "en": "What does the debt-to-equity ratio primarily indicate?"
+    },
+    "options": {
+      "A": {
+        "id": "Kecepatan penjualan persediaan",
+        "en": "The speed of inventory sales"
+      },
+      "B": {
+        "id": "Perbandingan pendanaan berbasis utang dengan ekuitas",
+        "en": "The relationship between debt financing and equity"
+      },
+      "C": {
+        "id": "Kepuasan pelanggan",
+        "en": "Customer satisfaction"
+      },
+      "D": {
+        "id": "Kas dari penjualan tunai",
+        "en": "Cash from cash sales"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Rasio utang terhadap ekuitas membandingkan utang sesuai definisi rasio dengan ekuitas sebagai indikator leverage.",
+      "en": "The debt-to-equity ratio compares debt, as defined by the ratio, with equity as an indicator of leverage."
+    }
+  },
+  {
+    "id": "ECO-106",
+    "category": "economics",
+    "difficulty": "easy",
+    "question": {
+      "id": "Defisit anggaran terjadi ketika apa?",
+      "en": "When does a budget deficit occur?"
+    },
+    "options": {
+      "A": {
+        "id": "Pendapatan pemerintah sama dengan belanja",
+        "en": "Government revenue equals spending"
+      },
+      "B": {
+        "id": "Ekspor melebihi impor",
+        "en": "Exports exceed imports"
+      },
+      "C": {
+        "id": "Belanja pemerintah melebihi pendapatan",
+        "en": "Government spending exceeds revenue"
+      },
+      "D": {
+        "id": "Semua pajak dihapus",
+        "en": "All taxes are eliminated"
+      }
+    },
+    "answer": "C",
+    "explanation": {
+      "id": "Defisit anggaran terjadi ketika pengeluaran pemerintah melampaui penerimaan dalam periode tertentu.",
+      "en": "A budget deficit occurs when government expenditure exceeds revenue during a given period."
+    }
+  },
+  {
+    "id": "ECO-107",
+    "category": "economics",
+    "difficulty": "medium",
+    "question": {
+      "id": "Dalam sistem pajak progresif, bagaimana tarif marginal biasanya berubah saat dasar pajak meningkat?",
+      "en": "Under a progressive tax system, how does the marginal rate generally change as the tax base rises?"
+    },
+    "options": {
+      "A": {
+        "id": "Tarif marginal cenderung meningkat",
+        "en": "The marginal rate tends to increase"
+      },
+      "B": {
+        "id": "Tarif marginal selalu nol",
+        "en": "The marginal rate is always zero"
+      },
+      "C": {
+        "id": "Tarif marginal selalu menurun",
+        "en": "The marginal rate always decreases"
+      },
+      "D": {
+        "id": "Pajak tidak pernah dipungut",
+        "en": "No tax is ever collected"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Dalam pajak progresif, tarif marginal umumnya meningkat pada lapisan dasar pengenaan pajak yang lebih tinggi.",
+      "en": "In a progressive tax system, the marginal rate generally rises across higher tax brackets."
+    }
+  },
+  {
+    "id": "ECO-108",
+    "category": "economics",
+    "difficulty": "medium",
+    "question": {
+      "id": "Pajak regresif membebani kelompok berpendapatan rendah dengan porsi pendapatan seperti apa?",
+      "en": "How does a regressive tax affect lower-income groups as a share of income?"
+    },
+    "options": {
+      "A": {
+        "id": "Selalu lebih kecil",
+        "en": "Always a smaller share"
+      },
+      "B": {
+        "id": "Cenderung lebih besar",
+        "en": "A larger share tends to be paid"
+      },
+      "C": {
+        "id": "Selalu sama",
+        "en": "Exactly the same share"
+      },
+      "D": {
+        "id": "Tidak berdampak",
+        "en": "It has no impact"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Pajak regresif mengambil proporsi pendapatan lebih besar dari kelompok berpendapatan rendah.",
+      "en": "A regressive tax takes a larger proportion of income from lower-income groups."
+    }
+  },
+  {
+    "id": "ECO-109",
+    "category": "economics",
+    "difficulty": "medium",
+    "question": {
+      "id": "Apa yang dimaksud produktivitas tenaga kerja?",
+      "en": "What is labour productivity?"
+    },
+    "options": {
+      "A": {
+        "id": "Jumlah pekerja menganggur",
+        "en": "The number of unemployed workers"
+      },
+      "B": {
+        "id": "Jumlah hari libur",
+        "en": "The number of holidays"
+      },
+      "C": {
+        "id": "Output per unit tenaga kerja atau waktu kerja",
+        "en": "Output per unit of labour or working time"
+      },
+      "D": {
+        "id": "Total pajak perusahaan",
+        "en": "Total company tax"
+      }
+    },
+    "answer": "C",
+    "explanation": {
+      "id": "Produktivitas tenaga kerja mengukur output relatif terhadap input tenaga kerja, misalnya per pekerja atau per jam.",
+      "en": "Labour productivity measures output relative to labour input, such as per worker or per hour."
+    }
+  },
+  {
+    "id": "ECO-110",
+    "category": "economics",
+    "difficulty": "hard",
+    "question": {
+      "id": "Apa yang dimaksud stagflasi?",
+      "en": "What is stagflation?"
+    },
+    "options": {
+      "A": {
+        "id": "Inflasi rendah dengan pertumbuhan cepat",
+        "en": "Low inflation with rapid growth"
+      },
+      "B": {
+        "id": "Deflasi disertai surplus perdagangan",
+        "en": "Deflation with a trade surplus"
+      },
+      "C": {
+        "id": "Ekspor naik dan pajak turun saja",
+        "en": "Only rising exports and falling taxes"
+      },
+      "D": {
+        "id": "Inflasi tinggi bersamaan dengan pertumbuhan lemah dan pengangguran tinggi",
+        "en": "High inflation alongside weak growth and high unemployment"
+      }
+    },
+    "answer": "D",
+    "explanation": {
+      "id": "Stagflasi menggambarkan inflasi tinggi bersama stagnasi atau pertumbuhan lemah dan kondisi pasar tenaga kerja yang buruk.",
+      "en": "Stagflation describes high inflation alongside stagnation or weak growth and poor labour-market conditions."
+    }
+  },
+  {
+    "id": "ECO-111",
+    "category": "economics",
+    "difficulty": "medium",
+    "question": {
+      "id": "Pajak pertambahan nilai umumnya termasuk jenis pajak apa?",
+      "en": "Value-added tax is generally classified as what type of tax?"
+    },
+    "options": {
+      "A": {
+        "id": "Pajak konsumsi tidak langsung",
+        "en": "An indirect consumption tax"
+      },
+      "B": {
+        "id": "Pajak kekayaan langsung atas tanah saja",
+        "en": "A direct wealth tax on land only"
+      },
+      "C": {
+        "id": "Pajak laba bersih perusahaan saja",
+        "en": "A tax only on corporate net profit"
+      },
+      "D": {
+        "id": "Iuran sukarela",
+        "en": "A voluntary contribution"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "PPN merupakan pajak tidak langsung atas konsumsi yang dipungut sesuai aturan yang berlaku.",
+      "en": "VAT is an indirect tax on consumption collected under applicable rules."
+    }
+  },
+  {
+    "id": "ECO-112",
+    "category": "economics",
+    "difficulty": "medium",
+    "question": {
+      "id": "Apa fungsi utama asuransi simpanan dalam sistem perbankan?",
+      "en": "What is the main function of deposit insurance in a banking system?"
+    },
+    "options": {
+      "A": {
+        "id": "Menjamin semua investasi untung",
+        "en": "Guarantee all investments make a profit"
+      },
+      "B": {
+        "id": "Melindungi simpanan yang memenuhi syarat hingga batas tertentu",
+        "en": "Protect eligible deposits up to specified limits"
+      },
+      "C": {
+        "id": "Menghapus semua risiko ekonomi",
+        "en": "Eliminate all economic risk"
+      },
+      "D": {
+        "id": "Menentukan suku bunga semua pinjaman",
+        "en": "Set the interest rate on every loan"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Asuransi simpanan melindungi simpanan yang memenuhi syarat sesuai batas dan ketentuan skema.",
+      "en": "Deposit insurance protects eligible deposits subject to scheme limits and conditions."
+    }
+  },
+  {
+    "id": "ECO-113",
+    "category": "economics",
+    "difficulty": "medium",
+    "question": {
+      "id": "Apa yang dimaksud biaya transaksi dalam kegiatan ekonomi?",
+      "en": "What are transaction costs in economic activity?"
+    },
+    "options": {
+      "A": {
+        "id": "Biaya setelah laba dibagikan saja",
+        "en": "Costs arising only after profits are distributed"
+      },
+      "B": {
+        "id": "Nilai seluruh aset tetap",
+        "en": "The value of all fixed assets"
+      },
+      "C": {
+        "id": "Biaya mencari informasi, bernegosiasi, dan melaksanakan pertukaran",
+        "en": "Costs of obtaining information, negotiating, and carrying out an exchange"
+      },
+      "D": {
+        "id": "Pajak penghasilan pribadi saja",
+        "en": "Personal income tax only"
+      }
+    },
+    "answer": "C",
+    "explanation": {
+      "id": "Biaya transaksi mencakup sumber daya untuk menemukan mitra, memperoleh informasi, bernegosiasi, dan menegakkan kesepakatan.",
+      "en": "Transaction costs include resources used to find counterparties, obtain information, negotiate, and enforce agreements."
+    }
   }
 ]
