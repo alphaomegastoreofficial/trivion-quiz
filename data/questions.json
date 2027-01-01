@@ -22888,65 +22888,65 @@
   {
     "id": "SPO-047",
     "category": "sports",
-    "difficulty": "easy",
+    "difficulty": "medium",
     "question": {
-      "id": "Olahraga bulu tangkis menggunakan alat pemukul yang disebut?",
-      "en": "What is the striking implement in badminton called?"
+      "id": "Dalam bisbol, apa yang disebut home run?",
+      "en": "In baseball, what is a home run?"
     },
     "options": {
       "A": {
-        "id": "Tongkat",
-        "en": "Tongkat"
+        "id": "Pukulan yang memungkinkan pemukul mengitari semua base dan mencetak angka",
+        "en": "A hit that allows the batter to circle all bases and score"
       },
       "B": {
-        "id": "Raket",
-        "en": "Raket"
+        "id": "Lemparan yang selalu gagal",
+        "en": "A pitch that always misses"
       },
       "C": {
-        "id": "Bet",
-        "en": "Bet"
+        "id": "Pergantian penjaga lapangan",
+        "en": "A change of fielders"
       },
       "D": {
-        "id": "Klub",
-        "en": "Klub"
+        "id": "Waktu jeda antar-inning",
+        "en": "A break between innings"
       }
     },
-    "answer": "B",
+    "answer": "A",
     "explanation": {
-      "id": "Pemain bulu tangkis memukul kok menggunakan raket.",
-      "en": "Badminton players strike the shuttlecock with a racket."
+      "id": "Home run memungkinkan pemukul mencetak angka dengan mengitari seluruh base, biasanya setelah bola dipukul keluar area permainan yang sah.",
+      "en": "A home run allows the batter to score by circling all bases, usually after the ball is hit out of the field of play in fair territory."
     }
   },
   {
     "id": "SPO-048",
     "category": "sports",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "question": {
-      "id": "Dalam tenis, skor nol disebut?",
-      "en": "In tennis, what is a score of zero called?"
+      "id": "Dalam sepak bola, apa arti hat-trick?",
+      "en": "In football, what does a hat-trick mean?"
     },
     "options": {
       "A": {
-        "id": "Love",
-        "en": "Love"
+        "id": "Mencetak satu gol dari tendangan sudut",
+        "en": "Scoring one goal directly from a corner"
       },
       "B": {
-        "id": "Deuce",
-        "en": "Deuce"
+        "id": "Mencetak tiga gol oleh pemain yang sama dalam satu pertandingan",
+        "en": "One player scoring three goals in a match"
       },
       "C": {
-        "id": "Advantage",
-        "en": "Advantage"
+        "id": "Memenangkan tiga pertandingan berturut-turut",
+        "en": "Winning three consecutive matches"
       },
       "D": {
-        "id": "Fault",
-        "en": "Fault"
+        "id": "Melakukan tiga pergantian pemain",
+        "en": "Making three substitutions"
       }
     },
-    "answer": "A",
+    "answer": "B",
     "explanation": {
-      "id": "Istilah skor nol dalam tenis adalah love.",
-      "en": "The term for a zero score in tennis is love."
+      "id": "Hat-trick dalam sepak bola umumnya berarti seorang pemain mencetak tiga gol dalam satu pertandingan.",
+      "en": "In football, a hat-trick generally means one player scores three goals in a match."
     }
   },
   {
@@ -23080,33 +23080,33 @@
   {
     "id": "SPO-053",
     "category": "sports",
-    "difficulty": "easy",
+    "difficulty": "medium",
     "question": {
-      "id": "Berapa cincin yang terdapat pada simbol Olimpiade modern?",
-      "en": "How many rings appear in the modern Olympic symbol?"
+      "id": "Dalam senam artistik, alat apa yang digunakan pada nomor vault?",
+      "en": "In artistic gymnastics, what apparatus is used in the vault event?"
     },
     "options": {
       "A": {
-        "id": "3",
-        "en": "3"
+        "id": "Balok keseimbangan",
+        "en": "Balance beam"
       },
       "B": {
-        "id": "4",
-        "en": "4"
+        "id": "Palang tunggal",
+        "en": "Horizontal bar"
       },
       "C": {
-        "id": "5",
-        "en": "5"
+        "id": "Meja lompat",
+        "en": "Vaulting table"
       },
       "D": {
-        "id": "6",
-        "en": "6"
+        "id": "Cincin",
+        "en": "Rings"
       }
     },
     "answer": "C",
     "explanation": {
-      "id": "Simbol Olimpiade modern terdiri dari lima cincin yang saling terhubung.",
-      "en": "The modern Olympic symbol consists of five interlaced rings."
+      "id": "Nomor vault dilakukan dengan awalan lari, tolakan pada papan, lalu melewati meja lompat.",
+      "en": "The vault event involves a run-up, a take-off from the springboard, and flight over the vaulting table."
     }
   },
   {
@@ -25896,65 +25896,65 @@
   {
     "id": "SPO-055",
     "category": "sports",
-    "difficulty": "easy",
+    "difficulty": "medium",
     "question": {
-      "id": "Dalam sepak bola, satu tim memainkan berapa pemain di lapangan pada awal pertandingan?",
-      "en": "How many players does one football team field at the start of a match?"
+      "id": "Dalam hoki es, berapa pemain dari satu tim biasanya berada di atas es saat bermain, termasuk penjaga gawang?",
+      "en": "In ice hockey, how many players from one team are usually on the ice during play, including the goalie?"
     },
     "options": {
       "A": {
-        "id": "9",
-        "en": "9"
+        "id": "4 pemain",
+        "en": "4 players"
       },
       "B": {
-        "id": "10",
-        "en": "10"
+        "id": "5 pemain",
+        "en": "5 players"
       },
       "C": {
-        "id": "11",
-        "en": "11"
+        "id": "6 pemain",
+        "en": "6 players"
       },
       "D": {
-        "id": "12",
-        "en": "12"
+        "id": "7 pemain",
+        "en": "7 players"
       }
     },
     "answer": "C",
     "explanation": {
-      "id": "Menurut Laws of the Game, pertandingan dimainkan oleh dua tim yang masing-masing terdiri dari paling banyak 11 pemain, termasuk penjaga gawang.",
-      "en": "Under the Laws of the Game, a match is played by two teams of up to 11 players each, including a goalkeeper."
+      "id": "Dalam hoki es, satu tim biasanya memainkan enam pemain di atas es, termasuk penjaga gawang.",
+      "en": "In ice hockey, a team usually has six players on the ice, including the goalie."
     }
   },
   {
     "id": "SPO-056",
     "category": "sports",
-    "difficulty": "easy",
+    "difficulty": "medium",
     "question": {
-      "id": "Dalam bola basket, tembakan bebas yang berhasil bernilai?",
-      "en": "How many points is a successful basketball free throw worth?"
+      "id": "Dalam bola basket, apa yang dimaksud pelanggaran double dribble?",
+      "en": "In basketball, what is a double-dribble violation?"
     },
     "options": {
       "A": {
-        "id": "1 poin",
-        "en": "1 point"
+        "id": "Menggiring bola dengan dua tangan bersamaan atau menggiring kembali setelah berhenti",
+        "en": "Dribbling with both hands at once or restarting a dribble after stopping"
       },
       "B": {
-        "id": "2 poin",
-        "en": "2 points"
+        "id": "Melempar bola dari luar lapangan",
+        "en": "Throwing the ball from out of bounds"
       },
       "C": {
-        "id": "3 poin",
-        "en": "3 points"
+        "id": "Melakukan dua tembakan bebas berturut-turut",
+        "en": "Taking two consecutive free throws"
       },
       "D": {
-        "id": "4 poin",
-        "en": "4 points"
+        "id": "Menyentuh ring setelah bola masuk",
+        "en": "Touching the rim after the ball scores"
       }
     },
     "answer": "A",
     "explanation": {
-      "id": "Tembakan bebas yang masuk bernilai satu poin menurut aturan bola basket.",
-      "en": "A successful free throw is worth one point under basketball rules."
+      "id": "Double dribble terjadi ketika pemain menggiring dengan kedua tangan secara bersamaan atau memulai dribble lagi setelah menghentikannya, kecuali ada ketentuan pengecualian.",
+      "en": "A double dribble occurs when a player dribbles with both hands simultaneously or starts dribbling again after stopping, subject to rule exceptions."
     }
   },
   {
