@@ -21584,7 +21584,7 @@
     "options": {
       "A": {
         "id": "Kanada",
-        "en": "Kanada"
+        "en": "Canada"
       },
       "B": {
         "id": "China",
@@ -21592,11 +21592,11 @@
       },
       "C": {
         "id": "Amerika Serikat",
-        "en": "Amerika Serikat"
+        "en": "United States"
       },
       "D": {
         "id": "Rusia",
-        "en": "Rusia"
+        "en": "Russia"
       }
     },
     "answer": "D",
@@ -21648,19 +21648,19 @@
     "options": {
       "A": {
         "id": "Afrika Utara",
-        "en": "Afrika Utara"
+        "en": "North Africa"
       },
       "B": {
         "id": "Afrika Selatan",
-        "en": "Afrika Selatan"
+        "en": "Southern Africa"
       },
       "C": {
         "id": "Asia Tengah",
-        "en": "Asia Tengah"
+        "en": "Central Asia"
       },
       "D": {
         "id": "Australia Barat",
-        "en": "Australia Barat"
+        "en": "Western Australia"
       }
     },
     "answer": "A",
@@ -21840,7 +21840,7 @@
     "options": {
       "A": {
         "id": "Filipina",
-        "en": "Filipina"
+        "en": "Philippines"
       },
       "B": {
         "id": "Indonesia",
@@ -21848,11 +21848,11 @@
       },
       "C": {
         "id": "Maladewa",
-        "en": "Maladewa"
+        "en": "Maldives"
       },
       "D": {
         "id": "Jepang",
-        "en": "Jepang"
+        "en": "Japan"
       }
     },
     "answer": "A",
