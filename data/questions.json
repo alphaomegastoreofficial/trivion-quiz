@@ -37057,5 +37057,1605 @@
       "id": "Idempotency key mengaitkan percobaan ulang dengan operasi awal untuk mencegah pemrosesan ganda.",
       "en": "An idempotency key links retries to the original operation to prevent duplicate processing."
     }
+  },
+  {
+    "id": "GEO-065",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": {
+      "id": "Apa nama air terjun tertinggi di dunia yang berada di Venezuela?",
+      "en": "What is the name of the world's highest waterfall, located in Venezuela?"
+    },
+    "options": {
+      "A": {
+        "id": "Niagara Falls",
+        "en": "Niagara Falls"
+      },
+      "B": {
+        "id": "Victoria Falls",
+        "en": "Victoria Falls"
+      },
+      "C": {
+        "id": "Iguazu Falls",
+        "en": "Iguazu Falls"
+      },
+      "D": {
+        "id": "Angel Falls",
+        "en": "Angel Falls"
+      }
+    },
+    "answer": "D",
+    "explanation": {
+      "id": "Angel Falls di Venezuela dikenal sebagai air terjun tertinggi di dunia berdasarkan tinggi jatuh totalnya.",
+      "en": "Angel Falls in Venezuela is recognised as the world's highest waterfall by total drop."
+    }
+  },
+  {
+    "id": "GEO-066",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": {
+      "id": "Danau Baikal yang sangat dalam terletak di negara mana?",
+      "en": "In which country is the very deep Lake Baikal located?"
+    },
+    "options": {
+      "A": {
+        "id": "Kanada",
+        "en": "Canada"
+      },
+      "B": {
+        "id": "Mongolia",
+        "en": "Mongolia"
+      },
+      "C": {
+        "id": "Rusia",
+        "en": "Russia"
+      },
+      "D": {
+        "id": "Kazakhstan",
+        "en": "Kazakhstan"
+      }
+    },
+    "answer": "C",
+    "explanation": {
+      "id": "Danau Baikal berada di Siberia, Rusia, dan merupakan danau terdalam di dunia.",
+      "en": "Lake Baikal is in Siberia, Russia, and is the world's deepest lake."
+    }
+  },
+  {
+    "id": "GEO-067",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": {
+      "id": "Laut Kaspia sering disebut danau terbesar di dunia karena memiliki ciri apa?",
+      "en": "Why is the Caspian Sea often described as the world's largest lake?"
+    },
+    "options": {
+      "A": {
+        "id": "Memiliki air tawar paling jernih",
+        "en": "It has the clearest freshwater"
+      },
+      "B": {
+        "id": "Merupakan perairan pedalaman yang tidak memiliki hubungan alami langsung ke samudra terbuka",
+        "en": "It is an inland body of water with no natural direct connection to the open ocean"
+      },
+      "C": {
+        "id": "Terletak seluruhnya di bawah permukaan laut",
+        "en": "It lies entirely below sea level"
+      },
+      "D": {
+        "id": "Merupakan bagian dari Samudra Pasifik",
+        "en": "It is part of the Pacific Ocean"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Laut Kaspia adalah perairan pedalaman sangat luas yang tidak terhubung langsung dengan samudra terbuka.",
+      "en": "The Caspian Sea is a vast inland body of water with no direct connection to the open ocean."
+    }
+  },
+  {
+    "id": "GEO-068",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": {
+      "id": "Danau Superior berbatasan dengan Amerika Serikat dan negara mana?",
+      "en": "Lake Superior borders the United States and which other country?"
+    },
+    "options": {
+      "A": {
+        "id": "Meksiko",
+        "en": "Mexico"
+      },
+      "B": {
+        "id": "Kanada",
+        "en": "Canada"
+      },
+      "C": {
+        "id": "Brasil",
+        "en": "Brazil"
+      },
+      "D": {
+        "id": "Islandia",
+        "en": "Iceland"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Danau Superior berada di perbatasan Amerika Serikat dan Kanada.",
+      "en": "Lake Superior lies on the border between the United States and Canada."
+    }
+  },
+  {
+    "id": "GEO-069",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": {
+      "id": "Danau Victoria terletak di kawasan benua mana?",
+      "en": "On which continent is Lake Victoria located?"
+    },
+    "options": {
+      "A": {
+        "id": "Afrika",
+        "en": "Africa"
+      },
+      "B": {
+        "id": "Asia",
+        "en": "Asia"
+      },
+      "C": {
+        "id": "Eropa",
+        "en": "Europe"
+      },
+      "D": {
+        "id": "Amerika Selatan",
+        "en": "South America"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Danau Victoria berada di Afrika Timur dan berbatasan dengan beberapa negara di kawasan tersebut.",
+      "en": "Lake Victoria is in East Africa and borders several countries in the region."
+    }
+  },
+  {
+    "id": "GEO-070",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": {
+      "id": "Great Rift Valley yang terkenal membentang terutama di kawasan mana?",
+      "en": "In which region does the famous Great Rift Valley mainly extend?"
+    },
+    "options": {
+      "A": {
+        "id": "Eropa Barat",
+        "en": "Western Europe"
+      },
+      "B": {
+        "id": "Afrika Timur",
+        "en": "East Africa"
+      },
+      "C": {
+        "id": "Amerika Utara",
+        "en": "North America"
+      },
+      "D": {
+        "id": "Asia Tenggara",
+        "en": "Southeast Asia"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Great Rift Valley merupakan sistem lembah tektonik besar yang membentang melalui Afrika Timur.",
+      "en": "The Great Rift Valley is a major tectonic valley system extending through East Africa."
+    }
+  },
+  {
+    "id": "GEO-071",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": {
+      "id": "Cincin Api Pasifik berkaitan erat dengan aktivitas geologi apa?",
+      "en": "The Pacific Ring of Fire is closely associated with which geological activity?"
+    },
+    "options": {
+      "A": {
+        "id": "Gletser dan lapisan es",
+        "en": "Glaciers and ice sheets"
+      },
+      "B": {
+        "id": "Gurun pasir dan badai debu",
+        "en": "Deserts and dust storms"
+      },
+      "C": {
+        "id": "Gempa bumi dan gunung berapi",
+        "en": "Earthquakes and volcanoes"
+      },
+      "D": {
+        "id": "Pembentukan delta sungai",
+        "en": "River-delta formation"
+      }
+    },
+    "answer": "C",
+    "explanation": {
+      "id": "Cincin Api Pasifik mengikuti banyak batas lempeng tektonik yang aktif sehingga sering mengalami gempa dan vulkanisme.",
+      "en": "The Pacific Ring of Fire follows many active tectonic plate boundaries, leading to frequent earthquakes and volcanism."
+    }
+  },
+  {
+    "id": "GEO-072",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": {
+      "id": "Palung Mariana berada di samudra mana?",
+      "en": "In which ocean is the Mariana Trench located?"
+    },
+    "options": {
+      "A": {
+        "id": "Samudra Atlantik",
+        "en": "Atlantic Ocean"
+      },
+      "B": {
+        "id": "Samudra Hindia",
+        "en": "Indian Ocean"
+      },
+      "C": {
+        "id": "Samudra Pasifik",
+        "en": "Pacific Ocean"
+      },
+      "D": {
+        "id": "Samudra Arktik",
+        "en": "Arctic Ocean"
+      }
+    },
+    "answer": "C",
+    "explanation": {
+      "id": "Palung Mariana terletak di bagian barat Samudra Pasifik dan merupakan palung laut terdalam yang diketahui.",
+      "en": "The Mariana Trench is in the western Pacific Ocean and is the deepest known ocean trench."
+    }
+  },
+  {
+    "id": "GEO-073",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": {
+      "id": "Selat Hormuz menghubungkan Teluk Persia dengan perairan apa?",
+      "en": "The Strait of Hormuz connects the Persian Gulf with which body of water?"
+    },
+    "options": {
+      "A": {
+        "id": "Laut Merah",
+        "en": "Red Sea"
+      },
+      "B": {
+        "id": "Teluk Oman",
+        "en": "Gulf of Oman"
+      },
+      "C": {
+        "id": "Laut Hitam",
+        "en": "Black Sea"
+      },
+      "D": {
+        "id": "Teluk Benggala",
+        "en": "Bay of Bengal"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Selat Hormuz menjadi jalur keluar dari Teluk Persia menuju Teluk Oman dan Laut Arab.",
+      "en": "The Strait of Hormuz is the outlet from the Persian Gulf toward the Gulf of Oman and Arabian Sea."
+    }
+  },
+  {
+    "id": "GEO-074",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": {
+      "id": "Selat Bosporus menghubungkan Laut Hitam dengan laut apa?",
+      "en": "The Bosporus Strait connects the Black Sea with which sea?"
+    },
+    "options": {
+      "A": {
+        "id": "Laut Kaspia",
+        "en": "Caspian Sea"
+      },
+      "B": {
+        "id": "Laut Merah",
+        "en": "Red Sea"
+      },
+      "C": {
+        "id": "Laut Marmara",
+        "en": "Sea of Marmara"
+      },
+      "D": {
+        "id": "Laut Baltik",
+        "en": "Baltic Sea"
+      }
+    },
+    "answer": "C",
+    "explanation": {
+      "id": "Selat Bosporus menghubungkan Laut Hitam dengan Laut Marmara di Turki.",
+      "en": "The Bosporus Strait connects the Black Sea with the Sea of Marmara in Türkiye."
+    }
+  },
+  {
+    "id": "GEO-075",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": {
+      "id": "Selat Bering memisahkan wilayah Alaska dengan wilayah negara mana?",
+      "en": "The Bering Strait separates Alaska from which country's territory?"
+    },
+    "options": {
+      "A": {
+        "id": "Kanada",
+        "en": "Canada"
+      },
+      "B": {
+        "id": "Jepang",
+        "en": "Japan"
+      },
+      "C": {
+        "id": "Rusia",
+        "en": "Russia"
+      },
+      "D": {
+        "id": "Norwegia",
+        "en": "Norway"
+      }
+    },
+    "answer": "C",
+    "explanation": {
+      "id": "Selat Bering memisahkan Alaska di Amerika Utara dari Semenanjung Chukotka di Rusia.",
+      "en": "The Bering Strait separates Alaska in North America from Russia's Chukotka Peninsula."
+    }
+  },
+  {
+    "id": "GEO-076",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": {
+      "id": "Drake Passage terletak di antara ujung selatan Amerika Selatan dan kawasan apa?",
+      "en": "The Drake Passage lies between the southern tip of South America and which region?"
+    },
+    "options": {
+      "A": {
+        "id": "Greenland",
+        "en": "Greenland"
+      },
+      "B": {
+        "id": "Semenanjung Antarktika",
+        "en": "The Antarctic Peninsula"
+      },
+      "C": {
+        "id": "Madagaskar",
+        "en": "Madagascar"
+      },
+      "D": {
+        "id": "Selandia Baru",
+        "en": "New Zealand"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Drake Passage membentang antara Tanjung Horn di Amerika Selatan dan Semenanjung Antarktika.",
+      "en": "The Drake Passage stretches between Cape Horn in South America and the Antarctic Peninsula."
+    }
+  },
+  {
+    "id": "GEO-077",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": {
+      "id": "Teluk Benggala merupakan bagian dari samudra mana?",
+      "en": "The Bay of Bengal is part of which ocean?"
+    },
+    "options": {
+      "A": {
+        "id": "Samudra Hindia",
+        "en": "Indian Ocean"
+      },
+      "B": {
+        "id": "Samudra Pasifik",
+        "en": "Pacific Ocean"
+      },
+      "C": {
+        "id": "Samudra Atlantik",
+        "en": "Atlantic Ocean"
+      },
+      "D": {
+        "id": "Samudra Arktik",
+        "en": "Arctic Ocean"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Teluk Benggala berada di bagian timur laut Samudra Hindia.",
+      "en": "The Bay of Bengal lies in the northeastern part of the Indian Ocean."
+    }
+  },
+  {
+    "id": "GEO-078",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": {
+      "id": "Laut Baltik terletak di kawasan dunia mana?",
+      "en": "In which world region is the Baltic Sea located?"
+    },
+    "options": {
+      "A": {
+        "id": "Eropa Utara",
+        "en": "Northern Europe"
+      },
+      "B": {
+        "id": "Afrika Barat",
+        "en": "West Africa"
+      },
+      "C": {
+        "id": "Asia Selatan",
+        "en": "South Asia"
+      },
+      "D": {
+        "id": "Amerika Tengah",
+        "en": "Central America"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Laut Baltik berada di Eropa Utara dan dikelilingi negara-negara kawasan Baltik serta Skandinavia.",
+      "en": "The Baltic Sea is in Northern Europe, surrounded by Baltic and Scandinavian countries."
+    }
+  },
+  {
+    "id": "GEO-079",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": {
+      "id": "Laut Mati berada di antara Yordania dan wilayah apa?",
+      "en": "The Dead Sea lies between Jordan and which other territory?"
+    },
+    "options": {
+      "A": {
+        "id": "Israel dan Tepi Barat",
+        "en": "Israel and the West Bank"
+      },
+      "B": {
+        "id": "Mesir dan Libya",
+        "en": "Egypt and Libya"
+      },
+      "C": {
+        "id": "Turki dan Yunani",
+        "en": "Türkiye and Greece"
+      },
+      "D": {
+        "id": "India dan Pakistan",
+        "en": "India and Pakistan"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Laut Mati berada di kawasan Levant, di antara Yordania dan wilayah Israel serta Tepi Barat.",
+      "en": "The Dead Sea is in the Levant, between Jordan and the territories of Israel and the West Bank."
+    }
+  },
+  {
+    "id": "GEO-080",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": {
+      "id": "Gunung Fuji yang menjadi simbol Jepang berada di pulau utama mana?",
+      "en": "Mount Fuji, an iconic symbol of Japan, is located on which main island?"
+    },
+    "options": {
+      "A": {
+        "id": "Hokkaido",
+        "en": "Hokkaido"
+      },
+      "B": {
+        "id": "Honshu",
+        "en": "Honshu"
+      },
+      "C": {
+        "id": "Kyushu",
+        "en": "Kyushu"
+      },
+      "D": {
+        "id": "Shikoku",
+        "en": "Shikoku"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Gunung Fuji berada di Pulau Honshu, pulau terbesar di Jepang.",
+      "en": "Mount Fuji is on Honshu, Japan's largest island."
+    }
+  },
+  {
+    "id": "GEO-081",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": {
+      "id": "Aconcagua, puncak tertinggi di luar Asia, berada di negara mana?",
+      "en": "Aconcagua, the highest peak outside Asia, is located in which country?"
+    },
+    "options": {
+      "A": {
+        "id": "Cile",
+        "en": "Chile"
+      },
+      "B": {
+        "id": "Peru",
+        "en": "Peru"
+      },
+      "C": {
+        "id": "Bolivia",
+        "en": "Bolivia"
+      },
+      "D": {
+        "id": "Argentina",
+        "en": "Argentina"
+      }
+    },
+    "answer": "D",
+    "explanation": {
+      "id": "Aconcagua berada di Pegunungan Andes, wilayah barat Argentina.",
+      "en": "Aconcagua is in the Andes in western Argentina."
+    }
+  },
+  {
+    "id": "GEO-082",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": {
+      "id": "Denali, puncak tertinggi di Amerika Utara, berada di negara bagian mana?",
+      "en": "Denali, the highest peak in North America, is in which U.S. state?"
+    },
+    "options": {
+      "A": {
+        "id": "California",
+        "en": "California"
+      },
+      "B": {
+        "id": "Alaska",
+        "en": "Alaska"
+      },
+      "C": {
+        "id": "Colorado",
+        "en": "Colorado"
+      },
+      "D": {
+        "id": "Montana",
+        "en": "Montana"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Denali berada di Alaska, Amerika Serikat.",
+      "en": "Denali is located in Alaska, United States."
+    }
+  },
+  {
+    "id": "GEO-083",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": {
+      "id": "Taman Nasional Yellowstone terutama berada di negara mana?",
+      "en": "Yellowstone National Park is primarily located in which country?"
+    },
+    "options": {
+      "A": {
+        "id": "Kanada",
+        "en": "Canada"
+      },
+      "B": {
+        "id": "Meksiko",
+        "en": "Mexico"
+      },
+      "C": {
+        "id": "Amerika Serikat",
+        "en": "United States"
+      },
+      "D": {
+        "id": "Islandia",
+        "en": "Iceland"
+      }
+    },
+    "answer": "C",
+    "explanation": {
+      "id": "Yellowstone terutama berada di negara bagian Wyoming, Amerika Serikat, dengan sebagian kecil meluas ke Montana dan Idaho.",
+      "en": "Yellowstone is primarily in Wyoming, United States, with small portions extending into Montana and Idaho."
+    }
+  },
+  {
+    "id": "GEO-084",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": {
+      "id": "Taman Nasional Serengeti yang terkenal berada terutama di negara mana?",
+      "en": "The famous Serengeti National Park is primarily located in which country?"
+    },
+    "options": {
+      "A": {
+        "id": "Kenya",
+        "en": "Kenya"
+      },
+      "B": {
+        "id": "Botswana",
+        "en": "Botswana"
+      },
+      "C": {
+        "id": "Namibia",
+        "en": "Namibia"
+      },
+      "D": {
+        "id": "Tanzania",
+        "en": "Tanzania"
+      }
+    },
+    "answer": "D",
+    "explanation": {
+      "id": "Serengeti National Park terletak di Tanzania dan dikenal karena migrasi satwa liar yang besar.",
+      "en": "Serengeti National Park is in Tanzania and is known for its large wildlife migration."
+    }
+  },
+  {
+    "id": "GEO-085",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": {
+      "id": "Cekungan Sungai Amazon terutama berada di benua mana?",
+      "en": "On which continent is the Amazon River Basin primarily located?"
+    },
+    "options": {
+      "A": {
+        "id": "Afrika",
+        "en": "Africa"
+      },
+      "B": {
+        "id": "Amerika Selatan",
+        "en": "South America"
+      },
+      "C": {
+        "id": "Asia",
+        "en": "Asia"
+      },
+      "D": {
+        "id": "Eropa",
+        "en": "Europe"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Cekungan Amazon membentang luas di Amerika Selatan dan mencakup bagian besar wilayah Brasil serta negara tetangga.",
+      "en": "The Amazon Basin extends across South America, covering much of Brazil and neighbouring countries."
+    }
+  },
+  {
+    "id": "GEO-086",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": {
+      "id": "Cekungan Kongo yang memiliki hutan hujan tropis luas berada di kawasan mana?",
+      "en": "In which region is the Congo Basin, known for its extensive tropical rainforest, located?"
+    },
+    "options": {
+      "A": {
+        "id": "Asia Timur",
+        "en": "East Asia"
+      },
+      "B": {
+        "id": "Eropa Selatan",
+        "en": "Southern Europe"
+      },
+      "C": {
+        "id": "Amerika Utara",
+        "en": "North America"
+      },
+      "D": {
+        "id": "Afrika Tengah",
+        "en": "Central Africa"
+      }
+    },
+    "answer": "D",
+    "explanation": {
+      "id": "Cekungan Kongo terletak di Afrika Tengah dan menjadi salah satu kawasan hutan hujan tropis terbesar di dunia.",
+      "en": "The Congo Basin is in Central Africa and is one of the world's largest tropical rainforest regions."
+    }
+  },
+  {
+    "id": "GEO-087",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": {
+      "id": "Wilayah Sahel berada di bagian mana terhadap Gurun Sahara?",
+      "en": "Where is the Sahel located in relation to the Sahara Desert?"
+    },
+    "options": {
+      "A": {
+        "id": "Di utara Sahara sebagai kawasan kutub",
+        "en": "North of the Sahara as a polar region"
+      },
+      "B": {
+        "id": "Di tengah Samudra Atlantik",
+        "en": "In the middle of the Atlantic Ocean"
+      },
+      "C": {
+        "id": "Di sebelah timur Pegunungan Himalaya",
+        "en": "East of the Himalayas"
+      },
+      "D": {
+        "id": "Di selatan Sahara sebagai zona semi-kering",
+        "en": "South of the Sahara as a semi-arid zone"
+      }
+    },
+    "answer": "D",
+    "explanation": {
+      "id": "Sahel merupakan sabuk semi-kering yang membentang di selatan Gurun Sahara.",
+      "en": "The Sahel is a semi-arid belt stretching south of the Sahara Desert."
+    }
+  },
+  {
+    "id": "GEO-088",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": {
+      "id": "Wilayah Patagonia berada di bagian selatan negara mana?",
+      "en": "Patagonia is located in the southern parts of which countries?"
+    },
+    "options": {
+      "A": {
+        "id": "Argentina dan Cile",
+        "en": "Argentina and Chile"
+      },
+      "B": {
+        "id": "Brasil dan Uruguay",
+        "en": "Brazil and Uruguay"
+      },
+      "C": {
+        "id": "Peru dan Ekuador",
+        "en": "Peru and Ecuador"
+      },
+      "D": {
+        "id": "Kolombia dan Venezuela",
+        "en": "Colombia and Venezuela"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Patagonia mencakup wilayah luas di bagian selatan Argentina dan Cile.",
+      "en": "Patagonia covers a large region in southern Argentina and Chile."
+    }
+  },
+  {
+    "id": "GEO-089",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": {
+      "id": "Dataran Tinggi Tibet terutama terletak di kawasan benua mana?",
+      "en": "The Tibetan Plateau is primarily located in which continental region?"
+    },
+    "options": {
+      "A": {
+        "id": "Afrika",
+        "en": "Africa"
+      },
+      "B": {
+        "id": "Asia",
+        "en": "Asia"
+      },
+      "C": {
+        "id": "Eropa",
+        "en": "Europe"
+      },
+      "D": {
+        "id": "Amerika Selatan",
+        "en": "South America"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Dataran Tinggi Tibet berada di Asia Tengah dan Timur, di utara Pegunungan Himalaya.",
+      "en": "The Tibetan Plateau is in Central and East Asia, north of the Himalayas."
+    }
+  },
+  {
+    "id": "GEO-090",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": {
+      "id": "Dataran Tinggi Dekkan terletak di bagian mana dari India?",
+      "en": "In which part of India is the Deccan Plateau located?"
+    },
+    "options": {
+      "A": {
+        "id": "India bagian utara",
+        "en": "Northern India"
+      },
+      "B": {
+        "id": "India bagian timur laut",
+        "en": "Northeastern India"
+      },
+      "C": {
+        "id": "India bagian selatan",
+        "en": "Southern India"
+      },
+      "D": {
+        "id": "Kepulauan Andaman",
+        "en": "The Andaman Islands"
+      }
+    },
+    "answer": "C",
+    "explanation": {
+      "id": "Dataran Tinggi Dekkan menempati sebagian besar wilayah semenanjung India bagian selatan.",
+      "en": "The Deccan Plateau occupies much of peninsular southern India."
+    }
+  },
+  {
+    "id": "GEO-091",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": {
+      "id": "Great Dividing Range membentang di sepanjang sisi mana Australia?",
+      "en": "Along which side of Australia does the Great Dividing Range extend?"
+    },
+    "options": {
+      "A": {
+        "id": "Barat",
+        "en": "West"
+      },
+      "B": {
+        "id": "Utara",
+        "en": "North"
+      },
+      "C": {
+        "id": "Barat daya",
+        "en": "Southwest"
+      },
+      "D": {
+        "id": "Timur",
+        "en": "East"
+      }
+    },
+    "answer": "D",
+    "explanation": {
+      "id": "Great Dividing Range membentang sejajar dengan sebagian besar pesisir timur Australia.",
+      "en": "The Great Dividing Range runs roughly parallel to much of Australia's eastern coast."
+    }
+  },
+  {
+    "id": "GEO-092",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": {
+      "id": "Pegunungan Appalachian terutama membentang di bagian mana Amerika Utara?",
+      "en": "In which part of North America do the Appalachian Mountains mainly extend?"
+    },
+    "options": {
+      "A": {
+        "id": "Bagian barat",
+        "en": "Western part"
+      },
+      "B": {
+        "id": "Bagian timur",
+        "en": "Eastern part"
+      },
+      "C": {
+        "id": "Bagian tengah utara Kanada saja",
+        "en": "Only central northern Canada"
+      },
+      "D": {
+        "id": "Kepulauan Arktik",
+        "en": "The Arctic islands"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Pegunungan Appalachian membentang di Amerika Utara bagian timur dari Kanada hingga Amerika Serikat.",
+      "en": "The Appalachian Mountains extend through eastern North America from Canada into the United States."
+    }
+  },
+  {
+    "id": "GEO-093",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": {
+      "id": "Pegunungan Ural sering digunakan sebagai salah satu batas geografis antara benua apa?",
+      "en": "The Ural Mountains are often used as a geographic boundary between which continents?"
+    },
+    "options": {
+      "A": {
+        "id": "Afrika dan Asia",
+        "en": "Africa and Asia"
+      },
+      "B": {
+        "id": "Amerika Utara dan Selatan",
+        "en": "North and South America"
+      },
+      "C": {
+        "id": "Asia dan Australia",
+        "en": "Asia and Australia"
+      },
+      "D": {
+        "id": "Eropa dan Asia",
+        "en": "Europe and Asia"
+      }
+    },
+    "answer": "D",
+    "explanation": {
+      "id": "Pegunungan Ural secara konvensional menjadi bagian dari batas antara Eropa dan Asia.",
+      "en": "The Ural Mountains conventionally form part of the boundary between Europe and Asia."
+    }
+  },
+  {
+    "id": "GEO-094",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": {
+      "id": "Sistem GPS menentukan posisi penerima terutama dengan menggunakan sinyal dari apa?",
+      "en": "What does a GPS receiver primarily use to determine its position?"
+    },
+    "options": {
+      "A": {
+        "id": "Menara radio AM saja",
+        "en": "AM radio towers only"
+      },
+      "B": {
+        "id": "Satelit navigasi",
+        "en": "Navigation satellites"
+      },
+      "C": {
+        "id": "Kabel bawah laut",
+        "en": "Undersea cables"
+      },
+      "D": {
+        "id": "Sensor suhu",
+        "en": "Temperature sensors"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "GPS menghitung posisi berdasarkan sinyal waktu dari beberapa satelit navigasi.",
+      "en": "GPS calculates position using timing signals from multiple navigation satellites."
+    }
+  },
+  {
+    "id": "GEO-095",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": {
+      "id": "Garis lintang mengukur posisi suatu tempat ke arah mana dari khatulistiwa?",
+      "en": "Latitude measures a location's position in which direction from the Equator?"
+    },
+    "options": {
+      "A": {
+        "id": "Utara atau selatan",
+        "en": "North or south"
+      },
+      "B": {
+        "id": "Timur atau barat",
+        "en": "East or west"
+      },
+      "C": {
+        "id": "Atas atau bawah permukaan laut saja",
+        "en": "Only above or below sea level"
+      },
+      "D": {
+        "id": "Jauh atau dekat garis pantai",
+        "en": "Far from or near a coastline"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Lintang menyatakan jarak sudut suatu tempat ke utara atau selatan dari khatulistiwa.",
+      "en": "Latitude expresses a location's angular distance north or south of the Equator."
+    }
+  },
+  {
+    "id": "GEO-096",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": {
+      "id": "Garis bujur mengukur posisi suatu tempat ke arah mana dari meridian utama?",
+      "en": "Longitude measures a location's position in which direction from the Prime Meridian?"
+    },
+    "options": {
+      "A": {
+        "id": "Utara atau selatan",
+        "en": "North or south"
+      },
+      "B": {
+        "id": "Tinggi atau rendah",
+        "en": "High or low"
+      },
+      "C": {
+        "id": "Timur atau barat",
+        "en": "East or west"
+      },
+      "D": {
+        "id": "Pesisir atau pedalaman",
+        "en": "Coastal or inland"
+      }
+    },
+    "answer": "C",
+    "explanation": {
+      "id": "Bujur menyatakan jarak sudut suatu tempat ke timur atau barat dari meridian utama.",
+      "en": "Longitude expresses a location's angular distance east or west of the Prime Meridian."
+    }
+  },
+  {
+    "id": "GEO-097",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": {
+      "id": "Apa kelemahan utama proyeksi peta Mercator untuk membandingkan luas wilayah?",
+      "en": "What is a major limitation of the Mercator map projection when comparing area sizes?"
+    },
+    "options": {
+      "A": {
+        "id": "Wilayah dekat kutub tampak jauh lebih besar daripada luas sebenarnya",
+        "en": "Areas near the poles appear much larger than their true area"
+      },
+      "B": {
+        "id": "Semua garis lintang berubah menjadi garis lurus vertikal",
+        "en": "All latitude lines become straight vertical lines"
+      },
+      "C": {
+        "id": "Peta tidak dapat menunjukkan arah",
+        "en": "The map cannot show direction"
+      },
+      "D": {
+        "id": "Benua di khatulistiwa menghilang",
+        "en": "Continents at the Equator disappear"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Proyeksi Mercator mempertahankan sudut lokal tetapi membesar-besarkan luas wilayah pada lintang tinggi.",
+      "en": "The Mercator projection preserves local angles but greatly enlarges areas at high latitudes."
+    }
+  },
+  {
+    "id": "GEO-098",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": {
+      "id": "Apa ciri utama angin muson?",
+      "en": "What is a key characteristic of monsoon winds?"
+    },
+    "options": {
+      "A": {
+        "id": "Angin selalu bertiup dari kutub ke khatulistiwa",
+        "en": "Wind always blows from the poles to the Equator"
+      },
+      "B": {
+        "id": "Angin hanya terjadi di gurun",
+        "en": "Wind occurs only in deserts"
+      },
+      "C": {
+        "id": "Arah angin berubah secara musiman",
+        "en": "Wind direction changes seasonally"
+      },
+      "D": {
+        "id": "Angin tidak dipengaruhi perbedaan tekanan",
+        "en": "Wind is unaffected by pressure differences"
+      }
+    },
+    "answer": "C",
+    "explanation": {
+      "id": "Angin muson berubah arah secara musiman akibat perubahan pola tekanan dan pemanasan daratan serta lautan.",
+      "en": "Monsoon winds reverse direction seasonally due to changing pressure patterns and land-sea heating."
+    }
+  },
+  {
+    "id": "GEO-099",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": {
+      "id": "Apa yang dimaksud dengan efek bayangan hujan (rain shadow)?",
+      "en": "What is the rain-shadow effect?"
+    },
+    "options": {
+      "A": {
+        "id": "Hujan selalu turun di puncak gunung sepanjang tahun",
+        "en": "Rain always falls on mountain peaks year-round"
+      },
+      "B": {
+        "id": "Laut menjadi lebih asin saat hujan",
+        "en": "The sea becomes saltier during rain"
+      },
+      "C": {
+        "id": "Sisi pegunungan di belakang arah angin cenderung lebih kering",
+        "en": "The leeward side of a mountain range tends to be drier"
+      },
+      "D": {
+        "id": "Awan berubah menjadi salju di khatulistiwa",
+        "en": "Clouds turn into snow at the Equator"
+      }
+    },
+    "answer": "C",
+    "explanation": {
+      "id": "Udara kehilangan banyak uap air saat naik di sisi hadap angin sehingga sisi bayangan hujan menerima lebih sedikit hujan.",
+      "en": "Air loses much of its moisture as it rises on the windward side, leaving the rain-shadow side drier."
+    }
+  },
+  {
+    "id": "GEO-100",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": {
+      "id": "Fjord umumnya terbentuk melalui proses geologi apa?",
+      "en": "How are fjords generally formed?"
+    },
+    "options": {
+      "A": {
+        "id": "Lembah yang digali gletser lalu tergenang air laut",
+        "en": "A valley carved by a glacier and later flooded by seawater"
+      },
+      "B": {
+        "id": "Endapan pasir yang tertiup angin",
+        "en": "Sand deposits carried by wind"
+      },
+      "C": {
+        "id": "Letusan gunung berapi bawah laut",
+        "en": "An underwater volcanic eruption"
+      },
+      "D": {
+        "id": "Pengangkatan terumbu karang",
+        "en": "Uplift of coral reefs"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Fjord terbentuk ketika gletser mengukir lembah dalam yang kemudian dimasuki air laut.",
+      "en": "A fjord forms when a glacier carves a deep valley that is later flooded by seawater."
+    }
+  },
+  {
+    "id": "GEO-101",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": {
+      "id": "Delta sungai biasanya terbentuk akibat proses apa di dekat muara?",
+      "en": "What process typically forms a river delta near its mouth?"
+    },
+    "options": {
+      "A": {
+        "id": "Pengendapan sedimen yang dibawa sungai",
+        "en": "Deposition of sediment carried by the river"
+      },
+      "B": {
+        "id": "Pengikisan batuan oleh angin saja",
+        "en": "Rock erosion by wind alone"
+      },
+      "C": {
+        "id": "Pembekuan air laut",
+        "en": "Freezing of seawater"
+      },
+      "D": {
+        "id": "Pergerakan lempeng di dasar samudra",
+        "en": "Movement of ocean-floor plates"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Delta terbentuk ketika aliran sungai melambat dan mengendapkan sedimen di dekat muara.",
+      "en": "A delta forms when river flow slows and deposits sediment near its mouth."
+    }
+  },
+  {
+    "id": "GEO-102",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": {
+      "id": "Apa yang dimaksud dengan estuari?",
+      "en": "What is an estuary?"
+    },
+    "options": {
+      "A": {
+        "id": "Danau yang tertutup sepenuhnya oleh es",
+        "en": "A lake completely covered by ice"
+      },
+      "B": {
+        "id": "Gurun di dataran tinggi",
+        "en": "A desert on a plateau"
+      },
+      "C": {
+        "id": "Wilayah pertemuan air tawar sungai dan air asin laut",
+        "en": "An area where river freshwater meets salty seawater"
+      },
+      "D": {
+        "id": "Puncak gunung yang tertutup salju",
+        "en": "A snow-covered mountain peak"
+      }
+    },
+    "answer": "C",
+    "explanation": {
+      "id": "Estuari adalah perairan pesisir tempat air sungai bercampur dengan air laut.",
+      "en": "An estuary is a coastal water body where river water mixes with seawater."
+    }
+  },
+  {
+    "id": "GEO-103",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": {
+      "id": "Apa yang dimaksud dengan atol?",
+      "en": "What is an atoll?"
+    },
+    "options": {
+      "A": {
+        "id": "Semenanjung berbatu yang sangat tinggi",
+        "en": "A very high rocky peninsula"
+      },
+      "B": {
+        "id": "Terumbu karang berbentuk cincin yang mengelilingi laguna",
+        "en": "A ring-shaped coral reef surrounding a lagoon"
+      },
+      "C": {
+        "id": "Lembah sungai yang dalam",
+        "en": "A deep river valley"
+      },
+      "D": {
+        "id": "Pulau vulkanik berbentuk kerucut tanpa laguna",
+        "en": "A cone-shaped volcanic island without a lagoon"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Atol merupakan struktur terumbu karang melingkar yang biasanya mengitari laguna.",
+      "en": "An atoll is a ring-shaped coral structure that usually surrounds a lagoon."
+    }
+  },
+  {
+    "id": "GEO-104",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": {
+      "id": "Istilah arkipelago atau kepulauan merujuk pada apa?",
+      "en": "What does the term archipelago refer to?"
+    },
+    "options": {
+      "A": {
+        "id": "Satu gunung berapi aktif",
+        "en": "A single active volcano"
+      },
+      "B": {
+        "id": "Dataran luas tanpa sungai",
+        "en": "A wide plain without rivers"
+      },
+      "C": {
+        "id": "Satu teluk tertutup",
+        "en": "A single enclosed bay"
+      },
+      "D": {
+        "id": "Kelompok pulau yang berdekatan",
+        "en": "A group of islands"
+      }
+    },
+    "answer": "D",
+    "explanation": {
+      "id": "Arkipelago adalah kumpulan pulau yang membentuk satu gugus geografis.",
+      "en": "An archipelago is a group of islands forming a geographic cluster."
+    }
+  },
+  {
+    "id": "GEO-105",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": {
+      "id": "Apa ciri geografis sebuah semenanjung?",
+      "en": "What is the geographic characteristic of a peninsula?"
+    },
+    "options": {
+      "A": {
+        "id": "Daratan yang seluruh sisinya dikelilingi daratan",
+        "en": "A landmass surrounded by land on every side"
+      },
+      "B": {
+        "id": "Pulau kecil yang selalu terbentuk dari karang",
+        "en": "A small island always formed from coral"
+      },
+      "C": {
+        "id": "Lembah yang berada di bawah laut",
+        "en": "A valley beneath the sea"
+      },
+      "D": {
+        "id": "Daratan yang menjorok ke perairan dan dikelilingi air pada sebagian besar sisinya",
+        "en": "A landmass projecting into water and surrounded by water on most sides"
+      }
+    },
+    "answer": "D",
+    "explanation": {
+      "id": "Semenanjung terhubung ke daratan utama tetapi dikelilingi air pada sebagian besar sisinya.",
+      "en": "A peninsula is connected to a mainland but surrounded by water on most sides."
+    }
+  },
+  {
+    "id": "GEO-106",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": {
+      "id": "Apa yang dimaksud dengan tanah genting atau isthmus?",
+      "en": "What is an isthmus?"
+    },
+    "options": {
+      "A": {
+        "id": "Jalur daratan sempit yang menghubungkan dua wilayah daratan lebih luas",
+        "en": "A narrow strip of land connecting two larger land areas"
+      },
+      "B": {
+        "id": "Jalur laut yang menghubungkan dua samudra",
+        "en": "A sea passage connecting two oceans"
+      },
+      "C": {
+        "id": "Puncak gunung di tengah dataran",
+        "en": "A mountain peak in the middle of a plain"
+      },
+      "D": {
+        "id": "Sungai yang membentuk delta",
+        "en": "A river that forms a delta"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Isthmus merupakan jalur daratan sempit yang menghubungkan dua daratan besar dan memisahkan perairan di kedua sisinya.",
+      "en": "An isthmus is a narrow land bridge connecting two larger land areas and separating waters on either side."
+    }
+  },
+  {
+    "id": "GEO-107",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": {
+      "id": "Apa yang ditunjukkan oleh batas daerah aliran sungai (watershed divide)?",
+      "en": "What does a watershed divide indicate?"
+    },
+    "options": {
+      "A": {
+        "id": "Garis yang menunjukkan batas negara",
+        "en": "A line showing an international border"
+      },
+      "B": {
+        "id": "Batas antara dua zona waktu",
+        "en": "A boundary between two time zones"
+      },
+      "C": {
+        "id": "Garis pantai saat pasang tertinggi",
+        "en": "The coastline at highest tide"
+      },
+      "D": {
+        "id": "Batas yang memisahkan aliran air menuju sistem sungai berbeda",
+        "en": "A boundary separating runoff flowing into different river systems"
+      }
+    },
+    "answer": "D",
+    "explanation": {
+      "id": "Watershed divide memisahkan daerah tangkapan air yang mengalir ke sungai atau cekungan berbeda.",
+      "en": "A watershed divide separates drainage areas that flow into different rivers or basins."
+    }
+  },
+  {
+    "id": "GEO-108",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": {
+      "id": "Apa yang dimaksud dengan permafrost?",
+      "en": "What is permafrost?"
+    },
+    "options": {
+      "A": {
+        "id": "Lapisan pasir yang selalu bergerak",
+        "en": "A layer of constantly moving sand"
+      },
+      "B": {
+        "id": "Air laut yang membeku setiap malam",
+        "en": "Seawater that freezes every night"
+      },
+      "C": {
+        "id": "Tanah yang tetap beku selama setidaknya dua tahun berturut-turut",
+        "en": "Ground that remains frozen for at least two consecutive years"
+      },
+      "D": {
+        "id": "Batuan cair di bawah gunung berapi",
+        "en": "Molten rock beneath a volcano"
+      }
+    },
+    "answer": "C",
+    "explanation": {
+      "id": "Permafrost adalah tanah atau batuan yang suhunya tetap pada atau di bawah titik beku selama minimal dua tahun berturut-turut.",
+      "en": "Permafrost is ground or rock that remains at or below freezing for at least two consecutive years."
+    }
+  },
+  {
+    "id": "GEO-109",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": {
+      "id": "Bentang alam karst umumnya berkembang pada batuan apa?",
+      "en": "Karst landscapes generally develop in which type of rock?"
+    },
+    "options": {
+      "A": {
+        "id": "Batu kapur",
+        "en": "Limestone"
+      },
+      "B": {
+        "id": "Granit",
+        "en": "Granite"
+      },
+      "C": {
+        "id": "Basalt",
+        "en": "Basalt"
+      },
+      "D": {
+        "id": "Batu pasir kuarsa murni",
+        "en": "Pure quartz sandstone"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Air yang sedikit asam dapat melarutkan batu kapur dan membentuk gua serta bentang karst.",
+      "en": "Slightly acidic water dissolves limestone, forming caves and karst landscapes."
+    }
+  },
+  {
+    "id": "GEO-110",
+    "category": "geography",
+    "difficulty": "hard",
+    "question": {
+      "id": "Apa yang dimaksud dengan upwelling di wilayah laut?",
+      "en": "What does ocean upwelling mean?"
+    },
+    "options": {
+      "A": {
+        "id": "Naiknya air laut dalam yang kaya nutrien ke permukaan",
+        "en": "The rise of nutrient-rich deep ocean water to the surface"
+      },
+      "B": {
+        "id": "Turunnya air hangat dari permukaan ke dasar",
+        "en": "The sinking of warm surface water to the bottom"
+      },
+      "C": {
+        "id": "Perubahan air laut menjadi air tawar",
+        "en": "The conversion of seawater into freshwater"
+      },
+      "D": {
+        "id": "Gelombang pasang akibat gempa",
+        "en": "A tidal wave caused by an earthquake"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Upwelling membawa air dalam yang kaya nutrien ke permukaan dan dapat meningkatkan produktivitas perikanan.",
+      "en": "Upwelling brings nutrient-rich deep water to the surface and can increase fisheries productivity."
+    }
+  },
+  {
+    "id": "GEO-111",
+    "category": "geography",
+    "difficulty": "hard",
+    "question": {
+      "id": "Apa yang dimaksud dengan hujan orografis?",
+      "en": "What is orographic rainfall?"
+    },
+    "options": {
+      "A": {
+        "id": "Hujan yang terbentuk hanya di pusat kota",
+        "en": "Rain that forms only in city centres"
+      },
+      "B": {
+        "id": "Hujan yang terjadi ketika udara lembap dipaksa naik melewati pegunungan lalu mendingin",
+        "en": "Rain that occurs when moist air is forced over mountains and cools"
+      },
+      "C": {
+        "id": "Hujan akibat letusan gunung berapi",
+        "en": "Rain caused by volcanic eruptions"
+      },
+      "D": {
+        "id": "Hujan yang selalu turun di laut dalam",
+        "en": "Rain that always falls over the deep ocean"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Udara lembap yang naik di lereng pegunungan mendingin, mengalami kondensasi, lalu menghasilkan hujan.",
+      "en": "Moist air rising over mountain slopes cools, condenses, and produces rainfall."
+    }
+  },
+  {
+    "id": "GEO-112",
+    "category": "geography",
+    "difficulty": "hard",
+    "question": {
+      "id": "Apa yang dimaksud dengan landas kontinen (continental shelf)?",
+      "en": "What is a continental shelf?"
+    },
+    "options": {
+      "A": {
+        "id": "Bagian tepi benua yang terendam laut dan relatif dangkal",
+        "en": "The submerged, relatively shallow edge of a continent"
+      },
+      "B": {
+        "id": "Bagian terdalam palung samudra",
+        "en": "The deepest part of an ocean trench"
+      },
+      "C": {
+        "id": "Punggung gunung di tengah benua",
+        "en": "A mountain ridge in the middle of a continent"
+      },
+      "D": {
+        "id": "Dataran tinggi yang selalu tertutup es",
+        "en": "A plateau that is always ice-covered"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Landas kontinen merupakan tepian benua yang tergenang air laut sebelum dasar laut menurun lebih curam ke laut dalam.",
+      "en": "The continental shelf is the submerged edge of a continent before the seabed slopes more steeply into the deep ocean."
+    }
+  },
+  {
+    "id": "GEO-113",
+    "category": "geography",
+    "difficulty": "hard",
+    "question": {
+      "id": "Apa yang dimaksud dengan arus laut?",
+      "en": "What is an ocean current?"
+    },
+    "options": {
+      "A": {
+        "id": "Gelombang yang hanya terbentuk oleh kapal",
+        "en": "Waves formed only by ships"
+      },
+      "B": {
+        "id": "Pasang surut yang tidak bergerak",
+        "en": "A tide that does not move"
+      },
+      "C": {
+        "id": "Hujan yang jatuh langsung ke laut",
+        "en": "Rain falling directly into the sea"
+      },
+      "D": {
+        "id": "Aliran massa air laut yang bergerak secara relatif terarah",
+        "en": "A relatively directed flow of ocean water"
+      }
+    },
+    "answer": "D",
+    "explanation": {
+      "id": "Arus laut adalah pergerakan massa air yang dipengaruhi angin, perbedaan densitas, rotasi Bumi, dan bentuk benua.",
+      "en": "Ocean currents are movements of water masses influenced by wind, density differences, Earth's rotation, and continental shapes."
+    }
+  },
+  {
+    "id": "GEO-114",
+    "category": "geography",
+    "difficulty": "hard",
+    "question": {
+      "id": "Kipas aluvial (alluvial fan) umumnya terbentuk di lokasi seperti apa?",
+      "en": "Where does an alluvial fan generally form?"
+    },
+    "options": {
+      "A": {
+        "id": "Di tengah palung laut terdalam",
+        "en": "In the middle of the deepest ocean trench"
+      },
+      "B": {
+        "id": "Di puncak gunung es",
+        "en": "At the top of an iceberg"
+      },
+      "C": {
+        "id": "Di dasar danau yang tidak memiliki aliran masuk",
+        "en": "At the bottom of a lake with no inflow"
+      },
+      "D": {
+        "id": "Di kaki pegunungan ketika aliran membawa sedimen keluar dari lembah sempit ke dataran lebih terbuka",
+        "en": "At a mountain front where sediment-laden flow leaves a narrow valley for a broader plain"
+      }
+    },
+    "answer": "D",
+    "explanation": {
+      "id": "Kipas aluvial terbentuk saat aliran keluar dari lembah curam ke dataran, melambat, lalu mengendapkan sedimen berbentuk kipas.",
+      "en": "An alluvial fan forms when flow leaves a steep valley for a plain, slows, and deposits fan-shaped sediment."
+    }
   }
 ]
