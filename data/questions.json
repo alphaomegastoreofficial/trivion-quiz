@@ -32268,8 +32268,8 @@
     },
     "options": {
       "A": {
-        "id": "Respons jumlah diminta terhadap perubahan harga",
-        "en": "How quantity demanded responds to a price change"
+        "id": "Tingkat pajak perusahaan",
+        "en": "The corporate tax rate"
       },
       "B": {
         "id": "Perubahan biaya produksi",
@@ -32280,11 +32280,11 @@
         "en": "The amount of money in circulation"
       },
       "D": {
-        "id": "Tingkat pajak perusahaan",
-        "en": "The corporate tax rate"
+        "id": "Respons jumlah diminta terhadap perubahan harga",
+        "en": "How quantity demanded responds to a price change"
       }
     },
-    "answer": "A",
+    "answer": "D",
     "explanation": {
       "id": "Elastisitas harga permintaan mengukur seberapa besar jumlah yang diminta berubah ketika harga berubah.",
       "en": "Price elasticity of demand measures how much quantity demanded changes when price changes."
@@ -32304,19 +32304,19 @@
         "en": "Increase it"
       },
       "B": {
-        "id": "Menurunkannya",
-        "en": "Decrease it"
+        "id": "Tidak pernah mengubahnya",
+        "en": "Never change it"
       },
       "C": {
         "id": "Selalu membuatnya nol",
         "en": "Always make it zero"
       },
       "D": {
-        "id": "Tidak pernah mengubahnya",
-        "en": "Never change it"
+        "id": "Menurunkannya",
+        "en": "Decrease it"
       }
     },
-    "answer": "B",
+    "answer": "D",
     "explanation": {
       "id": "Pada permintaan elastis, persentase penurunan jumlah diminta lebih besar daripada persentase kenaikan harga sehingga penerimaan cenderung turun.",
       "en": "With elastic demand, the percentage fall in quantity demanded exceeds the percentage rise in price, so revenue tends to fall."
@@ -32396,8 +32396,8 @@
     },
     "options": {
       "A": {
-        "id": "Perubahan harga keranjang barang dan jasa konsumsi rumah tangga",
-        "en": "Price changes in a basket of household consumer goods and services"
+        "id": "Produktivitas setiap pekerja",
+        "en": "Each worker's productivity"
       },
       "B": {
         "id": "Jumlah perusahaan baru",
@@ -32408,11 +32408,11 @@
         "en": "A country's total exports"
       },
       "D": {
-        "id": "Produktivitas setiap pekerja",
-        "en": "Each worker's productivity"
+        "id": "Perubahan harga keranjang barang dan jasa konsumsi rumah tangga",
+        "en": "Price changes in a basket of household consumer goods and services"
       }
     },
-    "answer": "A",
+    "answer": "D",
     "explanation": {
       "id": "IHK melacak perubahan harga keranjang barang dan jasa yang mewakili pola konsumsi rumah tangga.",
       "en": "The CPI tracks price changes in a basket of goods and services representative of household consumption."
@@ -32432,19 +32432,19 @@
         "en": "Population only"
       },
       "B": {
-        "id": "Tingkat harga",
-        "en": "The price level"
+        "id": "Nilai tukar harian saja",
+        "en": "Daily exchange rates only"
       },
       "C": {
         "id": "Jumlah perusahaan",
         "en": "The number of firms"
       },
       "D": {
-        "id": "Nilai tukar harian saja",
-        "en": "Daily exchange rates only"
+        "id": "Tingkat harga",
+        "en": "The price level"
       }
     },
-    "answer": "B",
+    "answer": "D",
     "explanation": {
       "id": "PDB riil menggunakan harga konstan atau penyesuaian harga untuk memisahkan perubahan volume produksi dari inflasi.",
       "en": "Real GDP uses constant prices or price adjustments to separate output-volume changes from inflation."
