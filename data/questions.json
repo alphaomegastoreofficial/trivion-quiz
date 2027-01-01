@@ -33857,5 +33857,1605 @@
       "id": "Biaya transaksi mencakup sumber daya untuk menemukan mitra, memperoleh informasi, bernegosiasi, dan menegakkan kesepakatan.",
       "en": "Transaction costs include resources used to find counterparties, obtain information, negotiate, and enforce agreements."
     }
+  },
+  {
+    "id": "SPO-064",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": {
+      "id": "Dalam sepak bola, tendangan yang diberikan kepada tim bertahan ketika bola melewati garis gawang setelah terakhir disentuh penyerang disebut apa?",
+      "en": "What restart is awarded to the defending team when the ball crosses the goal line after last touching an attacker?"
+    },
+    "options": {
+      "A": {
+        "id": "Tendangan gawang",
+        "en": "Goal kick"
+      },
+      "B": {
+        "id": "Tendangan sudut",
+        "en": "Corner kick"
+      },
+      "C": {
+        "id": "Tendangan bebas langsung",
+        "en": "Direct free kick"
+      },
+      "D": {
+        "id": "Lemparan ke dalam",
+        "en": "Throw-in"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Tendangan gawang diberikan kepada tim bertahan dalam kondisi tersebut.",
+      "en": "A goal kick is awarded to the defending team in this situation."
+    }
+  },
+  {
+    "id": "SPO-065",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": {
+      "id": "Dalam bola basket, tembakan yang masuk dari luar garis tiga angka bernilai berapa poin?",
+      "en": "How many points is a successful basketball shot from beyond the three-point line worth?"
+    },
+    "options": {
+      "A": {
+        "id": "1 poin",
+        "en": "1 point"
+      },
+      "B": {
+        "id": "2 poin",
+        "en": "2 points"
+      },
+      "C": {
+        "id": "3 poin",
+        "en": "3 points"
+      },
+      "D": {
+        "id": "4 poin",
+        "en": "4 points"
+      }
+    },
+    "answer": "C",
+    "explanation": {
+      "id": "Tembakan sah dari luar garis tiga angka bernilai tiga poin.",
+      "en": "A successful shot from beyond the three-point line is worth three points."
+    }
+  },
+  {
+    "id": "SPO-066",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": {
+      "id": "Dalam tenis, servis yang tidak tersentuh penerima dan langsung menghasilkan poin disebut apa?",
+      "en": "In tennis, what is a serve that the receiver does not touch and that wins the point immediately called?"
+    },
+    "options": {
+      "A": {
+        "id": "Volley",
+        "en": "Volley"
+      },
+      "B": {
+        "id": "Ace",
+        "en": "Ace"
+      },
+      "C": {
+        "id": "Lob",
+        "en": "Lob"
+      },
+      "D": {
+        "id": "Drop shot",
+        "en": "Drop shot"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Ace adalah servis yang tidak dapat disentuh penerima sehingga server langsung memperoleh poin.",
+      "en": "An ace is a serve the receiver does not touch, giving the server the point."
+    }
+  },
+  {
+    "id": "SPO-067",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": {
+      "id": "Dalam olahraga tinju, apa nama area tempat kedua petinju bertanding?",
+      "en": "What is the name of the area where two boxers compete?"
+    },
+    "options": {
+      "A": {
+        "id": "Velodrom",
+        "en": "Velodrome"
+      },
+      "B": {
+        "id": "Dojo",
+        "en": "Dojo"
+      },
+      "C": {
+        "id": "Ring",
+        "en": "Ring"
+      },
+      "D": {
+        "id": "Matras",
+        "en": "Wrestling mat"
+      }
+    },
+    "answer": "C",
+    "explanation": {
+      "id": "Pertandingan tinju berlangsung di area berpagar tali yang disebut ring.",
+      "en": "A boxing contest takes place in a roped-off area called a ring."
+    }
+  },
+  {
+    "id": "SPO-068",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": {
+      "id": "Dalam golf, istilah par menunjukkan apa?",
+      "en": "In golf, what does the term par indicate?"
+    },
+    "options": {
+      "A": {
+        "id": "Jumlah pukulan acuan untuk menyelesaikan satu lubang",
+        "en": "The benchmark number of strokes for a hole"
+      },
+      "B": {
+        "id": "Pukulan pertama dari tee",
+        "en": "The first shot from the tee"
+      },
+      "C": {
+        "id": "Dua pukulan di bawah acuan",
+        "en": "Two strokes below the benchmark"
+      },
+      "D": {
+        "id": "Bola keluar batas",
+        "en": "A ball out of bounds"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Par adalah jumlah pukulan standar yang ditetapkan untuk menyelesaikan suatu lubang.",
+      "en": "Par is the standard number of strokes assigned to complete a hole."
+    }
+  },
+  {
+    "id": "SPO-069",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": {
+      "id": "Dalam lomba lari, apa arti istilah false start?",
+      "en": "In a running race, what does the term false start mean?"
+    },
+    "options": {
+      "A": {
+        "id": "Atlet mulai sebelum sinyal start sah",
+        "en": "An athlete starts before the valid signal"
+      },
+      "B": {
+        "id": "Atlet terlambat mencapai finis",
+        "en": "An athlete reaches the finish late"
+      },
+      "C": {
+        "id": "Atlet berpindah lintasan setelah finis",
+        "en": "An athlete changes lanes after finishing"
+      },
+      "D": {
+        "id": "Atlet berhenti minum",
+        "en": "An athlete stops to drink"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "False start terjadi ketika atlet memulai sebelum sinyal start yang sah.",
+      "en": "A false start occurs when an athlete begins before the valid start signal."
+    }
+  },
+  {
+    "id": "SPO-070",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": {
+      "id": "Dalam bola voli, pukulan untuk memulai reli disebut apa?",
+      "en": "In volleyball, what is the hit used to begin a rally called?"
+    },
+    "options": {
+      "A": {
+        "id": "Blok",
+        "en": "Block"
+      },
+      "B": {
+        "id": "Servis",
+        "en": "Serve"
+      },
+      "C": {
+        "id": "Set",
+        "en": "Set"
+      },
+      "D": {
+        "id": "Smash",
+        "en": "Spike"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Servis memulai reli dengan mengirim bola melewati net ke area lawan.",
+      "en": "A serve starts the rally by sending the ball over the net."
+    }
+  },
+  {
+    "id": "SPO-071",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": {
+      "id": "Dalam bulu tangkis, benda yang dipukul menggunakan raket disebut apa?",
+      "en": "What is the object struck with a racket in badminton called?"
+    },
+    "options": {
+      "A": {
+        "id": "Bola karet",
+        "en": "Rubber ball"
+      },
+      "B": {
+        "id": "Kok atau shuttlecock",
+        "en": "Shuttlecock"
+      },
+      "C": {
+        "id": "Puck",
+        "en": "Puck"
+      },
+      "D": {
+        "id": "Cakram",
+        "en": "Disc"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Permainan bulu tangkis menggunakan kok atau shuttlecock, bukan bola padat.",
+      "en": "Badminton uses a shuttlecock rather than a solid ball."
+    }
+  },
+  {
+    "id": "SPO-072",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": {
+      "id": "Dalam renang, gaya punggung dilakukan dengan posisi tubuh bagaimana?",
+      "en": "In swimming, what body position is used for the backstroke?"
+    },
+    "options": {
+      "A": {
+        "id": "Telungkup",
+        "en": "Face down"
+      },
+      "B": {
+        "id": "Miring",
+        "en": "On the side"
+      },
+      "C": {
+        "id": "Telentang",
+        "en": "On the back"
+      },
+      "D": {
+        "id": "Berdiri tegak",
+        "en": "Upright"
+      }
+    },
+    "answer": "C",
+    "explanation": {
+      "id": "Pada gaya punggung, perenang bergerak dengan posisi telentang.",
+      "en": "In backstroke, the swimmer moves through the water on their back."
+    }
+  },
+  {
+    "id": "SPO-073",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": {
+      "id": "Dalam olahraga panahan, apa fungsi anak panah?",
+      "en": "What is the function of an arrow in archery?"
+    },
+    "options": {
+      "A": {
+        "id": "Mengukur jarak",
+        "en": "To measure distance"
+      },
+      "B": {
+        "id": "Dilepaskan dari busur menuju sasaran",
+        "en": "To be released from a bow toward a target"
+      },
+      "C": {
+        "id": "Menahan tali busur",
+        "en": "To hold the bowstring"
+      },
+      "D": {
+        "id": "Melindungi lengan",
+        "en": "To protect the arm"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Anak panah ditempatkan pada busur lalu dilepaskan menuju sasaran.",
+      "en": "An arrow is placed on the bow and released toward the target."
+    }
+  },
+  {
+    "id": "SPO-074",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": {
+      "id": "Dalam sepak bola, apa nama area tempat penjaga gawang memiliki hak khusus menggunakan tangan?",
+      "en": "In football, what is the area where the goalkeeper has special permission to handle the ball called?"
+    },
+    "options": {
+      "A": {
+        "id": "Lingkaran tengah",
+        "en": "Centre circle"
+      },
+      "B": {
+        "id": "Daerah penalti",
+        "en": "Penalty area"
+      },
+      "C": {
+        "id": "Area teknis",
+        "en": "Technical area"
+      },
+      "D": {
+        "id": "Garis tengah",
+        "en": "Halfway line"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Penjaga gawang dapat menggunakan tangan di daerah penalti timnya, sesuai batasan aturan.",
+      "en": "The goalkeeper may handle the ball inside their own penalty area, subject to the rules."
+    }
+  },
+  {
+    "id": "SPO-075",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": {
+      "id": "Dalam atletik, nomor lompat jauh bertujuan mencapai apa?",
+      "en": "What is the objective of the long-jump event in athletics?"
+    },
+    "options": {
+      "A": {
+        "id": "Jarak horizontal sejauh mungkin",
+        "en": "The greatest possible horizontal distance"
+      },
+      "B": {
+        "id": "Melewati mistar setinggi mungkin",
+        "en": "Clear the highest possible bar"
+      },
+      "C": {
+        "id": "Waktu terlama di udara",
+        "en": "The longest time in the air"
+      },
+      "D": {
+        "id": "Putaran terbanyak",
+        "en": "The most rotations"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Hasil lompat jauh diukur dari garis tolakan ke bekas pendaratan terdekat.",
+      "en": "The long jump is measured from the take-off line to the nearest landing mark."
+    }
+  },
+  {
+    "id": "SPO-076",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": {
+      "id": "Dalam olahraga dayung, alat utama untuk menggerakkan perahu disebut apa?",
+      "en": "What is the main implement used to propel a rowing boat called?"
+    },
+    "options": {
+      "A": {
+        "id": "Tongkat estafet",
+        "en": "Relay baton"
+      },
+      "B": {
+        "id": "Dayung",
+        "en": "Oar"
+      },
+      "C": {
+        "id": "Raket",
+        "en": "Racket"
+      },
+      "D": {
+        "id": "Tongkat hoki",
+        "en": "Hockey stick"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Atlet menggunakan dayung untuk menghasilkan dorongan yang menggerakkan perahu.",
+      "en": "Athletes use oars to propel the boat through the water."
+    }
+  },
+  {
+    "id": "SPO-077",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": {
+      "id": "Dalam olahraga kriket, alat yang digunakan batter untuk memukul bola disebut apa?",
+      "en": "In cricket, what is the implement used by the batter to hit the ball called?"
+    },
+    "options": {
+      "A": {
+        "id": "Bat",
+        "en": "Bat"
+      },
+      "B": {
+        "id": "Stick",
+        "en": "Stick"
+      },
+      "C": {
+        "id": "Club",
+        "en": "Club"
+      },
+      "D": {
+        "id": "Racket",
+        "en": "Racket"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Pemukul kriket menggunakan bat yang bentuknya berbeda dari raket.",
+      "en": "A cricket batter uses a bat, which differs in shape from a racket."
+    }
+  },
+  {
+    "id": "SPO-078",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": {
+      "id": "Dalam olahraga judo, pakaian tradisional untuk latihan dan pertandingan disebut apa?",
+      "en": "What is the traditional uniform worn in judo training and competition called?"
+    },
+    "options": {
+      "A": {
+        "id": "Judogi",
+        "en": "Judogi"
+      },
+      "B": {
+        "id": "Singlet",
+        "en": "Singlet"
+      },
+      "C": {
+        "id": "Baju renang",
+        "en": "Swimsuit"
+      },
+      "D": {
+        "id": "Bib",
+        "en": "Bib"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Pakaian judo dikenal sebagai judogi, yang terdiri dari jaket, celana, dan sabuk.",
+      "en": "The judo uniform is called a judogi and consists of a jacket, trousers, and belt."
+    }
+  },
+  {
+    "id": "SPO-079",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": {
+      "id": "Dalam sepak takraw modern, bola permainan umumnya dibuat dari bahan apa?",
+      "en": "What material is commonly used for the ball in modern sepak takraw?"
+    },
+    "options": {
+      "A": {
+        "id": "Busa padat",
+        "en": "Solid foam"
+      },
+      "B": {
+        "id": "Bahan sintetis anyaman",
+        "en": "Woven synthetic material"
+      },
+      "C": {
+        "id": "Kaca",
+        "en": "Glass"
+      },
+      "D": {
+        "id": "Kulit berisi pasir",
+        "en": "Leather filled with sand"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Bola sepak takraw modern umumnya dibuat dari bahan sintetis yang dianyam.",
+      "en": "Modern sepak takraw balls are commonly made from woven synthetic material."
+    }
+  },
+  {
+    "id": "SPO-080",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": {
+      "id": "Dalam panjat tebing nomor lead, apa yang digunakan untuk mengamankan atlet?",
+      "en": "What is used to protect an athlete in lead climbing?"
+    },
+    "options": {
+      "A": {
+        "id": "Tali dan sistem belay",
+        "en": "A rope and belay system"
+      },
+      "B": {
+        "id": "Tongkat estafet",
+        "en": "A relay baton"
+      },
+      "C": {
+        "id": "Pelampung",
+        "en": "A flotation device"
+      },
+      "D": {
+        "id": "Tongkat ski",
+        "en": "A ski pole"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Pada lead climbing, atlet terhubung dengan tali yang dikelola belayer melalui sistem pengaman.",
+      "en": "In lead climbing, the athlete is connected to a rope managed by a belayer."
+    }
+  },
+  {
+    "id": "SPO-081",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": {
+      "id": "Dalam softball, alat yang digunakan pemukul untuk memukul bola disebut apa?",
+      "en": "In softball, what is the implement used by the batter to hit the ball called?"
+    },
+    "options": {
+      "A": {
+        "id": "Bat",
+        "en": "Bat"
+      },
+      "B": {
+        "id": "Paddle",
+        "en": "Paddle"
+      },
+      "C": {
+        "id": "Cue",
+        "en": "Cue"
+      },
+      "D": {
+        "id": "Tongkat golf",
+        "en": "Golf club"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Pemain softball menggunakan bat untuk memukul bola yang dilempar pitcher.",
+      "en": "Softball players use a bat to hit the ball delivered by the pitcher."
+    }
+  },
+  {
+    "id": "SPO-082",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": {
+      "id": "Dalam angkat besi, kategori kompetisi umumnya ditentukan berdasarkan apa?",
+      "en": "In weightlifting, competition categories are generally determined by what?"
+    },
+    "options": {
+      "A": {
+        "id": "Berat badan atlet",
+        "en": "The athlete's body weight"
+      },
+      "B": {
+        "id": "Tinggi penonton",
+        "en": "The spectators' height"
+      },
+      "C": {
+        "id": "Panjang barbel",
+        "en": "The barbell's length"
+      },
+      "D": {
+        "id": "Usia pelatih",
+        "en": "The coach's age"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Atlet angkat besi bertanding dalam kelas berat badan agar kompetisi lebih sebanding.",
+      "en": "Weightlifters compete in bodyweight categories to make competition more comparable."
+    }
+  },
+  {
+    "id": "SPO-083",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": {
+      "id": "Dalam bola basket, pelanggaran travelling terjadi ketika pemain melakukan apa?",
+      "en": "In basketball, what action constitutes a travelling violation?"
+    },
+    "options": {
+      "A": {
+        "id": "Menggerakkan kaki secara ilegal saat menguasai bola tanpa dribble sah",
+        "en": "Illegally moving the feet while holding the ball without a legal dribble"
+      },
+      "B": {
+        "id": "Mengoper kepada rekan",
+        "en": "Passing to a teammate"
+      },
+      "C": {
+        "id": "Melompat untuk menembak",
+        "en": "Jumping to shoot"
+      },
+      "D": {
+        "id": "Menangkap rebound",
+        "en": "Catching a rebound"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Travelling berkaitan dengan gerakan kaki yang tidak sesuai aturan ketika pemain menguasai bola.",
+      "en": "Travelling concerns illegal foot movements while a player controls the ball."
+    }
+  },
+  {
+    "id": "SPO-084",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": {
+      "id": "Menurut aturan FIBA, berapa detik maksimal untuk membawa bola dari backcourt ke frontcourt?",
+      "en": "Under FIBA rules, how many seconds does a team have to move the ball from the backcourt to the frontcourt?"
+    },
+    "options": {
+      "A": {
+        "id": "5 detik",
+        "en": "5 seconds"
+      },
+      "B": {
+        "id": "8 detik",
+        "en": "8 seconds"
+      },
+      "C": {
+        "id": "10 detik",
+        "en": "10 seconds"
+      },
+      "D": {
+        "id": "24 detik",
+        "en": "24 seconds"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Aturan FIBA memberi tim delapan detik untuk membuat bola masuk ke frontcourt.",
+      "en": "FIBA rules give a team eight seconds to cause the ball to enter the frontcourt."
+    }
+  },
+  {
+    "id": "SPO-085",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": {
+      "id": "Dalam sepak bola, lemparan ke dalam diberikan ketika bola sepenuhnya melewati garis mana?",
+      "en": "In football, a throw-in is awarded when the ball wholly crosses which line?"
+    },
+    "options": {
+      "A": {
+        "id": "Garis tengah",
+        "en": "The halfway line"
+      },
+      "B": {
+        "id": "Garis gawang",
+        "en": "The goal line"
+      },
+      "C": {
+        "id": "Garis samping",
+        "en": "The touchline"
+      },
+      "D": {
+        "id": "Garis area penalti",
+        "en": "The penalty-area line"
+      }
+    },
+    "answer": "C",
+    "explanation": {
+      "id": "Lemparan ke dalam diberikan ketika bola sepenuhnya melewati garis samping.",
+      "en": "A throw-in is awarded when the ball wholly crosses the touchline."
+    }
+  },
+  {
+    "id": "SPO-086",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": {
+      "id": "Dalam tolak peluru, bagian tubuh apa yang digunakan untuk mendorong peluru dari dekat leher?",
+      "en": "In shot put, which body part pushes the shot from near the neck?"
+    },
+    "options": {
+      "A": {
+        "id": "Kaki",
+        "en": "The foot"
+      },
+      "B": {
+        "id": "Kepala",
+        "en": "The head"
+      },
+      "C": {
+        "id": "Tangan",
+        "en": "The hand"
+      },
+      "D": {
+        "id": "Siku saja",
+        "en": "The elbow only"
+      }
+    },
+    "answer": "C",
+    "explanation": {
+      "id": "Peluru didorong dengan satu tangan dari dekat leher atau dagu, bukan dilempar seperti bola.",
+      "en": "The shot is put with one hand from near the neck or chin, not thrown like a ball."
+    }
+  },
+  {
+    "id": "SPO-087",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": {
+      "id": "Dalam lompat tinggi, atlet harus melewati apa tanpa menjatuhkannya?",
+      "en": "In the high jump, what must an athlete clear without dislodging it?"
+    },
+    "options": {
+      "A": {
+        "id": "Mistar",
+        "en": "The crossbar"
+      },
+      "B": {
+        "id": "Net",
+        "en": "The net"
+      },
+      "C": {
+        "id": "Garis start",
+        "en": "The starting line"
+      },
+      "D": {
+        "id": "Tongkat estafet",
+        "en": "The relay baton"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Tujuan lompat tinggi adalah melewati mistar yang dinaikkan bertahap tanpa menjatuhkannya.",
+      "en": "The high jump aims to clear a progressively raised crossbar without knocking it down."
+    }
+  },
+  {
+    "id": "SPO-088",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": {
+      "id": "Dalam renang gaya ganti perorangan, gaya pertama yang harus dilakukan adalah apa?",
+      "en": "In an individual medley swimming event, which stroke must be swum first?"
+    },
+    "options": {
+      "A": {
+        "id": "Gaya bebas",
+        "en": "Freestyle"
+      },
+      "B": {
+        "id": "Gaya punggung",
+        "en": "Backstroke"
+      },
+      "C": {
+        "id": "Gaya dada",
+        "en": "Breaststroke"
+      },
+      "D": {
+        "id": "Gaya kupu-kupu",
+        "en": "Butterfly"
+      }
+    },
+    "answer": "D",
+    "explanation": {
+      "id": "Urutan gaya ganti perorangan adalah kupu-kupu, punggung, dada, lalu bebas.",
+      "en": "The individual medley order is butterfly, backstroke, breaststroke, then freestyle."
+    }
+  },
+  {
+    "id": "SPO-089",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": {
+      "id": "Dalam servis tunggal tenis meja, setelah memantul di sisi server, bola harus memantul di mana?",
+      "en": "In a singles table-tennis serve, where must the ball bounce after bouncing on the server's side?"
+    },
+    "options": {
+      "A": {
+        "id": "Di sisi penerima",
+        "en": "On the receiver's side"
+      },
+      "B": {
+        "id": "Di lantai",
+        "en": "On the floor"
+      },
+      "C": {
+        "id": "Di sisi server lagi",
+        "en": "On the server's side again"
+      },
+      "D": {
+        "id": "Di bawah meja",
+        "en": "Under the table"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Dalam servis tunggal, bola harus memantul di sisi server lalu sisi penerima setelah melewati net.",
+      "en": "In a singles serve, the ball must bounce on the server's side and then the receiver's side after passing the net."
+    }
+  },
+  {
+    "id": "SPO-090",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": {
+      "id": "Dalam rugby union, berapa poin yang diberikan untuk tendangan konversi yang berhasil setelah try?",
+      "en": "How many points is a successful conversion kick worth after a try in rugby union?"
+    },
+    "options": {
+      "A": {
+        "id": "1 poin",
+        "en": "1 point"
+      },
+      "B": {
+        "id": "2 poin",
+        "en": "2 points"
+      },
+      "C": {
+        "id": "3 poin",
+        "en": "3 points"
+      },
+      "D": {
+        "id": "5 poin",
+        "en": "5 points"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Tendangan konversi yang berhasil setelah try bernilai dua poin.",
+      "en": "A successful conversion kick after a try is worth two points."
+    }
+  },
+  {
+    "id": "SPO-091",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": {
+      "id": "Apa yang membedakan sculling dari sweep rowing dalam olahraga dayung?",
+      "en": "What distinguishes sculling from sweep rowing?"
+    },
+    "options": {
+      "A": {
+        "id": "Sculling memakai dua dayung per pendayung, sweep memakai satu",
+        "en": "Sculling uses two oars per rower, sweep uses one"
+      },
+      "B": {
+        "id": "Sculling tanpa dayung",
+        "en": "Sculling uses no oars"
+      },
+      "C": {
+        "id": "Sweep selalu dilakukan sendiri",
+        "en": "Sweep is always solo"
+      },
+      "D": {
+        "id": "Sweep memakai layar",
+        "en": "Sweep uses a sail"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Pada sculling setiap pendayung memegang dua dayung; pada sweep setiap pendayung menggunakan satu.",
+      "en": "In sculling each rower uses two oars; in sweep each rower uses one."
+    }
+  },
+  {
+    "id": "SPO-092",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": {
+      "id": "Dalam judo, apa yang ditunjukkan oleh nilai waza-ari?",
+      "en": "In judo, what does a waza-ari score indicate?"
+    },
+    "options": {
+      "A": {
+        "id": "Nilai teknik yang belum memenuhi kriteria ippon",
+        "en": "A technique score below ippon criteria"
+      },
+      "B": {
+        "id": "Peringatan seragam",
+        "en": "A uniform warning"
+      },
+      "C": {
+        "id": "Waktu istirahat",
+        "en": "A rest period"
+      },
+      "D": {
+        "id": "Pelanggaran batas matras",
+        "en": "A mat-boundary violation"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Waza-ari adalah nilai teknik di bawah ippon; dua waza-ari dapat menghasilkan ippon menurut aturan.",
+      "en": "Waza-ari is a score below ippon; two waza-ari can result in ippon under the rules."
+    }
+  },
+  {
+    "id": "SPO-093",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": {
+      "id": "Dalam senam artistik, floor exercise dilakukan di atas permukaan apa?",
+      "en": "In artistic gymnastics, what surface is used for the floor exercise?"
+    },
+    "options": {
+      "A": {
+        "id": "Lintasan lari",
+        "en": "A running track"
+      },
+      "B": {
+        "id": "Lantai pegas khusus",
+        "en": "A specialised sprung floor"
+      },
+      "C": {
+        "id": "Meja lompat",
+        "en": "A vaulting table"
+      },
+      "D": {
+        "id": "Balok keseimbangan",
+        "en": "A balance beam"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Floor exercise dilakukan di area lantai khusus dengan karakteristik pegas.",
+      "en": "The floor exercise is performed on a specialised sprung surface."
+    }
+  },
+  {
+    "id": "SPO-094",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": {
+      "id": "Dalam balap sepeda jalan raya, apa arti drafting?",
+      "en": "In road cycling, what does drafting mean?"
+    },
+    "options": {
+      "A": {
+        "id": "Bersepeda di belakang atlet lain untuk mengurangi hambatan udara",
+        "en": "Riding behind another cyclist to reduce air resistance"
+      },
+      "B": {
+        "id": "Mengganti ban saat lomba",
+        "en": "Changing a tyre during a race"
+      },
+      "C": {
+        "id": "Mengayuh hanya sambil berdiri",
+        "en": "Pedalling only while standing"
+      },
+      "D": {
+        "id": "Mengukur waktu",
+        "en": "Measuring time"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Drafting memanfaatkan perlindungan aerodinamis dari pesepeda di depan untuk mengurangi hambatan udara.",
+      "en": "Drafting uses the aerodynamic shelter of a cyclist ahead to reduce air resistance."
+    }
+  },
+  {
+    "id": "SPO-095",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": {
+      "id": "Dalam sepak bola, berapa jarak titik penalti dari garis gawang?",
+      "en": "In football, how far is the penalty mark from the goal line?"
+    },
+    "options": {
+      "A": {
+        "id": "9 meter",
+        "en": "9 metres"
+      },
+      "B": {
+        "id": "10 meter",
+        "en": "10 metres"
+      },
+      "C": {
+        "id": "11 meter",
+        "en": "11 metres"
+      },
+      "D": {
+        "id": "12 meter",
+        "en": "12 metres"
+      }
+    },
+    "answer": "C",
+    "explanation": {
+      "id": "Titik penalti berada 11 meter atau 12 yard dari garis gawang.",
+      "en": "The penalty mark is 11 metres, or 12 yards, from the goal line."
+    }
+  },
+  {
+    "id": "SPO-096",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": {
+      "id": "Dalam panahan target, bagaimana nilai skor berubah dari cincin luar menuju pusat sasaran?",
+      "en": "In target archery, how do scores change from the outer rings toward the centre?"
+    },
+    "options": {
+      "A": {
+        "id": "Semakin rendah",
+        "en": "They decrease"
+      },
+      "B": {
+        "id": "Tetap sama",
+        "en": "They remain the same"
+      },
+      "C": {
+        "id": "Semakin tinggi",
+        "en": "They increase"
+      },
+      "D": {
+        "id": "Tidak bernilai",
+        "en": "They have no score"
+      }
+    },
+    "answer": "C",
+    "explanation": {
+      "id": "Pada target standar, nilai poin meningkat ketika anak panah mengenai zona yang lebih dekat ke pusat.",
+      "en": "On a standard target, the score increases as an arrow lands closer to the centre."
+    }
+  },
+  {
+    "id": "SPO-097",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": {
+      "id": "Dalam taekwondo, apa nama tendangan belakang yang dilakukan dengan memutar tubuh dan mengarahkan tumit?",
+      "en": "In taekwondo, what is the back kick performed by turning the body and driving the heel called?"
+    },
+    "options": {
+      "A": {
+        "id": "Ap chagi",
+        "en": "Ap chagi"
+      },
+      "B": {
+        "id": "Dollyo chagi",
+        "en": "Dollyo chagi"
+      },
+      "C": {
+        "id": "Dwi chagi",
+        "en": "Dwi chagi"
+      },
+      "D": {
+        "id": "Neryo chagi",
+        "en": "Neryo chagi"
+      }
+    },
+    "answer": "C",
+    "explanation": {
+      "id": "Dwi chagi adalah tendangan belakang dengan putaran tubuh dan dorongan tumit ke sasaran.",
+      "en": "Dwi chagi is a back kick using body rotation and a heel strike toward the target."
+    }
+  },
+  {
+    "id": "SPO-098",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": {
+      "id": "Dalam windsurfing, alat apa yang menangkap tenaga angin untuk menggerakkan papan?",
+      "en": "In windsurfing, what captures wind power to propel the board?"
+    },
+    "options": {
+      "A": {
+        "id": "Layar pada tiang",
+        "en": "A sail on a mast"
+      },
+      "B": {
+        "id": "Dayung ganda",
+        "en": "A double paddle"
+      },
+      "C": {
+        "id": "Roda gigi",
+        "en": "A gear wheel"
+      },
+      "D": {
+        "id": "Tali estafet",
+        "en": "A relay cord"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Windsurfing menggunakan layar yang dipasang pada tiang dan terhubung ke papan.",
+      "en": "Windsurfing uses a sail mounted on a mast and connected to the board."
+    }
+  },
+  {
+    "id": "SPO-099",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": {
+      "id": "Dalam hoki lapangan, bagian stik mana yang umumnya boleh digunakan pemain untuk memainkan bola?",
+      "en": "In field hockey, which part of the stick may players generally use to play the ball?"
+    },
+    "options": {
+      "A": {
+        "id": "Sisi datar kepala stik",
+        "en": "The flat side of the stick head"
+      },
+      "B": {
+        "id": "Kedua sisi secara bebas",
+        "en": "Both sides freely"
+      },
+      "C": {
+        "id": "Ujung pegangan",
+        "en": "The end of the handle"
+      },
+      "D": {
+        "id": "Bagian tengah batang",
+        "en": "The middle of the shaft"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Aturan hoki lapangan membatasi permainan bola dengan sisi datar kepala stik.",
+      "en": "Field-hockey rules restrict play to the flat side of the stick head."
+    }
+  },
+  {
+    "id": "SPO-100",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": {
+      "id": "Dalam bisbol, apa yang dimaksud strikeout?",
+      "en": "In baseball, what is a strikeout?"
+    },
+    "options": {
+      "A": {
+        "id": "Pemukul out setelah memperoleh tiga strike sesuai aturan",
+        "en": "A batter is out after three strikes under the rules"
+      },
+      "B": {
+        "id": "Pelari mencapai home plate",
+        "en": "A runner reaches home plate"
+      },
+      "C": {
+        "id": "Pitcher melempar keluar lapangan",
+        "en": "The pitcher throws out of the field"
+      },
+      "D": {
+        "id": "Tim mencetak empat run",
+        "en": "A team scores four runs"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Strikeout terjadi ketika pemukul dinyatakan out setelah tiga strike, sesuai ketentuan permainan.",
+      "en": "A strikeout occurs when a batter is out after three strikes, subject to game rules."
+    }
+  },
+  {
+    "id": "SPO-101",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": {
+      "id": "Dalam kriket, apa nama area tengah tempat bowler mengirim bola kepada batter?",
+      "en": "In cricket, what is the central area where the bowler delivers the ball to the batter called?"
+    },
+    "options": {
+      "A": {
+        "id": "Pitch",
+        "en": "Pitch"
+      },
+      "B": {
+        "id": "Crease",
+        "en": "Crease"
+      },
+      "C": {
+        "id": "Boundary",
+        "en": "Boundary"
+      },
+      "D": {
+        "id": "Dugout",
+        "en": "Dugout"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Pitch adalah area tengah tempat berlangsungnya sebagian besar aksi bowler dan batter.",
+      "en": "The pitch is the central area where most bowler-and-batter action takes place."
+    }
+  },
+  {
+    "id": "SPO-102",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": {
+      "id": "Dalam anggar nomor épée, bagian tubuh mana yang menjadi sasaran sah?",
+      "en": "In épée fencing, which body area is a valid target?"
+    },
+    "options": {
+      "A": {
+        "id": "Kepala saja",
+        "en": "Head only"
+      },
+      "B": {
+        "id": "Seluruh tubuh",
+        "en": "The entire body"
+      },
+      "C": {
+        "id": "Batang tubuh saja",
+        "en": "Torso only"
+      },
+      "D": {
+        "id": "Lengan saja",
+        "en": "Arms only"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Pada épée, seluruh tubuh lawan termasuk area sasaran yang sah.",
+      "en": "In épée, the opponent's entire body is a valid target area."
+    }
+  },
+  {
+    "id": "SPO-103",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": {
+      "id": "Apa fungsi utama bendera kotak-kotak hitam-putih dalam balap motor?",
+      "en": "What is the main function of the black-and-white chequered flag in motor racing?"
+    },
+    "options": {
+      "A": {
+        "id": "Menandakan sesi atau balapan berakhir",
+        "en": "To signal the session or race has finished"
+      },
+      "B": {
+        "id": "Meminta pembalap masuk pit",
+        "en": "To tell a rider to enter the pits"
+      },
+      "C": {
+        "id": "Menandakan lintasan licin",
+        "en": "To indicate a slippery track"
+      },
+      "D": {
+        "id": "Memulai pemanasan",
+        "en": "To begin the warm-up lap"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Bendera kotak-kotak menandai akhir sesi atau balapan.",
+      "en": "The chequered flag signals the end of a session or race."
+    }
+  },
+  {
+    "id": "SPO-104",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": {
+      "id": "Dalam kano sprint, bagaimana posisi atlet dan jenis dayung yang digunakan?",
+      "en": "In sprint canoe, what position does the athlete use and what type of paddle is used?"
+    },
+    "options": {
+      "A": {
+        "id": "Berlutut dan memakai dayung satu bilah",
+        "en": "Kneeling and using a single-bladed paddle"
+      },
+      "B": {
+        "id": "Duduk dan memakai dayung dua bilah",
+        "en": "Sitting and using a double-bladed paddle"
+      },
+      "C": {
+        "id": "Berdiri dengan layar",
+        "en": "Standing with a sail"
+      },
+      "D": {
+        "id": "Telentang di perahu",
+        "en": "Lying on the boat"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Dalam kano sprint, atlet berlutut dan menggunakan dayung satu bilah; kayak menggunakan posisi duduk dan dayung dua bilah.",
+      "en": "In sprint canoe, athletes kneel and use a single-bladed paddle; kayak uses a seated position and double-bladed paddle."
+    }
+  },
+  {
+    "id": "SPO-105",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": {
+      "id": "Dalam bola tangan, kapan lemparan tujuh meter diberikan?",
+      "en": "In handball, when is a seven-metre throw awarded?"
+    },
+    "options": {
+      "A": {
+        "id": "Ketika peluang jelas mencetak gol digagalkan secara tidak sah",
+        "en": "When a clear scoring chance is illegally prevented"
+      },
+      "B": {
+        "id": "Pada setiap lemparan awal",
+        "en": "At every throw-off"
+      },
+      "C": {
+        "id": "Untuk lemparan ke dalam",
+        "en": "For every throw-in"
+      },
+      "D": {
+        "id": "Saat bola keluar di garis samping",
+        "en": "When the ball leaves at the sideline"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Lemparan tujuh meter diberikan ketika peluang jelas untuk mencetak gol digagalkan secara tidak sah.",
+      "en": "A seven-metre throw is awarded when a clear chance to score is illegally prevented."
+    }
+  },
+  {
+    "id": "SPO-106",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": {
+      "id": "Dalam seluncur indah, apa yang dinilai juri selain elemen teknis?",
+      "en": "In figure skating, what do judges assess in addition to technical elements?"
+    },
+    "options": {
+      "A": {
+        "id": "Komponen program seperti keterampilan meluncur dan presentasi",
+        "en": "Program components such as skating skills and presentation"
+      },
+      "B": {
+        "id": "Jumlah penonton saja",
+        "en": "Audience size only"
+      },
+      "C": {
+        "id": "Harga sepatu",
+        "en": "Skate cost"
+      },
+      "D": {
+        "id": "Warna kostum saja",
+        "en": "Costume colour only"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Penilaian mencakup elemen teknis dan komponen program, termasuk keterampilan meluncur serta presentasi.",
+      "en": "Scoring includes technical elements and program components, including skating skills and presentation."
+    }
+  },
+  {
+    "id": "SPO-107",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": {
+      "id": "Dalam triatlon standar, apa urutan tiga disiplin yang dilakukan atlet?",
+      "en": "In a standard triathlon, what is the order of the three disciplines?"
+    },
+    "options": {
+      "A": {
+        "id": "Lari, renang, sepeda",
+        "en": "Run, swim, cycle"
+      },
+      "B": {
+        "id": "Renang, sepeda, lari",
+        "en": "Swim, cycle, run"
+      },
+      "C": {
+        "id": "Sepeda, lari, renang",
+        "en": "Cycle, run, swim"
+      },
+      "D": {
+        "id": "Renang, lari, sepeda",
+        "en": "Swim, run, cycle"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Triatlon dimulai dengan renang, dilanjutkan bersepeda, dan diakhiri lari.",
+      "en": "A triathlon begins with swimming, continues with cycling, and finishes with running."
+    }
+  },
+  {
+    "id": "SPO-108",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": {
+      "id": "Dalam squash, dinding mana yang wajib terkena bola pada pukulan sah?",
+      "en": "In squash, which wall must the ball hit for a valid shot?"
+    },
+    "options": {
+      "A": {
+        "id": "Dinding depan",
+        "en": "The front wall"
+      },
+      "B": {
+        "id": "Dinding belakang saja",
+        "en": "The back wall only"
+      },
+      "C": {
+        "id": "Langit-langit",
+        "en": "The ceiling"
+      },
+      "D": {
+        "id": "Dinding samping saja",
+        "en": "A side wall only"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Pukulan sah harus mengenai dinding depan di atas tin dan di bawah garis out.",
+      "en": "A valid shot must hit the front wall above the tin and below the out line."
+    }
+  },
+  {
+    "id": "SPO-109",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": {
+      "id": "Dalam sepak bola Amerika, berapa down yang biasanya diberikan untuk memperoleh setidaknya 10 yard?",
+      "en": "In American football, how many downs does a team usually have to gain at least 10 yards?"
+    },
+    "options": {
+      "A": {
+        "id": "2",
+        "en": "2"
+      },
+      "B": {
+        "id": "3",
+        "en": "3"
+      },
+      "C": {
+        "id": "4",
+        "en": "4"
+      },
+      "D": {
+        "id": "5",
+        "en": "5"
+      }
+    },
+    "answer": "C",
+    "explanation": {
+      "id": "Tim penyerang biasanya memiliki empat down untuk maju setidaknya 10 yard.",
+      "en": "The offense usually has four downs to advance at least 10 yards."
+    }
+  },
+  {
+    "id": "SPO-110",
+    "category": "sports",
+    "difficulty": "hard",
+    "question": {
+      "id": "Dalam dasalomba putra senior, setelah nomor 100 meter pada hari pertama, nomor berikutnya adalah apa?",
+      "en": "In the senior men's decathlon, which event follows the 100 metres on day one?"
+    },
+    "options": {
+      "A": {
+        "id": "Lompat jauh",
+        "en": "Long jump"
+      },
+      "B": {
+        "id": "Tolak peluru",
+        "en": "Shot put"
+      },
+      "C": {
+        "id": "Lompat tinggi",
+        "en": "High jump"
+      },
+      "D": {
+        "id": "Lari 400 meter",
+        "en": "400 metres"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Urutan hari pertama adalah 100 m, lompat jauh, tolak peluru, lompat tinggi, lalu 400 m.",
+      "en": "The first day is 100 m, long jump, shot put, high jump, then 400 m."
+    }
+  },
+  {
+    "id": "SPO-111",
+    "category": "sports",
+    "difficulty": "hard",
+    "question": {
+      "id": "Dalam angkat besi Olimpiade, apa yang dilakukan atlet pada gerakan snatch?",
+      "en": "What does an athlete do in the snatch in Olympic weightlifting?"
+    },
+    "options": {
+      "A": {
+        "id": "Mengangkat barbel dari lantai ke atas kepala dalam satu gerakan",
+        "en": "Lift the barbell from floor to overhead in one movement"
+      },
+      "B": {
+        "id": "Mengangkat ke bahu lalu berhenti",
+        "en": "Lift to shoulders and pause"
+      },
+      "C": {
+        "id": "Mengangkat hanya sampai pinggang",
+        "en": "Lift only to waist"
+      },
+      "D": {
+        "id": "Mendorong dari posisi duduk",
+        "en": "Push from a seated position"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Snatch adalah angkatan satu gerakan dari lantai ke posisi overhead, berbeda dari clean and jerk yang memiliki dua fase.",
+      "en": "The snatch is a one-motion lift from the floor to overhead, unlike the two-phase clean and jerk."
+    }
+  },
+  {
+    "id": "SPO-112",
+    "category": "sports",
+    "difficulty": "hard",
+    "question": {
+      "id": "Dalam panjat tebing kompetitif, apa ciri utama format boulder?",
+      "en": "What is the main feature of the bouldering format in competitive climbing?"
+    },
+    "options": {
+      "A": {
+        "id": "Rute pendek pada dinding rendah tanpa tali, dengan matras pelindung",
+        "en": "Short problems on low walls without ropes, with protective mats"
+      },
+      "B": {
+        "id": "Tebing tinggi dengan tali lead",
+        "en": "A high wall with a lead rope"
+      },
+      "C": {
+        "id": "Pendakian gunung jarak jauh",
+        "en": "A long mountain hike"
+      },
+      "D": {
+        "id": "Memanjat tangga mekanis",
+        "en": "Climbing a mechanical ladder"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Boulder terdiri dari problem pendek pada dinding rendah tanpa tali, dengan matras untuk mengurangi risiko jatuh.",
+      "en": "Bouldering consists of short problems on low walls without ropes, with mats to reduce fall risk."
+    }
+  },
+  {
+    "id": "SPO-113",
+    "category": "sports",
+    "difficulty": "hard",
+    "question": {
+      "id": "Pada nomor rifle 10 meter dalam olahraga menembak, berapa jarak garis tembak ke sasaran?",
+      "en": "In the 10-metre rifle shooting event, what is the distance from the firing line to the target?"
+    },
+    "options": {
+      "A": {
+        "id": "5 meter",
+        "en": "5 metres"
+      },
+      "B": {
+        "id": "10 meter",
+        "en": "10 metres"
+      },
+      "C": {
+        "id": "15 meter",
+        "en": "15 metres"
+      },
+      "D": {
+        "id": "25 meter",
+        "en": "25 metres"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Nomor rifle 10 meter menggunakan jarak tembak resmi 10 meter.",
+      "en": "The 10-metre rifle event uses an official shooting distance of 10 metres."
+    }
   }
 ]
