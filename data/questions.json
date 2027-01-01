@@ -34119,31 +34119,31 @@
     "category": "sports",
     "difficulty": "easy",
     "question": {
-      "id": "Dalam renang, gaya punggung dilakukan dengan posisi tubuh bagaimana?",
-      "en": "In swimming, what body position is used for the backstroke?"
+      "id": "Dalam hoki es, apa nama cakram keras yang dipukul pemain menggunakan stik?",
+      "en": "In ice hockey, what is the hard disc that players strike with their sticks called?"
     },
     "options": {
       "A": {
-        "id": "Telentang",
-        "en": "On the back"
+        "id": "Puck",
+        "en": "Puck"
       },
       "B": {
-        "id": "Telungkup",
-        "en": "Face down"
+        "id": "Kok",
+        "en": "Shuttlecock"
       },
       "C": {
-        "id": "Miring",
-        "en": "On the side"
+        "id": "Bola tenis",
+        "en": "Tennis ball"
       },
       "D": {
-        "id": "Berdiri tegak",
-        "en": "Upright"
+        "id": "Bola rugby",
+        "en": "Rugby ball"
       }
     },
     "answer": "A",
     "explanation": {
-      "id": "Pada gaya punggung, perenang bergerak dengan posisi telentang.",
-      "en": "In backstroke, the swimmer moves through the water on their back."
+      "id": "Hoki es dimainkan menggunakan puck, yaitu cakram keras yang digerakkan dengan stik menuju gawang lawan.",
+      "en": "Ice hockey is played with a puck, a hard disc moved with sticks toward the opposing goal."
     }
   },
   {
@@ -34151,31 +34151,31 @@
     "category": "sports",
     "difficulty": "easy",
     "question": {
-      "id": "Dalam olahraga panahan, apa fungsi anak panah?",
-      "en": "What is the function of an arrow in archery?"
+      "id": "Dalam olahraga curling, apa fungsi utama pemain menyapu permukaan es di depan batu yang meluncur?",
+      "en": "In curling, what is the main purpose of sweeping the ice in front of a moving stone?"
     },
     "options": {
       "A": {
-        "id": "Mengukur jarak",
-        "en": "To measure distance"
+        "id": "Mengubah berat batu",
+        "en": "To change the stone's weight"
       },
       "B": {
-        "id": "Menahan tali busur",
-        "en": "To hold the bowstring"
+        "id": "Menghentikan batu seketika",
+        "en": "To stop the stone immediately"
       },
       "C": {
-        "id": "Dilepaskan dari busur menuju sasaran",
-        "en": "To be released from a bow toward a target"
+        "id": "Mengurangi gesekan agar batu dapat meluncur lebih jauh atau lurus",
+        "en": "To reduce friction so the stone can travel farther or straighter"
       },
       "D": {
-        "id": "Melindungi lengan",
-        "en": "To protect the arm"
+        "id": "Mengangkat batu dari es",
+        "en": "To lift the stone off the ice"
       }
     },
     "answer": "C",
     "explanation": {
-      "id": "Anak panah ditempatkan pada busur lalu dilepaskan menuju sasaran.",
-      "en": "An arrow is placed on the bow and released toward the target."
+      "id": "Penyapuan menghangatkan dan membersihkan lapisan es tipis di jalur batu sehingga gesekan berkurang dan lintasannya dapat dipengaruhi.",
+      "en": "Sweeping warms and clears a thin layer of ice along the stone's path, reducing friction and influencing its travel."
     }
   },
   {
@@ -34631,31 +34631,31 @@
     "category": "sports",
     "difficulty": "medium",
     "question": {
-      "id": "Dalam renang gaya ganti perorangan, gaya pertama yang harus dilakukan adalah apa?",
-      "en": "In an individual medley swimming event, which stroke must be swum first?"
+      "id": "Dalam renang gaya bebas, apa yang dimaksud dengan flip turn?",
+      "en": "In freestyle swimming, what is a flip turn?"
     },
     "options": {
       "A": {
-        "id": "Gaya bebas",
-        "en": "Freestyle"
+        "id": "Pergantian gaya dari bebas ke dada",
+        "en": "Changing from freestyle to breaststroke"
       },
       "B": {
-        "id": "Gaya kupu-kupu",
-        "en": "Butterfly"
+        "id": "Gerakan berputar ke depan di dekat dinding lalu menolak untuk kembali berenang",
+        "en": "A forward somersault near the wall followed by a push-off to resume swimming"
       },
       "C": {
-        "id": "Gaya punggung",
-        "en": "Backstroke"
+        "id": "Melompat dari balok start",
+        "en": "Jumping from the starting block"
       },
       "D": {
-        "id": "Gaya dada",
-        "en": "Breaststroke"
+        "id": "Mengapung telentang saat istirahat",
+        "en": "Floating on the back to rest"
       }
     },
     "answer": "B",
     "explanation": {
-      "id": "Urutan gaya ganti perorangan adalah kupu-kupu, punggung, dada, lalu bebas.",
-      "en": "The individual medley order is butterfly, backstroke, breaststroke, then freestyle."
+      "id": "Flip turn adalah teknik berbalik dengan salto ke depan di dekat dinding kolam, kemudian kaki menolak dinding untuk memulai lintasan berikutnya.",
+      "en": "A flip turn is a forward somersault near the pool wall, followed by a push-off from the wall to begin the next length."
     }
   },
   {
@@ -34695,31 +34695,31 @@
     "category": "sports",
     "difficulty": "medium",
     "question": {
-      "id": "Dalam rugby union, berapa poin yang diberikan untuk tendangan konversi yang berhasil setelah try?",
-      "en": "How many points is a successful conversion kick worth after a try in rugby union?"
+      "id": "Dalam rugby union, apa yang dimaksud dengan line-out?",
+      "en": "In rugby union, what is a line-out?"
     },
     "options": {
       "A": {
-        "id": "1 poin",
-        "en": "1 point"
+        "id": "Tendangan untuk memulai babak",
+        "en": "A kick to start a half"
       },
       "B": {
-        "id": "3 poin",
-        "en": "3 points"
+        "id": "Pelanggaran karena menjatuhkan bola",
+        "en": "An offence for dropping the ball"
       },
       "C": {
-        "id": "5 poin",
-        "en": "5 points"
+        "id": "Cara mencetak try dari luar garis gawang",
+        "en": "A way to score a try from outside the goal line"
       },
       "D": {
-        "id": "2 poin",
-        "en": "2 points"
+        "id": "Restart ketika bola keluar ke touch, dengan pemain berbaris untuk memperebutkan lemparan ke dalam",
+        "en": "A restart after the ball goes into touch, with players lining up to contest the throw"
       }
     },
     "answer": "D",
     "explanation": {
-      "id": "Tendangan konversi yang berhasil setelah try bernilai dua poin.",
-      "en": "A successful conversion kick after a try is worth two points."
+      "id": "Line-out memulai kembali permainan setelah bola keluar ke touch; kedua tim membentuk barisan dan berusaha memenangkan lemparan ke dalam.",
+      "en": "A line-out restarts play after the ball goes into touch; both teams form lines and compete for the throw."
     }
   },
   {
