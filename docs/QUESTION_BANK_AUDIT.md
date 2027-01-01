@@ -2,8 +2,8 @@
 
 Audit date: 2027-01-01  
 Branch: `feature/trivion-playstore-release`  
-Question bank commit: `cb558452b5a0a3c3c4e6e2fe8a870134bfa11f79`  
-Question bank blob SHA: `1d83a69030280570be50c0038c66f1db4ffc4e5d`
+Question bank commit: `bd374e96dd8d99bf63a28236ab1db21565b958e0`  
+Question bank blob SHA: `65146c1dc2f9a62b5dd470d97dc7d9698c421a95`
 
 ## Target
 
@@ -23,12 +23,24 @@ The release target is exactly 800 questions in each of 11 categories (8,800 tota
 | Culture | 113 | 800 | 687 |
 | Sports | 63 | 800 | 737 |
 | Trivia | 73 | 800 | 727 |
-| Economics | 63 | 800 | 737 |
-| **Total** | **971** | **8,800** | **7,829** |
+| Economics | 113 | 800 | 687 |
+| **Total** | **1,021** | **8,800** | **7,779** |
 
-Culture was selected for this production batch because it was tied for the lowest category count (63). The batch adds 50 questions, taking Culture to 113. Sports and Economics remain at 63 each and should be prioritised in subsequent balanced production, subject to content-quality review.
+Culture was selected for the previous production batch because it was tied for the lowest category count (63). That batch added 50 questions, taking Culture to 113. Sports remains at 63 and is the next underfilled category to audit and prioritise. Economics has now reached 113 after quality remediation and a new batch.
 
 ## Latest production batch
+
+### Economics batch — 2027-01-01
+
+- Added exactly 50 new Economics questions, IDs `ECO-064` through `ECO-113`.
+- Total bank after commit: 1,021 questions; Economics: 113/800.
+- New batch difficulty: 10 easy, 33 medium, 7 hard.
+- Answer-key distribution: A=13, B=13, C=12, D=12.
+- All new records contain bilingual question text, four independently written bilingual options, one answer key, and bilingual explanations.
+- Existing Economics records `ECO-045`, `ECO-047`, `ECO-048`, `ECO-050`–`ECO-054`, `ECO-056`–`ECO-058` were corrected for content overlap and/or English option fields copied from Indonesian. `ECO-045` was revised again to distinguish disinflation from deflation after an exact English prompt collision was detected.
+- Production commit: `e1f72a9c535cfde7154c9535f4a523be3bbc3d54`; final balancing commit: `bd374e96dd8d99bf63a28236ab1db21565b958e0`.
+- Re-fetched verification: 1,021 records, 1,021 unique IDs, 50 records in the new batch, and no structural or exact question-text duplicate errors.
+
 
 - Category: Culture (`culture`)
 - Added: exactly 50 new questions
@@ -83,13 +95,15 @@ The repository validator detects exact duplicate question text but does not dete
 
 ## CI status
 
-The question-bank commit triggered the following GitHub Actions workflows:
+The latest question-bank balancing commit triggered the following GitHub Actions workflows:
 
-- Validate TRIVION Question Bank — run #104, queued at the latest check.
-- TRIVION Security Baseline — run #97, queued at the latest check.
-- Build TRIVION Android App Bundle — run #23, in progress at the latest check.
+- Validate TRIVION Question Bank — run #110, queued at the latest check.
+- TRIVION Security Baseline — run #103, in progress at the latest check.
+- Build TRIVION Android App Bundle — run #27, pending at the latest check.
 
-These workflows had not completed at the time of this audit update. Their conclusions must be checked before reporting CI success.
+These workflows had not completed at the time of this audit update. Their conclusions must be rechecked before reporting final CI status.
+
+usions must be checked before reporting CI success.
 
 ## Validator coverage and limitations
 
