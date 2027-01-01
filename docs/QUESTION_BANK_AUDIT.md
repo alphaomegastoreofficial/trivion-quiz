@@ -2,8 +2,8 @@
 
 Audit date: 2027-01-01  
 Branch: `feature/trivion-playstore-release`  
-Question bank commit: `bd374e96dd8d99bf63a28236ab1db21565b958e0`  
-Question bank blob SHA: `65146c1dc2f9a62b5dd470d97dc7d9698c421a95`
+Latest question-bank commit: `a9504862d6e095c0e9f6c47d2cf0cfb17447d275`  
+Latest question-bank blob SHA: `e6563835126214c43fb19c6da37c1798b166208e`
 
 ## Target
 
@@ -26,84 +26,80 @@ The release target is exactly 800 questions in each of 11 categories (8,800 tota
 | Economics | 113 | 800 | 687 |
 | **Total** | **1,021** | **8,800** | **7,779** |
 
-Culture was selected for the previous production batch because it was tied for the lowest category count (63). That batch added 50 questions, taking Culture to 113. Sports remains at 63 and is the next underfilled category to audit and prioritise. Economics has now reached 113 after quality remediation and a new batch.
+Sports is currently the least-populated category at 63 questions. Economics and Culture each have 113. The next production batch should prioritise Sports after its existing records have been reviewed and repaired.
 
 ## Latest production batch
 
-### Economics batch — 2027-01-01
+### Economics — 2027-01-01
 
-- Added exactly 50 new Economics questions, IDs `ECO-064` through `ECO-113`.
-- Total bank after commit: 1,021 questions; Economics: 113/800.
-- New batch difficulty: 10 easy, 33 medium, 7 hard.
+- Added exactly 50 new questions, IDs `ECO-064` through `ECO-113`.
+- Economics increased from 63 to 113; total bank increased from 971 to 1,021.
+- Difficulty distribution: 10 easy, 33 medium, 7 hard.
 - Answer-key distribution: A=13, B=13, C=12, D=12.
-- All new records contain bilingual question text, four independently written bilingual options, one answer key, and bilingual explanations.
-- Existing Economics records `ECO-045`, `ECO-047`, `ECO-048`, `ECO-050`–`ECO-054`, `ECO-056`–`ECO-058` were corrected for content overlap and/or English option fields copied from Indonesian. `ECO-045` was revised again to distinguish disinflation from deflation after an exact English prompt collision was detected.
-- Production commit: `e1f72a9c535cfde7154c9535f4a523be3bbc3d54`; final balancing commit: `bd374e96dd8d99bf63a28236ab1db21565b958e0`.
-- Re-fetched verification: 1,021 records, 1,021 unique IDs, 50 records in the new batch, and no structural or exact question-text duplicate errors.
+- Each new record has independently written Indonesian and English question text, four bilingual options, one answer key, and bilingual explanation.
+- Production commit: `e1f72a9c535cfde7154c9535f4a523be3bbc3d54`.
+- Answer-distribution balancing commit: `bd374e96dd8d99bf63a28236ab1db21565b958e0`.
 
+### Culture — previous batch
 
-- Category: Culture (`culture`)
-- Added: exactly 50 new questions
-- IDs: `CUL-064` through `CUL-113`
-- Difficulty distribution within the new batch: 20 easy, 27 medium, 3 hard.
-- Question-bank commit: `cb558452b5a0a3c3c4e6e2fe8a870134bfa11f79`
-- The batch uses bilingual question text, four bilingual options, one answer key, and bilingual explanations.
-- Answer-key distribution is balanced: A=13, B=13, C=12, D=12.
-- No exact question-text duplicate was found between the new batch and existing Culture questions.
-- A token-overlap screening at a 0.55 Jaccard threshold, after removing common Indonesian/English function words, returned no candidate pairs between the new batch and existing Culture questions or within the new batch.
-- All 50 new IDs are unique and follow the `CUL-` prefix.
+- Added exactly 50 questions, IDs `CUL-064` through `CUL-113`.
+- Culture increased from 63 to 113.
+- Difficulty distribution: 20 easy, 27 medium, 3 hard.
+- Answer-key distribution: A=13, B=13, C=12, D=12.
+- Production commit: `cb558452b5a0a3c3c4e6e2fe8a870134bfa11f79`.
 
-These automated checks do not independently prove factual accuracy, perfect translation equivalence, or the absence of every possible semantic duplicate. Editorial and source review remain necessary.
+## Quality remediation
+
+### Economics
+
+Existing records were reviewed and corrected for English options copied from Indonesian, repeated concepts, and one exact English prompt collision. Updated IDs include `ECO-045`, `ECO-047`, `ECO-048`, `ECO-050`–`ECO-054`, and `ECO-056`–`ECO-058`. The deflation prompt was revised to distinguish disinflation from deflation. The repeated budget-surplus item was replaced with a Pigouvian-tax question.
+
+### Sports
+
+A quality review found a group of malformed questions with unrelated distractors and generic explanations. The following remediation was committed:
+
+- Rebuilt `SPO-025` through `SPO-044` with relevant distractors, bilingual options, and explanations.
+- Replaced repeated or weak prompts in `SPO-046`, `SPO-047`, `SPO-048`, `SPO-053`, `SPO-055`, `SPO-056`, `SPO-057`, `SPO-059`, `SPO-060`, `SPO-061`, and `SPO-062`.
+- Corrected bilingual option fields in `SPO-052` and `SPO-054`.
+- The Sports category remains at 63 questions; remediation did not add records or change category totals.
+
+These edits preserve existing IDs and category membership. Sports still needs editorial review of factual nuance and remaining conceptual overlap before the next 50-question batch is accepted.
 
 ## Structural audit observations
 
-- The JSON root is an array containing 971 question records.
-- All 971 IDs are unique.
+The latest re-fetched `data/questions.json` contains 1,021 records. Automated checks confirmed:
+
+- 1,021 unique IDs.
 - All records use one of the 11 recognized categories.
-- All records have an allowed difficulty value (`easy`, `medium`, or `hard`).
+- All difficulty values are `easy`, `medium`, or `hard`.
 - All records have non-empty Indonesian and English question text and explanations.
 - All records have four options (A–D), each with non-empty Indonesian and English text.
-- All answer keys are one of A, B, C, or D.
-- The new Culture batch was re-fetched from GitHub after commit and independently checked for count, ID range, category, bilingual fields, option fields, and answer-key format.
+- All answer keys are A, B, C, or D.
+- No exact duplicate Indonesian or English question prompts were found in the full bank.
+- Category counts match the baseline table above.
 
-These checks establish structural consistency only. They do not establish factual accuracy or semantic uniqueness across the entire bank.
+These checks establish structural consistency only. They do not independently prove factual accuracy, answer correctness, perfect translation equivalence, option clarity, or the absence of every semantic duplicate.
 
-## Existing semantic duplicate review
+## Semantic review notes
 
-The previous audit's token-overlap screening identified 50 same-category question pairs for manual review. This candidate list is not a finding that all pairs are duplicates; some pairs differ in meaningful facts, numbers, or requested properties.
+Token-overlap screening produces candidates, not definitive duplicate findings. Examples requiring editorial judgement include:
 
-Examples that deserve review include:
+- Sports: `SPO-001` / `SPO-021` (different badminton shot types; retain only if their concepts remain clearly distinct).
+- Economics: `ECO-066` / `ECO-067` (substitutes versus complements; intentionally contrasting concepts).
+- Economics: `ECO-078` / `ECO-079` (currency depreciation versus appreciation; intentionally contrasting concepts).
+- Economics: `ECO-092` / `ECO-093` (consumer surplus versus producer surplus; intentionally contrasting concepts).
 
-- Culture: CUL-038 / CUL-052 (regional language in West Java).
-- Culture: CUL-054 / CUL-063 and CUL-057 / CUL-063 (origin of the sasando).
-- Culture: CUL-009 / CUL-045 (UNESCO recognition year for Indonesian batik).
-- Culture: CUL-050 / CUL-059 (material used for wayang kulit).
-- History: HIS-010 / HIS-063 (Srivijaya as a maritime kingdom).
-- General: GEN-058 / GEN-086 (the Indonesian state audit institution).
-- Sports: SPO-051 / SPO-057 (the clay-court Grand Slam tournament).
-
-The repository validator detects exact duplicate question text but does not detect paraphrases or establish that two questions test distinct knowledge. Human semantic review remains required before accepting future batches.
-
-## Culture difficulty distribution after the new batch
-
-| Difficulty | Count |
-|---|---:|
-| Easy | 48 |
-| Medium | 51 |
-| Hard | 14 |
-| **Total** | **113** |
+The repository validator detects exact duplicate question text but does not detect paraphrases or establish whether two questions test distinct knowledge. Human semantic review remains required.
 
 ## CI status
 
-The latest question-bank balancing commit triggered the following GitHub Actions workflows:
+For the latest question-bank commit, the latest observed GitHub Actions state was:
 
-- Validate TRIVION Question Bank — run #110, queued at the latest check.
-- TRIVION Security Baseline — run #103, in progress at the latest check.
-- Build TRIVION Android App Bundle — run #27, pending at the latest check.
+- Validate TRIVION Question Bank — run #116: completed, success.
+- TRIVION Security Baseline — run #109: completed, success.
+- Build TRIVION Android App Bundle — run #32: pending at the time of this check.
 
-These workflows had not completed at the time of this audit update. Their conclusions must be rechecked before reporting final CI status.
-
-usions must be checked before reporting CI success.
+Recheck the Android build before claiming that all workflows passed. The question-bank validator and security baseline passed.
 
 ## Validator coverage and limitations
 
@@ -126,4 +122,4 @@ The validator does not independently verify facts, translation equivalence, answ
 
 ## Audit conclusion
 
-The bank now contains 971 of 8,800 target questions. The Culture batch CUL-064–CUL-113 has been committed and its stored contents have been re-fetched and structurally verified. The next balanced production priority is one of the still least-populated categories, Sports or Economics (63 each), but the existing records in those categories require careful review for repeated prompts and bilingual quality before adding new questions.
+The bank contains 1,021 of the 8,800 target questions. The Economics batch `ECO-064`–`ECO-113` is committed and structurally verified. Economics and Sports quality remediation has been recorded, and the full bank currently has no exact duplicate question prompts or structural errors. Sports remains the least-populated category at 63/800 and is the next production priority. The Android App Bundle workflow remains pending and must be checked separately.
