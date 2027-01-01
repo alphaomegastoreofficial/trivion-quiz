@@ -25960,33 +25960,33 @@
   {
     "id": "SPO-057",
     "category": "sports",
-    "difficulty": "easy",
+    "difficulty": "medium",
     "question": {
-      "id": "Turnamen tenis Grand Slam yang dimainkan di lapangan tanah liat merah adalah?",
-      "en": "Which Grand Slam tennis tournament is played on red clay courts?"
+      "id": "Dalam olahraga golf, apa arti istilah birdie pada satu lubang?",
+      "en": "In golf, what does the term birdie mean on a hole?"
     },
     "options": {
       "A": {
-        "id": "Wimbledon",
-        "en": "Wimbledon"
+        "id": "Satu pukulan di atas par",
+        "en": "One stroke over par"
       },
       "B": {
-        "id": "US Open",
-        "en": "US Open"
+        "id": "Dua pukulan di bawah par",
+        "en": "Two strokes under par"
       },
       "C": {
-        "id": "Roland-Garros",
-        "en": "Roland-Garros"
+        "id": "Satu pukulan di bawah par",
+        "en": "One stroke under par"
       },
       "D": {
-        "id": "Australian Open",
-        "en": "Australian Open"
+        "id": "Jumlah pukulan sama dengan par",
+        "en": "The same number of strokes as par"
       }
     },
     "answer": "C",
     "explanation": {
-      "id": "Roland-Garros di Paris dikenal sebagai Grand Slam lapangan tanah liat.",
-      "en": "Roland-Garros in Paris is known as the clay-court Grand Slam."
+      "id": "Birdie berarti menyelesaikan satu lubang dengan satu pukulan lebih sedikit daripada par.",
+      "en": "A birdie means completing a hole in one stroke fewer than par."
     }
   },
   {
@@ -26024,65 +26024,65 @@
   {
     "id": "SPO-059",
     "category": "sports",
-    "difficulty": "easy",
+    "difficulty": "medium",
     "question": {
-      "id": "Berapa jarak resmi maraton standar?",
-      "en": "What is the official distance of a standard marathon?"
+      "id": "Dalam atletik, nomor 4 × 100 meter termasuk jenis perlombaan apa?",
+      "en": "In athletics, what type of event is the 4 × 100 metres?"
     },
     "options": {
       "A": {
-        "id": "21.0975 km",
-        "en": "21.0975 km"
+        "id": "Lari gawang",
+        "en": "Hurdles"
       },
       "B": {
-        "id": "30 km",
-        "en": "30 km"
+        "id": "Lari estafet",
+        "en": "Relay race"
       },
       "C": {
-        "id": "42.195 km",
-        "en": "42.195 km"
+        "id": "Lari maraton",
+        "en": "Marathon"
       },
       "D": {
-        "id": "50 km",
-        "en": "50 km"
+        "id": "Jalan cepat",
+        "en": "Race walking"
       }
     },
-    "answer": "C",
+    "answer": "B",
     "explanation": {
-      "id": "Jarak maraton resmi adalah 42,195 kilometer.",
-      "en": "The official marathon distance is 42.195 kilometres."
+      "id": "Nomor 4 × 100 meter adalah estafet ketika empat pelari masing-masing menempuh satu bagian lintasan dan menyerahkan tongkat.",
+      "en": "The 4 × 100 metres is a relay in which four runners each cover one leg and pass a baton."
     }
   },
   {
     "id": "SPO-060",
     "category": "sports",
-    "difficulty": "easy",
+    "difficulty": "medium",
     "question": {
-      "id": "Dalam bola voli indoor, satu tim berada di lapangan dengan berapa pemain?",
-      "en": "How many players from one team are on court in indoor volleyball?"
+      "id": "Dalam bola voli, ke arah mana pemain berotasi ketika tim penerima memenangkan reli dan memperoleh hak servis?",
+      "en": "In volleyball, which direction do players rotate when the receiving team wins a rally and gains the serve?"
     },
     "options": {
       "A": {
-        "id": "5",
-        "en": "5"
+        "id": "Berlawanan arah jarum jam",
+        "en": "Counterclockwise"
       },
       "B": {
-        "id": "6",
-        "en": "6"
+        "id": "Secara acak",
+        "en": "Randomly"
       },
       "C": {
-        "id": "7",
-        "en": "7"
+        "id": "Searah jarum jam",
+        "en": "Clockwise"
       },
       "D": {
-        "id": "8",
-        "en": "8"
+        "id": "Tidak ada rotasi",
+        "en": "There is no rotation"
       }
     },
-    "answer": "B",
+    "answer": "C",
     "explanation": {
-      "id": "Bola voli indoor dimainkan dengan enam pemain dari setiap tim di lapangan.",
-      "en": "Indoor volleyball is played with six players from each team on court."
+      "id": "Pemain berotasi satu posisi searah jarum jam ketika tim memperoleh hak servis dari lawan.",
+      "en": "Players rotate one position clockwise when their team gains the serve from the opponents."
     }
   },
   {
@@ -26090,31 +26090,31 @@
     "category": "sports",
     "difficulty": "medium",
     "question": {
-      "id": "Dalam pertandingan tenis meja, berapa poin yang umumnya diperlukan untuk memenangkan satu gim dengan selisih minimal dua poin?",
-      "en": "In table tennis, how many points are generally needed to win a game by at least a two-point margin?"
+      "id": "Dalam tenis meja, seberapa tinggi bola harus dilambungkan saat servis dimulai?",
+      "en": "In table tennis, how high must the ball be tossed at the start of a serve?"
     },
     "options": {
       "A": {
-        "id": "9",
-        "en": "9"
+        "id": "Setidaknya 16 cm",
+        "en": "At least 16 cm"
       },
       "B": {
-        "id": "11",
-        "en": "11"
+        "id": "Setidaknya 5 cm",
+        "en": "At least 5 cm"
       },
       "C": {
-        "id": "15",
-        "en": "15"
+        "id": "Tepat 30 cm",
+        "en": "Exactly 30 cm"
       },
       "D": {
-        "id": "21",
-        "en": "21"
+        "id": "Tidak perlu dilambungkan",
+        "en": "No toss is required"
       }
     },
-    "answer": "B",
+    "answer": "A",
     "explanation": {
-      "id": "Satu gim tenis meja biasanya dimenangkan oleh pemain pertama yang mencapai 11 poin dengan keunggulan minimal dua poin.",
-      "en": "A table tennis game is normally won by the first player to reach 11 points with at least a two-point lead."
+      "id": "Aturan servis tenis meja mensyaratkan bola dilambungkan hampir vertikal setidaknya 16 cm setelah lepas dari telapak tangan bebas.",
+      "en": "Table-tennis service rules require the ball to be tossed nearly vertically at least 16 cm after leaving the free hand."
     }
   },
   {
@@ -26122,31 +26122,31 @@
     "category": "sports",
     "difficulty": "medium",
     "question": {
-      "id": "Gaya renang yang menggunakan gerakan lengan bergantian dan tendangan naik-turun disebut?",
-      "en": "Which swimming stroke uses alternating arm movements and an up-and-down kick?"
+      "id": "Dalam renang gaya punggung, bagaimana posisi awal perenang sebelum start?",
+      "en": "In backstroke swimming, what is the swimmer's starting position before the start?"
     },
     "options": {
       "A": {
-        "id": "Gaya dada",
-        "en": "Breaststroke"
+        "id": "Berdiri di balok start menghadap kolam",
+        "en": "Standing on the starting block facing the pool"
       },
       "B": {
-        "id": "Gaya bebas/front crawl",
-        "en": "Freestyle/front crawl"
+        "id": "Berada di dalam air menghadap dinding start sambil memegang pegangan",
+        "en": "In the water facing the starting wall and holding the grips"
       },
       "C": {
-        "id": "Gaya kupu-kupu",
-        "en": "Butterfly"
+        "id": "Duduk di tepi kolam",
+        "en": "Sitting at the pool edge"
       },
       "D": {
-        "id": "Gaya punggung",
-        "en": "Backstroke"
+        "id": "Menghadap ke bawah di atas balok start",
+        "en": "Facing down on the starting block"
       }
     },
     "answer": "B",
     "explanation": {
-      "id": "Front crawl menggunakan gerakan lengan bergantian dan tendangan flutter; gaya ini lazim dipakai pada nomor gaya bebas.",
-      "en": "The front crawl uses alternating arm strokes and a flutter kick; it is commonly used in freestyle events."
+      "id": "Start gaya punggung dilakukan dari dalam air dengan perenang menghadap dinding start dan memegang pegangan yang tersedia.",
+      "en": "The backstroke start is performed in the water, with the swimmer facing the starting wall and holding the available grips."
     }
   },
   {
