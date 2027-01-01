@@ -35457,5 +35457,1605 @@
       "id": "Nomor rifle 10 meter menggunakan jarak tembak resmi 10 meter.",
       "en": "The 10-metre rifle event uses an official shooting distance of 10 metres."
     }
+  },
+  {
+    "id": "TEC-065",
+    "category": "technology",
+    "difficulty": "easy",
+    "question": {
+      "id": "Apa karakteristik utama SSD dibandingkan hard disk mekanis?",
+      "en": "What is a key characteristic of an SSD compared with a mechanical hard drive?"
+    },
+    "options": {
+      "A": {
+        "id": "Selalu membutuhkan internet",
+        "en": "Always requires internet"
+      },
+      "B": {
+        "id": "Tidak memiliki piringan berputar",
+        "en": "Has no spinning platters"
+      },
+      "C": {
+        "id": "Hanya menyimpan gambar",
+        "en": "Stores images only"
+      },
+      "D": {
+        "id": "Tidak dapat menyimpan sistem operasi",
+        "en": "Cannot store an operating system"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "SSD menyimpan data pada memori flash tanpa bagian mekanis yang berputar.",
+      "en": "An SSD stores data in flash memory without spinning mechanical parts."
+    }
+  },
+  {
+    "id": "TEC-066",
+    "category": "technology",
+    "difficulty": "easy",
+    "question": {
+      "id": "Apa yang terjadi pada data sementara di RAM ketika daya komputer dimatikan?",
+      "en": "What happens to temporary data in RAM when computer power is turned off?"
+    },
+    "options": {
+      "A": {
+        "id": "Data tersimpan permanen",
+        "en": "Data is stored permanently"
+      },
+      "B": {
+        "id": "RAM berubah menjadi ROM",
+        "en": "RAM turns into ROM"
+      },
+      "C": {
+        "id": "Data otomatis diunggah ke internet",
+        "en": "Data is automatically uploaded to the internet"
+      },
+      "D": {
+        "id": "Data hilang karena RAM bersifat volatil",
+        "en": "Data is lost because RAM is volatile"
+      }
+    },
+    "answer": "D",
+    "explanation": {
+      "id": "RAM bersifat volatil sehingga tidak mempertahankan isi ketika daya terputus.",
+      "en": "RAM is volatile and does not retain its contents when power is removed."
+    }
+  },
+  {
+    "id": "TEC-067",
+    "category": "technology",
+    "difficulty": "easy",
+    "question": {
+      "id": "Sistem bilangan biner menggunakan berapa digit dasar?",
+      "en": "How many basic digits does the binary number system use?"
+    },
+    "options": {
+      "A": {
+        "id": "Delapan, yaitu 0 sampai 7",
+        "en": "Eight: 0 through 7"
+      },
+      "B": {
+        "id": "Sepuluh, yaitu 0 sampai 9",
+        "en": "Ten: 0 through 9"
+      },
+      "C": {
+        "id": "Dua, yaitu 0 dan 1",
+        "en": "Two: 0 and 1"
+      },
+      "D": {
+        "id": "Enam belas, yaitu 0 sampai F",
+        "en": "Sixteen: 0 through F"
+      }
+    },
+    "answer": "C",
+    "explanation": {
+      "id": "Sistem biner menggunakan dua simbol, 0 dan 1, untuk merepresentasikan nilai.",
+      "en": "The binary system uses two symbols, 0 and 1, to represent values."
+    }
+  },
+  {
+    "id": "TEC-068",
+    "category": "technology",
+    "difficulty": "easy",
+    "question": {
+      "id": "Sistem bilangan heksadesimal memiliki basis berapa?",
+      "en": "What is the base of the hexadecimal number system?"
+    },
+    "options": {
+      "A": {
+        "id": "16",
+        "en": "16"
+      },
+      "B": {
+        "id": "2",
+        "en": "2"
+      },
+      "C": {
+        "id": "8",
+        "en": "8"
+      },
+      "D": {
+        "id": "10",
+        "en": "10"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Heksadesimal berbasis 16 dan menggunakan digit 0–9 serta huruf A–F.",
+      "en": "Hexadecimal is base 16 and uses digits 0–9 and letters A–F."
+    }
+  },
+  {
+    "id": "TEC-069",
+    "category": "technology",
+    "difficulty": "easy",
+    "question": {
+      "id": "Dalam pemrograman, apa yang dimaksud dengan variabel?",
+      "en": "In programming, what is a variable?"
+    },
+    "options": {
+      "A": {
+        "id": "Perangkat keras penyimpan listrik",
+        "en": "Hardware that stores electricity"
+      },
+      "B": {
+        "id": "Kabel penghubung jaringan",
+        "en": "A network connection cable"
+      },
+      "C": {
+        "id": "Bahasa desain grafis",
+        "en": "A graphic-design language"
+      },
+      "D": {
+        "id": "Nama yang merujuk pada nilai yang dapat digunakan atau diubah program",
+        "en": "A named reference to a value a program can use or change"
+      }
+    },
+    "answer": "D",
+    "explanation": {
+      "id": "Variabel memberi nama pada nilai yang dapat dibaca atau diperbarui selama program berjalan.",
+      "en": "A variable names a value that can be read or updated while a program runs."
+    }
+  },
+  {
+    "id": "TEC-070",
+    "category": "technology",
+    "difficulty": "easy",
+    "question": {
+      "id": "Apa yang dimaksud dengan algoritma?",
+      "en": "What is an algorithm?"
+    },
+    "options": {
+      "A": {
+        "id": "Jenis monitor komputer",
+        "en": "A type of computer monitor"
+      },
+      "B": {
+        "id": "Urutan langkah terdefinisi untuk menyelesaikan masalah",
+        "en": "A defined sequence of steps for solving a problem"
+      },
+      "C": {
+        "id": "Sebuah sistem operasi",
+        "en": "An operating system"
+      },
+      "D": {
+        "id": "Perangkat penguat sinyal",
+        "en": "A signal amplifier"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Algoritma adalah langkah terstruktur untuk memproses masukan dan menghasilkan solusi.",
+      "en": "An algorithm is a structured set of steps for processing input and producing a solution."
+    }
+  },
+  {
+    "id": "TEC-071",
+    "category": "technology",
+    "difficulty": "easy",
+    "question": {
+      "id": "Dalam HTML, elemen title umumnya menentukan apa?",
+      "en": "In HTML, what does the title element generally define?"
+    },
+    "options": {
+      "A": {
+        "id": "Warna latar belakang halaman",
+        "en": "The page background colour"
+      },
+      "B": {
+        "id": "Alamat IP server",
+        "en": "The server's IP address"
+      },
+      "C": {
+        "id": "Kata sandi pengguna",
+        "en": "The user's password"
+      },
+      "D": {
+        "id": "Judul dokumen yang ditampilkan pada tab browser",
+        "en": "The document title shown in the browser tab"
+      }
+    },
+    "answer": "D",
+    "explanation": {
+      "id": "Elemen title menetapkan judul dokumen yang biasanya tampil pada tab browser.",
+      "en": "The title element sets the document title, usually displayed in the browser tab."
+    }
+  },
+  {
+    "id": "TEC-072",
+    "category": "technology",
+    "difficulty": "easy",
+    "question": {
+      "id": "Apa fungsi atribut alt pada elemen gambar HTML?",
+      "en": "What is the purpose of the alt attribute on an HTML image element?"
+    },
+    "options": {
+      "A": {
+        "id": "Mengubah gambar menjadi video",
+        "en": "Convert an image into a video"
+      },
+      "B": {
+        "id": "Mengatur alamat server",
+        "en": "Set the server address"
+      },
+      "C": {
+        "id": "Menghapus metadata gambar",
+        "en": "Delete image metadata"
+      },
+      "D": {
+        "id": "Menyediakan teks alternatif untuk aksesibilitas",
+        "en": "Provide alternative text for accessibility"
+      }
+    },
+    "answer": "D",
+    "explanation": {
+      "id": "Teks alt menyampaikan makna atau fungsi gambar kepada teknologi bantu.",
+      "en": "Alt text communicates an image's meaning or function to assistive technologies."
+    }
+  },
+  {
+    "id": "TEC-073",
+    "category": "technology",
+    "difficulty": "easy",
+    "question": {
+      "id": "Dalam pemrograman, apa yang biasanya dilakukan sebuah loop?",
+      "en": "In programming, what does a loop typically do?"
+    },
+    "options": {
+      "A": {
+        "id": "Menghapus semua variabel",
+        "en": "Delete all variables"
+      },
+      "B": {
+        "id": "Mematikan komputer",
+        "en": "Shut down the computer"
+      },
+      "C": {
+        "id": "Mengubah kode menjadi gambar",
+        "en": "Convert code into an image"
+      },
+      "D": {
+        "id": "Mengulangi instruksi berdasarkan kondisi atau jumlah tertentu",
+        "en": "Repeat instructions based on a condition or count"
+      }
+    },
+    "answer": "D",
+    "explanation": {
+      "id": "Loop menjalankan kembali blok instruksi selama aturan pengulangannya terpenuhi.",
+      "en": "A loop repeats a block of instructions while its repetition rule is satisfied."
+    }
+  },
+  {
+    "id": "TEC-074",
+    "category": "technology",
+    "difficulty": "easy",
+    "question": {
+      "id": "Apa fungsi utama kipas pendingin pada komputer?",
+      "en": "What is the main function of a cooling fan in a computer?"
+    },
+    "options": {
+      "A": {
+        "id": "Menyimpan data cadangan",
+        "en": "Store backup data"
+      },
+      "B": {
+        "id": "Membantu membuang panas dari komponen",
+        "en": "Help remove heat from components"
+      },
+      "C": {
+        "id": "Mengenkripsi berkas",
+        "en": "Encrypt files"
+      },
+      "D": {
+        "id": "Meningkatkan kapasitas penyimpanan",
+        "en": "Increase storage capacity"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Kipas mengalirkan udara untuk membawa panas menjauh dari komponen elektronik.",
+      "en": "A fan moves air to carry heat away from electronic components."
+    }
+  },
+  {
+    "id": "TEC-075",
+    "category": "technology",
+    "difficulty": "easy",
+    "question": {
+      "id": "Apa kepanjangan dari GPU?",
+      "en": "What does GPU stand for?"
+    },
+    "options": {
+      "A": {
+        "id": "General Program Utility",
+        "en": "General Program Utility"
+      },
+      "B": {
+        "id": "Graphics Processing Unit",
+        "en": "Graphics Processing Unit"
+      },
+      "C": {
+        "id": "Global Power Unit",
+        "en": "Global Power Unit"
+      },
+      "D": {
+        "id": "Graphical Peripheral User",
+        "en": "Graphical Peripheral User"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "GPU dirancang untuk menangani operasi grafis dan komputasi paralel tertentu.",
+      "en": "A GPU is designed for graphics operations and certain parallel workloads."
+    }
+  },
+  {
+    "id": "TEC-076",
+    "category": "technology",
+    "difficulty": "easy",
+    "question": {
+      "id": "Dalam jaringan komputer, apa yang dimaksud dengan bandwidth?",
+      "en": "In computer networking, what does bandwidth refer to?"
+    },
+    "options": {
+      "A": {
+        "id": "Kapasitas jalur komunikasi membawa data per satuan waktu",
+        "en": "A communication path's data capacity per unit of time"
+      },
+      "B": {
+        "id": "Jarak router ke monitor",
+        "en": "The distance from a router to a monitor"
+      },
+      "C": {
+        "id": "Jumlah akun komputer",
+        "en": "The number of computer accounts"
+      },
+      "D": {
+        "id": "Ukuran layar perangkat",
+        "en": "The device screen size"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Bandwidth menggambarkan kapasitas transfer data koneksi, biasanya dalam bit per detik.",
+      "en": "Bandwidth describes a connection's data-transfer capacity, usually in bits per second."
+    }
+  },
+  {
+    "id": "TEC-077",
+    "category": "technology",
+    "difficulty": "easy",
+    "question": {
+      "id": "Apa fungsi utama mode pesawat pada ponsel?",
+      "en": "What is the main purpose of airplane mode on a phone?"
+    },
+    "options": {
+      "A": {
+        "id": "Menghapus semua foto",
+        "en": "Delete all photos"
+      },
+      "B": {
+        "id": "Mengganti kartu SIM",
+        "en": "Replace the SIM card"
+      },
+      "C": {
+        "id": "Mengisi baterai lebih cepat pada semua perangkat",
+        "en": "Charge every device faster"
+      },
+      "D": {
+        "id": "Menonaktifkan pemancar nirkabel tertentu sesuai pengaturan perangkat",
+        "en": "Disable certain wireless transmitters according to device settings"
+      }
+    },
+    "answer": "D",
+    "explanation": {
+      "id": "Mode pesawat menonaktifkan radio seluler dan biasanya radio nirkabel lain.",
+      "en": "Airplane mode disables cellular radio and usually other wireless radios."
+    }
+  },
+  {
+    "id": "TEC-078",
+    "category": "technology",
+    "difficulty": "easy",
+    "question": {
+      "id": "Dalam pengembangan web, HTML terutama digunakan untuk apa?",
+      "en": "In web development, what is HTML primarily used for?"
+    },
+    "options": {
+      "A": {
+        "id": "Mengelola daya baterai",
+        "en": "Manage battery power"
+      },
+      "B": {
+        "id": "Mengatur alamat IP",
+        "en": "Set IP addresses"
+      },
+      "C": {
+        "id": "Menyusun struktur dan makna konten halaman",
+        "en": "Structure the content and meaning of a page"
+      },
+      "D": {
+        "id": "Mengompresi video",
+        "en": "Compress video"
+      }
+    },
+    "answer": "C",
+    "explanation": {
+      "id": "HTML mendefinisikan struktur dan semantik konten halaman web.",
+      "en": "HTML defines the structure and semantics of web-page content."
+    }
+  },
+  {
+    "id": "TEC-079",
+    "category": "technology",
+    "difficulty": "easy",
+    "question": {
+      "id": "Apa yang dimaksud dengan perangkat lunak open-source?",
+      "en": "What does open-source software generally mean?"
+    },
+    "options": {
+      "A": {
+        "id": "Semua perangkat lunak wajib gratis",
+        "en": "All software must be free of charge"
+      },
+      "B": {
+        "id": "Program tidak boleh diperbarui",
+        "en": "Programs must not be updated"
+      },
+      "C": {
+        "id": "Aplikasi hanya berjalan tanpa internet",
+        "en": "Applications run only without internet"
+      },
+      "D": {
+        "id": "Kode sumber tersedia dengan lisensi yang mengizinkan penggunaan dan modifikasi",
+        "en": "Source code is available under a licence permitting use and modification"
+      }
+    },
+    "answer": "D",
+    "explanation": {
+      "id": "Open-source berkaitan dengan akses kode dan hak yang diberikan lisensi, bukan selalu tanpa biaya.",
+      "en": "Open source concerns source-code access and licence rights, not necessarily zero cost."
+    }
+  },
+  {
+    "id": "TEC-080",
+    "category": "technology",
+    "difficulty": "easy",
+    "question": {
+      "id": "Apa fungsi utama port USB pada perangkat elektronik?",
+      "en": "What is a primary function of a USB port on electronic devices?"
+    },
+    "options": {
+      "A": {
+        "id": "Mengubah sinyal Wi-Fi menjadi cahaya",
+        "en": "Convert Wi-Fi signals into light"
+      },
+      "B": {
+        "id": "Mengukur suhu ruangan",
+        "en": "Measure room temperature"
+      },
+      "C": {
+        "id": "Menghubungkan periferal serta mendukung transfer data dan daya",
+        "en": "Connect peripherals and support data transfer and power"
+      },
+      "D": {
+        "id": "Menggantikan prosesor",
+        "en": "Replace the processor"
+      }
+    },
+    "answer": "C",
+    "explanation": {
+      "id": "USB menyediakan antarmuka komunikasi data dan dapat menyalurkan daya ke perangkat.",
+      "en": "USB provides a data-communication interface and can deliver power to devices."
+    }
+  },
+  {
+    "id": "TEC-081",
+    "category": "technology",
+    "difficulty": "easy",
+    "question": {
+      "id": "Apa yang dimaksud dengan screenshot?",
+      "en": "What is a screenshot?"
+    },
+    "options": {
+      "A": {
+        "id": "Gambar yang menangkap tampilan layar pada suatu saat",
+        "en": "An image capturing the screen at a particular moment"
+      },
+      "B": {
+        "id": "Cadangan seluruh basis data",
+        "en": "A backup of an entire database"
+      },
+      "C": {
+        "id": "Rekaman suara mikrofon",
+        "en": "A microphone audio recording"
+      },
+      "D": {
+        "id": "Pembaruan sistem operasi",
+        "en": "An operating-system update"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Screenshot merekam tampilan visual layar sebagai gambar.",
+      "en": "A screenshot records the visual contents of a screen as an image."
+    }
+  },
+  {
+    "id": "TEC-082",
+    "category": "technology",
+    "difficulty": "easy",
+    "question": {
+      "id": "Mengapa sebaiknya setiap akun menggunakan kata sandi kuat dan unik?",
+      "en": "Why should each account use a strong, unique password?"
+    },
+    "options": {
+      "A": {
+        "id": "Membuat internet selalu lebih cepat",
+        "en": "Make the internet always faster"
+      },
+      "B": {
+        "id": "Menghilangkan kebutuhan pembaruan",
+        "en": "Remove the need for updates"
+      },
+      "C": {
+        "id": "Mengurangi risiko satu kebocoran membuka akun lain",
+        "en": "Reduce the risk that one breach exposes other accounts"
+      },
+      "D": {
+        "id": "Meningkatkan resolusi layar",
+        "en": "Increase screen resolution"
+      }
+    },
+    "answer": "C",
+    "explanation": {
+      "id": "Kata sandi unik membatasi dampak penggunaan ulang kredensial yang bocor.",
+      "en": "Unique passwords limit the impact of reusing leaked credentials."
+    }
+  },
+  {
+    "id": "TEC-083",
+    "category": "technology",
+    "difficulty": "easy",
+    "question": {
+      "id": "Dalam antarmuka pengguna, apa yang dimaksud dengan ikon?",
+      "en": "In a user interface, what is an icon?"
+    },
+    "options": {
+      "A": {
+        "id": "Jenis kabel daya",
+        "en": "A type of power cable"
+      },
+      "B": {
+        "id": "Simbol visual yang mewakili tindakan, objek, atau fungsi",
+        "en": "A visual symbol representing an action, object, or function"
+      },
+      "C": {
+        "id": "Alamat server web",
+        "en": "A web server address"
+      },
+      "D": {
+        "id": "Format basis data",
+        "en": "A database format"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Ikon menyampaikan fungsi atau objek melalui simbol visual yang dikenali pengguna.",
+      "en": "An icon communicates a function or object through a visual symbol users recognise."
+    }
+  },
+  {
+    "id": "TEC-084",
+    "category": "technology",
+    "difficulty": "medium",
+    "question": {
+      "id": "Apa yang dimaksud dengan recursion dalam pemrograman?",
+      "en": "What does recursion mean in programming?"
+    },
+    "options": {
+      "A": {
+        "id": "Fungsi memanggil dirinya sendiri untuk menyelesaikan submasalah",
+        "en": "A function calls itself to solve smaller subproblems"
+      },
+      "B": {
+        "id": "Program berjalan tanpa instruksi",
+        "en": "A program runs without instructions"
+      },
+      "C": {
+        "id": "Data disimpan hanya di RAM",
+        "en": "Data is stored only in RAM"
+      },
+      "D": {
+        "id": "Kode diubah menjadi desain grafis",
+        "en": "Code is converted into graphic design"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Rekursi memecah masalah menjadi kasus lebih kecil dan membutuhkan kondisi dasar untuk berhenti.",
+      "en": "Recursion reduces a problem to smaller cases and requires a base case to stop."
+    }
+  },
+  {
+    "id": "TEC-085",
+    "category": "technology",
+    "difficulty": "medium",
+    "question": {
+      "id": "Apa fungsi index pada basis data relasional?",
+      "en": "What is the purpose of an index in a relational database?"
+    },
+    "options": {
+      "A": {
+        "id": "Mengenkripsi semua kolom otomatis",
+        "en": "Automatically encrypt every column"
+      },
+      "B": {
+        "id": "Mempercepat pencarian baris dengan struktur akses tambahan",
+        "en": "Speed up row lookups using an additional access structure"
+      },
+      "C": {
+        "id": "Menghapus kebutuhan primary key",
+        "en": "Remove the need for a primary key"
+      },
+      "D": {
+        "id": "Mengganti basis data dengan spreadsheet",
+        "en": "Replace the database with a spreadsheet"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Index dapat mempercepat kueri tertentu tetapi membutuhkan ruang dan menambah biaya pembaruan.",
+      "en": "An index can speed up certain queries but uses storage and adds update overhead."
+    }
+  },
+  {
+    "id": "TEC-086",
+    "category": "technology",
+    "difficulty": "medium",
+    "question": {
+      "id": "Dalam basis data, apa tujuan normalisasi?",
+      "en": "In databases, what is the purpose of normalization?"
+    },
+    "options": {
+      "A": {
+        "id": "Memperbesar ukuran gambar",
+        "en": "Increase image size"
+      },
+      "B": {
+        "id": "Mengurangi redundansi dan anomali melalui struktur tabel yang tepat",
+        "en": "Reduce redundancy and anomalies through appropriate table structures"
+      },
+      "C": {
+        "id": "Mengganti SQL dengan HTML",
+        "en": "Replace SQL with HTML"
+      },
+      "D": {
+        "id": "Menyimpan semua data dalam satu kolom",
+        "en": "Store all data in one column"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Normalisasi mengurangi pengulangan serta masalah saat memasukkan, memperbarui, atau menghapus data.",
+      "en": "Normalization reduces repetition and insertion, update, or deletion anomalies."
+    }
+  },
+  {
+    "id": "TEC-087",
+    "category": "technology",
+    "difficulty": "medium",
+    "question": {
+      "id": "Apa yang dimaksud dengan transaksi basis data yang memenuhi prinsip ACID?",
+      "en": "What does it mean for a database transaction to satisfy ACID properties?"
+    },
+    "options": {
+      "A": {
+        "id": "Atomicity, Consistency, Isolation, dan Durability",
+        "en": "Atomicity, Consistency, Isolation, and Durability"
+      },
+      "B": {
+        "id": "Access, Cache, Index, dan Data",
+        "en": "Access, Cache, Index, and Data"
+      },
+      "C": {
+        "id": "Authentication, Control, Internet, dan Design",
+        "en": "Authentication, Control, Internet, and Design"
+      },
+      "D": {
+        "id": "Array, Class, Interface, dan Driver",
+        "en": "Array, Class, Interface, and Driver"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "ACID merangkum sifat transaksi: atomik, konsisten, terisolasi, dan tahan setelah commit.",
+      "en": "ACID summarises transaction properties: atomicity, consistency, isolation, and durability after commit."
+    }
+  },
+  {
+    "id": "TEC-088",
+    "category": "technology",
+    "difficulty": "medium",
+    "question": {
+      "id": "Dalam SQL, apa kegunaan JOIN?",
+      "en": "In SQL, what is JOIN used for?"
+    },
+    "options": {
+      "A": {
+        "id": "Menghapus seluruh basis data",
+        "en": "Delete an entire database"
+      },
+      "B": {
+        "id": "Menggabungkan baris dari tabel berdasarkan hubungan atau kondisi tertentu",
+        "en": "Combine rows from tables based on a relationship or condition"
+      },
+      "C": {
+        "id": "Mengubah gambar menjadi teks",
+        "en": "Convert an image into text"
+      },
+      "D": {
+        "id": "Mengatur resolusi layar",
+        "en": "Set screen resolution"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "JOIN menghubungkan data dari beberapa tabel menggunakan kondisi pencocokan.",
+      "en": "JOIN combines data from multiple tables using a matching condition."
+    }
+  },
+  {
+    "id": "TEC-089",
+    "category": "technology",
+    "difficulty": "medium",
+    "question": {
+      "id": "Apa ciri umum basis data NoSQL dibanding basis data relasional tradisional?",
+      "en": "What is a common characteristic of NoSQL databases compared with traditional relational databases?"
+    },
+    "options": {
+      "A": {
+        "id": "Hanya dapat menyimpan angka",
+        "en": "Can store only numbers"
+      },
+      "B": {
+        "id": "Tidak dapat diakses melalui jaringan",
+        "en": "Cannot be accessed over a network"
+      },
+      "C": {
+        "id": "Selalu memakai tabel dengan skema tetap",
+        "en": "Always use tables with a fixed schema"
+      },
+      "D": {
+        "id": "Mendukung model nonrelasional seperti dokumen, key-value, atau graf",
+        "en": "Support non-relational models such as document, key-value, or graph"
+      }
+    },
+    "answer": "D",
+    "explanation": {
+      "id": "NoSQL mencakup beragam model data nonrelasional untuk kebutuhan tertentu.",
+      "en": "NoSQL includes various non-relational data models for particular needs."
+    }
+  },
+  {
+    "id": "TEC-090",
+    "category": "technology",
+    "difficulty": "medium",
+    "question": {
+      "id": "Dalam jaringan, apa fungsi subnet mask pada IPv4?",
+      "en": "In networking, what is the function of an IPv4 subnet mask?"
+    },
+    "options": {
+      "A": {
+        "id": "Menentukan bagian alamat IP untuk jaringan dan host",
+        "en": "Identify the network and host portions of an IP address"
+      },
+      "B": {
+        "id": "Mengenkripsi paket data",
+        "en": "Encrypt data packets"
+      },
+      "C": {
+        "id": "Mengubah nama domain menjadi URL",
+        "en": "Convert a domain name into a URL"
+      },
+      "D": {
+        "id": "Mengatur kecerahan layar",
+        "en": "Set screen brightness"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Subnet mask membantu perangkat menentukan bagian network dan host dari alamat IPv4.",
+      "en": "A subnet mask helps a device identify the network and host portions of an IPv4 address."
+    }
+  },
+  {
+    "id": "TEC-091",
+    "category": "technology",
+    "difficulty": "medium",
+    "question": {
+      "id": "Berapa panjang alamat IPv6?",
+      "en": "How long is an IPv6 address?"
+    },
+    "options": {
+      "A": {
+        "id": "128 bit",
+        "en": "128 bits"
+      },
+      "B": {
+        "id": "32 bit",
+        "en": "32 bits"
+      },
+      "C": {
+        "id": "64 bit",
+        "en": "64 bits"
+      },
+      "D": {
+        "id": "256 bit",
+        "en": "256 bits"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "IPv6 menggunakan alamat 128 bit, sedangkan IPv4 menggunakan 32 bit.",
+      "en": "IPv6 uses 128-bit addresses, while IPv4 uses 32-bit addresses."
+    }
+  },
+  {
+    "id": "TEC-092",
+    "category": "technology",
+    "difficulty": "medium",
+    "question": {
+      "id": "Apa fungsi utama NAT pada jaringan IP?",
+      "en": "What is the main function of NAT in an IP network?"
+    },
+    "options": {
+      "A": {
+        "id": "Menerjemahkan alamat jaringan antara ruang alamat berbeda",
+        "en": "Translate network addresses between different address spaces"
+      },
+      "B": {
+        "id": "Mengompresi video",
+        "en": "Compress video"
+      },
+      "C": {
+        "id": "Menyimpan kata sandi",
+        "en": "Store passwords"
+      },
+      "D": {
+        "id": "Mengatur warna monitor",
+        "en": "Set monitor colours"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Network Address Translation mengubah informasi alamat IP antarjaringan.",
+      "en": "Network Address Translation modifies IP address information between networks."
+    }
+  },
+  {
+    "id": "TEC-093",
+    "category": "technology",
+    "difficulty": "medium",
+    "question": {
+      "id": "Apa karakteristik utama UDP dibanding TCP?",
+      "en": "What is a key characteristic of UDP compared with TCP?"
+    },
+    "options": {
+      "A": {
+        "id": "Selalu mengirim ulang semua paket hilang",
+        "en": "It always retransmits every lost packet"
+      },
+      "B": {
+        "id": "Tidak membangun koneksi dan tidak menjamin pengiriman atau urutan paket",
+        "en": "It is connectionless and does not guarantee packet delivery or order"
+      },
+      "C": {
+        "id": "Hanya digunakan untuk email",
+        "en": "It is used only for email"
+      },
+      "D": {
+        "id": "Mengenkripsi semua paket otomatis",
+        "en": "It automatically encrypts every packet"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "UDP memiliki overhead lebih rendah dan tidak menjamin pengiriman atau urutan seperti TCP.",
+      "en": "UDP has lower overhead and does not guarantee delivery or ordering like TCP."
+    }
+  },
+  {
+    "id": "TEC-094",
+    "category": "technology",
+    "difficulty": "medium",
+    "question": {
+      "id": "Apa yang dimaksud dengan three-way handshake pada TCP?",
+      "en": "What is the TCP three-way handshake?"
+    },
+    "options": {
+      "A": {
+        "id": "Pertukaran SYN, SYN-ACK, lalu ACK untuk membangun koneksi",
+        "en": "The exchange of SYN, SYN-ACK, then ACK to establish a connection"
+      },
+      "B": {
+        "id": "Tiga kali pengiriman kata sandi",
+        "en": "Sending a password three times"
+      },
+      "C": {
+        "id": "Proses menghapus cache DNS",
+        "en": "A process for deleting DNS cache"
+      },
+      "D": {
+        "id": "Tiga tahap kompresi berkas",
+        "en": "Three stages of file compression"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "TCP menggunakan SYN, SYN-ACK, dan ACK untuk membangun koneksi sebelum pertukaran data.",
+      "en": "TCP uses SYN, SYN-ACK, and ACK to establish a connection before data exchange."
+    }
+  },
+  {
+    "id": "TEC-095",
+    "category": "technology",
+    "difficulty": "medium",
+    "question": {
+      "id": "Apa fungsi utama VPN?",
+      "en": "What is the main purpose of a VPN?"
+    },
+    "options": {
+      "A": {
+        "id": "Menjamin anonimitas penuh di internet",
+        "en": "Guarantee complete anonymity online"
+      },
+      "B": {
+        "id": "Menghapus virus dari semua perangkat",
+        "en": "Remove viruses from every device"
+      },
+      "C": {
+        "id": "Membuat terowongan jaringan yang melindungi lalu lintas ke titik VPN",
+        "en": "Create a network tunnel that protects traffic to a VPN endpoint"
+      },
+      "D": {
+        "id": "Meningkatkan kapasitas RAM",
+        "en": "Increase RAM capacity"
+      }
+    },
+    "answer": "C",
+    "explanation": {
+      "id": "VPN dapat melindungi lalu lintas antara perangkat dan endpoint, tetapi tidak menjamin anonimitas penuh.",
+      "en": "A VPN can protect traffic between a device and its endpoint, but does not guarantee complete anonymity."
+    }
+  },
+  {
+    "id": "TEC-096",
+    "category": "technology",
+    "difficulty": "medium",
+    "question": {
+      "id": "Apa fungsi Content Delivery Network (CDN)?",
+      "en": "What does a Content Delivery Network (CDN) do?"
+    },
+    "options": {
+      "A": {
+        "id": "Menggantikan seluruh basis data aplikasi",
+        "en": "Replace an application's entire database"
+      },
+      "B": {
+        "id": "Membuat kata sandi pengguna",
+        "en": "Create user passwords"
+      },
+      "C": {
+        "id": "Memperbaiki layar rusak",
+        "en": "Repair a broken screen"
+      },
+      "D": {
+        "id": "Mendistribusikan konten melalui server yang tersebar agar dekat dengan pengguna",
+        "en": "Distribute content across servers closer to users"
+      }
+    },
+    "answer": "D",
+    "explanation": {
+      "id": "CDN menyajikan konten dari lokasi tepi untuk mengurangi latensi dan beban server asal.",
+      "en": "A CDN serves content from edge locations to reduce latency and origin-server load."
+    }
+  },
+  {
+    "id": "TEC-097",
+    "category": "technology",
+    "difficulty": "medium",
+    "question": {
+      "id": "Apa tugas utama load balancer pada layanan daring?",
+      "en": "What is the main job of a load balancer in an online service?"
+    },
+    "options": {
+      "A": {
+        "id": "Menyimpan kata sandi teks biasa",
+        "en": "Store passwords in plain text"
+      },
+      "B": {
+        "id": "Mengganti nama domain",
+        "en": "Rename domain names"
+      },
+      "C": {
+        "id": "Mendistribusikan permintaan ke beberapa server",
+        "en": "Distribute requests across multiple servers"
+      },
+      "D": {
+        "id": "Menghapus kebutuhan pemantauan",
+        "en": "Remove the need for monitoring"
+      }
+    },
+    "answer": "C",
+    "explanation": {
+      "id": "Load balancer membagi beban permintaan dan dapat meningkatkan ketersediaan layanan.",
+      "en": "A load balancer distributes request load and can improve service availability."
+    }
+  },
+  {
+    "id": "TEC-098",
+    "category": "technology",
+    "difficulty": "medium",
+    "question": {
+      "id": "Apa perbedaan umum container dan virtual machine?",
+      "en": "What is a common difference between a container and a virtual machine?"
+    },
+    "options": {
+      "A": {
+        "id": "Container selalu memiliki perangkat keras fisik sendiri",
+        "en": "A container always has its own physical hardware"
+      },
+      "B": {
+        "id": "VM tidak dapat menjalankan aplikasi",
+        "en": "A VM cannot run applications"
+      },
+      "C": {
+        "id": "Container berbagi kernel host, sedangkan VM menjalankan sistem operasi tamu sendiri",
+        "en": "A container shares the host kernel, while a VM runs its own guest operating system"
+      },
+      "D": {
+        "id": "Container hanya menyimpan gambar",
+        "en": "Containers only store images"
+      }
+    },
+    "answer": "C",
+    "explanation": {
+      "id": "Container berbagi kernel host, sedangkan VM memvirtualisasikan perangkat keras untuk OS tamu.",
+      "en": "Containers share the host kernel, while VMs virtualise hardware for a guest OS."
+    }
+  },
+  {
+    "id": "TEC-099",
+    "category": "technology",
+    "difficulty": "medium",
+    "question": {
+      "id": "Dalam containerisasi, apa yang dimaksud dengan container image?",
+      "en": "In containerisation, what is a container image?"
+    },
+    "options": {
+      "A": {
+        "id": "Paket template berisi aplikasi dan dependensi untuk membuat container",
+        "en": "A packaged template containing an application and dependencies used to create a container"
+      },
+      "B": {
+        "id": "Foto layar aplikasi",
+        "en": "A screenshot of an application"
+      },
+      "C": {
+        "id": "Cadangan listrik server",
+        "en": "A power backup for a server"
+      },
+      "D": {
+        "id": "Alamat IP sementara",
+        "en": "A temporary IP address"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Container image berisi sistem berkas dan metadata untuk membuat instance container.",
+      "en": "A container image contains the filesystem and metadata needed to create a container instance."
+    }
+  },
+  {
+    "id": "TEC-100",
+    "category": "technology",
+    "difficulty": "medium",
+    "question": {
+      "id": "Dalam Kubernetes, apa yang dimaksud dengan Pod?",
+      "en": "In Kubernetes, what is a Pod?"
+    },
+    "options": {
+      "A": {
+        "id": "Nama lain untuk pusat data",
+        "en": "Another name for a data centre"
+      },
+      "B": {
+        "id": "Perangkat penghubung kabel",
+        "en": "A device for connecting cables"
+      },
+      "C": {
+        "id": "Unit terkecil yang dapat dijadwalkan dan dapat memuat container terkait",
+        "en": "The smallest schedulable unit that can contain related containers"
+      },
+      "D": {
+        "id": "Format penyimpanan gambar",
+        "en": "An image-storage format"
+      }
+    },
+    "answer": "C",
+    "explanation": {
+      "id": "Pod adalah unit dasar Kubernetes untuk menjalankan satu atau beberapa container terkait.",
+      "en": "A Pod is Kubernetes' basic unit for running one or more related containers."
+    }
+  },
+  {
+    "id": "TEC-101",
+    "category": "technology",
+    "difficulty": "medium",
+    "question": {
+      "id": "Apa yang dimaksud dengan serverless computing?",
+      "en": "What is serverless computing?"
+    },
+    "options": {
+      "A": {
+        "id": "Komputasi tanpa server di mana pun",
+        "en": "Computing with no servers anywhere"
+      },
+      "B": {
+        "id": "Model cloud ketika penyedia mengelola infrastruktur server",
+        "en": "A cloud model where the provider manages server infrastructure"
+      },
+      "C": {
+        "id": "Sistem yang berjalan tanpa listrik",
+        "en": "A system that runs without electricity"
+      },
+      "D": {
+        "id": "Jaringan tanpa protokol",
+        "en": "A network without protocols"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Serverless tidak berarti tanpa server; penyedia mengelola sebagian besar infrastruktur.",
+      "en": "Serverless does not mean no servers; the provider manages most of the infrastructure."
+    }
+  },
+  {
+    "id": "TEC-102",
+    "category": "technology",
+    "difficulty": "medium",
+    "question": {
+      "id": "Apa tujuan utama pipeline CI/CD?",
+      "en": "What is the main purpose of a CI/CD pipeline?"
+    },
+    "options": {
+      "A": {
+        "id": "Mengotomatisasi integrasi, pengujian, dan pengiriman perangkat lunak",
+        "en": "Automate software integration, testing, and delivery"
+      },
+      "B": {
+        "id": "Menghapus semua kode sumber",
+        "en": "Delete all source code"
+      },
+      "C": {
+        "id": "Menggantikan kontrol versi",
+        "en": "Replace version control"
+      },
+      "D": {
+        "id": "Mendesain perangkat keras",
+        "en": "Design hardware"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "CI/CD membantu perubahan kode diuji dan dikirim secara konsisten melalui tahapan otomatis.",
+      "en": "CI/CD helps code changes be tested and delivered consistently through automated stages."
+    }
+  },
+  {
+    "id": "TEC-103",
+    "category": "technology",
+    "difficulty": "medium",
+    "question": {
+      "id": "Apa tujuan regression testing setelah perubahan perangkat lunak?",
+      "en": "What is the purpose of regression testing after a software change?"
+    },
+    "options": {
+      "A": {
+        "id": "Mengukur pengguna baru",
+        "en": "Measure new users"
+      },
+      "B": {
+        "id": "Memastikan fitur sebelumnya tidak rusak akibat perubahan baru",
+        "en": "Ensure existing features have not been broken by new changes"
+      },
+      "C": {
+        "id": "Menguji jaringan saja",
+        "en": "Test only the network"
+      },
+      "D": {
+        "id": "Mengganti bahasa pemrograman",
+        "en": "Change the programming language"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Regression testing memeriksa apakah perubahan baru merusak perilaku yang sebelumnya benar.",
+      "en": "Regression testing checks whether new changes break previously correct behaviour."
+    }
+  },
+  {
+    "id": "TEC-104",
+    "category": "technology",
+    "difficulty": "medium",
+    "question": {
+      "id": "Apa manfaat utama code review sebelum perubahan digabungkan?",
+      "en": "What is a key benefit of code review before changes are merged?"
+    },
+    "options": {
+      "A": {
+        "id": "Menjamin tidak ada bug selamanya",
+        "en": "Guarantee there will never be bugs"
+      },
+      "B": {
+        "id": "Menghapus kebutuhan tes otomatis",
+        "en": "Remove the need for automated tests"
+      },
+      "C": {
+        "id": "Mendeteksi masalah dan meningkatkan keterbacaan serta konsistensi kode",
+        "en": "Detect issues and improve code readability and consistency"
+      },
+      "D": {
+        "id": "Mengubah kode menjadi perangkat keras",
+        "en": "Turn code into hardware"
+      }
+    },
+    "answer": "C",
+    "explanation": {
+      "id": "Code review memungkinkan tim menilai kualitas, risiko, dan kejelasan perubahan.",
+      "en": "Code review lets a team assess the quality, risks, and clarity of changes."
+    }
+  },
+  {
+    "id": "TEC-105",
+    "category": "technology",
+    "difficulty": "medium",
+    "question": {
+      "id": "Apa fungsi package manager dalam proyek perangkat lunak?",
+      "en": "What is the function of a package manager in a software project?"
+    },
+    "options": {
+      "A": {
+        "id": "Mengatur suhu prosesor",
+        "en": "Control processor temperature"
+      },
+      "B": {
+        "id": "Membuat akun email",
+        "en": "Create email accounts"
+      },
+      "C": {
+        "id": "Mengukur ukuran layar",
+        "en": "Measure screen size"
+      },
+      "D": {
+        "id": "Mengelola pemasangan, pembaruan, dan dependensi paket",
+        "en": "Manage package installation, updates, and dependencies"
+      }
+    },
+    "answer": "D",
+    "explanation": {
+      "id": "Package manager membantu memasang dan mengelola pustaka serta dependensi proyek.",
+      "en": "A package manager helps install and manage project libraries and dependencies."
+    }
+  },
+  {
+    "id": "TEC-106",
+    "category": "technology",
+    "difficulty": "medium",
+    "question": {
+      "id": "Dalam semantic versioning, apa arti perubahan versi 2.4.1 menjadi 3.0.0?",
+      "en": "In semantic versioning, what does a change from 2.4.1 to 3.0.0 indicate?"
+    },
+    "options": {
+      "A": {
+        "id": "Hanya perbaikan dokumentasi",
+        "en": "Documentation fixes only"
+      },
+      "B": {
+        "id": "Patch keamanan yang selalu kompatibel",
+        "en": "A security patch that is always compatible"
+      },
+      "C": {
+        "id": "Perubahan yang dapat memutus kompatibilitas",
+        "en": "A change that may break compatibility"
+      },
+      "D": {
+        "id": "Penghapusan nomor versi",
+        "en": "Removal of the version number"
+      }
+    },
+    "answer": "C",
+    "explanation": {
+      "id": "Kenaikan versi mayor menandakan perubahan yang tidak kompatibel dengan versi sebelumnya.",
+      "en": "A major version increment indicates changes that are not backward compatible."
+    }
+  },
+  {
+    "id": "TEC-107",
+    "category": "technology",
+    "difficulty": "medium",
+    "question": {
+      "id": "Apa tujuan OAuth 2.0 dalam integrasi aplikasi?",
+      "en": "What is the purpose of OAuth 2.0 in application integration?"
+    },
+    "options": {
+      "A": {
+        "id": "Menyimpan kata sandi teks biasa",
+        "en": "Store passwords in plain text"
+      },
+      "B": {
+        "id": "Memberikan kerangka otorisasi untuk akses terbatas atas nama pemilik sumber daya",
+        "en": "Provide an authorisation framework for limited access on behalf of a resource owner"
+      },
+      "C": {
+        "id": "Mengompresi gambar",
+        "en": "Compress images"
+      },
+      "D": {
+        "id": "Menggantikan protokol IP",
+        "en": "Replace the IP protocol"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "OAuth 2.0 mendukung akses terdelegasi tanpa membagikan kata sandi pengguna kepada aplikasi klien.",
+      "en": "OAuth 2.0 supports delegated access without giving the user's password to the client application."
+    }
+  },
+  {
+    "id": "TEC-108",
+    "category": "technology",
+    "difficulty": "medium",
+    "question": {
+      "id": "Apa yang dimaksud dengan cross-site scripting (XSS)?",
+      "en": "What is cross-site scripting (XSS)?"
+    },
+    "options": {
+      "A": {
+        "id": "Injeksi skrip berbahaya ke halaman web yang dijalankan browser pengguna",
+        "en": "Injection of malicious scripts into a web page that run in a user's browser"
+      },
+      "B": {
+        "id": "Serangan yang mematikan kipas",
+        "en": "An attack that stops a fan"
+      },
+      "C": {
+        "id": "Enkripsi hard disk",
+        "en": "Hard-drive encryption"
+      },
+      "D": {
+        "id": "Pencadangan basis data",
+        "en": "Database backup"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "XSS memungkinkan skrip tidak tepercaya berjalan dalam konteks situs yang dipercaya browser.",
+      "en": "XSS allows untrusted scripts to run in the context of a site trusted by the browser."
+    }
+  },
+  {
+    "id": "TEC-109",
+    "category": "technology",
+    "difficulty": "medium",
+    "question": {
+      "id": "Apa praktik utama untuk mengurangi risiko SQL injection?",
+      "en": "What is a key practice for reducing SQL injection risk?"
+    },
+    "options": {
+      "A": {
+        "id": "Menggabungkan input pengguna langsung ke kueri",
+        "en": "Concatenate user input directly into queries"
+      },
+      "B": {
+        "id": "Menonaktifkan seluruh validasi",
+        "en": "Disable all validation"
+      },
+      "C": {
+        "id": "Menggunakan parameterized queries atau prepared statements",
+        "en": "Use parameterized queries or prepared statements"
+      },
+      "D": {
+        "id": "Menyimpan kata sandi di komentar kode",
+        "en": "Store passwords in code comments"
+      }
+    },
+    "answer": "C",
+    "explanation": {
+      "id": "Parameterized queries memisahkan data masukan dari struktur perintah SQL.",
+      "en": "Parameterized queries separate input data from SQL command structure."
+    }
+  },
+  {
+    "id": "TEC-110",
+    "category": "technology",
+    "difficulty": "hard",
+    "question": {
+      "id": "Dalam TLS, apa tujuan utama sertifikat digital server?",
+      "en": "In TLS, what is the main purpose of a server digital certificate?"
+    },
+    "options": {
+      "A": {
+        "id": "Menyimpan seluruh data sesi",
+        "en": "Store all session data"
+      },
+      "B": {
+        "id": "Menentukan kecepatan prosesor",
+        "en": "Determine processor speed"
+      },
+      "C": {
+        "id": "Menggantikan kebutuhan enkripsi",
+        "en": "Replace the need for encryption"
+      },
+      "D": {
+        "id": "Mengikat identitas server dengan kunci publik yang dapat diverifikasi klien",
+        "en": "Bind the server identity to a public key that the client can verify"
+      }
+    },
+    "answer": "D",
+    "explanation": {
+      "id": "Sertifikat membantu klien memverifikasi identitas server dan mengaitkannya dengan kunci publik.",
+      "en": "A certificate helps a client verify the server identity and associate it with a public key."
+    }
+  },
+  {
+    "id": "TEC-111",
+    "category": "technology",
+    "difficulty": "hard",
+    "question": {
+      "id": "Dalam kriptografi kunci publik, apa fungsi private key?",
+      "en": "In public-key cryptography, what is the function of a private key?"
+    },
+    "options": {
+      "A": {
+        "id": "Dibagikan bebas sebagai identitas publik",
+        "en": "Shared freely as a public identity"
+      },
+      "B": {
+        "id": "Hanya mempercepat CPU",
+        "en": "Only speeds up the CPU"
+      },
+      "C": {
+        "id": "Mengganti alamat IP",
+        "en": "Replace an IP address"
+      },
+      "D": {
+        "id": "Disimpan rahasia dan digunakan untuk operasi kriptografi sesuai skema",
+        "en": "Kept secret and used for cryptographic operations depending on the scheme"
+      }
+    },
+    "answer": "D",
+    "explanation": {
+      "id": "Private key harus dirahasiakan dan dipasangkan dengan public key.",
+      "en": "A private key must be kept secret and paired with a public key."
+    }
+  },
+  {
+    "id": "TEC-112",
+    "category": "technology",
+    "difficulty": "hard",
+    "question": {
+      "id": "Apa yang dimaksud dengan eventual consistency pada sistem terdistribusi?",
+      "en": "What does eventual consistency mean in a distributed system?"
+    },
+    "options": {
+      "A": {
+        "id": "Semua pembacaan selalu melihat data terbaru",
+        "en": "Every read always sees the latest data"
+      },
+      "B": {
+        "id": "Replika dapat berbeda sementara tetapi akhirnya konvergen jika pembaruan berhenti",
+        "en": "Replicas may differ temporarily but eventually converge if updates stop"
+      },
+      "C": {
+        "id": "Data tidak pernah direplikasi",
+        "en": "Data is never replicated"
+      },
+      "D": {
+        "id": "Sistem tidak membutuhkan jaringan",
+        "en": "The system does not need a network"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Eventual consistency mengizinkan jeda propagasi, tetapi replika diharapkan akhirnya konsisten.",
+      "en": "Eventual consistency allows propagation delays, but replicas are expected to converge."
+    }
+  },
+  {
+    "id": "TEC-113",
+    "category": "technology",
+    "difficulty": "hard",
+    "question": {
+      "id": "Apa tujuan utama teknik zero-trust security?",
+      "en": "What is the main goal of zero-trust security?"
+    },
+    "options": {
+      "A": {
+        "id": "Tidak memberi kepercayaan otomatis dan memverifikasi setiap akses",
+        "en": "Grant no automatic trust and verify every access"
+      },
+      "B": {
+        "id": "Mempercayai semua perangkat lokal",
+        "en": "Trust all local devices"
+      },
+      "C": {
+        "id": "Menonaktifkan autentikasi setelah login",
+        "en": "Disable authentication after sign-in"
+      },
+      "D": {
+        "id": "Mengizinkan semua alamat IP",
+        "en": "Allow every IP address"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Zero trust mengharuskan verifikasi eksplisit dan akses dengan hak minimum.",
+      "en": "Zero trust requires explicit verification and least-privilege access."
+    }
+  },
+  {
+    "id": "TEC-114",
+    "category": "technology",
+    "difficulty": "hard",
+    "question": {
+      "id": "Dalam sistem terdistribusi, apa fungsi idempotency key pada permintaan API?",
+      "en": "In a distributed system, what is the purpose of an idempotency key on an API request?"
+    },
+    "options": {
+      "A": {
+        "id": "Mengenkripsi seluruh basis data",
+        "en": "Encrypt the entire database"
+      },
+      "B": {
+        "id": "Menentukan bahasa antarmuka",
+        "en": "Determine the interface language"
+      },
+      "C": {
+        "id": "Mengenali pengulangan permintaan agar efek samping tidak dijalankan berulang",
+        "en": "Recognise retries so side effects are not repeated"
+      },
+      "D": {
+        "id": "Mengubah permintaan GET menjadi gambar",
+        "en": "Turn a GET request into an image"
+      }
+    },
+    "answer": "C",
+    "explanation": {
+      "id": "Idempotency key mengaitkan percobaan ulang dengan operasi awal untuk mencegah pemrosesan ganda.",
+      "en": "An idempotency key links retries to the original operation to prevent duplicate processing."
+    }
   }
 ]
