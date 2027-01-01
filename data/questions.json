@@ -7130,31 +7130,31 @@
     "category": "nature",
     "difficulty": "easy",
     "question": {
-      "id": "Bagian tumbuhan yang terutama menyerap air dan mineral dari tanah adalah apa?",
-      "en": "Which plant part primarily absorbs water and minerals from soil?"
+      "id": "Jaringan tumbuhan apa yang terutama mengangkut air dan mineral dari akar ke bagian atas tumbuhan?",
+      "en": "Which plant tissue primarily transports water and minerals from the roots to the upper parts of a plant?"
     },
     "options": {
       "A": {
-        "id": "akar",
-        "en": "roots"
+        "id": "Xilem",
+        "en": "Xylem"
       },
       "B": {
-        "id": "bunga",
-        "en": "flower"
+        "id": "Floem",
+        "en": "Phloem"
       },
       "C": {
-        "id": "buah",
-        "en": "fruit"
+        "id": "Epidermis",
+        "en": "Epidermis"
       },
       "D": {
-        "id": "daun",
-        "en": "leaves"
+        "id": "Kambium",
+        "en": "Cambium"
       }
     },
     "answer": "A",
     "explanation": {
-      "id": "Akar menyerap air dan mineral serta membantu menambatkan tumbuhan pada tanah.",
-      "en": "Roots absorb water and minerals and help anchor plants in the soil."
+      "id": "Xilem mengangkut air dan mineral dari akar menuju batang serta daun.",
+      "en": "Xylem transports water and minerals from roots toward stems and leaves."
     }
   },
   {
@@ -7322,31 +7322,31 @@
     "category": "nature",
     "difficulty": "easy",
     "question": {
-      "id": "Fenomena naik-turunnya permukaan laut secara berkala terutama dipengaruhi oleh gaya gravitasi benda langit apa?",
-      "en": "The periodic rise and fall of sea levels is mainly influenced by the gravity of which celestial bodies?"
+      "id": "Apa penyebab utama pergantian musim di Bumi sepanjang tahun?",
+      "en": "What is the main cause of Earth's changing seasons throughout the year?"
     },
     "options": {
       "A": {
-        "id": "Bulan dan Matahari",
-        "en": "the Moon and the Sun"
+        "id": "Kemiringan sumbu Bumi saat mengorbit Matahari",
+        "en": "Earth's axial tilt as it orbits the Sun"
       },
       "B": {
-        "id": "Mars dan Venus",
-        "en": "Mars and Venus"
+        "id": "Perubahan jarak Bumi-Matahari sebagai satu-satunya faktor",
+        "en": "Changes in Earth-Sun distance as the only factor"
       },
       "C": {
-        "id": "Jupiter dan Saturnus",
-        "en": "Jupiter and Saturn"
+        "id": "Perubahan fase Bulan",
+        "en": "Changes in the Moon's phases"
       },
       "D": {
-        "id": "Merkurius dan Neptunus",
-        "en": "Mercury and Neptune"
+        "id": "Perputaran Matahari mengelilingi Bumi",
+        "en": "The Sun revolving around Earth"
       }
     },
     "answer": "A",
     "explanation": {
-      "id": "Pasang surut terutama dipengaruhi gaya gravitasi Bulan dan juga Matahari terhadap lautan Bumi.",
-      "en": "Tides are driven mainly by the Moon's gravity and also by the Sun's gravity acting on Earth's oceans."
+      "id": "Kemiringan sumbu Bumi menyebabkan sudut dan lama penyinaran Matahari berubah sepanjang orbit tahunan.",
+      "en": "Earth's axial tilt changes the angle and duration of sunlight received through its yearly orbit."
     }
   },
   {
@@ -11802,17 +11802,17 @@
     "category": "nature",
     "difficulty": "medium",
     "question": {
-      "id": "Hewan mamalia yang bertelur termasuk kelompok apa?",
-      "en": "Egg-laying mammals belong to which group?"
+      "id": "Kelompok mamalia yang biasanya melahirkan anak yang masih sangat berkembang awal dan sering melanjutkan perkembangannya di kantung disebut apa?",
+      "en": "What group of mammals typically gives birth to very underdeveloped young that often continue developing in a pouch?"
     },
     "options": {
       "A": {
-        "id": "Monotremata",
-        "en": "Monotremes"
-      },
-      "B": {
         "id": "Marsupialia",
         "en": "Marsupials"
+      },
+      "B": {
+        "id": "Monotremata",
+        "en": "Monotremes"
       },
       "C": {
         "id": "Primata",
@@ -11825,8 +11825,8 @@
     },
     "answer": "A",
     "explanation": {
-      "id": "Monotremata adalah mamalia bertelur, contohnya platipus dan ekidna.",
-      "en": "Monotremes are egg-laying mammals, including the platypus and echidnas."
+      "id": "Marsupialia mencakup mamalia seperti kanguru yang anaknya melanjutkan perkembangan setelah lahir, sering di dalam kantung.",
+      "en": "Marsupials include animals such as kangaroos whose young continue developing after birth, often in a pouch."
     }
   },
   {
@@ -11834,31 +11834,31 @@
     "category": "nature",
     "difficulty": "easy",
     "question": {
-      "id": "Organisme yang menguraikan sisa makhluk hidup menjadi zat sederhana disebut apa?",
-      "en": "What are organisms that break down dead matter into simpler substances called?"
+      "id": "Hewan yang memakan serpihan bahan organik mati seperti daun gugur disebut apa?",
+      "en": "What are animals that feed on fragments of dead organic matter, such as fallen leaves, called?"
     },
     "options": {
+      "B": {
+        "id": "Detritivor",
+        "en": "Detritivores"
+      },
       "A": {
         "id": "Produsen",
         "en": "Producers"
       },
-      "B": {
-        "id": "Dekomposer",
-        "en": "Decomposers"
-      },
       "C": {
-        "id": "Konsumen primer",
-        "en": "Primary consumers"
+        "id": "Predator",
+        "en": "Predators"
       },
       "D": {
-        "id": "Predator puncak",
-        "en": "Apex predators"
+        "id": "Parasit",
+        "en": "Parasites"
       }
     },
     "answer": "B",
     "explanation": {
-      "id": "Dekomposer seperti bakteri dan jamur menguraikan bahan organik sehingga unsur hara kembali ke ekosistem.",
-      "en": "Decomposers such as bacteria and fungi break down organic matter, returning nutrients to ecosystems."
+      "id": "Detritivor memakan detritus atau sisa organik, sedangkan dekomposer seperti bakteri dan jamur menguraikannya secara kimia.",
+      "en": "Detritivores consume detritus or organic remains, while decomposers such as bacteria and fungi break them down chemically."
     }
   },
   {
@@ -17290,31 +17290,31 @@
     "category": "nature",
     "difficulty": "easy",
     "question": {
-      "id": "Apa nama hubungan organisme yang satu diuntungkan dan lainnya dirugikan?",
-      "en": "What relationship benefits one organism and harms the other?"
+      "id": "Dalam ekologi, hubungan ketika satu organisme mendapat manfaat sementara organisme lain tidak banyak terpengaruh disebut apa?",
+      "en": "In ecology, what is the relationship called when one organism benefits while the other is largely unaffected?"
     },
     "options": {
-      "A": {
-        "id": "Reboisasi",
-        "en": "Reforestation"
-      },
       "B": {
+        "id": "Komensalisme",
+        "en": "Commensalism"
+      },
+      "A": {
         "id": "Parasitisme",
         "en": "Parasitism"
       },
       "C": {
-        "id": "Suaka margasatwa",
-        "en": "Wildlife sanctuary"
+        "id": "Mutualisme",
+        "en": "Mutualism"
       },
       "D": {
-        "id": "Karnivora",
-        "en": "Carnivore"
+        "id": "Kompetisi",
+        "en": "Competition"
       }
     },
     "answer": "B",
     "explanation": {
-      "id": "Jawaban yang tepat adalah Parasitisme. Konsep ini penting untuk memahami apa nama hubungan organisme yang satu diuntungkan dan lainnya dirugikan.",
-      "en": "The correct answer is Parasitism. This concept is important for understanding what relationship benefits one organism and harms the other."
+      "id": "Komensalisme menguntungkan satu organisme tanpa dampak berarti pada organisme lainnya.",
+      "en": "Commensalism benefits one organism without a significant effect on the other."
     }
   },
   {
@@ -22250,31 +22250,31 @@
     "category": "nature",
     "difficulty": "medium",
     "question": {
-      "id": "Apa istilah untuk spesies yang hanya ditemukan secara alami di wilayah tertentu?",
-      "en": "What is the term for a species naturally found only in a particular region?"
+      "id": "Apa istilah untuk wilayah ekologi luas yang memiliki iklim serta komunitas tumbuhan dan hewan khas?",
+      "en": "What term describes a large ecological region with a characteristic climate and plant and animal communities?"
     },
     "options": {
-      "A": {
-        "id": "Kosmopolitan",
-        "en": "Kosmopolitan"
-      },
       "B": {
-        "id": "Endemik",
-        "en": "Endemik"
+        "id": "Bioma",
+        "en": "Biome"
+      },
+      "A": {
+        "id": "Populasi",
+        "en": "Population"
       },
       "C": {
-        "id": "Invasif",
-        "en": "Invasif"
+        "id": "Habitat",
+        "en": "Habitat"
       },
       "D": {
-        "id": "Domestik",
-        "en": "Domestik"
+        "id": "Relung ekologi",
+        "en": "Ecological niche"
       }
     },
     "answer": "B",
     "explanation": {
-      "id": "Spesies endemik memiliki sebaran alami terbatas pada wilayah tertentu.",
-      "en": "An endemic species has a natural range restricted to a particular region."
+      "id": "Bioma merupakan wilayah ekologis luas yang dicirikan oleh iklim dan jenis vegetasi serta komunitas organisme tertentu.",
+      "en": "A biome is a large ecological region characterised by its climate and typical vegetation and organism communities."
     }
   },
   {
@@ -22346,31 +22346,31 @@
     "category": "nature",
     "difficulty": "medium",
     "question": {
-      "id": "Zona laut yang masih menerima cahaya cukup untuk fotosintesis disebut zona apa?",
-      "en": "What is the ocean zone that receives enough light for photosynthesis called?"
+      "id": "Dalam ekologi perairan, zona bentik merujuk pada bagian mana dari suatu badan air?",
+      "en": "In aquatic ecology, which part of a body of water does the benthic zone refer to?"
     },
     "options": {
-      "A": {
-        "id": "Zona afotik",
-        "en": "Aphotic zone"
-      },
       "B": {
-        "id": "Zona fotik",
-        "en": "Photic zone"
+        "id": "Dasar perairan",
+        "en": "The bottom of the water body"
+      },
+      "A": {
+        "id": "Permukaan yang terkena udara",
+        "en": "The surface exposed to air"
       },
       "C": {
-        "id": "Zona hadal",
-        "en": "Hadal zone"
+        "id": "Lapisan air paling atas yang selalu hangat",
+        "en": "The uppermost layer that is always warm"
       },
       "D": {
-        "id": "Zona bentik dalam",
-        "en": "Deep benthic zone"
+        "id": "Zona yang hanya menerima cahaya merah",
+        "en": "A zone that receives only red light"
       }
     },
     "answer": "B",
     "explanation": {
-      "id": "Zona fotik adalah lapisan perairan yang menerima cahaya memadai untuk mendukung fotosintesis organisme seperti fitoplankton.",
-      "en": "The photic zone receives enough light to support photosynthesis by organisms such as phytoplankton."
+      "id": "Zona bentik adalah wilayah dasar badan air, termasuk sedimen dan organisme yang hidup di sana.",
+      "en": "The benthic zone is the bottom region of a water body, including its sediment and organisms living there."
     }
   },
   {
@@ -22378,31 +22378,31 @@
     "category": "nature",
     "difficulty": "easy",
     "question": {
-      "id": "Mangrove umumnya tumbuh pada lingkungan?",
-      "en": "Mangroves generally grow in which environment?"
+      "id": "Apa istilah untuk keadaan dormansi yang membantu hewan melewati kondisi panas dan kering?",
+      "en": "What is the term for a dormant state that helps animals survive hot and dry conditions?"
     },
     "options": {
-      "A": {
-        "id": "Hutan pegunungan bersalju",
-        "en": "Hutan pegunungan bersalju"
-      },
       "B": {
-        "id": "Pesisir pasang surut",
-        "en": "Pesisir pasang surut"
+        "id": "Estivasi",
+        "en": "Estivation"
+      },
+      "A": {
+        "id": "Hibernasi",
+        "en": "Hibernation"
       },
       "C": {
-        "id": "Gurun kering",
-        "en": "Gurun kering"
+        "id": "Migrasi",
+        "en": "Migration"
       },
       "D": {
-        "id": "Padang rumput alpine",
-        "en": "Padang rumput alpine"
+        "id": "Metamorfosis",
+        "en": "Metamorphosis"
       }
     },
     "answer": "B",
     "explanation": {
-      "id": "Mangrove beradaptasi pada kawasan pesisir tropis dan subtropis yang dipengaruhi pasang surut.",
-      "en": "Mangroves are adapted to tropical and subtropical coastal areas influenced by tides."
+      "id": "Estivasi adalah keadaan aktivitas dan metabolisme yang menurun selama kondisi panas atau kering.",
+      "en": "Estivation is a state of reduced activity and metabolism during hot or dry conditions."
     }
   },
   {
@@ -22442,31 +22442,31 @@
     "category": "nature",
     "difficulty": "medium",
     "question": {
-      "id": "Organisme yang membuat makanan sendiri menggunakan energi cahaya disebut?",
-      "en": "Organisms that make their own food using light energy are called?"
+      "id": "Dalam ekologi, apa yang dimaksud dengan daya dukung lingkungan (carrying capacity)?",
+      "en": "In ecology, what does environmental carrying capacity mean?"
     },
     "options": {
-      "A": {
-        "id": "Konsumen",
-        "en": "Konsumen"
-      },
       "B": {
-        "id": "Produsen fotoautotrof",
-        "en": "Produsen fotoautotrof"
+        "id": "Jumlah maksimum populasi yang dapat didukung lingkungan secara berkelanjutan",
+        "en": "The maximum population an environment can sustainably support"
+      },
+      "A": {
+        "id": "Jumlah spesies yang lahir dalam satu hari",
+        "en": "The number of species born in one day"
       },
       "C": {
-        "id": "Pengurai",
-        "en": "Pengurai"
+        "id": "Jumlah predator dalam satu rantai makanan",
+        "en": "The number of predators in one food chain"
       },
       "D": {
-        "id": "Parasit obligat",
-        "en": "Parasit obligat"
+        "id": "Kecepatan pertumbuhan satu individu",
+        "en": "The growth rate of one individual"
       }
     },
     "answer": "B",
     "explanation": {
-      "id": "Fotoautotrof menggunakan energi cahaya untuk menyintesis senyawa organik dari bahan anorganik.",
-      "en": "Photoautotrophs use light energy to synthesize organic compounds from inorganic materials."
+      "id": "Daya dukung adalah ukuran populasi maksimum yang dapat dipertahankan lingkungan berdasarkan sumber daya dan kondisi yang tersedia.",
+      "en": "Carrying capacity is the maximum population an environment can sustain given available resources and conditions."
     }
   },
   {
@@ -25418,31 +25418,31 @@
     "category": "nature",
     "difficulty": "easy",
     "question": {
-      "id": "Bagian tumbuhan yang umumnya menyerap air dan mineral dari tanah adalah apa?",
-      "en": "Which plant structure generally absorbs water and minerals from the soil?"
+      "id": "Jaringan tumbuhan apa yang mengangkut gula hasil fotosintesis ke bagian lain tumbuhan?",
+      "en": "Which plant tissue transports sugars produced by photosynthesis to other parts of the plant?"
     },
     "options": {
-      "A": {
-        "id": "Bunga",
-        "en": "Flower"
-      },
       "B": {
-        "id": "Akar",
-        "en": "Roots"
+        "id": "Floem",
+        "en": "Phloem"
+      },
+      "A": {
+        "id": "Xilem",
+        "en": "Xylem"
       },
       "C": {
-        "id": "Buah",
-        "en": "Fruit"
+        "id": "Epidermis",
+        "en": "Epidermis"
       },
       "D": {
-        "id": "Biji",
-        "en": "Seed"
+        "id": "Kambium",
+        "en": "Cambium"
       }
     },
     "answer": "B",
     "explanation": {
-      "id": "Akar menyerap air dan mineral dari tanah serta membantu menambatkan tumbuhan.",
-      "en": "Roots absorb water and minerals from the soil and help anchor the plant."
+      "id": "Floem mengangkut gula dan senyawa organik dari jaringan sumber ke bagian tumbuhan yang membutuhkannya.",
+      "en": "Phloem transports sugars and organic compounds from source tissues to parts of the plant that need them."
     }
   },
   {
@@ -25450,31 +25450,31 @@
     "category": "nature",
     "difficulty": "easy",
     "question": {
-      "id": "Organisme yang menguraikan sisa makhluk hidup disebut?",
-      "en": "What are organisms that break down dead organic matter called?"
+      "id": "Dalam ekosistem, apa yang dimaksud dengan spesies kunci (keystone species)?",
+      "en": "In an ecosystem, what is a keystone species?"
     },
     "options": {
-      "A": {
-        "id": "Produsen",
-        "en": "Producers"
-      },
       "B": {
-        "id": "Dekomposer",
-        "en": "Decomposers"
+        "id": "Spesies yang pengaruhnya terhadap struktur ekosistem sangat besar dibandingkan kelimpahannya",
+        "en": "A species whose effect on ecosystem structure is very large relative to its abundance"
+      },
+      "A": {
+        "id": "Spesies yang selalu menjadi organisme terbesar",
+        "en": "A species that is always the largest organism"
       },
       "C": {
-        "id": "Konsumen primer",
-        "en": "Primary consumers"
+        "id": "Spesies yang hanya hidup di kebun",
+        "en": "A species that lives only in gardens"
       },
       "D": {
-        "id": "Predator puncak",
-        "en": "Apex predators"
+        "id": "Spesies yang tidak berinteraksi dengan organisme lain",
+        "en": "A species that does not interact with other organisms"
       }
     },
     "answer": "B",
     "explanation": {
-      "id": "Dekomposer seperti bakteri dan jamur menguraikan bahan organik dan mengembalikan unsur hara ke ekosistem.",
-      "en": "Decomposers such as bacteria and fungi break down organic matter and recycle nutrients into ecosystems."
+      "id": "Spesies kunci memiliki pengaruh ekologis yang tidak sebanding dengan jumlah individunya; hilangnya spesies ini dapat mengubah ekosistem secara besar.",
+      "en": "A keystone species has an ecological influence disproportionate to its abundance; its loss can substantially change an ecosystem."
     }
   },
   {
@@ -25482,31 +25482,31 @@
     "category": "nature",
     "difficulty": "easy",
     "question": {
-      "id": "Hutan mangrove umumnya tumbuh pada lingkungan?",
-      "en": "Where do mangrove forests generally grow?"
+      "id": "Apa istilah untuk keadaan dormansi musiman ketika beberapa hewan mengurangi aktivitas selama periode dingin?",
+      "en": "What is the term for a seasonal dormant state in which some animals reduce activity during cold periods?"
     },
     "options": {
-      "A": {
-        "id": "Pegunungan bersalju",
-        "en": "Snowy mountains"
-      },
       "B": {
-        "id": "Pesisir tropis berlumpur atau pasang surut",
-        "en": "Tropical muddy or tidal coasts"
+        "id": "Hibernasi",
+        "en": "Hibernation"
+      },
+      "A": {
+        "id": "Estivasi",
+        "en": "Estivation"
       },
       "C": {
-        "id": "Gurun kering",
-        "en": "Dry deserts"
+        "id": "Transpirasi",
+        "en": "Transpiration"
       },
       "D": {
-        "id": "Padang rumput alpine",
-        "en": "Alpine grasslands"
+        "id": "Fotosintesis",
+        "en": "Photosynthesis"
       }
     },
     "answer": "B",
     "explanation": {
-      "id": "Mangrove beradaptasi terhadap lingkungan pesisir tropis yang dipengaruhi pasang surut dan kadar garam.",
-      "en": "Mangroves are adapted to tropical coastal environments influenced by tides and salinity."
+      "id": "Hibernasi adalah keadaan penurunan aktivitas dan laju metabolisme yang membantu hewan melewati periode dingin.",
+      "en": "Hibernation is a state of reduced activity and metabolic rate that helps animals survive cold periods."
     }
   },
   {
@@ -25546,31 +25546,31 @@
     "category": "nature",
     "difficulty": "easy",
     "question": {
-      "id": "Proses tumbuhan kehilangan uap air melalui stomata disebut?",
-      "en": "What is the loss of water vapour through plant stomata called?"
+      "id": "Apa istilah untuk asosiasi simbiosis antara jamur dan akar tumbuhan?",
+      "en": "What is the term for the symbiotic association between fungi and plant roots?"
     },
     "options": {
-      "A": {
-        "id": "Respirasi",
-        "en": "Respiration"
-      },
       "B": {
-        "id": "Transpirasi",
-        "en": "Transpiration"
+        "id": "Mikoriza",
+        "en": "Mycorrhiza"
+      },
+      "A": {
+        "id": "Lumut kerak",
+        "en": "Lichen"
       },
       "C": {
-        "id": "Fermentasi",
-        "en": "Fermentation"
+        "id": "Parasitisme",
+        "en": "Parasitism"
       },
       "D": {
-        "id": "Difusi inti",
-        "en": "Nuclear diffusion"
+        "id": "Predasi",
+        "en": "Predation"
       }
     },
     "answer": "B",
     "explanation": {
-      "id": "Transpirasi adalah pelepasan uap air dari tumbuhan, terutama melalui stomata pada daun.",
-      "en": "Transpiration is the release of water vapour from plants, mainly through leaf stomata."
+      "id": "Mikoriza adalah asosiasi antara jamur dan akar tumbuhan yang sering membantu penyerapan mineral, sementara jamur memperoleh senyawa karbon.",
+      "en": "Mycorrhiza is an association between fungi and plant roots that often improves mineral uptake while the fungi receive carbon compounds."
     }
   },
   {
@@ -25578,31 +25578,31 @@
     "category": "nature",
     "difficulty": "medium",
     "question": {
-      "id": "Keanekaragaman hayati mencakup variasi pada tingkat?",
-      "en": "Biodiversity includes variation at which levels?"
+      "id": "Dalam ekologi, populasi adalah kumpulan apa?",
+      "en": "In ecology, what is a population?"
     },
     "options": {
       "A": {
-        "id": "Gen, spesies, dan ekosistem",
-        "en": "Genes, species, and ecosystems"
+        "id": "Individu dari spesies yang sama yang hidup di area dan waktu tertentu",
+        "en": "Individuals of the same species living in a particular area and time"
       },
       "B": {
-        "id": "Hanya cuaca",
-        "en": "Weather only"
+        "id": "Semua spesies di seluruh planet",
+        "en": "All species on the planet"
       },
       "C": {
-        "id": "Hanya mineral",
-        "en": "Minerals only"
+        "id": "Organisme dari spesies berbeda dalam satu rantai makanan",
+        "en": "Organisms of different species in one food chain"
       },
       "D": {
-        "id": "Hanya populasi manusia",
-        "en": "Human populations only"
+        "id": "Semua faktor abiotik dalam ekosistem",
+        "en": "All abiotic factors in an ecosystem"
       }
     },
     "answer": "A",
     "explanation": {
-      "id": "Keanekaragaman hayati lazim dibahas pada tingkat genetik, spesies, dan ekosistem.",
-      "en": "Biodiversity is commonly described at genetic, species, and ecosystem levels."
+      "id": "Populasi mencakup individu dari spesies yang sama yang menempati wilayah tertentu pada waktu tertentu.",
+      "en": "A population consists of individuals of the same species occupying a particular area at a particular time."
     }
   },
   {
@@ -26858,31 +26858,31 @@
     "category": "nature",
     "difficulty": "medium",
     "question": {
-      "id": "Apa peran utama klorofil pada tumbuhan?",
-      "en": "What is the main role of chlorophyll in plants?"
+      "id": "Apa fungsi utama stomata pada daun tumbuhan?",
+      "en": "What is the main function of stomata in plant leaves?"
     },
     "options": {
+      "C": {
+        "id": "Mengatur pertukaran gas dan kehilangan uap air",
+        "en": "Regulate gas exchange and water-vapour loss"
+      },
       "A": {
-        "id": "Mengangkut oksigen dalam darah",
-        "en": "To transport oxygen in blood"
+        "id": "Menyerap mineral langsung dari tanah",
+        "en": "Absorb minerals directly from soil"
       },
       "B": {
-        "id": "Menguraikan protein di akar",
-        "en": "To digest protein in roots"
-      },
-      "C": {
-        "id": "Menyerap energi cahaya untuk fotosintesis",
-        "en": "To absorb light energy for photosynthesis"
+        "id": "Mengangkut gula dari akar ke daun",
+        "en": "Transport sugar from roots to leaves"
       },
       "D": {
-        "id": "Membentuk mineral tanah",
-        "en": "To form soil minerals"
+        "id": "Menghasilkan biji",
+        "en": "Produce seeds"
       }
     },
     "answer": "C",
     "explanation": {
-      "id": "Klorofil adalah pigmen yang menyerap energi cahaya. Energi tersebut digunakan dalam proses fotosintesis.",
-      "en": "Chlorophyll is a pigment that absorbs light energy. That energy is used in photosynthesis."
+      "id": "Stomata adalah pori daun yang mengatur pertukaran karbon dioksida, oksigen, dan uap air dengan lingkungan.",
+      "en": "Stomata are leaf pores that regulate the exchange of carbon dioxide, oxygen, and water vapour with the environment."
     }
   },
   {
