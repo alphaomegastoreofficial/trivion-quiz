@@ -27012,5 +27012,325 @@
       "id": "Surplus terjadi ketika jumlah barang yang ditawarkan lebih besar daripada jumlah yang diminta pada tingkat harga tertentu.",
       "en": "A surplus occurs when the quantity supplied is greater than the quantity demanded at a given price."
     }
+  },
+  {
+    "id": "SCI-076",
+    "category": "science",
+    "difficulty": "easy",
+    "question": {
+      "id": "Apa nama pembuluh darah yang membawa darah keluar dari jantung?",
+      "en": "What are the blood vessels that carry blood away from the heart called?"
+    },
+    "options": {
+      "A": {
+        "id": "Arteri",
+        "en": "Arteries"
+      },
+      "B": {
+        "id": "Vena",
+        "en": "Veins"
+      },
+      "C": {
+        "id": "Kapiler",
+        "en": "Capillaries"
+      },
+      "D": {
+        "id": "Venula",
+        "en": "Venules"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Arteri membawa darah menjauhi jantung, sedangkan vena membawa darah kembali ke jantung.",
+      "en": "Arteries carry blood away from the heart, while veins return blood to the heart."
+    }
+  },
+  {
+    "id": "SCI-077",
+    "category": "science",
+    "difficulty": "medium",
+    "question": {
+      "id": "Di bagian nefron manakah filtrasi awal darah berlangsung?",
+      "en": "In which part of the nephron does the initial filtration of blood occur?"
+    },
+    "options": {
+      "A": {
+        "id": "Tubulus distal",
+        "en": "Distal tubule"
+      },
+      "B": {
+        "id": "Glomerulus",
+        "en": "Glomerulus"
+      },
+      "C": {
+        "id": "Lengkung Henle",
+        "en": "Loop of Henle"
+      },
+      "D": {
+        "id": "Duktus kolektivus",
+        "en": "Collecting duct"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Tekanan darah di kapiler glomerulus mendorong air dan zat terlarut kecil ke kapsula Bowman.",
+      "en": "Blood pressure in the glomerular capillaries drives water and small solutes into Bowman's capsule."
+    }
+  },
+  {
+    "id": "SCI-078",
+    "category": "science",
+    "difficulty": "easy",
+    "question": {
+      "id": "Sel penjaga pada stomata berfungsi terutama untuk mengatur apa?",
+      "en": "What do the guard cells surrounding stomata primarily regulate?"
+    },
+    "options": {
+      "A": {
+        "id": "Pembukaan dan penutupan pori stomata",
+        "en": "The opening and closing of stomatal pores"
+      },
+      "B": {
+        "id": "Pembentukan biji",
+        "en": "Seed formation"
+      },
+      "C": {
+        "id": "Penyerapan mineral oleh akar",
+        "en": "Mineral uptake by roots"
+      },
+      "D": {
+        "id": "Pembelahan sel pada kambium",
+        "en": "Cell division in the cambium"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Sel penjaga mengubah tekanan turgor untuk mengatur bukaan stomata, sehingga memengaruhi pertukaran gas dan kehilangan air.",
+      "en": "Guard cells change their turgor pressure to regulate stomatal openings, affecting gas exchange and water loss."
+    }
+  },
+  {
+    "id": "SCI-079",
+    "category": "science",
+    "difficulty": "medium",
+    "question": {
+      "id": "Mengapa antibiotik tidak efektif untuk mengobati infeksi virus?",
+      "en": "Why are antibiotics ineffective against viral infections?"
+    },
+    "options": {
+      "A": {
+        "id": "Virus memiliki dinding sel lebih tebal",
+        "en": "Viruses have thicker cell walls"
+      },
+      "B": {
+        "id": "Antibiotik hanya bekerja pada suhu rendah",
+        "en": "Antibiotics only work at low temperatures"
+      },
+      "C": {
+        "id": "Antibiotik menargetkan struktur atau proses bakteri yang tidak dimiliki virus",
+        "en": "Antibiotics target bacterial structures or processes that viruses do not have"
+      },
+      "D": {
+        "id": "Virus selalu berada di luar sel",
+        "en": "Viruses always remain outside cells"
+      }
+    },
+    "answer": "C",
+    "explanation": {
+      "id": "Antibiotik menargetkan struktur atau proses bakteri, seperti sintesis dinding sel atau ribosom bakteri, bukan mekanisme replikasi virus.",
+      "en": "Antibiotics target bacterial structures or processes, such as cell-wall synthesis or bacterial ribosomes, not viral replication mechanisms."
+    }
+  },
+  {
+    "id": "SCI-080",
+    "category": "science",
+    "difficulty": "easy",
+    "question": {
+      "id": "Apa nama struktur pada paru-paru tempat pertukaran gas dengan darah?",
+      "en": "What structures in the lungs allow gas exchange with the blood?"
+    },
+    "options": {
+      "A": {
+        "id": "Bronkus",
+        "en": "Bronchi"
+      },
+      "B": {
+        "id": "Trakea",
+        "en": "Trachea"
+      },
+      "C": {
+        "id": "Laring",
+        "en": "Larynx"
+      },
+      "D": {
+        "id": "Alveolus",
+        "en": "Alveoli"
+      }
+    },
+    "answer": "D",
+    "explanation": {
+      "id": "Alveoli berdinding sangat tipis dan dikelilingi kapiler sehingga oksigen dan karbon dioksida dapat berdifusi.",
+      "en": "Alveoli have very thin walls and are surrounded by capillaries, allowing oxygen and carbon dioxide to diffuse."
+    }
+  },
+  {
+    "id": "SCI-081",
+    "category": "science",
+    "difficulty": "medium",
+    "question": {
+      "id": "Apa fungsi utama mielin pada banyak neuron?",
+      "en": "What is the main function of myelin on many neurons?"
+    },
+    "options": {
+      "A": {
+        "id": "Menghasilkan neurotransmiter",
+        "en": "Produce neurotransmitters"
+      },
+      "B": {
+        "id": "Mempercepat penghantaran impuls saraf",
+        "en": "Speed up nerve impulse conduction"
+      },
+      "C": {
+        "id": "Menyimpan DNA neuron",
+        "en": "Store a neuron's DNA"
+      },
+      "D": {
+        "id": "Mengubah impuls listrik menjadi hormon",
+        "en": "Convert electrical impulses into hormones"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Selubung mielin mengisolasi akson dan memungkinkan impuls merambat lebih cepat melalui konduksi saltatori di antara nodus Ranvier.",
+      "en": "The myelin sheath insulates axons and enables faster impulse transmission by saltatory conduction between nodes of Ranvier."
+    }
+  },
+  {
+    "id": "SCI-082",
+    "category": "science",
+    "difficulty": "easy",
+    "question": {
+      "id": "Apa nama pigmen yang memberi warna merah pada darah manusia?",
+      "en": "Which pigment gives human blood its red colour?"
+    },
+    "options": {
+      "A": {
+        "id": "Hemoglobin",
+        "en": "Haemoglobin"
+      },
+      "B": {
+        "id": "Melanin",
+        "en": "Melanin"
+      },
+      "C": {
+        "id": "Keratin",
+        "en": "Keratin"
+      },
+      "D": {
+        "id": "Klorofil",
+        "en": "Chlorophyll"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Hemoglobin adalah protein yang mengandung besi dan mengikat oksigen; protein ini memberi warna merah pada sel darah merah.",
+      "en": "Haemoglobin is an iron-containing protein that binds oxygen and gives red blood cells their colour."
+    }
+  },
+  {
+    "id": "SCI-083",
+    "category": "science",
+    "difficulty": "medium",
+    "question": {
+      "id": "Apa yang dimaksud alel dalam genetika?",
+      "en": "What is an allele in genetics?"
+    },
+    "options": {
+      "A": {
+        "id": "Bagian organel penghasil energi",
+        "en": "An energy-producing organelle"
+      },
+      "B": {
+        "id": "Jenis pembelahan sel",
+        "en": "A type of cell division"
+      },
+      "C": {
+        "id": "Salah satu bentuk alternatif dari suatu gen",
+        "en": "One of the alternative forms of a gene"
+      },
+      "D": {
+        "id": "Protein yang selalu menjadi enzim",
+        "en": "A protein that is always an enzyme"
+      }
+    },
+    "answer": "C",
+    "explanation": {
+      "id": "Alel adalah variasi suatu gen pada lokus yang sama; kombinasi alel dapat berkontribusi terhadap variasi sifat.",
+      "en": "An allele is a version of a gene at the same locus; combinations of alleles can contribute to variation in traits."
+    }
+  },
+  {
+    "id": "SCI-084",
+    "category": "science",
+    "difficulty": "medium",
+    "question": {
+      "id": "Apa peran utama enzim dalam reaksi biokimia?",
+      "en": "What is the main role of enzymes in biochemical reactions?"
+    },
+    "options": {
+      "A": {
+        "id": "Menaikkan energi aktivasi",
+        "en": "Increase activation energy"
+      },
+      "B": {
+        "id": "Menurunkan energi aktivasi",
+        "en": "Lower activation energy"
+      },
+      "C": {
+        "id": "Mengubah semua produk menjadi reaktan",
+        "en": "Turn all products into reactants"
+      },
+      "D": {
+        "id": "Habis terpakai secara permanen",
+        "en": "Be permanently consumed"
+      }
+    },
+    "answer": "B",
+    "explanation": {
+      "id": "Enzim mempercepat reaksi dengan menurunkan energi aktivasi dan tidak habis dikonsumsi dalam reaksi yang dikatalisis.",
+      "en": "Enzymes speed reactions by lowering activation energy and are not consumed in the catalysed reaction."
+    }
+  },
+  {
+    "id": "SCI-085",
+    "category": "science",
+    "difficulty": "medium",
+    "question": {
+      "id": "Apa yang dimaksud dengan isotop suatu unsur?",
+      "en": "What is an isotope of an element?"
+    },
+    "options": {
+      "A": {
+        "id": "Atom dengan jumlah proton sama tetapi neutron berbeda",
+        "en": "Atoms with the same number of protons but different numbers of neutrons"
+      },
+      "B": {
+        "id": "Atom dengan jumlah neutron sama tetapi proton berbeda",
+        "en": "Atoms with the same number of neutrons but different numbers of protons"
+      },
+      "C": {
+        "id": "Molekul yang tersusun dari dua unsur",
+        "en": "A molecule made of two elements"
+      },
+      "D": {
+        "id": "Ion yang tidak memiliki elektron",
+        "en": "An ion with no electrons"
+      }
+    },
+    "answer": "A",
+    "explanation": {
+      "id": "Isotop memiliki nomor atom sama karena jumlah protonnya sama, tetapi nomor massanya dapat berbeda akibat jumlah neutron yang berbeda.",
+      "en": "Isotopes have the same atomic number because they contain the same number of protons, but their mass numbers can differ because of different neutron counts."
+    }
   }
 ]
