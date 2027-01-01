@@ -9018,31 +9018,31 @@
     "category": "technology",
     "difficulty": "easy",
     "question": {
-      "id": "Apa kepanjangan URL dalam penggunaan internet?",
-      "en": "What does URL stand for in internet usage?"
+      "id": "Apa fungsi cache pada peramban web?",
+      "en": "What is the purpose of a cache in a web browser?"
     },
     "options": {
       "A": {
-        "id": "Uniform Resource Locator",
-        "en": "Uniform Resource Locator"
+        "id": "Menyimpan sementara sumber daya agar halaman yang pernah dibuka dapat dimuat lebih efisien",
+        "en": "Temporarily store resources so previously visited pages can load more efficiently"
       },
       "B": {
-        "id": "Universal Routing Language",
-        "en": "Universal Routing Language"
+        "id": "Menghapus semua akun pengguna",
+        "en": "Delete all user accounts"
       },
       "C": {
-        "id": "Unified Reference Link",
-        "en": "Unified Reference Link"
+        "id": "Mengganti alamat IP perangkat",
+        "en": "Change the device's IP address"
       },
       "D": {
-        "id": "User Resource Login",
-        "en": "User Resource Login"
+        "id": "Mematikan koneksi jaringan",
+        "en": "Disable the network connection"
       }
     },
     "answer": "A",
     "explanation": {
-      "id": "URL adalah alamat yang menunjukkan lokasi suatu sumber daya di internet.",
-      "en": "A URL is an address that identifies the location of a resource on the internet."
+      "id": "Cache browser menyimpan salinan sementara sumber daya web sehingga permintaan berulang dapat dilayani lebih cepat, selama salinannya masih dapat digunakan.",
+      "en": "A browser cache stores temporary copies of web resources so repeated requests can be served faster when those copies remain usable."
     }
   },
   {
@@ -9082,31 +9082,31 @@
     "category": "technology",
     "difficulty": "medium",
     "question": {
-      "id": "Apa fungsi autentikasi multifaktor (MFA)?",
-      "en": "What is the purpose of multi-factor authentication (MFA)?"
+      "id": "Apa yang dimaksud dengan single sign-on (SSO)?",
+      "en": "What does single sign-on (SSO) mean?"
     },
     "options": {
       "A": {
-        "id": "Meminta dua atau lebih faktor bukti identitas",
-        "en": "Require two or more factors of identity evidence"
+        "id": "Pengguna masuk sekali melalui penyedia identitas untuk mengakses beberapa layanan yang terhubung",
+        "en": "A user signs in once through an identity provider to access multiple connected services"
       },
       "B": {
-        "id": "Mengganti kata sandi dengan nama pengguna",
-        "en": "Replace passwords with usernames"
+        "id": "Pengguna wajib membuat kata sandi baru untuk setiap halaman",
+        "en": "A user must create a new password for every page"
       },
       "C": {
-        "id": "Membagikan akun ke banyak orang",
-        "en": "Share an account with many people"
+        "id": "Semua pengguna memakai satu akun bersama",
+        "en": "All users share one account"
       },
       "D": {
-        "id": "Menghapus kebutuhan pembaruan perangkat",
-        "en": "Remove the need for device updates"
+        "id": "Sistem menonaktifkan verifikasi identitas",
+        "en": "The system disables identity verification"
       }
     },
     "answer": "A",
     "explanation": {
-      "id": "MFA menggabungkan faktor berbeda, misalnya sesuatu yang diketahui dan sesuatu yang dimiliki, sehingga pencurian kata sandi saja tidak selalu cukup untuk masuk.",
-      "en": "MFA combines different factors, such as something known and something possessed, so a stolen password alone may not be enough to sign in."
+      "id": "SSO memungkinkan satu proses autentikasi digunakan untuk mengakses beberapa aplikasi atau layanan yang saling terhubung.",
+      "en": "SSO allows one authentication process to provide access to multiple connected applications or services."
     }
   },
   {
@@ -14650,31 +14650,31 @@
     "category": "technology",
     "difficulty": "easy",
     "question": {
-      "id": "Apa fungsi backup?",
-      "en": "What is a backup for?"
+      "id": "Apa fungsi utama UPS (Uninterruptible Power Supply) untuk komputer?",
+      "en": "What is the main purpose of an uninterruptible power supply (UPS) for a computer?"
     },
     "options": {
       "A": {
-        "id": "Menentukan hak akses setelah identitas diverifikasi",
-        "en": "Determine access rights after identity is verified"
+        "id": "Memberi daya sementara saat listrik utama terputus",
+        "en": "Provide temporary power when the main electricity supply fails"
       },
       "B": {
-        "id": "Memproses grafis dan komputasi paralel",
-        "en": "Process graphics and parallel workloads"
+        "id": "Meningkatkan kapasitas RAM",
+        "en": "Increase RAM capacity"
       },
       "C": {
-        "id": "Alamat logis perangkat pada jaringan IP",
-        "en": "A logical address for a device on an IP network"
+        "id": "Menyimpan salinan semua berkas secara daring",
+        "en": "Store copies of all files online"
       },
       "D": {
-        "id": "Memulihkan data setelah kehilangan atau kerusakan",
-        "en": "Restore data after loss or damage"
+        "id": "Mengganti fungsi sistem operasi",
+        "en": "Replace the operating system"
       }
     },
-    "answer": "D",
+    "answer": "A",
     "explanation": {
-      "id": "Jawaban yang tepat adalah Memulihkan data setelah kehilangan atau kerusakan. Konsep ini penting untuk memahami apa fungsi backup.",
-      "en": "The correct answer is Restore data after loss or damage. This concept is important for understanding what is a backup for."
+      "id": "UPS menyediakan daya cadangan sementara agar perangkat tetap menyala singkat dan dapat dimatikan dengan aman ketika listrik terputus.",
+      "en": "A UPS supplies temporary backup power so equipment can remain on briefly and be shut down safely during an outage."
     }
   },
   {
@@ -14778,31 +14778,31 @@
     "category": "technology",
     "difficulty": "medium",
     "question": {
-      "id": "Apa fungsi version control?",
-      "en": "What is version control for?"
+      "id": "Dalam Git, apa yang dimaksud dengan branch?",
+      "en": "In Git, what is a branch?"
     },
     "options": {
       "A": {
-        "id": "Memeriksa bagian kecil program secara terisolasi",
-        "en": "Check small program units in isolation"
+        "id": "Garis pengembangan terpisah yang memungkinkan perubahan dikerjakan tanpa langsung mengubah branch lain",
+        "en": "A separate line of development that lets changes be made without immediately changing another branch"
       },
       "B": {
-        "id": "Menerjemahkan kode sumber menjadi bentuk yang dapat dijalankan",
-        "en": "Translate source code into an executable form"
+        "id": "Salinan fisik komputer",
+        "en": "A physical copy of a computer"
       },
       "C": {
-        "id": "Membedakan pengguna manusia dari bot secara terbatas",
-        "en": "Help distinguish human users from bots"
+        "id": "Kunci untuk mengenkripsi seluruh repositori",
+        "en": "A key for encrypting the entire repository"
       },
       "D": {
-        "id": "Mencatat riwayat perubahan berkas atau kode",
-        "en": "Track file or code change history"
+        "id": "Laporan hasil pengujian otomatis",
+        "en": "An automated test report"
       }
     },
-    "answer": "D",
+    "answer": "A",
     "explanation": {
-      "id": "Jawaban yang tepat adalah Mencatat riwayat perubahan berkas atau kode. Konsep ini penting untuk memahami apa fungsi version control.",
-      "en": "The correct answer is Track file or code change history. This concept is important for understanding what is version control for."
+      "id": "Branch adalah penunjuk ke rangkaian commit yang memungkinkan pekerjaan dikembangkan secara terpisah sebelum digabungkan.",
+      "en": "A branch is a pointer to a line of commits, allowing work to develop separately before it is merged."
     }
   },
   {
@@ -14970,31 +14970,31 @@
     "category": "technology",
     "difficulty": "medium",
     "question": {
-      "id": "Apa fungsi pengujian unit?",
-      "en": "What is unit testing for?"
+      "id": "Apa tujuan utama integration testing dalam pengembangan perangkat lunak?",
+      "en": "What is the main purpose of integration testing in software development?"
     },
     "options": {
       "A": {
-        "id": "Melindungi komunikasi jaringan dengan enkripsi dan autentikasi",
-        "en": "Protect network communication with encryption and authentication"
+        "id": "Memeriksa apakah beberapa modul atau komponen bekerja dengan benar saat digabungkan",
+        "en": "Check whether multiple modules or components work correctly when combined"
       },
       "B": {
-        "id": "Memeriksa bagian kecil program secara terisolasi",
-        "en": "Check small program units in isolation"
+        "id": "Memeriksa satu fungsi kecil secara terisolasi saja",
+        "en": "Test only one small function in isolation"
       },
       "C": {
-        "id": "Menerjemahkan kode sumber menjadi bentuk yang dapat dijalankan",
-        "en": "Translate source code into an executable form"
+        "id": "Mengukur jumlah unduhan aplikasi",
+        "en": "Measure the number of app downloads"
       },
       "D": {
-        "id": "User Interface",
-        "en": "User Interface"
+        "id": "Mengatur tampilan antarmuka pengguna",
+        "en": "Arrange the user interface"
       }
     },
-    "answer": "B",
+    "answer": "A",
     "explanation": {
-      "id": "Jawaban yang tepat adalah Memeriksa bagian kecil program secara terisolasi. Konsep ini penting untuk memahami apa fungsi pengujian unit.",
-      "en": "The correct answer is Check small program units in isolation. This concept is important for understanding what is unit testing for."
+      "id": "Integration testing memeriksa interaksi dan pertukaran data antarbagian sistem yang telah dihubungkan.",
+      "en": "Integration testing checks interactions and data exchange between connected parts of a system."
     }
   },
   {
@@ -20904,33 +20904,33 @@
   {
     "id": "TEC-046",
     "category": "technology",
-    "difficulty": "easy",
+    "difficulty": "medium",
     "question": {
-      "id": "Apa fungsi DNS pada jaringan internet?",
-      "en": "What is the function of DNS on the internet?"
+      "id": "Apa fungsi DHCP pada jaringan komputer?",
+      "en": "What is the function of DHCP on a computer network?"
     },
     "options": {
       "A": {
-        "id": "Menerjemahkan nama domain menjadi alamat IP",
-        "en": "Menerjemahkan nama domain menjadi alamat IP"
+        "id": "Memberikan konfigurasi jaringan seperti alamat IP kepada perangkat secara otomatis",
+        "en": "Automatically provide network configuration such as IP addresses to devices"
       },
       "B": {
-        "id": "Mengenkripsi semua berkas lokal",
-        "en": "Mengenkripsi semua berkas lokal"
+        "id": "Menerjemahkan nama domain menjadi alamat IP",
+        "en": "Translate domain names into IP addresses"
       },
       "C": {
-        "id": "Mengisi daya perangkat",
-        "en": "Mengisi daya perangkat"
+        "id": "Mengenkripsi seluruh berkas di komputer",
+        "en": "Encrypt every file on a computer"
       },
       "D": {
-        "id": "Mengatur kecerahan layar",
-        "en": "Mengatur kecerahan layar"
+        "id": "Mengatur resolusi layar",
+        "en": "Set the screen resolution"
       }
     },
     "answer": "A",
     "explanation": {
-      "id": "DNS membantu menerjemahkan nama domain yang mudah dibaca menjadi alamat IP yang digunakan jaringan.",
-      "en": "DNS helps translate human-readable domain names into IP addresses used by networks."
+      "id": "DHCP secara otomatis menyewakan konfigurasi jaringan, termasuk alamat IP, kepada klien yang memintanya.",
+      "en": "DHCP automatically leases network configuration, including IP addresses, to requesting clients."
     }
   },
   {
@@ -21130,31 +21130,31 @@
     "category": "technology",
     "difficulty": "easy",
     "question": {
-      "id": "Apa arti API dalam pengembangan perangkat lunak?",
-      "en": "What does API mean in software development?"
+      "id": "Apa yang dimaksud dengan SDK dalam pengembangan perangkat lunak?",
+      "en": "What does SDK mean in software development?"
     },
     "options": {
       "A": {
-        "id": "Application Programming Interface",
-        "en": "Application Programming Interface"
+        "id": "Kumpulan alat, pustaka, dan dokumentasi untuk membangun perangkat lunak pada platform tertentu",
+        "en": "A collection of tools, libraries, and documentation for building software for a particular platform"
       },
       "B": {
-        "id": "Automated Program Internet",
-        "en": "Automated Program Internet"
+        "id": "Sistem untuk mengukur kecepatan internet",
+        "en": "A system for measuring internet speed"
       },
       "C": {
-        "id": "Advanced Processor Integration",
-        "en": "Advanced Processor Integration"
+        "id": "Format khusus untuk menyimpan foto",
+        "en": "A special format for storing photos"
       },
       "D": {
-        "id": "Application Privacy Index",
-        "en": "Application Privacy Index"
+        "id": "Perangkat keras untuk memperluas memori",
+        "en": "Hardware for expanding memory"
       }
     },
     "answer": "A",
     "explanation": {
-      "id": "API adalah antarmuka yang memungkinkan komponen perangkat lunak berkomunikasi melalui aturan yang ditentukan.",
-      "en": "An API is an interface that lets software components communicate through defined rules."
+      "id": "Software Development Kit menyediakan sumber daya pengembangan yang membantu programmer membuat aplikasi untuk platform atau layanan tertentu.",
+      "en": "A Software Development Kit provides development resources that help programmers build applications for a particular platform or service."
     }
   },
   {
@@ -21162,31 +21162,31 @@
     "category": "technology",
     "difficulty": "medium",
     "question": {
-      "id": "Apa manfaat utama pencadangan data (backup)?",
-      "en": "What is the main benefit of data backup?"
+      "id": "Apa karakteristik utama RAID 1 pada sistem penyimpanan?",
+      "en": "What is the main characteristic of RAID 1 in a storage system?"
     },
     "options": {
       "A": {
-        "id": "Memulihkan data setelah hilang atau rusak",
-        "en": "Memulihkan data setelah hilang atau rusak"
+        "id": "Mirroring, yaitu menyimpan salinan data yang sama pada lebih dari satu disk",
+        "en": "Mirroring, which stores the same data on more than one disk"
       },
       "B": {
-        "id": "Mencegah semua serangan siber",
-        "en": "Mencegah semua serangan siber"
+        "id": "Menggabungkan kapasitas disk tanpa redundansi",
+        "en": "Combine disk capacity without redundancy"
       },
       "C": {
-        "id": "Menghilangkan kebutuhan pembaruan",
-        "en": "Menghilangkan kebutuhan pembaruan"
+        "id": "Mengenkripsi data menggunakan kata sandi",
+        "en": "Encrypt data using a password"
       },
       "D": {
-        "id": "Menjamin perangkat tidak rusak",
-        "en": "Menjamin perangkat tidak rusak"
+        "id": "Mengubah berkas menjadi format arsip",
+        "en": "Convert files into an archive format"
       }
     },
     "answer": "A",
     "explanation": {
-      "id": "Backup menyediakan salinan data untuk pemulihan ketika data utama hilang, rusak, atau tidak dapat diakses.",
-      "en": "A backup provides copies for recovery if primary data is lost, corrupted, or inaccessible."
+      "id": "RAID 1 menggunakan mirroring untuk menyimpan salinan data pada beberapa disk; ini membantu ketersediaan, tetapi bukan pengganti backup terpisah.",
+      "en": "RAID 1 uses mirroring to store copies of data on multiple disks; this helps availability but is not a substitute for a separate backup."
     }
   },
   {
@@ -24360,65 +24360,65 @@
   {
     "id": "TEC-056",
     "category": "technology",
-    "difficulty": "easy",
+    "difficulty": "medium",
     "question": {
-      "id": "Dalam pengembangan perangkat lunak, apa fungsi utama sistem version control seperti Git?",
-      "en": "In software development, what is the main purpose of a version control system such as Git?"
+      "id": "Dalam Git, apa yang direpresentasikan oleh sebuah commit?",
+      "en": "In Git, what does a commit represent?"
     },
     "options": {
       "A": {
-        "id": "Melacak perubahan kode dan membantu kolaborasi",
-        "en": "Track code changes and support collaboration"
+        "id": "Snapshot perubahan yang dicatat dalam riwayat repositori",
+        "en": "A snapshot of changes recorded in the repository history"
       },
       "B": {
-        "id": "Menggantikan semua pengujian",
-        "en": "Replace all testing"
+        "id": "Koneksi internet sementara",
+        "en": "A temporary internet connection"
       },
       "C": {
-        "id": "Meningkatkan kecepatan internet",
-        "en": "Increase internet speed"
+        "id": "Salinan layar aplikasi",
+        "en": "A screenshot of an application"
       },
       "D": {
-        "id": "Mengenkripsi layar monitor",
-        "en": "Encrypt the monitor display"
+        "id": "Pembaruan otomatis sistem operasi",
+        "en": "An automatic operating-system update"
       }
     },
     "answer": "A",
     "explanation": {
-      "id": "Version control mencatat riwayat perubahan, memungkinkan percabangan, penggabungan, dan kolaborasi tim.",
-      "en": "Version control records change history and enables branching, merging, and team collaboration."
+      "id": "Commit merekam snapshot perubahan beserta metadata sehingga riwayat pengembangan dapat ditelusuri.",
+      "en": "A commit records a snapshot of changes with metadata so the development history can be traced."
     }
   },
   {
     "id": "TEC-057",
     "category": "technology",
-    "difficulty": "easy",
+    "difficulty": "medium",
     "question": {
-      "id": "Dalam keamanan akun, MFA berarti?",
-      "en": "In account security, what does MFA mean?"
+      "id": "Apa yang dimaksud dengan passkey untuk autentikasi akun?",
+      "en": "What is a passkey used for account authentication?"
     },
     "options": {
       "A": {
-        "id": "Multi-Factor Authentication",
-        "en": "Multi-Factor Authentication"
+        "id": "Kredensial berbasis kriptografi yang memungkinkan masuk tanpa mengetik kata sandi biasa",
+        "en": "A cryptographic credential that enables sign-in without typing a conventional password"
       },
       "B": {
-        "id": "Main File Access",
-        "en": "Main File Access"
+        "id": "Kode promosi sekali pakai untuk belanja",
+        "en": "A one-time promotional code for shopping"
       },
       "C": {
-        "id": "Managed Firewall Address",
-        "en": "Managed Firewall Address"
+        "id": "Nama lain untuk alamat email",
+        "en": "Another name for an email address"
       },
       "D": {
-        "id": "Memory Format Allocation",
-        "en": "Memory Format Allocation"
+        "id": "Kunci fisik untuk membuka casing komputer",
+        "en": "A physical key for opening a computer case"
       }
     },
     "answer": "A",
     "explanation": {
-      "id": "MFA meminta dua atau lebih faktor verifikasi yang berbeda untuk mengakses akun.",
-      "en": "MFA requires two or more different verification factors to access an account."
+      "id": "Passkey menggunakan pasangan kunci kriptografi; perangkat menyimpan kunci privat dan layanan memverifikasi bukti menggunakan kunci publik.",
+      "en": "A passkey uses a cryptographic key pair; the device keeps the private key and the service verifies proof using the public key."
     }
   },
   {
@@ -24426,31 +24426,31 @@
     "category": "technology",
     "difficulty": "easy",
     "question": {
-      "id": "Apa kegunaan utama Git dalam pengembangan perangkat lunak?",
-      "en": "What is the main use of Git in software development?"
+      "id": "Apa yang dilakukan perintah git clone?",
+      "en": "What does the git clone command do?"
     },
     "options": {
       "A": {
-        "id": "Mengelola versi kode",
-        "en": "Track code versions"
+        "id": "Membuat salinan lokal dari repositori jarak jauh",
+        "en": "Create a local copy of a remote repository"
       },
       "B": {
-        "id": "Mendesain rangkaian listrik",
-        "en": "Design electrical circuits"
+        "id": "Menghapus seluruh riwayat commit",
+        "en": "Delete the entire commit history"
       },
       "C": {
-        "id": "Mengompres gambar otomatis",
-        "en": "Automatically compress images"
+        "id": "Mengirim aplikasi ke toko aplikasi",
+        "en": "Publish an app to an app store"
       },
       "D": {
-        "id": "Mengelola jaringan seluler",
-        "en": "Manage cellular networks"
+        "id": "Mengganti bahasa pemrograman proyek",
+        "en": "Change the project's programming language"
       }
     },
     "answer": "A",
     "explanation": {
-      "id": "Git adalah sistem kontrol versi terdistribusi untuk melacak perubahan dan mendukung kolaborasi kode.",
-      "en": "Git is a distributed version-control system for tracking changes and supporting code collaboration."
+      "id": "git clone membuat repositori lokal dari sumber yang ditentukan, biasanya termasuk riwayat yang diperlukan untuk mulai bekerja.",
+      "en": "git clone creates a local repository from the specified source, usually including the history needed to begin working."
     }
   },
   {
@@ -24584,33 +24584,33 @@
   {
     "id": "TEC-063",
     "category": "technology",
-    "difficulty": "easy",
+    "difficulty": "medium",
     "question": {
-      "id": "Serangan phishing terutama bertujuan untuk?",
-      "en": "What is the primary aim of a phishing attack?"
+      "id": "Apa yang dimaksud dengan brute-force attack terhadap akun?",
+      "en": "What is a brute-force attack against an account?"
     },
     "options": {
       "A": {
-        "id": "Meningkatkan kecepatan internet",
-        "en": "Increase internet speed"
+        "id": "Mencoba banyak kemungkinan kata sandi atau kunci sampai menemukan yang benar",
+        "en": "Trying many possible passwords or keys until the correct one is found"
       },
       "B": {
-        "id": "Menipu korban agar memberikan informasi sensitif",
-        "en": "Trick victims into revealing sensitive information"
+        "id": "Menyaring spam dari kotak masuk",
+        "en": "Filtering spam from an inbox"
       },
       "C": {
-        "id": "Memperbaiki sistem operasi",
-        "en": "Repair an operating system"
+        "id": "Mencadangkan data ke media lain",
+        "en": "Backing up data to another medium"
       },
       "D": {
-        "id": "Menghapus iklan",
-        "en": "Remove advertisements"
+        "id": "Memperbarui sistem operasi secara otomatis",
+        "en": "Automatically updating an operating system"
       }
     },
-    "answer": "B",
+    "answer": "A",
     "explanation": {
-      "id": "Phishing menyamar sebagai pihak tepercaya untuk memancing kata sandi, data keuangan, atau informasi sensitif lainnya.",
-      "en": "Phishing impersonates a trusted party to steal passwords, financial data, or other sensitive information."
+      "id": "Serangan brute force mencoba banyak kombinasi kredensial; pembatasan percobaan, MFA, dan kata sandi kuat dapat membantu mengurangi risikonya.",
+      "en": "A brute-force attack tries many credential combinations; rate limits, MFA, and strong passwords can help reduce the risk."
     }
   },
   {
@@ -26730,31 +26730,31 @@
     "category": "technology",
     "difficulty": "medium",
     "question": {
-      "id": "Mengapa pembaruan perangkat lunak keamanan perlu dipasang?",
-      "en": "Why should security software updates be installed?"
+      "id": "Apa fungsi sandbox dalam pengujian perangkat lunak?",
+      "en": "What is the purpose of a sandbox in software testing?"
     },
     "options": {
       "A": {
-        "id": "Untuk menjamin perangkat tidak pernah diretas",
-        "en": "To guarantee a device can never be hacked"
+        "id": "Menjalankan kode dalam lingkungan terisolasi untuk membatasi dampaknya",
+        "en": "Run code in an isolated environment to limit its impact"
       },
       "B": {
-        "id": "Untuk menonaktifkan pencadangan",
-        "en": "To disable backups"
+        "id": "Membagikan kata sandi kepada seluruh tim",
+        "en": "Share a password with the entire team"
       },
       "C": {
-        "id": "Untuk memperbaiki kerentanan dan kesalahan yang diketahui",
-        "en": "To fix known vulnerabilities and defects"
+        "id": "Menghapus kebutuhan pengujian",
+        "en": "Remove the need for testing"
       },
       "D": {
-        "id": "Untuk menghapus semua kebutuhan autentikasi",
-        "en": "To remove all need for authentication"
+        "id": "Meningkatkan resolusi monitor",
+        "en": "Increase monitor resolution"
       }
     },
-    "answer": "C",
+    "answer": "A",
     "explanation": {
-      "id": "Pembaruan perangkat lunak sering memperbaiki kerentanan dan bug yang diketahui. Pembaruan mengurangi risiko, tetapi tidak menjamin keamanan mutlak.",
-      "en": "Software updates often fix known vulnerabilities and bugs. They reduce risk but cannot guarantee absolute security."
+      "id": "Sandbox mengisolasi proses atau aplikasi sehingga perilakunya dapat diuji dengan risiko lebih kecil terhadap sistem utama.",
+      "en": "A sandbox isolates a process or application so its behavior can be tested with less risk to the main system."
     }
   },
   {
