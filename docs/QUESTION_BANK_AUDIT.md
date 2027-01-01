@@ -2,8 +2,8 @@
 
 Audit date: 2027-01-01  
 Branch: `feature/trivion-playstore-release`  
-Latest question-bank commit: `5fbfa2a910f951abe3f53ebe12734013c2ff2f61`  
-Latest question-bank blob SHA: `209ca049e357aec54d6a149f7bf7239986b0a190`
+Latest question-bank commit: `b485e56add998d3c36016f72b47d2997faeafc6f`  
+Latest question-bank blob SHA: `7579c518097ce09893f837768af8b5f0804524ed`
 
 ## Target
 
@@ -15,49 +15,62 @@ The release target is exactly 800 questions in each of 11 categories (8,800 tota
 |---|---:|---:|---:|
 | General | 205 | 800 | 595 |
 | Science | 85 | 800 | 715 |
-| Technology (`technology`) | 114 | 800 | 686 |
+| Technology | 114 | 800 | 686 |
 | History | 74 | 800 | 726 |
-| Geography | 64 | 800 | 736 |
+| Geography | 114 | 800 | 686 |
 | Mathematics (`math`) | 94 | 800 | 706 |
 | Nature | 73 | 800 | 727 |
 | Culture | 113 | 800 | 687 |
 | Sports | 113 | 800 | 687 |
 | Trivia | 73 | 800 | 727 |
 | Economics | 113 | 800 | 687 |
-| **Total** | **1,121** | **8,800** | **7,679** |
+| **Total** | **1,171** | **8,800** | **7,629** |
 
-Geography is now the least-populated category at 64/800. It must receive a content-quality review before the next production batch.
+Nature and Trivia are currently the least-populated categories at 73/800 each. History follows at 74/800. The next category should be selected after reviewing the existing records in those tied-low categories.
 
 ## Latest production batch
+
+### Geography — 2027-01-01
+
+- Added exactly 50 questions, IDs `GEO-065` through `GEO-114`.
+- Geography increased from 64 to 114; total bank increased from 1,121 to 1,171.
+- Difficulty distribution: 20 easy, 25 medium, 5 hard.
+- Answer-key distribution: A=13, B=13, C=12, D=12.
+- Every new record has independently written Indonesian and English question text, four bilingual options, one answer key, and bilingual explanation.
+- Production commit: `b485e56add998d3c36016f72b47d2997faeafc6f`.
+- Full-bank structural checks and exact-prompt checks passed after the commit.
+- One token-overlap candidate remains: `GEO-066` / `GEO-052`; both mention lakes, but one tests Lake Baikal's country and the other tests the countries bordering Lake Titicaca. They are distinct learning objectives.
+
+### Geography quality remediation
+
+- Revised 15 existing records while preserving IDs: `GEO-013`, `GEO-014`, `GEO-019`, `GEO-020`, `GEO-033`, `GEO-046`, `GEO-048`, `GEO-051`, `GEO-052`, `GEO-054`, `GEO-057`, `GEO-058`, `GEO-059`, `GEO-061`, and `GEO-063`.
+- Removed repeated topics involving the Andes, Prime Meridian, Japan/Tokyo, Sahara, Nile, Istanbul, Indonesian highest mountain, Lake Toba, and Sunda Strait.
+- Replaced them with distinct topics including the Pyrenees, topographic contour lines, Sea of Japan, Great Barrier Reef, Strait of Gibraltar, Rio Grande, Makassar, Atacama Desert, Lake Titicaca, Red Sea, Petra, Arctic Circle, Kilimanjaro, Arabian Desert, and Adriatic Sea.
+- Corrected English translations of options in `GEO-047`, `GEO-049`, and `GEO-055`.
+- A subsequent exact-prompt scan found no exact duplicate Indonesian or English questions in Geography.
 
 ### Technology — 2027-01-01
 
 - Added exactly 50 questions, IDs `TEC-065` through `TEC-114`.
-- Technology increased from 64 to 114; total bank increased from 1,071 to 1,121.
+- Technology increased from 64 to 114.
 - Difficulty distribution: 19 easy, 26 medium, 5 hard.
 - Answer-key distribution: A=13, B=13, C=12, D=12.
-- Every new record has independently written Indonesian and English question text, four bilingual options, one answer key, and bilingual explanation.
 - Production commit: `ecfc5bb98dddd6caceed4f2b3f5516def5f7c2ee`.
 - Editorial refinement after overlap screening: `5fbfa2a910f951abe3f53ebe12734013c2ff2f61`.
+- Existing prompts revised to remove repeated concepts or improve bilingual quality: `TEC-010`, `TEC-012`, `TEC-034`, `TEC-038`, `TEC-044`, `TEC-046`, `TEC-053`, `TEC-054`, `TEC-056`, `TEC-057`, `TEC-058`, `TEC-063`, and `TEC-064`.
+- `TEC-075` and `TEC-079` were refined after semantic-overlap screening.
 - Full-bank structural checks and exact-prompt checks passed after the refinement.
-- Remaining automated overlap candidates are conceptually distinct: motherboard vs operating-system roles (`TEC-075` / `TEC-001`), HTML vs CSS responsibilities (`TEC-078` / `TEC-052`), and database index vs primary key (`TEC-085` / `TEC-013`).
-
-### Technology quality remediation
-
-The following existing prompts were revised to remove repeated concepts or improve clarity and bilingual quality while preserving their IDs: `TEC-010`, `TEC-012`, `TEC-034`, `TEC-038`, `TEC-044`, `TEC-046`, `TEC-053`, `TEC-054`, `TEC-056`, `TEC-057`, `TEC-058`, `TEC-063`, and `TEC-064`.
-
-Specific replacements introduced distinct concepts including browser cache, single sign-on, UPS, Git branches and commits, integration testing, DHCP, SDK, RAID 1, passkeys, repository cloning, brute-force attacks, and sandbox isolation.
 
 ### Sports — 2027-01-01
 
 - Added exactly 50 questions, IDs `SPO-064` through `SPO-113`.
-- Sports increased from 63 to 113; total bank increased from 1,021 to 1,071.
+- Sports increased from 63 to 113.
 - Difficulty distribution: 19 easy, 27 medium, 4 hard.
 - Answer-key distribution: A=13, B=13, C=12, D=12.
 - Production commit: `8d787328b2c21951851b910179b4f9c56be43512`.
-- Editorial refinement after semantic-overlap screening: `d8e3d49159415199b7e96d10cea38485a622ccf0`.
+- Editorial refinement: `d8e3d49159415199b7e96d10cea38485a622ccf0`.
 - Updated `SPO-072`, `SPO-073`, `SPO-088`, and `SPO-090` to move away from prompts too close to earlier Sports records.
-- The remaining token-overlap candidate `SPO-065` / `SPO-005` concerns different basketball scoring actions (three-point field goal versus free throw).
+- Remaining token-overlap candidate `SPO-065` / `SPO-005` tests different basketball scoring actions (three-point field goal versus free throw).
 
 ### Economics — previous batch
 
@@ -75,7 +88,7 @@ Specific replacements introduced distinct concepts including browser cache, sing
 - Answer-key distribution: A=13, B=13, C=12, D=12.
 - Production commit: `cb558452b5a0a3c3c4e6e2fe8a870134bfa11f79`.
 
-## Quality remediation history
+## Earlier quality remediation
 
 ### Sports
 
@@ -87,9 +100,9 @@ Existing records were corrected for English options copied from Indonesian, repe
 
 ## Structural audit observations
 
-The latest re-fetched `data/questions.json` contains 1,121 records. Local structural checks confirmed:
+The latest re-fetched `data/questions.json` contains 1,171 records. Local structural checks confirmed:
 
-- 1,121 unique IDs.
+- 1,171 unique IDs.
 - All records use one of the 11 recognized categories.
 - All difficulty values are `easy`, `medium`, or `hard`.
 - All records have non-empty Indonesian and English question text and explanations.
@@ -97,20 +110,9 @@ The latest re-fetched `data/questions.json` contains 1,121 records. Local struct
 - All answer keys are A, B, C, or D.
 - No exact duplicate Indonesian or English question prompts were found in the full bank.
 - Category counts match the baseline table above.
-- The new Technology batch has exactly 50 records and balanced answer positions.
+- The latest Geography batch has exactly 50 records and balanced answer positions.
 
 These checks establish structural consistency only. They do not independently prove factual accuracy, answer correctness, perfect translation equivalence, option clarity, or the absence of every semantic duplicate.
-
-## Geography review queue
-
-Geography remains the least-populated category at 64/800. Initial topic-overlap screening identified several clusters that require record-by-record review before new production:
-
-- Sahara Desert: `GEO-049`, `GEO-051`, `GEO-061`.
-- Nile River: `GEO-018`, `GEO-054`, `GEO-063`.
-- Prime Meridian / 0° longitude: `GEO-009`, `GEO-014`, `GEO-052`, `GEO-058`.
-- Lake Toba: `GEO-012`, `GEO-048`.
-
-These are screening clusters, not confirmed duplicate findings. Inspect the full wording, answer, and explanation before editing. Preserve distinct learning objectives and existing IDs.
 
 ## Semantic review notes
 
@@ -118,11 +120,11 @@ Token-overlap screening produces candidates, not definitive duplicate findings. 
 
 ## CI status
 
-For the latest question-bank editorial commit `5fbfa2a910f951abe3f53ebe12734013c2ff2f61`, the latest observed GitHub Actions state was:
+For the latest question-bank commit `b485e56add998d3c36016f72b47d2997faeafc6f`, the latest observed GitHub Actions state was:
 
-- Validate TRIVION Question Bank — run #125: in progress.
-- TRIVION Security Baseline — run #118: in progress.
-- Build TRIVION Android App Bundle — run #39: pending.
+- Validate TRIVION Question Bank — run #129: in progress.
+- TRIVION Security Baseline — run #122: in progress.
+- Build TRIVION Android App Bundle — run #42: pending.
 
 Recheck these workflows before claiming that the current commit passed.
 
@@ -148,4 +150,4 @@ The validator does not independently verify facts, translation equivalence, answ
 
 ## Audit conclusion
 
-The bank contains 1,121 of the 8,800 target questions. The Technology batch `TEC-065`–`TEC-114` and Sports batch `SPO-064`–`SPO-113` are committed and structurally verified. Technology quality remediation is recorded. Geography is the next priority for detailed content remediation because it remains at 64/800 and has several possible topic-overlap clusters. The latest CI runs remain incomplete.
+The bank contains 1,171 of the 8,800 target questions. New batches have been added to Sports, Technology, and Geography, with 50 questions per category. Sports, Technology, and Geography remediation is recorded. Nature and Trivia are the next least-populated categories at 73/800; inspect their existing content before selecting the next batch. The latest CI runs are not yet complete.
