@@ -35783,31 +35783,31 @@
     "category": "technology",
     "difficulty": "easy",
     "question": {
-      "id": "Apa kepanjangan dari GPU?",
-      "en": "What does GPU stand for?"
+      "id": "Apa fungsi utama motherboard pada komputer?",
+      "en": "What is the main function of a computer motherboard?"
     },
     "options": {
       "A": {
-        "id": "General Program Utility",
-        "en": "General Program Utility"
+        "id": "Menyimpan data permanen tanpa daya",
+        "en": "Store data permanently without power"
       },
       "B": {
-        "id": "Graphics Processing Unit",
-        "en": "Graphics Processing Unit"
+        "id": "Menghubungkan komponen utama agar dapat berkomunikasi dan bekerja bersama",
+        "en": "Connect main components so they can communicate and work together"
       },
       "C": {
-        "id": "Global Power Unit",
-        "en": "Global Power Unit"
+        "id": "Mendinginkan prosesor menggunakan cairan",
+        "en": "Cool the processor using liquid"
       },
       "D": {
-        "id": "Graphical Peripheral User",
-        "en": "Graphical Peripheral User"
+        "id": "Mengubah sinyal listrik menjadi suara",
+        "en": "Convert electrical signals into sound"
       }
     },
     "answer": "B",
     "explanation": {
-      "id": "GPU dirancang untuk menangani operasi grafis dan komputasi paralel tertentu.",
-      "en": "A GPU is designed for graphics operations and certain parallel workloads."
+      "id": "Motherboard menyediakan jalur dan konektor yang menghubungkan CPU, RAM, penyimpanan, dan komponen lain.",
+      "en": "The motherboard provides pathways and connectors linking the CPU, RAM, storage, and other components."
     }
   },
   {
@@ -35911,31 +35911,31 @@
     "category": "technology",
     "difficulty": "easy",
     "question": {
-      "id": "Apa yang dimaksud dengan perangkat lunak open-source?",
-      "en": "What does open-source software generally mean?"
+      "id": "Apa arti istilah freeware?",
+      "en": "What does the term freeware mean?"
     },
     "options": {
       "A": {
-        "id": "Semua perangkat lunak wajib gratis",
-        "en": "All software must be free of charge"
+        "id": "Perangkat lunak yang selalu menyediakan kode sumber terbuka",
+        "en": "Software that always provides open source code"
       },
       "B": {
-        "id": "Program tidak boleh diperbarui",
-        "en": "Programs must not be updated"
+        "id": "Perangkat lunak yang hanya berjalan di server",
+        "en": "Software that runs only on servers"
       },
       "C": {
-        "id": "Aplikasi hanya berjalan tanpa internet",
-        "en": "Applications run only without internet"
+        "id": "Perangkat lunak yang tidak memiliki lisensi",
+        "en": "Software with no licence"
       },
       "D": {
-        "id": "Kode sumber tersedia dengan lisensi yang mengizinkan penggunaan dan modifikasi",
-        "en": "Source code is available under a licence permitting use and modification"
+        "id": "Perangkat lunak yang dapat digunakan tanpa biaya, tetapi lisensinya belum tentu mengizinkan modifikasi kode sumber",
+        "en": "Software that can be used at no cost, but whose licence does not necessarily permit source-code modification"
       }
     },
     "answer": "D",
     "explanation": {
-      "id": "Open-source berkaitan dengan akses kode dan hak yang diberikan lisensi, bukan selalu tanpa biaya.",
-      "en": "Open source concerns source-code access and licence rights, not necessarily zero cost."
+      "id": "Freeware umumnya tersedia tanpa biaya, tetapi berbeda dari open-source karena akses dan hak modifikasi kode sumber tidak otomatis diberikan.",
+      "en": "Freeware is generally available at no cost, but differs from open source because source-code access and modification rights are not automatically granted."
     }
   },
   {
