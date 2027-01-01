@@ -26474,31 +26474,31 @@
     "category": "economics",
     "difficulty": "medium",
     "question": {
-      "id": "Apa yang dimaksud dengan surplus anggaran pemerintah?",
-      "en": "What is a government budget surplus?"
+      "id": "Apa tujuan utama pajak Pigouvian?",
+      "en": "What is the main purpose of a Pigouvian tax?"
     },
     "options": {
       "A": {
-        "id": "Belanja pemerintah lebih besar daripada pendapatan",
-        "en": "Government spending exceeds revenue"
+        "id": "Mendorong produksi barang publik tanpa batas",
+        "en": "Encourage unlimited production of public goods"
       },
       "B": {
-        "id": "Pendapatan pemerintah lebih besar daripada belanja",
-        "en": "Government revenue exceeds spending"
+        "id": "Menghapus seluruh pajak penghasilan",
+        "en": "Eliminate all income taxes"
       },
       "C": {
-        "id": "Pemerintah tidak memiliki penerimaan",
-        "en": "The government has no revenue"
+        "id": "Membebankan biaya eksternal dari aktivitas yang menimbulkan dampak negatif",
+        "en": "Make activities that create negative externalities bear those external costs"
       },
       "D": {
-        "id": "Semua utang pemerintah telah lunas",
-        "en": "All government debt has been repaid"
+        "id": "Menetapkan nilai tukar mata uang",
+        "en": "Set the exchange rate"
       }
     },
-    "answer": "B",
+    "answer": "C",
     "explanation": {
-      "id": "Surplus anggaran terjadi ketika penerimaan pemerintah melebihi pengeluaran dalam periode anggaran tertentu.",
-      "en": "A budget surplus occurs when government revenue exceeds expenditure over a given budget period."
+      "id": "Pajak Pigouvian dirancang untuk memasukkan biaya eksternal negatif ke dalam keputusan pelaku ekonomi, misalnya melalui pajak atas polusi.",
+      "en": "A Pigouvian tax is designed to internalize negative external costs in economic decisions, for example through a tax on pollution."
     }
   },
   {
