@@ -9370,31 +9370,31 @@
     "category": "geography",
     "difficulty": "medium",
     "question": {
-      "id": "Pegunungan Andes membentang terutama di kawasan mana?",
-      "en": "In which region do the Andes Mountains primarily extend?"
+      "id": "Pegunungan apa yang membentuk sebagian besar perbatasan alami antara Prancis dan Spanyol?",
+      "en": "Which mountain range forms much of the natural border between France and Spain?"
     },
     "options": {
       "A": {
-        "id": "Amerika Selatan bagian barat",
-        "en": "Western South America"
+        "id": "Pegunungan Pyrenees",
+        "en": "The Pyrenees"
       },
       "B": {
-        "id": "Eropa bagian utara",
-        "en": "Northern Europe"
+        "id": "Pegunungan Alpen",
+        "en": "The Alps"
       },
       "C": {
-        "id": "Afrika bagian timur",
-        "en": "Eastern Africa"
+        "id": "Pegunungan Andes",
+        "en": "The Andes"
       },
       "D": {
-        "id": "Asia Tenggara",
-        "en": "Southeast Asia"
+        "id": "Pegunungan Himalaya",
+        "en": "The Himalayas"
       }
     },
     "answer": "A",
     "explanation": {
-      "id": "Pegunungan Andes membentang di sepanjang sisi barat Amerika Selatan.",
-      "en": "The Andes Mountains extend along the western side of South America."
+      "id": "Pegunungan Pyrenees membentang di sepanjang perbatasan antara Prancis dan Spanyol.",
+      "en": "The Pyrenees extend along the border between France and Spain."
     }
   },
   {
@@ -9402,31 +9402,31 @@
     "category": "geography",
     "difficulty": "hard",
     "question": {
-      "id": "Apa nama garis bujur 0 derajat yang menjadi acuan pembagian bujur dunia?",
-      "en": "What is the name of the 0-degree longitude line used as the world's longitude reference?"
+      "id": "Pada peta topografi, garis kontur menghubungkan titik-titik yang memiliki nilai apa?",
+      "en": "On a topographic map, what do contour lines connect?"
     },
     "options": {
       "A": {
-        "id": "Meridian Greenwich",
-        "en": "Greenwich Meridian"
+        "id": "Ketinggian yang sama",
+        "en": "The same elevation"
       },
       "B": {
-        "id": "Garis Khatulistiwa",
-        "en": "Equator"
+        "id": "Suhu udara yang sama",
+        "en": "The same air temperature"
       },
       "C": {
-        "id": "Garis Balik Utara",
-        "en": "Tropic of Cancer"
+        "id": "Curah hujan yang sama",
+        "en": "The same rainfall"
       },
       "D": {
-        "id": "Garis Tanggal Internasional",
-        "en": "International Date Line"
+        "id": "Garis bujur yang sama",
+        "en": "The same longitude"
       }
     },
     "answer": "A",
     "explanation": {
-      "id": "Meridian utama melalui Greenwich, London, ditetapkan sebagai bujur 0° untuk sistem koordinat geografis.",
-      "en": "The prime meridian passes through Greenwich, London, and is defined as 0° longitude in the geographic coordinate system."
+      "id": "Garis kontur menghubungkan titik dengan elevasi yang sama sehingga bentuk relief dapat dibaca pada peta.",
+      "en": "Contour lines connect points of equal elevation, allowing terrain relief to be interpreted on a map."
     }
   },
   {
@@ -11610,31 +11610,31 @@
     "category": "geography",
     "difficulty": "easy",
     "question": {
-      "id": "Negara kepulauan yang ibu kotanya Tokyo adalah?",
-      "en": "Which island country has Tokyo as its capital?"
+      "id": "Laut apa yang terletak di antara Jepang dan Semenanjung Korea?",
+      "en": "Which sea lies between Japan and the Korean Peninsula?"
     },
     "options": {
       "A": {
-        "id": "Thailand",
-        "en": "Thailand"
+        "id": "Laut Cina Selatan",
+        "en": "South China Sea"
       },
       "B": {
-        "id": "Vietnam",
-        "en": "Vietnam"
+        "id": "Laut Kuning",
+        "en": "Yellow Sea"
       },
       "C": {
-        "id": "Jepang",
-        "en": "Japan"
+        "id": "Laut Jepang",
+        "en": "Sea of Japan"
       },
       "D": {
-        "id": "Filipina",
-        "en": "Philippines"
+        "id": "Laut Filipina",
+        "en": "Philippine Sea"
       }
     },
     "answer": "C",
     "explanation": {
-      "id": "Tokyo adalah ibu kota Jepang dan terletak di Pulau Honshu.",
-      "en": "Tokyo is the capital of Japan and is located on Honshu Island."
+      "id": "Laut Jepang berada di antara kepulauan Jepang dan pesisir timur Semenanjung Korea.",
+      "en": "The Sea of Japan lies between the Japanese archipelago and the eastern coast of the Korean Peninsula."
     }
   },
   {
@@ -11642,31 +11642,31 @@
     "category": "geography",
     "difficulty": "easy",
     "question": {
-      "id": "Gurun Sahara terletak di benua apa?",
-      "en": "On which continent is the Sahara Desert located?"
+      "id": "Great Barrier Reef terletak di lepas pantai negara mana?",
+      "en": "Off the coast of which country is the Great Barrier Reef located?"
     },
     "options": {
       "A": {
-        "id": "Amerika Selatan",
-        "en": "South America"
+        "id": "Brasil",
+        "en": "Brazil"
       },
       "B": {
-        "id": "Afrika",
-        "en": "Africa"
-      },
-      "C": {
-        "id": "Asia",
-        "en": "Asia"
-      },
-      "D": {
         "id": "Australia",
         "en": "Australia"
+      },
+      "C": {
+        "id": "India",
+        "en": "India"
+      },
+      "D": {
+        "id": "Afrika Selatan",
+        "en": "South Africa"
       }
     },
     "answer": "B",
     "explanation": {
-      "id": "Sahara membentang luas di Afrika bagian utara.",
-      "en": "The Sahara stretches across a large part of northern Africa."
+      "id": "Great Barrier Reef membentang di Laut Koral, lepas pantai timur laut Australia.",
+      "en": "The Great Barrier Reef extends through the Coral Sea off northeastern Australia."
     }
   },
   {
@@ -15898,31 +15898,31 @@
     "category": "geography",
     "difficulty": "hard",
     "question": {
-      "id": "Selat yang memisahkan Jawa dan Sumatra?",
-      "en": "Which strait separates Java and Sumatra?"
+      "id": "Selat Gibraltar memisahkan daratan negara apa di Eropa dan Afrika?",
+      "en": "The Strait of Gibraltar separates which European and African land areas?"
     },
     "options": {
       "A": {
-        "id": "Selat Sunda",
-        "en": "Sunda Strait"
+        "id": "Spanyol dan Maroko",
+        "en": "Spain and Morocco"
       },
       "B": {
-        "id": "Nairobi",
-        "en": "Nairobi"
+        "id": "Italia dan Tunisia",
+        "en": "Italy and Tunisia"
       },
       "C": {
-        "id": "Tokyo",
-        "en": "Tokyo"
+        "id": "Yunani dan Mesir",
+        "en": "Greece and Egypt"
       },
       "D": {
-        "id": "Amazon",
-        "en": "Amazon"
+        "id": "Turki dan Georgia",
+        "en": "Türkiye and Georgia"
       }
     },
     "answer": "A",
     "explanation": {
-      "id": "Jawaban yang tepat adalah Selat Sunda. Konsep ini penting untuk memahami selat yang memisahkan jawa dan sumatra.",
-      "en": "The correct answer is Sunda Strait. This concept is important for understanding which strait separates java and sumatra."
+      "id": "Selat Gibraltar memisahkan Semenanjung Iberia, termasuk Spanyol, dari Maroko di Afrika Utara.",
+      "en": "The Strait of Gibraltar separates the Iberian Peninsula, including Spain, from Morocco in North Africa."
     }
   },
   {
@@ -21546,31 +21546,31 @@
     "category": "geography",
     "difficulty": "easy",
     "question": {
-      "id": "Pegunungan Andes terletak di benua?",
-      "en": "On which continent are the Andes Mountains located?"
+      "id": "Sungai apa yang membentuk sebagian batas antara Amerika Serikat dan Meksiko?",
+      "en": "Which river forms part of the border between the United States and Mexico?"
     },
     "options": {
       "A": {
-        "id": "Asia",
-        "en": "Asia"
+        "id": "Sungai Danube",
+        "en": "The Danube River"
       },
       "B": {
-        "id": "Afrika",
-        "en": "Afrika"
+        "id": "Sungai Rhine",
+        "en": "The Rhine River"
       },
       "C": {
-        "id": "Amerika Selatan",
-        "en": "Amerika Selatan"
+        "id": "Sungai Rio Grande",
+        "en": "The Rio Grande"
       },
       "D": {
-        "id": "Eropa",
-        "en": "Eropa"
+        "id": "Sungai Mekong",
+        "en": "The Mekong River"
       }
     },
     "answer": "C",
     "explanation": {
-      "id": "Pegunungan Andes membentang di sepanjang sisi barat Amerika Selatan.",
-      "en": "The Andes extend along the western side of South America."
+      "id": "Rio Grande mengalir di sepanjang sebagian perbatasan Amerika Serikat dan Meksiko.",
+      "en": "The Rio Grande runs along part of the border between the United States and Mexico."
     }
   },
   {
@@ -21610,31 +21610,31 @@
     "category": "geography",
     "difficulty": "medium",
     "question": {
-      "id": "Danau Toba berada di provinsi?",
-      "en": "Lake Toba is located in which Indonesian province?"
+      "id": "Apa ibu kota Provinsi Sulawesi Selatan?",
+      "en": "What is the capital of South Sulawesi Province?"
     },
     "options": {
       "A": {
-        "id": "Sumatera Barat",
-        "en": "Sumatera Barat"
+        "id": "Manado",
+        "en": "Manado"
       },
       "B": {
-        "id": "Sumatera Utara",
-        "en": "Sumatera Utara"
+        "id": "Makassar",
+        "en": "Makassar"
       },
       "C": {
-        "id": "Riau",
-        "en": "Riau"
+        "id": "Kendari",
+        "en": "Kendari"
       },
       "D": {
-        "id": "Aceh",
-        "en": "Aceh"
+        "id": "Palu",
+        "en": "Palu"
       }
     },
     "answer": "B",
     "explanation": {
-      "id": "Danau Toba berada di Sumatera Utara dan terbentuk dari kaldera gunung api purba.",
-      "en": "Lake Toba is in North Sumatra and occupies the caldera of an ancient volcano."
+      "id": "Makassar merupakan ibu kota Provinsi Sulawesi Selatan.",
+      "en": "Makassar is the capital of South Sulawesi Province."
     }
   },
   {
@@ -21706,31 +21706,31 @@
     "category": "geography",
     "difficulty": "medium",
     "question": {
-      "id": "Gurun Sahara terutama terletak di kawasan benua mana?",
-      "en": "The Sahara Desert is primarily located on which continent?"
+      "id": "Gurun Atacama terutama terletak di negara mana?",
+      "en": "In which country is the Atacama Desert primarily located?"
     },
     "options": {
       "A": {
-        "id": "Asia",
-        "en": "Asia"
+        "id": "Peru",
+        "en": "Peru"
       },
       "B": {
-        "id": "Afrika",
-        "en": "Africa"
+        "id": "Cile",
+        "en": "Chile"
       },
       "C": {
-        "id": "Australia",
-        "en": "Australia"
+        "id": "Argentina",
+        "en": "Argentina"
       },
       "D": {
-        "id": "Amerika Selatan",
-        "en": "South America"
+        "id": "Meksiko",
+        "en": "Mexico"
       }
     },
     "answer": "B",
     "explanation": {
-      "id": "Gurun Sahara membentang luas di Afrika Utara dan merupakan gurun panas terbesar di dunia.",
-      "en": "The Sahara spans much of North Africa and is the world's largest hot desert."
+      "id": "Gurun Atacama membentang di Chili bagian utara dan dikenal sebagai salah satu kawasan paling kering di dunia.",
+      "en": "The Atacama Desert extends across northern Chile and is known as one of the driest regions in the world."
     }
   },
   {
@@ -21738,31 +21738,31 @@
     "category": "geography",
     "difficulty": "easy",
     "question": {
-      "id": "Garis bujur 0 derajat melewati kawasan Greenwich di negara?",
-      "en": "The zero-degree longitude line passes through Greenwich in which country?"
+      "id": "Danau Titicaca terletak di perbatasan negara mana?",
+      "en": "Lake Titicaca lies on the border of which countries?"
     },
     "options": {
       "A": {
-        "id": "Prancis",
-        "en": "Prancis"
+        "id": "Brasil dan Paraguay",
+        "en": "Brazil and Paraguay"
       },
       "B": {
-        "id": "Britania Raya",
-        "en": "Britania Raya"
+        "id": "Peru dan Bolivia",
+        "en": "Peru and Bolivia"
       },
       "C": {
-        "id": "Spanyol",
-        "en": "Spanyol"
+        "id": "Argentina dan Uruguay",
+        "en": "Argentina and Uruguay"
       },
       "D": {
-        "id": "Italia",
-        "en": "Italia"
+        "id": "Kolombia dan Ekuador",
+        "en": "Colombia and Ecuador"
       }
     },
     "answer": "B",
     "explanation": {
-      "id": "Meridian utama secara konvensional ditetapkan melalui Greenwich, London, Britania Raya.",
-      "en": "The prime meridian is conventionally defined through Greenwich, London, United Kingdom."
+      "id": "Danau Titicaca berada di Pegunungan Andes dan membentang di perbatasan Peru serta Bolivia.",
+      "en": "Lake Titicaca lies in the Andes and straddles the border between Peru and Bolivia."
     }
   },
   {
@@ -21802,31 +21802,31 @@
     "category": "geography",
     "difficulty": "medium",
     "question": {
-      "id": "Sungai Nil mengalir menuju laut?",
-      "en": "The Nile River flows into which sea?"
+      "id": "Laut Merah terletak di antara Afrika bagian timur laut dan semenanjung apa?",
+      "en": "The Red Sea lies between northeastern Africa and which peninsula?"
     },
     "options": {
       "A": {
-        "id": "Laut Merah",
-        "en": "Laut Merah"
+        "id": "Semenanjung Iberia",
+        "en": "The Iberian Peninsula"
       },
       "B": {
-        "id": "Laut Tengah",
-        "en": "Laut Tengah"
+        "id": "Semenanjung Arab",
+        "en": "The Arabian Peninsula"
       },
       "C": {
-        "id": "Laut Arab",
-        "en": "Laut Arab"
+        "id": "Semenanjung Skandinavia",
+        "en": "The Scandinavian Peninsula"
       },
       "D": {
-        "id": "Laut Hitam",
-        "en": "Laut Hitam"
+        "id": "Semenanjung Malaya",
+        "en": "The Malay Peninsula"
       }
     },
     "answer": "B",
     "explanation": {
-      "id": "Sungai Nil bermuara di Laut Tengah melalui delta di Mesir.",
-      "en": "The Nile empties into the Mediterranean Sea through its delta in Egypt."
+      "id": "Laut Merah memisahkan Afrika timur laut dari Semenanjung Arab.",
+      "en": "The Red Sea separates northeastern Africa from the Arabian Peninsula."
     }
   },
   {
@@ -24906,31 +24906,31 @@
     "category": "geography",
     "difficulty": "easy",
     "question": {
-      "id": "Negara manakah yang memiliki kota Istanbul yang berada di dua benua?",
-      "en": "Which country contains Istanbul, a city spanning two continents?"
+      "id": "Situs bersejarah Petra terletak di negara mana?",
+      "en": "In which country is the historical site of Petra located?"
     },
     "options": {
       "A": {
-        "id": "Yunani",
-        "en": "Greece"
+        "id": "Mesir",
+        "en": "Egypt"
       },
       "B": {
-        "id": "Turki",
-        "en": "Türkiye"
+        "id": "Yordania",
+        "en": "Jordan"
       },
       "C": {
-        "id": "Bulgaria",
-        "en": "Bulgaria"
+        "id": "Lebanon",
+        "en": "Lebanon"
       },
       "D": {
-        "id": "Georgia",
-        "en": "Georgia"
+        "id": "Suriah",
+        "en": "Syria"
       }
     },
     "answer": "B",
     "explanation": {
-      "id": "Istanbul berada di Türkiye dan membentang di sisi Eropa serta Asia yang dipisahkan Selat Bosporus.",
-      "en": "Istanbul is in Türkiye and spans European and Asian sides separated by the Bosporus Strait."
+      "id": "Petra, kota arkeologi yang terkenal dengan bangunan pahatan batu, berada di Yordania.",
+      "en": "Petra, the archaeological city famous for rock-cut architecture, is located in Jordan."
     }
   },
   {
@@ -24938,31 +24938,31 @@
     "category": "geography",
     "difficulty": "easy",
     "question": {
-      "id": "Garis bujur 0 derajat melewati kawasan?",
-      "en": "Through which location does the 0-degree longitude line pass?"
+      "id": "Lingkaran Arktik terletak pada garis lintang sekitar berapa derajat di utara khatulistiwa?",
+      "en": "At approximately what latitude north of the Equator is the Arctic Circle located?"
     },
     "options": {
       "A": {
-        "id": "Greenwich",
-        "en": "Greenwich"
+        "id": "66,5° LU",
+        "en": "66.5° N"
       },
       "B": {
-        "id": "Khatulistiwa",
-        "en": "The Equator"
+        "id": "23,5° LU",
+        "en": "23.5° N"
       },
       "C": {
-        "id": "Kutub Selatan saja",
-        "en": "The South Pole only"
+        "id": "0°",
+        "en": "0°"
       },
       "D": {
-        "id": "Pegunungan Andes",
-        "en": "The Andes"
+        "id": "66,5° LS",
+        "en": "66.5° S"
       }
     },
     "answer": "A",
     "explanation": {
-      "id": "Meridian utama 0 derajat ditetapkan melalui Greenwich, London.",
-      "en": "The prime meridian at 0 degrees longitude is defined through Greenwich, London."
+      "id": "Lingkaran Arktik berada sekitar 66,5 derajat lintang utara, meskipun posisinya sedikit berubah dari waktu ke waktu.",
+      "en": "The Arctic Circle is located at about 66.5 degrees north latitude, although its position shifts slightly over time."
     }
   },
   {
@@ -24970,31 +24970,31 @@
     "category": "geography",
     "difficulty": "easy",
     "question": {
-      "id": "Gunung tertinggi di Indonesia berdasarkan ketinggian di atas permukaan laut adalah apa?",
-      "en": "What is the highest mountain in Indonesia by elevation above sea level?"
+      "id": "Gunung apa yang merupakan puncak tertinggi di Benua Afrika?",
+      "en": "Which mountain is the highest peak in Africa?"
     },
     "options": {
       "A": {
-        "id": "Gunung Kerinci",
-        "en": "Mount Kerinci"
+        "id": "Gunung Kenya",
+        "en": "Mount Kenya"
       },
       "B": {
-        "id": "Puncak Jaya",
-        "en": "Puncak Jaya"
+        "id": "Kilimanjaro",
+        "en": "Kilimanjaro"
       },
       "C": {
-        "id": "Gunung Semeru",
-        "en": "Mount Semeru"
+        "id": "Pegunungan Atlas",
+        "en": "The Atlas Mountains"
       },
       "D": {
-        "id": "Gunung Rinjani",
-        "en": "Mount Rinjani"
+        "id": "Pegunungan Drakensberg",
+        "en": "The Drakensberg Mountains"
       }
     },
     "answer": "B",
     "explanation": {
-      "id": "Puncak Jaya di Papua memiliki ketinggian sekitar 4.884 meter di atas permukaan laut dan merupakan puncak tertinggi Indonesia.",
-      "en": "Puncak Jaya in Papua rises to about 4,884 metres above sea level and is Indonesia's highest summit."
+      "id": "Kilimanjaro di Tanzania merupakan titik tertinggi di Afrika.",
+      "en": "Kilimanjaro in Tanzania is the highest point in Africa."
     }
   },
   {
@@ -25034,31 +25034,31 @@
     "category": "geography",
     "difficulty": "easy",
     "question": {
-      "id": "Gurun Sahara terutama terletak di kawasan?",
-      "en": "The Sahara Desert is primarily located in which region?"
+      "id": "Gurun Arab terutama membentang di kawasan semenanjung mana?",
+      "en": "The Arabian Desert mainly extends across which peninsula?"
     },
     "options": {
       "A": {
-        "id": "Afrika Utara",
-        "en": "North Africa"
+        "id": "Semenanjung Arab",
+        "en": "The Arabian Peninsula"
       },
       "B": {
-        "id": "Afrika Selatan",
-        "en": "Southern Africa"
+        "id": "Semenanjung Malaya",
+        "en": "The Malay Peninsula"
       },
       "C": {
-        "id": "Asia Tengah",
-        "en": "Central Asia"
+        "id": "Semenanjung Iberia",
+        "en": "The Iberian Peninsula"
       },
       "D": {
-        "id": "Australia Timur",
-        "en": "Eastern Australia"
+        "id": "Semenanjung Korea",
+        "en": "The Korean Peninsula"
       }
     },
     "answer": "A",
     "explanation": {
-      "id": "Sahara membentang luas di Afrika Utara dan merupakan gurun panas terbesar di dunia.",
-      "en": "The Sahara spans much of North Africa and is the world's largest hot desert."
+      "id": "Gurun Arab membentang luas di Semenanjung Arab, termasuk wilayah Arab Saudi dan negara-negara sekitarnya.",
+      "en": "The Arabian Desert extends across the Arabian Peninsula, including Saudi Arabia and neighbouring countries."
     }
   },
   {
@@ -25098,31 +25098,31 @@
     "category": "geography",
     "difficulty": "easy",
     "question": {
-      "id": "Sungai Nil bermuara ke?",
-      "en": "Into which body of water does the Nile River flow?"
+      "id": "Laut Adriatik terletak di antara Semenanjung Italia dan kawasan daratan apa?",
+      "en": "The Adriatic Sea lies between the Italian Peninsula and which mainland region?"
     },
     "options": {
       "A": {
-        "id": "Laut Merah",
-        "en": "Red Sea"
+        "id": "Semenanjung Skandinavia",
+        "en": "The Scandinavian Peninsula"
       },
       "B": {
-        "id": "Laut Tengah",
-        "en": "Mediterranean Sea"
+        "id": "Semenanjung Balkan",
+        "en": "The Balkan Peninsula"
       },
       "C": {
-        "id": "Samudra Hindia",
-        "en": "Indian Ocean"
+        "id": "Semenanjung Arab",
+        "en": "The Arabian Peninsula"
       },
       "D": {
-        "id": "Teluk Persia",
-        "en": "Persian Gulf"
+        "id": "Semenanjung Yucatán",
+        "en": "The Yucatán Peninsula"
       }
     },
     "answer": "B",
     "explanation": {
-      "id": "Sungai Nil mengalir ke utara dan bermuara melalui delta di Laut Tengah.",
-      "en": "The Nile flows north and empties through a delta into the Mediterranean Sea."
+      "id": "Laut Adriatik memisahkan pesisir timur Italia dari Semenanjung Balkan.",
+      "en": "The Adriatic Sea separates Italy's eastern coast from the Balkan Peninsula."
     }
   },
   {
