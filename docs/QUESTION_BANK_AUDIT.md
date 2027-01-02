@@ -172,3 +172,14 @@ The previous audit conclusion above is historical and has been superseded by thi
 | **Total** | **1,221** | **8,800** | **7,579** |
 
 The next production category should be selected by actual underfill: Trivia (73), then History (74), then Science (85). Each production cycle must add exactly 50 new questions to one category, never exceed 800 per category, and revalidate the complete bank before commit. The latest code commit observed during this recheck is `d05817c9ceb1e7c3524203c98917ffbf44f7cb2c`; it updates gameplay timing and is not a question-bank batch. Do not infer question-bank CI status from that code commit. The validator checks structural integrity but does not prove factual accuracy, translation equivalence, or semantic uniqueness; editorial review remains required.
+
+## Trivia quality remediation — 2027-01-02
+
+A focused editorial pass was committed in `data/questions.json` as `5426ee1b938f22204cdf40a08044876ce8fc4512`.
+
+- Replaced the exact cross-category duplicate in `TRI-050` (official currency of Japan, already present as `GEN-004`) with a bibliography question.
+- Replaced the exact cross-category duplicate in `TRI-057` (shortest planetary orbital period, already present as `SCI-070`) with a panorama-stitching question.
+- Rebuilt answer options and explanations for `TRI-035`, `TRI-036`, `TRI-037`, `TRI-038`, `TRI-039`, `TRI-040`, `TRI-041`, `TRI-042`, `TRI-045`, and `TRI-048` to remove unrelated distractors and improve factual explanations.
+- Verified the full bank still has 1,221 records, all IDs remain unique, and no exact duplicate question text remains within the bank by language-normalised comparison.
+
+This editorial pass does not constitute proof that every fact or translation is correct, nor does exact-text checking establish full semantic uniqueness. The next production batch remains exactly 50 new Trivia questions (`TRI-074`–`TRI-123`), and must be separately validated before commit. CI status for this remediation commit must be checked before marking it passed.
