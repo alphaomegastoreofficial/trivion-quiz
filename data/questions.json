@@ -18927,26 +18927,26 @@
     },
     "options": {
       "A": {
-        "id": "Kilogram",
-        "en": "Kilogram"
+        "id": "Ag",
+        "en": "Ag"
       },
       "B": {
-        "id": "Merah",
-        "en": "Red"
+        "id": "Fe",
+        "en": "Fe"
       },
       "C": {
         "id": "Au",
         "en": "Au"
       },
       "D": {
-        "id": "Portugis",
-        "en": "Portuguese"
+        "id": "Cu",
+        "en": "Cu"
       }
     },
     "answer": "C",
     "explanation": {
-      "id": "Jawaban yang tepat adalah Au. Konsep ini penting untuk memahami apa simbol kimia emas.",
-      "en": "The correct answer is Au. This concept is important for understanding what is the chemical symbol for gold."
+      "id": "Simbol Au berasal dari nama Latin emas, aurum.",
+      "en": "The symbol Au comes from the Latin name for gold, aurum."
     }
   },
   {
@@ -18959,26 +18959,26 @@
     },
     "options": {
       "A": {
-        "id": "12",
-        "en": "12"
+        "id": "Au",
+        "en": "Au"
       },
       "B": {
         "id": "Ag",
         "en": "Ag"
       },
       "C": {
-        "id": "Jam",
-        "en": "Clock"
+        "id": "Cu",
+        "en": "Cu"
       },
       "D": {
-        "id": "Translasi",
-        "en": "Translation"
+        "id": "Al",
+        "en": "Al"
       }
     },
     "answer": "B",
     "explanation": {
-      "id": "Jawaban yang tepat adalah Ag. Konsep ini penting untuk memahami apa simbol kimia perak.",
-      "en": "The correct answer is Ag. This concept is important for understanding what is the chemical symbol for silver."
+      "id": "Simbol Ag berasal dari nama Latin perak, argentum.",
+      "en": "The symbol Ag comes from the Latin name for silver, argentum."
     }
   },
   {
@@ -18991,26 +18991,26 @@
     },
     "options": {
       "A": {
-        "id": "366",
-        "en": "366"
+        "id": "365",
+        "en": "365"
       },
       "B": {
-        "id": "8",
-        "en": "8"
+        "id": "364",
+        "en": "364"
       },
       "C": {
-        "id": "Madrid",
-        "en": "Madrid"
+        "id": "360",
+        "en": "360"
       },
       "D": {
-        "id": "Tenis meja",
-        "en": "Table tennis"
+        "id": "366",
+        "en": "366"
       }
     },
-    "answer": "A",
+    "answer": "D",
     "explanation": {
-      "id": "Jawaban yang tepat adalah 366. Konsep ini penting untuk memahami berapa jumlah hari dalam tahun kabisat.",
-      "en": "The correct answer is 366. This concept is important for understanding how many days are in a leap year."
+      "id": "Tahun kabisat memiliki 366 hari karena Februari memiliki 29 hari.",
+      "en": "A leap year has 366 days because February has 29 days."
     }
   },
   {
@@ -19023,16 +19023,16 @@
     },
     "options": {
       "A": {
-        "id": "Afrika",
-        "en": "Africa"
+        "id": "Deimos",
+        "en": "Deimos"
       },
       "B": {
-        "id": "Samudra Hindia",
-        "en": "Indian Ocean"
+        "id": "Europa",
+        "en": "Europa"
       },
       "C": {
-        "id": "Au",
-        "en": "Au"
+        "id": "Titan",
+        "en": "Titan"
       },
       "D": {
         "id": "Phobos",
@@ -19041,8 +19041,8 @@
     },
     "answer": "D",
     "explanation": {
-      "id": "Jawaban yang tepat adalah Phobos. Konsep ini penting untuk memahami apa nama satelit alami mars yang lebih besar.",
-      "en": "The correct answer is Phobos. This concept is important for understanding what is the larger natural moon of mars."
+      "id": "Phobos adalah satelit Mars yang lebih besar; Deimos adalah satelit Mars yang lebih kecil.",
+      "en": "Phobos is the larger moon of Mars; Deimos is the smaller one."
     }
   },
   {
@@ -19055,26 +19055,26 @@
     },
     "options": {
       "A": {
-        "id": "Teleskop",
-        "en": "Telescope"
+        "id": "Euro",
+        "en": "Euro"
       },
       "B": {
-        "id": "Ag",
-        "en": "Ag"
+        "id": "Krona Swedia",
+        "en": "Swedish krona"
       },
       "C": {
-        "id": "Franc Swiss",
-        "en": "Swiss franc"
+        "id": "Pound sterling",
+        "en": "Pound sterling"
       },
       "D": {
-        "id": "Hemoglobin",
-        "en": "Hemoglobin"
+        "id": "Franc Swiss",
+        "en": "Swiss franc"
       }
     },
-    "answer": "C",
+    "answer": "D",
     "explanation": {
-      "id": "Jawaban yang tepat adalah Franc Swiss. Konsep ini penting untuk memahami apa mata uang swiss.",
-      "en": "The correct answer is Swiss franc. This concept is important for understanding what is switzerland's currency."
+      "id": "Swiss menggunakan franc Swiss sebagai mata uang resminya, dengan kode CHF.",
+      "en": "Switzerland uses the Swiss franc as its official currency, with the code CHF."
     }
   },
   {
@@ -19087,26 +19087,26 @@
     },
     "options": {
       "A": {
-        "id": "366",
-        "en": "366"
+        "id": "Sirius",
+        "en": "Sirius"
       },
       "B": {
-        "id": "Proxima Centauri",
-        "en": "Proxima Centauri"
+        "id": "Bintang Barnard",
+        "en": "Barnard's Star"
       },
       "C": {
-        "id": "Mars",
-        "en": "Mars"
+        "id": "Vega",
+        "en": "Vega"
       },
       "D": {
-        "id": "Merah",
-        "en": "Red"
+        "id": "Proxima Centauri",
+        "en": "Proxima Centauri"
       }
     },
-    "answer": "B",
+    "answer": "D",
     "explanation": {
-      "id": "Jawaban yang tepat adalah Proxima Centauri. Konsep ini penting untuk memahami apa nama bintang terdekat dari bumi selain matahari.",
-      "en": "The correct answer is Proxima Centauri. This concept is important for understanding what is the nearest star to earth other than the sun."
+      "id": "Proxima Centauri adalah bintang terdekat dari Matahari setelah Matahari sendiri, berjarak sekitar 4,24 tahun cahaya.",
+      "en": "Proxima Centauri is the nearest star to the Sun other than the Sun itself, about 4.24 light-years away."
     }
   },
   {
@@ -19119,26 +19119,26 @@
     },
     "options": {
       "A": {
+        "id": "Spanyol",
+        "en": "Spanish"
+      },
+      "B": {
+        "id": "Prancis",
+        "en": "French"
+      },
+      "C": {
         "id": "Portugis",
         "en": "Portuguese"
       },
-      "B": {
-        "id": "Kilogram",
-        "en": "Kilogram"
-      },
-      "C": {
-        "id": "12",
-        "en": "12"
-      },
       "D": {
-        "id": "Phobos",
-        "en": "Phobos"
+        "id": "Italia",
+        "en": "Italian"
       }
     },
-    "answer": "A",
+    "answer": "C",
     "explanation": {
-      "id": "Jawaban yang tepat adalah Portugis. Konsep ini penting untuk memahami apa bahasa resmi utama brasil.",
-      "en": "The correct answer is Portuguese. This concept is important for understanding what is the main official language of brazil."
+      "id": "Bahasa Portugis merupakan bahasa resmi Brasil dan digunakan secara luas di seluruh negeri.",
+      "en": "Portuguese is Brazil's official language and is widely used throughout the country."
     }
   },
   {
@@ -19151,26 +19151,26 @@
     },
     "options": {
       "A": {
-        "id": "Translasi",
-        "en": "Translation"
-      },
-      "B": {
-        "id": "Tenis meja",
-        "en": "Table tennis"
-      },
-      "C": {
-        "id": "Franc Swiss",
-        "en": "Swiss franc"
-      },
-      "D": {
         "id": "Jam",
         "en": "Clock"
+      },
+      "B": {
+        "id": "Termometer",
+        "en": "Thermometer"
+      },
+      "C": {
+        "id": "Kompas",
+        "en": "Compass"
+      },
+      "D": {
+        "id": "Neraca",
+        "en": "Balance"
       }
     },
-    "answer": "D",
+    "answer": "A",
     "explanation": {
-      "id": "Jawaban yang tepat adalah Jam. Konsep ini penting untuk memahami apa nama alat untuk mengukur waktu.",
-      "en": "The correct answer is Clock. This concept is important for understanding what instrument measures time."
+      "id": "Jam mengukur dan menunjukkan waktu; bentuknya dapat berupa analog atau digital.",
+      "en": "A clock measures and displays time; it can be analogue or digital."
     }
   },
   {
@@ -19251,22 +19251,22 @@
         "en": "Hemoglobin"
       },
       "B": {
-        "id": "Teleskop",
-        "en": "Telescope"
+        "id": "Melanin",
+        "en": "Melanin"
       },
       "C": {
-        "id": "366",
-        "en": "366"
+        "id": "Albumin",
+        "en": "Albumin"
       },
       "D": {
-        "id": "Jam",
-        "en": "Clock"
+        "id": "Keratin",
+        "en": "Keratin"
       }
     },
     "answer": "A",
     "explanation": {
-      "id": "Jawaban yang tepat adalah Hemoglobin. Konsep ini penting untuk memahami apa nama zat yang memberi warna merah pada darah.",
-      "en": "The correct answer is Hemoglobin. This concept is important for understanding what substance gives blood its red colour."
+      "id": "Hemoglobin adalah protein berpigmen yang mengandung besi di dalam sel darah merah dan memberi warna merah pada darah.",
+      "en": "Haemoglobin is an iron-containing pigmented protein in red blood cells that gives blood its red colour."
     }
   },
   {
@@ -19343,26 +19343,26 @@
     },
     "options": {
       "A": {
-        "id": "Hemoglobin",
-        "en": "Hemoglobin"
+        "id": "Transkripsi",
+        "en": "Transcription"
       },
       "B": {
         "id": "Translasi",
         "en": "Translation"
       },
       "C": {
-        "id": "Tenis meja",
-        "en": "Table tennis"
+        "id": "Replikasi",
+        "en": "Replication"
       },
       "D": {
-        "id": "Proxima Centauri",
-        "en": "Proxima Centauri"
+        "id": "Mutasi",
+        "en": "Mutation"
       }
     },
     "answer": "B",
     "explanation": {
-      "id": "Jawaban yang tepat adalah Translasi. Konsep ini penting untuk memahami apa nama proses membaca kode genetik menjadi protein.",
-      "en": "The correct answer is Translation. This concept is important for understanding what is the process of reading genetic code into protein called."
+      "id": "Dalam translasi, ribosom membaca kodon pada RNA duta dan merangkai asam amino menjadi protein.",
+      "en": "During translation, ribosomes read codons on messenger RNA and assemble amino acids into a protein."
     }
   },
   {
@@ -19402,31 +19402,31 @@
     "category": "trivia",
     "difficulty": "easy",
     "question": {
-      "id": "Apa mata uang resmi Jepang?",
-      "en": "What is the official currency of Japan?"
+      "id": "Apa nama daftar karya terbitan yang berkaitan dengan topik atau penulis?",
+      "en": "What is a list of published works related to a topic or author called?"
     },
     "options": {
-      "D": {
-        "id": "Yen Jepang",
-        "en": "Japanese yen"
-      },
       "A": {
-        "id": "Won Korea Selatan",
-        "en": "South Korean won"
+        "id": "Bibliografi",
+        "en": "Bibliography"
       },
       "B": {
-        "id": "Yuan Tiongkok",
-        "en": "Chinese yuan"
+        "id": "Biografi",
+        "en": "Biography"
       },
       "C": {
-        "id": "Baht Thailand",
-        "en": "Thai baht"
+        "id": "Diskografi",
+        "en": "Discography"
+      },
+      "D": {
+        "id": "Geografi",
+        "en": "Geography"
       }
     },
-    "answer": "D",
+    "answer": "A",
     "explanation": {
-      "id": "Mata uang resmi Jepang adalah yen, dengan kode mata uang internasional JPY.",
-      "en": "Japan's official currency is the yen, with the international currency code JPY."
+      "id": "Bibliografi mencatat sumber atau karya terbitan yang dirujuk dalam suatu tulisan atau kajian.",
+      "en": "A bibliography records published sources or works referenced in a text or study."
     }
   },
   {
@@ -23210,31 +23210,31 @@
     "category": "trivia",
     "difficulty": "medium",
     "question": {
-      "id": "Planet manakah yang memiliki periode revolusi paling singkat mengelilingi Matahari?",
-      "en": "Which planet has the shortest orbital period around the Sun?"
+      "id": "Apa teknik menggabungkan beberapa foto menjadi satu panorama?",
+      "en": "What technique combines several photographs into one panorama?"
     },
     "options": {
-      "C": {
-        "id": "Merkurius",
-        "en": "Mercury"
-      },
       "A": {
-        "id": "Venus",
-        "en": "Venus"
+        "id": "Penyambungan panorama",
+        "en": "Panorama stitching"
       },
       "B": {
-        "id": "Bumi",
-        "en": "Earth"
+        "id": "Koreksi warna",
+        "en": "Colour correction"
+      },
+      "C": {
+        "id": "Pengurangan derau",
+        "en": "Noise reduction"
       },
       "D": {
-        "id": "Mars",
-        "en": "Mars"
+        "id": "Penajaman tepi",
+        "en": "Edge sharpening"
       }
     },
-    "answer": "C",
+    "answer": "A",
     "explanation": {
-      "id": "Merkurius adalah planet terdekat dari Matahari dan menyelesaikan satu orbit dalam waktu paling singkat.",
-      "en": "Mercury is the closest planet to the Sun and completes an orbit in the shortest time."
+      "id": "Penyambungan panorama menyelaraskan dan menggabungkan beberapa foto yang saling bertumpang tindih menjadi satu gambar lebar.",
+      "en": "Panorama stitching aligns and combines multiple overlapping photographs into one wide image."
     }
   },
   {
