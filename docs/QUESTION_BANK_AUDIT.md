@@ -151,3 +151,24 @@ The validator does not independently verify facts, translation equivalence, answ
 ## Audit conclusion
 
 The bank contains 1,171 of the 8,800 target questions. New batches have been added to Sports, Technology, and Geography, with 50 questions per category. Sports, Technology, and Geography remediation is recorded. Nature and Trivia are the next least-populated categories at 73/800; inspect their existing content before selecting the next batch. The latest CI runs are not yet complete.
+
+## Repository recheck — 2027-01-02
+
+The previous audit conclusion above is historical and has been superseded by this repository recheck. The current `data/questions.json` contains **1,221 questions**. Current category counts are:
+
+| Category | Current | Target | Remaining |
+|---|---:|---:|---:|
+| General | 205 | 800 | 595 |
+| Science | 85 | 800 | 715 |
+| Technology | 114 | 800 | 686 |
+| History | 74 | 800 | 726 |
+| Geography | 114 | 800 | 686 |
+| Mathematics | 94 | 800 | 706 |
+| Nature | 123 | 800 | 677 |
+| Culture | 113 | 800 | 687 |
+| Sports | 113 | 800 | 687 |
+| Trivia | 73 | 800 | 727 |
+| Economics | 113 | 800 | 687 |
+| **Total** | **1,221** | **8,800** | **7,579** |
+
+The next production category should be selected by actual underfill: Trivia (73), then History (74), then Science (85). Each production cycle must add exactly 50 new questions to one category, never exceed 800 per category, and revalidate the complete bank before commit. The latest code commit observed during this recheck is `d05817c9ceb1e7c3524203c98917ffbf44f7cb2c`; it updates gameplay timing and is not a question-bank batch. Do not infer question-bank CI status from that code commit. The validator checks structural integrity but does not prove factual accuracy, translation equivalence, or semantic uniqueness; editorial review remains required.
