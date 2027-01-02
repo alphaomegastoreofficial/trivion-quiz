@@ -102,7 +102,11 @@ Planned production milestones:
 - Android packaging.
 - Google Play release preparation.
 
-## 9. Copyright
+## 9. Android release signing
+
+The current CI pipeline produces an unsigned Android App Bundle for packaging verification. A signed Google Play release requires a separately reviewed upload-key setup and protected GitHub Actions secrets. See [docs/ANDROID_RELEASE_SIGNING.md](docs/ANDROID_RELEASE_SIGNING.md) for the release signing requirements and checklist.
+
+## 10. Copyright
 
 TRIVION is developed and maintained by **Alpha Omega Store**.
 

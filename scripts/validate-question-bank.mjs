@@ -3,10 +3,13 @@ import process from "node:process";
 
 const FILE = new URL("../data/questions.json", import.meta.url);
 const TARGET_PER_CATEGORY = 800;
-const CATEGORIES = [
-  "general", "science", "technology", "history", "geography",
-  "math", "nature", "culture", "sports", "trivia", "economics"
-];
+const RELEASE_VALIDATION = process.env.TRIVION_RELEASE_VALIDATION === "true" || process.argv.includes("--release");
+const CATEGORY_PREFIXES = {
+  general: "GEN", science: "SCI", technology: "TEC", history: "HIS",
+  geography: "GEO", math: "MAT", nature: "NAT", culture: "CUL",
+  sports: "SPO", trivia: "TRI", economics: "ECO"
+};
+const CATEGORIES = Object.keys(CATEGORY_PREFIXES);
 const REQUIRED_LANGUAGES = ["id", "en"];
 const OPTION_KEYS = ["A", "B", "C", "D"];
 const errors = [];
@@ -40,9 +43,16 @@ for (const [index, item] of questions.entries()) {
     continue;
   }
 
-  if (!hasText(item.id)) fail(label + ": id wajib diisi.");
-  else if (ids.has(item.id)) fail(label + ": ID duplikat " + item.id + ".");
-  else ids.add(item.id);
+  if (!hasText(item.id)) {
+    fail(label + ": id wajib diisi.");
+  } else {
+    if (ids.has(item.id)) fail(label + ": ID duplikat " + item.id + ".");
+    else ids.add(item.id);
+    const expectedPrefix = CATEGORY_PREFIXES[item.category];
+    if (expectedPrefix && !item.id.startsWith(expectedPrefix + "-")) {
+      fail(label + ": prefix ID harus " + expectedPrefix + "- untuk kategori " + item.category + ".");
+    }
+  }
 
   if (!CATEGORIES.includes(item.category)) {
     fail(label + ": kategori tidak dikenal (" + item.category + ").");
@@ -133,13 +143,18 @@ for (const [index, item] of questions.entries()) {
 }
 
 for (const category of CATEGORIES) {
-  if (counts[category] !== TARGET_PER_CATEGORY) {
+  if (counts[category] > TARGET_PER_CATEGORY) {
     fail("Kategori " + category + ": ditemukan " + counts[category] +
-      " soal; target tepat " + TARGET_PER_CATEGORY + ".");
+      " soal; batas maksimum " + TARGET_PER_CATEGORY + " terlampaui.");
+  }
+  if (RELEASE_VALIDATION && counts[category] !== TARGET_PER_CATEGORY) {
+    fail("Kategori " + category + ": ditemukan " + counts[category] +
+      " soal; target rilis tepat " + TARGET_PER_CATEGORY + ".");
   }
 }
 
 console.log("Ringkasan bank soal TRIVION");
+console.log("Mode validasi:", RELEASE_VALIDATION ? "RILIS (tepat 800/kategori)" : "PRODUKSI (struktur dan batas maksimum)");
 console.log("Total soal:", questions.length);
 for (const category of CATEGORIES) {
   console.log("- " + category + ": " + counts[category] + "/" + TARGET_PER_CATEGORY);
@@ -153,4 +168,6 @@ if (errors.length > 0) {
   process.exit(1);
 }
 
-console.log("\nVALIDASI LULUS: 8.800 soal memenuhi struktur dan jumlah kategori.");
+console.log(RELEASE_VALIDATION
+  ? "\nVALIDASI RILIS LULUS: tepat 800 soal pada setiap kategori."
+  : "\nVALIDASI PRODUKSI LULUS: struktur valid dan tidak ada kategori yang melampaui 800 soal.");

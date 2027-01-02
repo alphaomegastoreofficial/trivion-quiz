@@ -138,6 +138,7 @@ const TEXT = {
     enabled: "Aktif",
     disabled: "Nonaktif",
     questionPoolExhausted: "Semua soal dalam kategori ini sudah dimainkan. Siklus soal baru dimulai.",
+    storageSaveFailed: "Penyimpanan perangkat gagal. Ruang mungkin penuh; perubahan atau hasil permainan ini mungkin tidak tersimpan.",
     nextQuestion: "Lanjut ke Soal Berikutnya",
     liveTime: "WAKTU LANGSUNG",
     liveLocation: "LOKASI LANGSUNG",
@@ -233,6 +234,7 @@ const TEXT = {
     enabled: "Enabled",
     disabled: "Disabled",
     questionPoolExhausted: "All questions in this category have been played. A new question cycle has started.",
+    storageSaveFailed: "Device storage failed. It may be full; this change or game result may not have been saved.",
     nextQuestion: "Continue to Next Question",
     liveTime: "LIVE TIME",
     liveLocation: "LIVE LOCATION",
@@ -346,6 +348,7 @@ function saveSetting(key, value) {
     return true;
   } catch (error) {
     console.warn("Could not save setting:", error);
+    announceMessage(t("storageSaveFailed"));
     return false;
   }
 }
@@ -366,6 +369,7 @@ function saveJSON(key, value) {
     return true;
   } catch (error) {
     console.warn("Could not save data:", error);
+    announceMessage(t("storageSaveFailed"));
     return false;
   }
 }
@@ -383,6 +387,23 @@ function getDefaultStatistics() {
     totalGames: 0,
     totalScore: 0,
     bestScore: 0
+  };
+}
+
+function getAccessibilitySettings() {
+  const saved = loadJSON(CONFIG.storage.accessibility, {});
+  const settings = saved && typeof saved === "object" && !Array.isArray(saved)
+    ? saved
+    : {};
+
+  const allowedTextSizes = ["normal", "large", "extra-large"];
+
+  return {
+    textSize: allowedTextSizes.includes(settings.textSize)
+      ? settings.textSize
+      : "normal",
+    highContrast: settings.highContrast === true,
+    reducedMotion: settings.reducedMotion === true
   };
 }
 
@@ -455,11 +476,7 @@ const state = {
     )
   ),
 
-  accessibility: loadJSON(CONFIG.storage.accessibility, {
-    textSize: "normal",
-    highContrast: false,
-    reducedMotion: false
-  }),
+  accessibility: getAccessibilitySettings(),
 
   questions: [],
   selectedQuestions: [],
@@ -472,6 +489,7 @@ const state = {
   wrongCount: 0,
 
   timeLeft: 0,
+  timerDeadline: null,
   timerInterval: null,
   answerTimeout: null,
 
@@ -1168,6 +1186,20 @@ function saveQuestionHistory(history) {
   saveJSON(CONFIG.storage.questionHistory, history);
 }
 
+function markQuestionAsPlayed(question) {
+  if (!question || !CONFIG.categories.includes(question.category)) return;
+
+  const history = getQuestionHistory();
+  if (!Array.isArray(history[question.category])) {
+    history[question.category] = [];
+  }
+
+  if (!history[question.category].includes(question.id)) {
+    history[question.category].push(question.id);
+    saveQuestionHistory(history);
+  }
+}
+
 function selectQuestionsWithoutRepeating(category) {
   const pool = getCategoryQuestions(category);
 
@@ -1193,20 +1225,10 @@ function selectQuestionsWithoutRepeating(category) {
     announceMessage(t("questionPoolExhausted"));
   }
 
-  const selected = shuffleArray(unseen).slice(
+  return shuffleArray(unseen).slice(
     0,
     Math.min(CONFIG.questionsPerGame, unseen.length)
   );
-
-  const selectedIds = selected.map((question) => question.id);
-
-  history[category] = [
-    ...new Set([...history[category], ...selectedIds])
-  ];
-
-  saveQuestionHistory(history);
-
-  return selected;
 }
 
 /* =========================================================
@@ -1602,6 +1624,7 @@ function renderQuestion() {
   }
 
   state.currentQuestion = question;
+  markQuestionAsPlayed(question);
   state.answered = false;
   state.nextQuestionReady = false;
   state.lastAnswer = null;
@@ -1715,22 +1738,28 @@ function startTimer(difficulty) {
   }
 
   state.timeLeft = duration;
+  state.timerDeadline = Date.now() + duration * 1000;
   updateTimerDisplay();
 
-  state.timerInterval = window.setInterval(() => {
-    if (!state.gameActive || state.answered) {
-      stopTimer();
-      return;
-    }
+  // Use an absolute deadline so background-tab throttling does not extend a turn.
+  state.timerInterval = window.setInterval(syncTimerWithDeadline, 250);
+}
 
-    state.timeLeft = Math.max(0, state.timeLeft - 1);
+function syncTimerWithDeadline() {
+  if (!state.gameActive || state.answered) {
+    stopTimer();
+    return;
+  }
 
-    updateTimerDisplay();
+  if (state.timerDeadline === null) return;
 
-    if (state.timeLeft <= 0) {
-      handleTimeout();
-    }
-  }, 1000);
+  const remainingMs = state.timerDeadline - Date.now();
+  state.timeLeft = Math.max(0, Math.ceil(remainingMs / 1000));
+  updateTimerDisplay();
+
+  if (remainingMs <= 0) {
+    handleTimeout();
+  }
 }
 
 function stopTimer() {
@@ -1738,6 +1767,8 @@ function stopTimer() {
     window.clearInterval(state.timerInterval);
     state.timerInterval = null;
   }
+
+  state.timerDeadline = null;
 }
 
 function updateTimerDisplay() {
@@ -1793,6 +1824,16 @@ function handleAnswer(selectedAnswer) {
   }
 
   if (!["A", "B", "C", "D"].includes(selectedAnswer)) return;
+
+  // A throttled background timer may not have fired yet when the app resumes.
+  // Enforce the deadline in the answer path too, so a late tap cannot score.
+  if (
+    state.timerDeadline !== null &&
+    Date.now() >= state.timerDeadline
+  ) {
+    handleTimeout();
+    return;
+  }
 
   state.answered = true;
   state.nextQuestionReady = true;
@@ -2299,6 +2340,12 @@ function toggleLiveLocation() {
   );
   if (elements.locationToggle) elements.locationToggle.textContent = t("disableLocation");
 }
+
+document.addEventListener("visibilitychange", () => {
+  if (document.visibilityState === "visible") {
+    syncTimerWithDeadline();
+  }
+});
 
 window.addEventListener("pagehide", () => {
   if (state.locationWatchId !== null && "geolocation" in navigator) {
